@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-legacy-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 老旧系统｜# [SHODAN] 云存储桶枚举 —— Shodan × 老旧系统"
 metadata:

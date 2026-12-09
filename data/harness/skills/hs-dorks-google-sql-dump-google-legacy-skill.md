@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-legacy-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 老旧系统｜# [GOOGLE] SQL 转储直读 —— Google × 老旧系统"
 metadata:

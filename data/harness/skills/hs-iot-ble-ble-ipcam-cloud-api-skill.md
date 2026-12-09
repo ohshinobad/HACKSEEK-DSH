@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-cloud-api-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 云端 API 滥用｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 云端 API 滥用"
 metadata:

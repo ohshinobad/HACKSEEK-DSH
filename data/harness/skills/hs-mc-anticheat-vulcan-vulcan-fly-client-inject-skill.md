@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fly-client-inject-skill
 description: "[VULCAN] 飞行/悬浮模拟 × Vulcan × 客户端注入｜# [VULCAN] 飞行/悬浮模拟 × Vulcan × 客户端注入"
 metadata:

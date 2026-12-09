@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-bypass-references-disable-functions-bypass
 description: "disable_functions 绕过方法详解｜# disable_functions 绕过方法详解"
 metadata:

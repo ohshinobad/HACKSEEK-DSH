@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-bruteforce-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 服务爆破｜# [MQTT] 车联网 TBox 设备 × MQTT × 服务爆破"
 metadata:

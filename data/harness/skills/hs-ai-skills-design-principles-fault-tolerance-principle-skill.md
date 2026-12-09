@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-fault-tolerance-principle-skill
 description: "容错性原则 (Fault Tolerance Principle)｜设计系统使其在部分组件失败时仍能继续提供服务，优雅地处理和恢复错误。"
 metadata:

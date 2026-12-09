@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-proto-reverse-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 协议逆向｜# [MQTT] 可穿戴设备 设备 × MQTT × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-packer-skill
 description: "[JD-GUI] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [JD-GUI] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-https-http-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 协议变体｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 协议变体"
 metadata:

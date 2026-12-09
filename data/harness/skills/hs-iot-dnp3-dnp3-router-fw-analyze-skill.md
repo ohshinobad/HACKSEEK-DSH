@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-router-fw-analyze-skill
 description: "[DNP3] 路由器 设备 × DNP3 × 固件分析｜# [DNP3] 路由器 设备 × DNP3 × 固件分析"
 metadata:

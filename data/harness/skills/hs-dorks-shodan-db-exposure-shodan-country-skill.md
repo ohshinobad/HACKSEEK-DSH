@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-country-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 限定国家/地区｜# [SHODAN] 数据库管理面/转储 —— Shodan × 限定国家/地区"
 metadata:

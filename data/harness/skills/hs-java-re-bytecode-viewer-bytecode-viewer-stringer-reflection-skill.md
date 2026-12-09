@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-stringer-reflection-skill
 description: "[BYTECODE-VIEWER] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建｜# [BYTECODE-VIEWER] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建"
 metadata:

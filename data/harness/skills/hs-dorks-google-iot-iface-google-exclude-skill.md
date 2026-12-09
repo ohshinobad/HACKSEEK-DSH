@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-exclude-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 排除噪声｜# [GOOGLE] IoT 设备接口 —— Google × 排除噪声"
 metadata:

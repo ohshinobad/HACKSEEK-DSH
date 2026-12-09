@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-proguard-native-jni-skill
 description: "[JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

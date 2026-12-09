@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-movement-sim-proxy-skill
 description: "[HAWK] 移动模拟 × Hawk × Velocity/BungeeCord｜# [HAWK] 移动模拟 × Hawk × Velocity/BungeeCord"
 metadata:

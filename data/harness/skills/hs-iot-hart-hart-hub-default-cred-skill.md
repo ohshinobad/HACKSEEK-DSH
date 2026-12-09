@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-hub-default-cred-skill
 description: "[HART] 智能家居中枢 设备 × HART × 默认凭据｜# [HART] 智能家居中枢 设备 × HART × 默认凭据"
 metadata:

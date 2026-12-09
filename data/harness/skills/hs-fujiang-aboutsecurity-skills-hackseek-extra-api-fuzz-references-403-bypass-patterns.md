@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-api-fuzz-references-403-bypass-patterns
 description: "403/405 接口绕过模式｜# 403/405 接口绕过模式"
 metadata:

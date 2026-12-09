@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-killaura-packet-lib-skill
 description: "[GRIMAC] KillAura 角度模拟 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] KillAura 角度模拟 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

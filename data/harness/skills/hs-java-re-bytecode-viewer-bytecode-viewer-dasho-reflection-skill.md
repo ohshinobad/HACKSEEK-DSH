@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-dasho-reflection-skill
 description: "[BYTECODE-VIEWER] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

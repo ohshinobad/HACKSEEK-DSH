@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-subdomain-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 子域变体｜# [FOFA] IoT 设备接口 —— FOFA × 子域变体"
 metadata:

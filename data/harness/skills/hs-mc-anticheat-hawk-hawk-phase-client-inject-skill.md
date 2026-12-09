@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-phase-client-inject-skill
 description: "[HAWK] 穿墙/幽灵 × Hawk × 客户端注入｜# [HAWK] 穿墙/幽灵 × Hawk × 客户端注入"
 metadata:

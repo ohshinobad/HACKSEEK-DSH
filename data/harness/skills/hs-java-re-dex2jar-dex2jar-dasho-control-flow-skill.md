@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-dasho-control-flow-skill
 description: "[DEX2JAR] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改｜# [DEX2JAR] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改"
 metadata:

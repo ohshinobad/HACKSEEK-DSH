@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-ai-agent-code-generation-part2-practice
 description: "AI Agent编程技巧大全｜第二篇：完整实战案例详解｜# AI Agent编程技巧大全｜第二篇：完整实战案例详解"
 metadata:

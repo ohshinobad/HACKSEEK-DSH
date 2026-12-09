@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fly-packet-lib-skill
 description: "[POLAR] 飞行/悬浮模拟 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 飞行/悬浮模拟 × Polar × ProtocolLib/PacketEvents"
 metadata:

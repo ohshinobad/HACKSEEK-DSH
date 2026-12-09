@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-icon-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 图标指纹｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 图标指纹"
 metadata:

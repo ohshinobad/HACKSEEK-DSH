@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-pcap-skill
 description: "[MATRIX] 移动模拟 × Matrix × 抓包分析｜# [MATRIX] 移动模拟 × Matrix × 抓包分析"
 metadata:

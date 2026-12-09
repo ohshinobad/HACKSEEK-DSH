@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-cloud-api-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 云端 API 滥用｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 云端 API 滥用"
 metadata:

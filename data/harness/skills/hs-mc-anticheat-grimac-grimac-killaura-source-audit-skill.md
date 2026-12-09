@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-killaura-source-audit-skill
 description: "[GRIMAC] KillAura 角度模拟 × GrimAC × 反作弊源码审计｜# [GRIMAC] KillAura 角度模拟 × GrimAC × 反作弊源码审计"
 metadata:

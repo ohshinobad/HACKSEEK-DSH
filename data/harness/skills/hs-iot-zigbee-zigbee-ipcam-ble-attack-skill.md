@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-ble-attack-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 蓝牙攻击"
 metadata:

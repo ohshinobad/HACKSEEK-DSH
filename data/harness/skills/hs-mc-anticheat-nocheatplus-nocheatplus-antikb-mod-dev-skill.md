@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-antikb-mod-dev-skill
 description: "[NOCHEATPLUS] 击退规避 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 击退规避 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

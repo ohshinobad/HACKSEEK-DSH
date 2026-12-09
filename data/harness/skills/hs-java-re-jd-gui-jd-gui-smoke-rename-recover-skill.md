@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-rename-recover-skill
 description: "[JD-GUI] 类名/方法名混淆还原 处理 SMOKE 混淆 —— 源码工程重建｜# [JD-GUI] 类名/方法名混淆还原 处理 SMOKE 混淆 —— 源码工程重建"
 metadata:

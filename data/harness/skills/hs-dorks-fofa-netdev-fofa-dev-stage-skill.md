@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-dev-stage-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 开发环境｜# [FOFA] 网络设备管理面 —— FOFA × 开发环境"
 metadata:

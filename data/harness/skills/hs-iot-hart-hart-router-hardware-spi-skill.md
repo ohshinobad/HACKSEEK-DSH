@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-hardware-spi-skill
 description: "[HART] 路由器 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 路由器 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

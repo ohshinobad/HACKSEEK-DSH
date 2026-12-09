@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-timer-client-inject-skill
 description: "[INTAVE] 定时器/Tick 加速 × Intave × 客户端注入｜# [INTAVE] 定时器/Tick 加速 × Intave × 客户端注入"
 metadata:

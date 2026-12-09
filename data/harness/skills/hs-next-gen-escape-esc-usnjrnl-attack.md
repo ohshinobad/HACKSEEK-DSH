@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-usnjrnl-attack
 description: "沙箱与取证：USN 日志分析（行动）｜沙箱与取证：USN 日志分析（行动）｜沙箱与取证·逃逸/取证阶段｜USN 日志分析 — 逃逸或取证操作"
 metadata:

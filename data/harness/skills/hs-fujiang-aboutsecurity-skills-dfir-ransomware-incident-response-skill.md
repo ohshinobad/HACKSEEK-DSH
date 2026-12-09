@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-ransomware-incident-response-skill
 description: "Windows 勒索软件应急响应｜Windows 勒索软件应急响应：扩展名与勒索信识别、LockBit/BlackCat/Phobos 指纹、内存与卷影取证、4624/4625/7045/4688 溯源、加密前横向行为、恢复与检测点。 当共享盘出现大批改名文件、发现勒索信、卷影被删或需要评估能否解密时使用此 Skill。"
 metadata:

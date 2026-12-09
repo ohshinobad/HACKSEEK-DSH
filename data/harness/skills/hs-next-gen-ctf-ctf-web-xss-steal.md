@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-xss-steal
 description: "CTF·Web：XSS 窃取 flag（解法）｜CTF·Web：XSS 窃取 flag（解法）｜CTF实战·解题阶段｜XSS 窃取 flag — 标准解法链"
 metadata:

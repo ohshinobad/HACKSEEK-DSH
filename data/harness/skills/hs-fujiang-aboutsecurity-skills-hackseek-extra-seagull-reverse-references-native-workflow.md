@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-reverse-references-native-workflow
 description: "Native Reverse Workflow｜# Native Reverse Workflow"
 metadata:

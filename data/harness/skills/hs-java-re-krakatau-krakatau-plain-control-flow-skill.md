@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-plain-control-flow-skill
 description: "[KRAKATAU] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook｜# [KRAKATAU] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook"
 metadata:

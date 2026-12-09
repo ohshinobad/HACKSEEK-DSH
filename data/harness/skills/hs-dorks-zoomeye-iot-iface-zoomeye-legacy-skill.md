@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-legacy-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 老旧系统｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-sandbox-escape-ctf-variant
 description: "CTF·二进制：Seccomp/BPF 沙箱（变体）｜CTF·二进制：Seccomp/BPF 沙箱（变体）｜CTF实战·变体阶段｜Seccomp/BPF 沙箱 — 变体与进阶"
 metadata:

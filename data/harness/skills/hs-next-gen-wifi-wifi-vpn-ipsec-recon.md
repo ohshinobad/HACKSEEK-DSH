@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-vpn-ipsec-recon
 description: "无线：IPSec VPN 评估（侦察）｜无线：IPSec VPN 评估（侦察）｜无线与网络·侦察阶段｜IPSec VPN 评估 — 侦察手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-deserialization-methodology-references-jn
 description: "JNDI 注入、Fastjson、中间件专项｜# JNDI 注入、Fastjson、中间件专项"
 metadata:

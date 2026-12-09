@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-jwt-confusion-attack
 description: "密码学：JWT 算法混淆（攻击）｜密码学：JWT 算法混淆（攻击）｜密码学攻击·攻击阶段｜JWT 算法混淆 — 攻击"
 metadata:

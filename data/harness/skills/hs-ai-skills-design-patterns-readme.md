@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-readme
 description: "设计模式 (Design Patterns)｜# 设计模式 (Design Patterns)"
 metadata:

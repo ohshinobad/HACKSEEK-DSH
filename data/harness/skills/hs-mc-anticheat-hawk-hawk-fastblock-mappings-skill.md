@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-mappings-skill
 description: "[HAWK] 快速挖/放 × Hawk × MCP/Yarn 映射｜# [HAWK] 快速挖/放 × Hawk × MCP/Yarn 映射"
 metadata:

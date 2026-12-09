@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-timer-java-agent-hook-skill
 description: "[GRIMAC] 定时器/Tick 加速 × GrimAC × Java Agent Hook｜# [GRIMAC] 定时器/Tick 加速 × GrimAC × Java Agent Hook"
 metadata:

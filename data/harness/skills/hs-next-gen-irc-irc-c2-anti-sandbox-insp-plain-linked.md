@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-anti-sandbox-insp-plain-linked
 description: "IRC 命令通道对抗：反沙箱与延迟执行 · InspIRCd 3 / 明文 / 多服务器链路｜IRC 命令通道对抗：反沙箱与延迟执行 · InspIRCd 3 / 明文 / 多服务器链路｜IRC攻防·C2对抗阶段｜反沙箱与延迟执行 —— InspIRCd 3 / 明文 / 多服务器链路实测"
 metadata:

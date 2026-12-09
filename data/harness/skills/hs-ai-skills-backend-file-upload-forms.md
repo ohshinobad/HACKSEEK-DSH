@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-file-upload-forms
 description: "文件上传参数配置表单｜# 文件上传参数配置表单"
 metadata:

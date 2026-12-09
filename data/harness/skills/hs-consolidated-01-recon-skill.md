@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-01-recon-skill
 description: "信息收集与侦察｜# 信息收集与侦察"
 metadata:

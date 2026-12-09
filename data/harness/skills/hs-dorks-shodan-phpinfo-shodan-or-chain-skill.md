@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-or-chain-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 同义扩展｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 同义扩展"
 metadata:

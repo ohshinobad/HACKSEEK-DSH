@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-country-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 限定国家/地区｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-java-agent-hook-skill
 description: "[VULCAN] 速度控制 × Vulcan × Java Agent Hook｜# [VULCAN] 速度控制 × Vulcan × Java Agent Hook"
 metadata:

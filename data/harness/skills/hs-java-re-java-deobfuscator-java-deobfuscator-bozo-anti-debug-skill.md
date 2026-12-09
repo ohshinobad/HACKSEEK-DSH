@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-bozo-anti-debug-skill
 description: "[JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改"
 metadata:

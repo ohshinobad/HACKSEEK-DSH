@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-apk-reverse-references-frida-bypass-kit
 description: "Frida Bypass Kit — Android 通用安全绕过框架｜# Frida Bypass Kit — Android 通用安全绕过框架"
 metadata:

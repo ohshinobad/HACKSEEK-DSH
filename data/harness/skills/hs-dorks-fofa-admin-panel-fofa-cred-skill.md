@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-cred-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 凭据联动｜# [FOFA] 管理后台入口 —— FOFA × 凭据联动"
 metadata:

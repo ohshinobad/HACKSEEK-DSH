@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-proto-reverse-skill
 description: "[COAP] 无人机 设备 × CoAP × 协议逆向｜# [COAP] 无人机 设备 × CoAP × 协议逆向"
 metadata:

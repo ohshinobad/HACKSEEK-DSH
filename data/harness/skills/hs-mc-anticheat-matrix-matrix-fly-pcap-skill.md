@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fly-pcap-skill
 description: "[MATRIX] 飞行/悬浮模拟 × Matrix × 抓包分析｜# [MATRIX] 飞行/悬浮模拟 × Matrix × 抓包分析"
 metadata:

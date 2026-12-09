@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-backdoor-chain-unreal-tls-linked
 description: "IRC 服务端利用：历史后门与出厂默认凭据链 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC 服务端利用：历史后门与出厂默认凭据链 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC攻防·利用阶段｜历史后门与出厂默认凭据链 —— UnrealIRCd 6 / TLS / 多服务器链路实测"
 metadata:

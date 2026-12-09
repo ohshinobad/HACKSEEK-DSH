@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-fw-extract-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 固件提取｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 固件提取"
 metadata:

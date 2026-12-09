@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-scaffold-mod-dev-skill
 description: "[VULCAN] 自动搭路 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 自动搭路 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

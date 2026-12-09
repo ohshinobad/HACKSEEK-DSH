@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-title-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 标题聚焦｜# [FOFA] IoT 设备接口 —— FOFA × 标题聚焦"
 metadata:

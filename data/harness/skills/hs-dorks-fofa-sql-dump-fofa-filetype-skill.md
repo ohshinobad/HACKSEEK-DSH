@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-filetype-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 文件类型组合｜# [FOFA] SQL 转储直读 —— FOFA × 文件类型组合"
 metadata:

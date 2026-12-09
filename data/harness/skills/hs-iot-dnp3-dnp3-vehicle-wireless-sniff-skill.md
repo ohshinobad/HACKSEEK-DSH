@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-vehicle-wireless-sniff-skill
 description: "[DNP3] 车联网 TBox 设备 × DNP3 × 无线嗅探｜# [DNP3] 车联网 TBox 设备 × DNP3 × 无线嗅探"
 metadata:

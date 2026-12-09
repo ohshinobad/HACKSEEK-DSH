@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-persistence-references-advanced-persistence
 description: "AD 高级持久化技术｜# AD 高级持久化技术"
 metadata:

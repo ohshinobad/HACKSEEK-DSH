@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-manifest-audit-recon
 description: "Android：Manifest 组件审计（侦察）｜Android：Manifest 组件审计（侦察）｜移动安全·侦察阶段｜Manifest 组件审计 — 侦察阶段实操手册"
 metadata:

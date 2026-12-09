@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-killaura-packet-lib-skill
 description: "[HAWK] KillAura 角度模拟 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] KillAura 角度模拟 × Hawk × ProtocolLib/PacketEvents"
 metadata:

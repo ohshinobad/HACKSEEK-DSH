@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-filetype-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 文件类型组合"
 metadata:

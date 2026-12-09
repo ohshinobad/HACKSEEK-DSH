@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-scaffold-java-agent-hook-skill
 description: "[VULCAN] 自动搭路 × Vulcan × Java Agent Hook｜# [VULCAN] 自动搭路 × Vulcan × Java Agent Hook"
 metadata:

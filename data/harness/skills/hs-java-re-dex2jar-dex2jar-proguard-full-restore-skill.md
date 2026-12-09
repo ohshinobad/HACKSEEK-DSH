@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-proguard-full-restore-skill
 description: "[DEX2JAR] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建｜# [DEX2JAR] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

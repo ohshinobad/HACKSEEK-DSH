@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-encapsulation-principle-skill
 description: "封装原则 (Encapsulation Principle)｜隐藏对象的内部实现细节，只通过公共接口暴露必要的操作，保护数据完整性。"
 metadata:

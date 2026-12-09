@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-keychain-dump-recon
 description: "iOS：Keychain 提取（侦察）｜iOS：Keychain 提取（侦察）｜移动安全·侦察阶段｜Keychain 提取 — 侦察阶段实操手册"
 metadata:

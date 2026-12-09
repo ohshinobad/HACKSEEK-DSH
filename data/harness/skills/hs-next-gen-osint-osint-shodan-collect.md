@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-shodan-collect
 description: "OSINT：Shodan 资产测绘（收集）｜OSINT：Shodan 资产测绘（收集）｜开源情报·收集阶段｜Shodan 资产测绘 — 收集"
 metadata:

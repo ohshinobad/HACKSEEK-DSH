@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-domain-model-skill
 description: "领域模型 (Domain Model)｜业务领域的抽象表示，捕获核心业务概念、规则和行为，是DDD的核心构建块。"
 metadata:

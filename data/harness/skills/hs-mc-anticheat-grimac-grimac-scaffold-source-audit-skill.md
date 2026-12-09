@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-source-audit-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × 反作弊源码审计｜# [GRIMAC] 自动搭路 × GrimAC × 反作弊源码审计"
 metadata:

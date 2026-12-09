@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-medical-ble-attack-skill
 description: "[THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

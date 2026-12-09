@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-smartlock-cloud-api-skill
 description: "[ZIGBEE] 智能门锁 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 智能门锁 设备 × Zigbee × 云端 API 滥用"
 metadata:

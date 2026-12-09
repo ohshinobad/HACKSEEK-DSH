@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-jump-reset-model
 description: "JumpReset：常见判定维度与阈值来源，含判定模型、对照实验与误报控制。"
 metadata:

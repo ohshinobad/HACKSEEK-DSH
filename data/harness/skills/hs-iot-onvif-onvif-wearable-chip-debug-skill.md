@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-wearable-chip-debug-skill
 description: "[ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 芯片级调试接口｜# [ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 芯片级调试接口"
 metadata:

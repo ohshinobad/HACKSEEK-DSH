@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-web-panel-alt1-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 路由器 设备 × Zigbee × Web 面板渗透"
 metadata:

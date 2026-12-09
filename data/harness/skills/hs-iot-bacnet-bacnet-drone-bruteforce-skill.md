@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-bruteforce-skill
 description: "[BACNET] 无人机 设备 × BACnet × 服务爆破｜# [BACNET] 无人机 设备 × BACnet × 服务爆破"
 metadata:

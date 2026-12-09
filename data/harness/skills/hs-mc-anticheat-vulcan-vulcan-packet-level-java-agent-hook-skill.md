@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-packet-level-java-agent-hook-skill
 description: "[VULCAN] 数据包级操作 × Vulcan × Java Agent Hook｜# [VULCAN] 数据包级操作 × Vulcan × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-cloud-api-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × 云端 API 滥用｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × 云端 API 滥用"
 metadata:

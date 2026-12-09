@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-reflection-skill
 description: "[GHIDRA] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [GHIDRA] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

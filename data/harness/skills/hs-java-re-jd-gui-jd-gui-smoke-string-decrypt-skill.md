@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-string-decrypt-skill
 description: "[JD-GUI] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [JD-GUI] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

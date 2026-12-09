@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-cert-transparency-attack
 description: "密码学：证书透明度滥用（攻击）｜密码学：证书透明度滥用（攻击）｜密码学攻击·攻击阶段｜证书透明度滥用 — 攻击"
 metadata:

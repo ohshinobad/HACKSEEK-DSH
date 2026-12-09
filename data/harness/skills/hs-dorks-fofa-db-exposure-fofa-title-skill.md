@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-title-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 标题聚焦｜# [FOFA] 数据库管理面/转储 —— FOFA × 标题聚焦"
 metadata:

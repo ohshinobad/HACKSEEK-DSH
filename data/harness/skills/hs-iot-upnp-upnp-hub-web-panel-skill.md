@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-web-panel-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-pcap-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 平滑转向 × Vanilla 服务端 × 抓包分析"
 metadata:

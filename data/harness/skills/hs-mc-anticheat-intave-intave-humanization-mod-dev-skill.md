@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-humanization-mod-dev-skill
 description: "[INTAVE] 全面拟人化 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 全面拟人化 × Intave × Fabric/Forge Mod 开发"
 metadata:

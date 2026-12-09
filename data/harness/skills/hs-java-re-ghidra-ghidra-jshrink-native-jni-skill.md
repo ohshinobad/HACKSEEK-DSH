@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-jshrink-native-jni-skill
 description: "[GHIDRA] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [GHIDRA] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

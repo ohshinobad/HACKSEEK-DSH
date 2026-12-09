@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-filetype-skill
 description: "[BING] 配置文件暴露 —— Bing × 文件类型组合｜# [BING] 配置文件暴露 —— Bing × 文件类型组合"
 metadata:

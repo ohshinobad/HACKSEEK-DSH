@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-proguard-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试｜# [FERNFLOWER] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

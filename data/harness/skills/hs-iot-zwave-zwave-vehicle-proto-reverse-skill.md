@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-proto-reverse-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 协议逆向"
 metadata:

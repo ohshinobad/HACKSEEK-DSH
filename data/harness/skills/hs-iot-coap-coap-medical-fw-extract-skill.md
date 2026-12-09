@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-fw-extract-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 固件提取｜# [COAP] 医疗设备 设备 × CoAP × 固件提取"
 metadata:

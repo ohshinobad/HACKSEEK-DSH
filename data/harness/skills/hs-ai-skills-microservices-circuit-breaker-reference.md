@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-circuit-breaker-reference
 description: "熔断器参考文档｜# 熔断器参考文档"
 metadata:

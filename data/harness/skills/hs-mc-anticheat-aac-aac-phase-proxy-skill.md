@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-phase-proxy-skill
 description: "[AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

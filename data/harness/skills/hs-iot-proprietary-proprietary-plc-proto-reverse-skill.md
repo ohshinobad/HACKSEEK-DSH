@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-proto-reverse-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 协议逆向"
 metadata:

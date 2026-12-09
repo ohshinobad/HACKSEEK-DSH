@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-web3
 description: "CTF Web - Web3 / Blockchain Challenges｜# CTF Web - Web3 / Blockchain Challenges"
 metadata:

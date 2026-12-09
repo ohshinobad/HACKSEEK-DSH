@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-modern-ciphers-2
 description: "CTF Crypto - Modern Cipher Attacks (Continued)｜# CTF Crypto - Modern Cipher Attacks (Continued)"
 metadata:

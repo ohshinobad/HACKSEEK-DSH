@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-icon-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 图标指纹｜# [SHODAN] 报错页信息泄露 —— Shodan × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-timer-source-audit-skill
 description: "[AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

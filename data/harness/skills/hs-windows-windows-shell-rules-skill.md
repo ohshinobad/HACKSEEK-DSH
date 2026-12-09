@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-shell-rules-skill
 description: "Windows Shell 命令规则（HACKSEEK run_command 工具专用）｜# Windows Shell 命令规则（HACKSEEK run_command 工具专用）"
 metadata:

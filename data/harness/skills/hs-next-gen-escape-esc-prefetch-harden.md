@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-prefetch-harden
 description: "沙箱与取证：Prefetch 执行轨迹（加固）｜沙箱与取证：Prefetch 执行轨迹（加固）｜沙箱与取证·加固/归档阶段｜Prefetch 执行轨迹 — 加固或归档"
 metadata:

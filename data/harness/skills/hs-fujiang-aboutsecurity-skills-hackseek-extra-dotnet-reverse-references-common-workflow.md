@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-dotnet-reverse-references-common-workflow
 description: ".NET 逆向通用工作流｜# .NET 逆向通用工作流"
 metadata:

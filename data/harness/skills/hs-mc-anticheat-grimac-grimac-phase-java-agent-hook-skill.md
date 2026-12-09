@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-phase-java-agent-hook-skill
 description: "[GRIMAC] 穿墙/幽灵 × GrimAC × Java Agent Hook｜# [GRIMAC] 穿墙/幽灵 × GrimAC × Java Agent Hook"
 metadata:

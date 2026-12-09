@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-site-tld-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 限定站点/域｜# [SHODAN] 管理后台入口 —— Shodan × 限定站点/域"
 metadata:

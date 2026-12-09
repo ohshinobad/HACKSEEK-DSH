@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-phase-source-audit-skill
 description: "[VULCAN] 穿墙/幽灵 × Vulcan × 反作弊源码审计｜# [VULCAN] 穿墙/幽灵 × Vulcan × 反作弊源码审计"
 metadata:

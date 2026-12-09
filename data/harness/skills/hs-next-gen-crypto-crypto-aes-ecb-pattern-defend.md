@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-aes-ecb-pattern-defend
 description: "密码学：AES-ECB 模式攻击（防御）｜密码学：AES-ECB 模式攻击（防御）｜密码学攻击·防御阶段｜AES-ECB 模式攻击 — 防御"
 metadata:

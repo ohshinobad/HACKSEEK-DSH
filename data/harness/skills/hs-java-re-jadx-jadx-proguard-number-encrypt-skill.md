@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-number-encrypt-skill
 description: "[JADX] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [JADX] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

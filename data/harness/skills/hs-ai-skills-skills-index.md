@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-skills-index
 description: "中文AI Skills编程知识库大全 - 完整技能索引｜# 中文AI Skills编程知识库大全 - 完整技能索引"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-mappings-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × MCP/Yarn 映射｜# [VULCAN] AutoClicker 随机化 × Vulcan × MCP/Yarn 映射"
 metadata:

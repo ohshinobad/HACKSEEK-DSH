@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-network-poisoning-attack-references-layer2-poisoning
 description: "Layer 2 投毒技术详解｜# Layer 2 投毒技术详解"
 metadata:

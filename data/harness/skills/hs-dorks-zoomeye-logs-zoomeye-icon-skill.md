@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-icon-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 图标指纹｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 图标指纹"
 metadata:

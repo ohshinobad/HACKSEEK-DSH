@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-ota-hijack-skill
 description: "[HART] 打印机/NAS 设备 × HART × OTA 升级劫持｜# [HART] 打印机/NAS 设备 × HART × OTA 升级劫持"
 metadata:

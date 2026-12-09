@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-esp-testing
 description: "ESP（透视渲染）：单机复现、日志与对比基线，含实现步骤、代码骨架与验证方法。"
 metadata:

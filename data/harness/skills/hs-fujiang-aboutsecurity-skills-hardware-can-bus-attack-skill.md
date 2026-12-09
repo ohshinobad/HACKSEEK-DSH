@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hardware-can-bus-attack-skill
 description: "CAN 总线与 UDS 诊断渗透｜车载 CAN 总线渗透：OBD-II 接线与 SocketCAN、candump/cansend 抓包重放、UDS（0x10/0x27/0x2E/0x31）、seed-key 逆向、网关绕过与注入。当接触 OBD 口、需读取/重放 CAN 报文、刷写 ECU 或判断诊断防火墙时使用此 Skill。"
 metadata:

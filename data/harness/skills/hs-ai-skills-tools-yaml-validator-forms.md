@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-yaml-validator-forms
 description: "YAML验证器参数配置表单｜# YAML验证器参数配置表单"
 metadata:

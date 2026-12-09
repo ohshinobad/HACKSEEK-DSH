@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-java-agent-hook-skill
 description: "[HAWK] 自动搭路 × Hawk × Java Agent Hook｜# [HAWK] 自动搭路 × Hawk × Java Agent Hook"
 metadata:

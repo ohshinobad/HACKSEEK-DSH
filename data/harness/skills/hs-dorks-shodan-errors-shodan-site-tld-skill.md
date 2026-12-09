@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-site-tld-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 限定站点/域｜# [SHODAN] 报错页信息泄露 —— Shodan × 限定站点/域"
 metadata:

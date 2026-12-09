@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-stringer-anti-debug-skill
 description: "[PROCYON] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试｜# [PROCYON] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试"
 metadata:

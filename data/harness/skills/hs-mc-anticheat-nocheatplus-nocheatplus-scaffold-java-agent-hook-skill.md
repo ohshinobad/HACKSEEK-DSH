@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-scaffold-java-agent-hook-skill
 description: "[NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

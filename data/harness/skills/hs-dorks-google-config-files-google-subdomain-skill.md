@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-subdomain-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 子域变体｜# [GOOGLE] 配置文件暴露 —— Google × 子域变体"
 metadata:

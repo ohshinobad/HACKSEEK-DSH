@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-jesus-logging
 description: "Jesus 水面：采样字段与回放，含判定模型、对照实验与误报控制。"
 metadata:

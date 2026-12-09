@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-docker-containerization-skill
 description: "Docker容器化技能｜当实施Docker容器化时，分析容器架构设计，优化容器性能，解决容器相关问题。验证容器配置，设计微服务架构，和最佳实践。"
 metadata:

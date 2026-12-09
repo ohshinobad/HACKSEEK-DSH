@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-recursive-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 递归展开｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 递归展开"
 metadata:

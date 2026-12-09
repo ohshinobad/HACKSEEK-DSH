@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-icon-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 图标指纹｜# [BING] 日志泄露（含敏感行） —— Bing × 图标指纹"
 metadata:

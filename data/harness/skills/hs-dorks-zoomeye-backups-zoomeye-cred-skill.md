@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-cred-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 凭据联动｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 凭据联动"
 metadata:

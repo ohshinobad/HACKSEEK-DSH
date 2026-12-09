@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fly-pcap-skill
 description: "[CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × 抓包分析｜# [CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × 抓包分析"
 metadata:

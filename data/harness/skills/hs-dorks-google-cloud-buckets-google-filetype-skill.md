@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-filetype-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 文件类型组合｜# [GOOGLE] 云存储桶枚举 —— Google × 文件类型组合"
 metadata:

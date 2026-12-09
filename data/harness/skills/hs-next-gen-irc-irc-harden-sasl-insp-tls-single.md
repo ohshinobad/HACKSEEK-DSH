@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-sasl-insp-tls-single
 description: "IRC 服务加固：SASL 与认证加固 · InspIRCd 3 / TLS / 单机｜IRC 服务加固：SASL 与认证加固 · InspIRCd 3 / TLS / 单机｜IRC攻防·加固阶段｜SASL 与认证加固 —— InspIRCd 3 / TLS / 单机实测"
 metadata:

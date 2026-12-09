@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-jshrink-number-encrypt-skill
 description: "[CFR] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析｜# [CFR] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

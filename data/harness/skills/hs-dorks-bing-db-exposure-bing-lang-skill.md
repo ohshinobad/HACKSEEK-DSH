@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-lang-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 语言本地化｜# [BING] 数据库管理面/转储 —— Bing × 语言本地化"
 metadata:

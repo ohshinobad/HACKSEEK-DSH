@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-scaffold-proxy-skill
 description: "[AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

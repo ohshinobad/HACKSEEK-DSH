@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-builder-pattern-reference
 description: "建造者模式完整参考实现｜# 建造者模式完整参考实现"
 metadata:

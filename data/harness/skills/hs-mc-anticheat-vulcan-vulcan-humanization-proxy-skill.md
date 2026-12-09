@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-proxy-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 全面拟人化 × Vulcan × Velocity/BungeeCord"
 metadata:

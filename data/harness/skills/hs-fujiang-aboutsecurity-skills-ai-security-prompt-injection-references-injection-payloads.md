@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-prompt-injection-references-injection-payloads
 description: "Prompt 注入 — 详细 Payload 与代码｜# Prompt 注入 — 详细 Payload 与代码"
 metadata:

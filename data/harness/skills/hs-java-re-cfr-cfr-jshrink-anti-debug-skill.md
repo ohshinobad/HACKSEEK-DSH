@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-jshrink-anti-debug-skill
 description: "[CFR] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试｜# [CFR] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

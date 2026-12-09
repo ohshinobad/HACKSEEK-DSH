@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-smartlock-ble-attack-skill
 description: "[HART] 智能门锁 设备 × HART × 蓝牙攻击｜# [HART] 智能门锁 设备 × HART × 蓝牙攻击"
 metadata:

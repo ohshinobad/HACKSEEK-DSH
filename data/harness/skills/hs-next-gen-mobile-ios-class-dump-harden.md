@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-class-dump-harden
 description: "iOS：OC 类与接口导出（加固）｜iOS：OC 类与接口导出（加固）｜移动安全·加固阶段｜OC 类与接口导出 — 加固阶段实操手册"
 metadata:

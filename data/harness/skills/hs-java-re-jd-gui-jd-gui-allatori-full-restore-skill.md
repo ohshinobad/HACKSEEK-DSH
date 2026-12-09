@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-allatori-full-restore-skill
 description: "[JD-GUI] 完整源码工程重建 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JD-GUI] 完整源码工程重建 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

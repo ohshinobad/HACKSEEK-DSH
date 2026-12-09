@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-plc-fw-analyze-skill
 description: "[S7] 工控 PLC/SCADA 设备 × Siemens S7 × 固件分析｜# [S7] 工控 PLC/SCADA 设备 × Siemens S7 × 固件分析"
 metadata:

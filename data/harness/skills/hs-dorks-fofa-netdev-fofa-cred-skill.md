@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-cred-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 凭据联动｜# [FOFA] 网络设备管理面 —— FOFA × 凭据联动"
 metadata:

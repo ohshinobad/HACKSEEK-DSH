@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-ota-hijack-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × OTA 升级劫持｜# [MQTT] 智能门锁 设备 × MQTT × OTA 升级劫持"
 metadata:

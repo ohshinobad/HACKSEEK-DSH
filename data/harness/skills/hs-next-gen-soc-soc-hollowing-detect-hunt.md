@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-hollowing-detect-hunt
 description: "蓝队狩猎：进程镂空检测（狩猎）｜蓝队狩猎：进程镂空检测（狩猎）｜蓝队检测·威胁狩猎阶段｜进程镂空检测 — 威胁狩猎"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-bruteforce-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 服务爆破｜# [MQTT] 网络摄像头 设备 × MQTT × 服务爆破"
 metadata:

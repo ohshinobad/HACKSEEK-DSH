@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-wireless-sniff-skill
 description: "[COAP] 智能门锁 设备 × CoAP × 无线嗅探｜# [COAP] 智能门锁 设备 × CoAP × 无线嗅探"
 metadata:

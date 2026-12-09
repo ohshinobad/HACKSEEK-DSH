@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-google-dorks-automate
 description: "OSINT：Google 高级搜索（自动化）｜OSINT：Google 高级搜索（自动化）｜开源情报·自动化阶段｜Google 高级搜索 — 自动化"
 metadata:

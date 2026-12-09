@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-wireless-sniff-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-chip-debug-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × 芯片级调试接口｜# [NB-IOT] 无人机 设备 × NB-IoT × 芯片级调试接口"
 metadata:

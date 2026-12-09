@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-rust-systems-forms
 description: "Rust系统编程参数配置表单｜# Rust系统编程参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-country-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 限定国家/地区｜# [FOFA] 数据库管理面/转储 —— FOFA × 限定国家/地区"
 metadata:

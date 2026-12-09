@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-humanization-proxy-skill
 description: "[HAWK] 全面拟人化 × Hawk × Velocity/BungeeCord｜# [HAWK] 全面拟人化 × Hawk × Velocity/BungeeCord"
 metadata:

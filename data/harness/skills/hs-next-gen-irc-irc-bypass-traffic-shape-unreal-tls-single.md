@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-traffic-shape-unreal-tls-single
 description: "IRC 传输绕过：流量整形伪装正常聊天 · UnrealIRCd 6 / TLS / 单机｜IRC 传输绕过：流量整形伪装正常聊天 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·绕过阶段｜流量整形伪装正常聊天 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

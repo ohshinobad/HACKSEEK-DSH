@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cloud-buckets-fofa-icon-skill
 description: "[FOFA] 云存储桶枚举 —— FOFA × 图标指纹｜# [FOFA] 云存储桶枚举 —— FOFA × 图标指纹"
 metadata:

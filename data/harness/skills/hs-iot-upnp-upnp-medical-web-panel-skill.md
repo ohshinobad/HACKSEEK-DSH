@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-web-panel-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

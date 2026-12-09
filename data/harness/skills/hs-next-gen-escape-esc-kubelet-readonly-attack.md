@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-kubelet-readonly-attack
 description: "沙箱与取证：Kubelet 只读口（行动）｜沙箱与取证：Kubelet 只读口（行动）｜沙箱与取证·逃逸/取证阶段｜Kubelet 只读口 — 逃逸或取证操作"
 metadata:

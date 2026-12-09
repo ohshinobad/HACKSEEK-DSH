@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-bruteforce-alt1-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 服务爆破｜# [MQTT] 可穿戴设备 设备 × MQTT × 服务爆破"
 metadata:

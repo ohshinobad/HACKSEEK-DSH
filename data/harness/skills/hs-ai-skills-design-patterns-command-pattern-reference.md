@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-command-pattern-reference
 description: "命令模式完整参考实现｜# 命令模式完整参考实现"
 metadata:

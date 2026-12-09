@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-notification-abuse-harden
 description: "iOS：通知与隐私面（加固）｜iOS：通知与隐私面（加固）｜移动安全·加固阶段｜通知与隐私面 — 加固阶段实操手册"
 metadata:

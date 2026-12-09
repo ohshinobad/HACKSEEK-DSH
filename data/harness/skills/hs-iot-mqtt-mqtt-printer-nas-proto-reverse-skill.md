@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-proto-reverse-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 协议逆向｜# [MQTT] 打印机/NAS 设备 × MQTT × 协议逆向"
 metadata:

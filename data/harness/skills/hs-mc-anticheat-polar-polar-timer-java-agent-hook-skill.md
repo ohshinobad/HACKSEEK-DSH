@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-timer-java-agent-hook-skill
 description: "[POLAR] 定时器/Tick 加速 × Polar × Java Agent Hook｜# [POLAR] 定时器/Tick 加速 × Polar × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-communication-forms
 description: "服务通信参数配置表单｜# 服务通信参数配置表单"
 metadata:

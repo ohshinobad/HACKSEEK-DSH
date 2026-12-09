@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-wireless-sniff-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 无线嗅探"
 metadata:

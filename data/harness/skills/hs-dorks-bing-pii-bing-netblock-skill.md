@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-netblock-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 网段聚焦｜# [BING] 个人信息表格（合规红线） —— Bing × 网段聚焦"
 metadata:

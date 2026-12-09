@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-python-advanced-forms
 description: "Python高级编程参数配置表单｜# Python高级编程参数配置表单"
 metadata:

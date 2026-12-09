@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-icon-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 图标指纹｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 图标指纹"
 metadata:

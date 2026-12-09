@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-fw-analyze-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 固件分析｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 固件分析"
 metadata:

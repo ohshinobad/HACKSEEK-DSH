@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-dev-stage-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 开发环境｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 开发环境"
 metadata:

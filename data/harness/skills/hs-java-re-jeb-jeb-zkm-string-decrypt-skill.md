@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-zkm-string-decrypt-skill
 description: "[JEB] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [JEB] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

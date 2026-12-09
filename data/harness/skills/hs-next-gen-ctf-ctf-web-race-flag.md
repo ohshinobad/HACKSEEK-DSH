@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-race-flag
 description: "CTF·Web：竞态拿 flag（解法）｜CTF·Web：竞态拿 flag（解法）｜CTF实战·解题阶段｜竞态拿 flag — 标准解法链"
 metadata:

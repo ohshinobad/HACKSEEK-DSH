@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-proguard-number-encrypt-skill
 description: "[JEB] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [JEB] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

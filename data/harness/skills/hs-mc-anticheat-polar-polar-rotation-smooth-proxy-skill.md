@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-proxy-skill
 description: "[POLAR] 平滑转向 × Polar × Velocity/BungeeCord｜# [POLAR] 平滑转向 × Polar × Velocity/BungeeCord"
 metadata:

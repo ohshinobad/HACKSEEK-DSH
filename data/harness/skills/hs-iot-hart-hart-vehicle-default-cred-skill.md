@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-default-cred-skill
 description: "[HART] 车联网 TBox 设备 × HART × 默认凭据｜# [HART] 车联网 TBox 设备 × HART × 默认凭据"
 metadata:

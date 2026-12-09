@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-https-http-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 协议变体｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 协议变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-wearable-default-cred-skill
 description: "[ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 默认凭据｜# [ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 默认凭据"
 metadata:

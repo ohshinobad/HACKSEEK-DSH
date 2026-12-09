@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-printer-nas-web-panel-skill
 description: "[DNP3] 打印机/NAS 设备 × DNP3 × Web 面板渗透｜# [DNP3] 打印机/NAS 设备 × DNP3 × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: pwn-chain
 description: |
   从逆向走到可用利用 (Working Exploit) 的全链路工程化方法。

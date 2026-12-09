@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-hardware-spi-skill
 description: "[HART] 网络摄像头 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 网络摄像头 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

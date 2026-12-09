@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-trust-attack-references-cross-forest-attack
 description: "跨林攻击详解｜# 跨林攻击详解"
 metadata:

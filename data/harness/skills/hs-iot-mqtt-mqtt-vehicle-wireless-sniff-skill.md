@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-wireless-sniff-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 无线嗅探｜# [MQTT] 车联网 TBox 设备 × MQTT × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-wireless-sniff-alt1-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 无线嗅探｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 无线嗅探"
 metadata:

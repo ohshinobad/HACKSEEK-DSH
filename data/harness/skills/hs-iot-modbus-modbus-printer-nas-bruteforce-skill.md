@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-bruteforce-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × 服务爆破"
 metadata:

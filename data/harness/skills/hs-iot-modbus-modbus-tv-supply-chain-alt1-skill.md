@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-tv-supply-chain-alt1-skill
 description: "[MODBUS] 智能电视/盒子 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 智能电视/盒子 设备 × Modbus TCP × 供应链固件后门"
 metadata:

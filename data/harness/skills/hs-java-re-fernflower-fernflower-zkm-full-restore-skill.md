@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-zkm-full-restore-skill
 description: "[FERNFLOWER] 完整源码工程重建 处理 ZKM 混淆 —— 静态分析｜# [FERNFLOWER] 完整源码工程重建 处理 ZKM 混淆 —— 静态分析"
 metadata:

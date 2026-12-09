@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-client-inject-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × 客户端注入"
 metadata:

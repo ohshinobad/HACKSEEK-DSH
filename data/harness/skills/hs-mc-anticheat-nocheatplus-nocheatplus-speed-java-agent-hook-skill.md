@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-speed-java-agent-hook-skill
 description: "[NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

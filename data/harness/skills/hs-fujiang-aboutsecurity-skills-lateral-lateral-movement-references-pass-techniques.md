@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-lateral-movement-references-pass-techniques
 description: "Pass-the-Hash / Pass-the-Ticket / Overpass-the-Hash 详解｜# Pass-the-Hash / Pass-the-Ticket / Overpass-the-Hash 详解"
 metadata:

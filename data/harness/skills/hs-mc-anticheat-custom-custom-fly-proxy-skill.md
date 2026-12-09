@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fly-proxy-skill
 description: "[CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

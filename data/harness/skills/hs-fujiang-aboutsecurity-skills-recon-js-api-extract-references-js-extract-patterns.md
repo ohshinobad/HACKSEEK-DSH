@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-js-api-extract-references-js-extract-patterns
 description: "JS 分析提取模式速查｜# JS 分析提取模式速查"
 metadata:

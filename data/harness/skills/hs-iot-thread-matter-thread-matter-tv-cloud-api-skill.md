@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-cloud-api-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-date-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 时间窗口｜# [BING] API 文档（可测未授权接口） —— Bing × 时间窗口"
 metadata:

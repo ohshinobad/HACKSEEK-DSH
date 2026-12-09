@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-audit-pipeline-references-decompile-strat
 description: "CFR 反编译策略｜# CFR 反编译策略"
 metadata:

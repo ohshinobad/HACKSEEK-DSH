@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-kernel-bypass
 description: "CTF Pwn - Kernel Protection Bypass｜# CTF Pwn - Kernel Protection Bypass"
 metadata:

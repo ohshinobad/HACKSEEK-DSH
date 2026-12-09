@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-filetype-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 文件类型组合｜# [FOFA] IoT 设备接口 —— FOFA × 文件类型组合"
 metadata:

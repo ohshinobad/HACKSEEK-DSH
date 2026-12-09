@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-data-validation-reference
 description: "数据验证参考文档｜# 数据验证参考文档"
 metadata:

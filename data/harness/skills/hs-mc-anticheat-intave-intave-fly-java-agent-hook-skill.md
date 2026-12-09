@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fly-java-agent-hook-skill
 description: "[INTAVE] 飞行/悬浮模拟 × Intave × Java Agent Hook｜# [INTAVE] 飞行/悬浮模拟 × Intave × Java Agent Hook"
 metadata:

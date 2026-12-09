@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-ble-attack-alt1-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 蓝牙攻击｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 蓝牙攻击"
 metadata:

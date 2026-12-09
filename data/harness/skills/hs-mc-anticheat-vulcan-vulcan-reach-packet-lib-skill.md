@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-reach-packet-lib-skill
 description: "[VULCAN] 攻击距离建模 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 攻击距离建模 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

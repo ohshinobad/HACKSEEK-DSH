@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-filetype-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 文件类型组合｜# [GOOGLE] IoT 设备接口 —— Google × 文件类型组合"
 metadata:

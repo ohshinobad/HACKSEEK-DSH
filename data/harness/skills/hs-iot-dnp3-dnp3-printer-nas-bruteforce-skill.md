@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-printer-nas-bruteforce-skill
 description: "[DNP3] 打印机/NAS 设备 × DNP3 × 服务爆破｜# [DNP3] 打印机/NAS 设备 × DNP3 × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-netblock-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 网段聚焦｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 网段聚焦"
 metadata:

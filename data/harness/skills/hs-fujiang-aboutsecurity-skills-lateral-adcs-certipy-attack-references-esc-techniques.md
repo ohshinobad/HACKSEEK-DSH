@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-adcs-certipy-attack-references-esc-techniques
 description: "ADCS ESC1-ESC11 漏洞利用详解｜# ADCS ESC1-ESC11 漏洞利用详解"
 metadata:

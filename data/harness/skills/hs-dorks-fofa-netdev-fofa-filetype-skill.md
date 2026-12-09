@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-filetype-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 文件类型组合｜# [FOFA] 网络设备管理面 —— FOFA × 文件类型组合"
 metadata:

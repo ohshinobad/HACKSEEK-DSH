@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-aes-ecb-pattern-identify
 description: "密码学：AES-ECB 模式攻击（识别）｜密码学：AES-ECB 模式攻击（识别）｜密码学攻击·识别阶段｜AES-ECB 模式攻击 — 识别"
 metadata:

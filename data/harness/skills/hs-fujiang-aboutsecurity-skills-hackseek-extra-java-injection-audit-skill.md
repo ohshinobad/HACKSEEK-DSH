@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-injection-audit-skill
 description: "Java 注入类漏洞源码审计｜|"
 metadata:

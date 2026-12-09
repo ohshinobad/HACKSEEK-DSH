@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-code-review-forms
 description: "代码审查参数配置表单｜# 代码审查参数配置表单"
 metadata:

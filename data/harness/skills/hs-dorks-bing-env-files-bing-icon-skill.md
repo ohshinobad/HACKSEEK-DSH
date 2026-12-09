@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-icon-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 图标指纹｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 图标指纹"
 metadata:

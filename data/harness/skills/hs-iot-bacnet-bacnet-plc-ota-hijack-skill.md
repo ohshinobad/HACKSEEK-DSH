@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-ota-hijack-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × OTA 升级劫持｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × OTA 升级劫持"
 metadata:

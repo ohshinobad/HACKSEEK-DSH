@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-number-encrypt-skill
 description: "[JD-GUI] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [JD-GUI] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

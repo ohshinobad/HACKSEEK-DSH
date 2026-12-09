@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-web-panel-skill
 description: "[MQTT] 路由器 设备 × MQTT × Web 面板渗透｜# [MQTT] 路由器 设备 × MQTT × Web 面板渗透"
 metadata:

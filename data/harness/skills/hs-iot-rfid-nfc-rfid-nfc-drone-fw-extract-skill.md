@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-fw-extract-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × 固件提取｜# [RFID-NFC] 无人机 设备 × RFID/NFC × 固件提取"
 metadata:

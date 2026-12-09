@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-bruteforce-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 服务爆破｜# [BACNET] 医疗设备 设备 × BACnet × 服务爆破"
 metadata:

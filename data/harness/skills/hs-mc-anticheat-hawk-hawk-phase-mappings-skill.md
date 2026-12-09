@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-phase-mappings-skill
 description: "[HAWK] 穿墙/幽灵 × Hawk × MCP/Yarn 映射｜# [HAWK] 穿墙/幽灵 × Hawk × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-least-knowledge-principle-reference
 description: "最少知识原则 - 参考实现｜# 最少知识原则 - 参考实现"
 metadata:

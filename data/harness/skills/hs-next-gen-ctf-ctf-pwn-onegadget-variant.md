@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-onegadget-variant
 description: "CTF·二进制：OneGadget 快打（变体）｜CTF·二进制：OneGadget 快打（变体）｜CTF实战·变体阶段｜OneGadget 快打 — 变体与进阶"
 metadata:

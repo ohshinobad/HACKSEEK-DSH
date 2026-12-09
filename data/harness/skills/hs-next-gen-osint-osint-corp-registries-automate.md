@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-corp-registries-automate
 description: "OSINT：工商注册信息（自动化）｜OSINT：工商注册信息（自动化）｜开源情报·自动化阶段｜工商注册信息 — 自动化"
 metadata:

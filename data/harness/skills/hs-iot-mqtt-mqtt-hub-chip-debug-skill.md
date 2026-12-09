@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-hub-chip-debug-skill
 description: "[MQTT] 智能家居中枢 设备 × MQTT × 芯片级调试接口｜# [MQTT] 智能家居中枢 设备 × MQTT × 芯片级调试接口"
 metadata:

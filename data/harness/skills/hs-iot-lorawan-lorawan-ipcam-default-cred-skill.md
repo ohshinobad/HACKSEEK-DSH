@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-default-cred-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 默认凭据"
 metadata:

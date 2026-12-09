@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-dotnet-loader-rule
 description: "蓝队检测：.NET 加载器检测（规则）｜蓝队检测：.NET 加载器检测（规则）｜蓝队检测·检测规则阶段｜.NET 加载器检测 — 检测规则"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-migration-validator-skill
 description: "数据库迁移验证技能｜当执行数据库迁移时，验证迁移脚本安全性，分析性能影响，检查数据完整性。制定回滚策略，评估风险，和最佳实践应用。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-ble-attack-skill
 description: "[BACNET] 路由器 设备 × BACnet × 蓝牙攻击｜# [BACNET] 路由器 设备 × BACnet × 蓝牙攻击"
 metadata:

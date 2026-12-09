@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-competitive-game-security-skill
 description: "Mobile Competitive Game Security｜Mobile competitive-game security research for 和平精英、王者荣耀、PUBG Mobile、Honor of Kings、Game for Peace and similar Android/iOS titles. Use when Codex receives an APK"
 metadata:

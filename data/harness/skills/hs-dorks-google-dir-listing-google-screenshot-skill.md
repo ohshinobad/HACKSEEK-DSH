@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-screenshot-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 截图筛选｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 截图筛选"
 metadata:

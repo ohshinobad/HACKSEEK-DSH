@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-adcs-certipy-attack-references-template-acl-attacks
 description: "ADCS 模板 ACL 与高级攻击｜# ADCS 模板 ACL 与高级攻击"
 metadata:

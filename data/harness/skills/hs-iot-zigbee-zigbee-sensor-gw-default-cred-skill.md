@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-default-cred-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 默认凭据"
 metadata:

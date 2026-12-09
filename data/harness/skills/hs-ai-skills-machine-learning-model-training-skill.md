@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-machine-learning-model-training-skill
 description: "机器学习模型训练技能｜当训练机器学习模型、优化超参数、评估模型性能、处理数据预处理或部署模型时，提供完整的机器学习工作流指导。"
 metadata:

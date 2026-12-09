@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pin-bypass-ios-recon
 description: "iOS：iOS 证书校验绕过（侦察）｜iOS：iOS 证书校验绕过（侦察）｜移动安全·侦察阶段｜iOS 证书校验绕过 — 侦察阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-title-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 标题聚焦｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 标题聚焦"
 metadata:

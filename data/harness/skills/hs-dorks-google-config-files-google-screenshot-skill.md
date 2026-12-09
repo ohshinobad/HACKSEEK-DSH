@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-screenshot-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 截图筛选｜# [GOOGLE] 配置文件暴露 —— Google × 截图筛选"
 metadata:

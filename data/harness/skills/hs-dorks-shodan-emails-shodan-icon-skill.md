@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-icon-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 图标指纹｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 图标指纹"
 metadata:

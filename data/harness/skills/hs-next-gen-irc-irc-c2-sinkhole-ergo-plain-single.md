@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-sinkhole-ergo-plain-single
 description: "IRC 命令通道对抗：反制与接管（防御视角） · Ergo (soju) / 明文 / 单机｜IRC 命令通道对抗：反制与接管（防御视角） · Ergo (soju) / 明文 / 单机｜IRC攻防·C2对抗阶段｜反制与接管（防御视角） —— Ergo (soju) / 明文 / 单机实测"
 metadata:

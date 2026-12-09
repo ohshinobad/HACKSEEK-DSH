@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-speed-packet-lib-skill
 description: "[HAWK] 速度控制 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 速度控制 × Hawk × ProtocolLib/PacketEvents"
 metadata:

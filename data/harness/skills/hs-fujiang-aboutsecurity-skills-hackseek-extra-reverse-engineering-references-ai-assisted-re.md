@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-references-ai-assisted-re
 description: "AI 辅助逆向工程｜# AI 辅助逆向工程"
 metadata:

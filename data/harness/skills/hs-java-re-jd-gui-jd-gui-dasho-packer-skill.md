@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-dasho-packer-skill
 description: "[JD-GUI] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建｜# [JD-GUI] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

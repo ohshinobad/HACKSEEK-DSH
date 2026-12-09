@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-supply-chain-audit-references-supply-chain-att
 description: "Supply Chain Attack — Active Poisoning Methodology｜# Supply Chain Attack — Active Poisoning Methodology"
 metadata:

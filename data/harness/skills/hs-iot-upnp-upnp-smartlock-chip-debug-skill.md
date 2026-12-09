@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-chip-debug-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

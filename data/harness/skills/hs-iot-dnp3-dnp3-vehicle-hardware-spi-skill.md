@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-vehicle-hardware-spi-skill
 description: "[DNP3] 车联网 TBox 设备 × DNP3 × SPI/I2C 总线嗅探｜# [DNP3] 车联网 TBox 设备 × DNP3 × SPI/I2C 总线嗅探"
 metadata:

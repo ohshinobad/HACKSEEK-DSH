@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-scaffold-java-agent-hook-skill
 description: "[POLAR] 自动搭路 × Polar × Java Agent Hook｜# [POLAR] 自动搭路 × Polar × Java Agent Hook"
 metadata:

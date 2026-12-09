@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-bruteforce-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 服务爆破"
 metadata:

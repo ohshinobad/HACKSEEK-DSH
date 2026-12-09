@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-antikb-client-inject-skill
 description: "[MATRIX] 击退规避 × Matrix × 客户端注入｜# [MATRIX] 击退规避 × Matrix × 客户端注入"
 metadata:

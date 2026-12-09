@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-triage-collect-attack
 description: "沙箱与取证：取证快速采集（行动）｜沙箱与取证：取证快速采集（行动）｜沙箱与取证·逃逸/取证阶段｜取证快速采集 — 逃逸或取证操作"
 metadata:

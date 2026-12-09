@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-fastapi-setup-reference
 description: "FastAPI高性能API参考文档｜# FastAPI高性能API参考文档"
 metadata:

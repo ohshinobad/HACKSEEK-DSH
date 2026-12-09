@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-phase-packet-lib-skill
 description: "[NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents｜# [NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents"
 metadata:

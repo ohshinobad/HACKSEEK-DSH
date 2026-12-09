@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-wireless-sniff-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 无线嗅探｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 无线嗅探"
 metadata:

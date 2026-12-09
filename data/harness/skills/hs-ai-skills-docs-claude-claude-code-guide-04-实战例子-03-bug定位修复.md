@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-03-bug定位修复
 description: "例子 3：快速定位和修复 Bug｜# 例子 3：快速定位和修复 Bug"
 metadata:

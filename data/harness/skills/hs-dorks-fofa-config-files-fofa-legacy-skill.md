@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-legacy-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 老旧系统｜# [FOFA] 配置文件暴露 —— FOFA × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-finance-google-screenshot-skill
 description: "[GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 截图筛选｜# [GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 截图筛选"
 metadata:

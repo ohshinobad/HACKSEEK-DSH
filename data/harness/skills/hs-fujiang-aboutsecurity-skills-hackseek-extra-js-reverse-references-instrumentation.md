@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-instrumentation
 description: "插桩｜# 插桩"
 metadata:

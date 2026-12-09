@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-traffic-intercept-harden
 description: "Android：流量拦截全流程（加固）｜Android：流量拦截全流程（加固）｜移动安全·加固阶段｜流量拦截全流程 — 加固阶段实操手册"
 metadata:

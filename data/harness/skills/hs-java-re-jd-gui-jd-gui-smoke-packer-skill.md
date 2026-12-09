@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-packer-skill
 description: "[JD-GUI] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook｜# [JD-GUI] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

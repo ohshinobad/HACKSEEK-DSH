@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-lang-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 语言本地化｜# [FOFA] 管理后台入口 —— FOFA × 语言本地化"
 metadata:

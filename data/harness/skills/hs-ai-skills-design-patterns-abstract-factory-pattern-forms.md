@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-abstract-factory-pattern-forms
 description: "Abstract Factory Pattern - 诊断与规划指南｜# Abstract Factory Pattern - 诊断与规划指南"
 metadata:

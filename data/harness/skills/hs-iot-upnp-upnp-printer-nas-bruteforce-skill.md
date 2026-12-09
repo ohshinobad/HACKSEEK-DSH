@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-bruteforce-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 服务爆破"
 metadata:

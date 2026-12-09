@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-cloud-api-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 云端 API 滥用｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 云端 API 滥用"
 metadata:

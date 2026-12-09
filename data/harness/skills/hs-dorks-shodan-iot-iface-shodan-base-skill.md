@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-base-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 基础查询｜# [SHODAN] IoT 设备接口 —— Shodan × 基础查询"
 metadata:

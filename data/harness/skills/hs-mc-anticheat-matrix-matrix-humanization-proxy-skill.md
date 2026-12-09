@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-proxy-skill
 description: "[MATRIX] 全面拟人化 × Matrix × Velocity/BungeeCord｜# [MATRIX] 全面拟人化 × Matrix × Velocity/BungeeCord"
 metadata:

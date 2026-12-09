@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-social-username-automate
 description: "OSINT：用户名全网画像（自动化）｜OSINT：用户名全网画像（自动化）｜开源情报·自动化阶段｜用户名全网画像 — 自动化"
 metadata:

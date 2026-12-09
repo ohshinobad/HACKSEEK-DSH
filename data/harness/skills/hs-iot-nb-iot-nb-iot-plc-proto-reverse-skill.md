@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-plc-proto-reverse-skill
 description: "[NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × 协议逆向｜# [NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × 协议逆向"
 metadata:

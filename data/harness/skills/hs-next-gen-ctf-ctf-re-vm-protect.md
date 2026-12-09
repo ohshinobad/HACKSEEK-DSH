@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-vm-protect
 description: "CTF·逆向：VM 保护分析（解法）｜CTF·逆向：VM 保护分析（解法）｜CTF实战·解题阶段｜VM 保护分析 — 标准解法链"
 metadata:

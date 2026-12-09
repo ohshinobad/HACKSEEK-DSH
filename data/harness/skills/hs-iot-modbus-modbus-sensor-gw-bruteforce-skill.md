@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-bruteforce-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 服务爆破"
 metadata:

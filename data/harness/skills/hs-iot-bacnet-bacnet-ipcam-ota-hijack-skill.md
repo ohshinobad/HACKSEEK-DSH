@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-ota-hijack-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × OTA 升级劫持｜# [BACNET] 网络摄像头 设备 × BACnet × OTA 升级劫持"
 metadata:

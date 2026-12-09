@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-netblock-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 网段聚焦｜# [GOOGLE] 管理后台入口 —— Google × 网段聚焦"
 metadata:

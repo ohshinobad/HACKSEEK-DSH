@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-web-panel-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × Web 面板渗透｜# [BACNET] 医疗设备 设备 × BACnet × Web 面板渗透"
 metadata:

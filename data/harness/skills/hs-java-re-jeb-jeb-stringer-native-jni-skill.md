@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-stringer-native-jni-skill
 description: "[JEB] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析｜# [JEB] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析"
 metadata:

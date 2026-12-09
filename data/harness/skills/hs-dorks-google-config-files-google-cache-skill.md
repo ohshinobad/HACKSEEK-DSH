@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-cache-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 缓存视角｜# [GOOGLE] 配置文件暴露 —— Google × 缓存视角"
 metadata:

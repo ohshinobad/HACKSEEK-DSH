@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-ble-attack-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 蓝牙攻击"
 metadata:

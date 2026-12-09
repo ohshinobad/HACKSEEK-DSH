@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-exclude-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 排除噪声｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 排除噪声"
 metadata:

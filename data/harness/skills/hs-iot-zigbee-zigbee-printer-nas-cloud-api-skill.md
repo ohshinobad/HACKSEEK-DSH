@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-cloud-api-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 云端 API 滥用"
 metadata:

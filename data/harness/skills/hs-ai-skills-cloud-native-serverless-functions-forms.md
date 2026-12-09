@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-serverless-functions-forms
 description: "无服务器函数参数配置表单｜# 无服务器函数参数配置表单"
 metadata:

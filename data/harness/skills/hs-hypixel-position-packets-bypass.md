@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-position-packets-bypass
 description: "位置包：降低异常特征而不是硬绕，含判定模型、对照实验与误报控制。"
 metadata:

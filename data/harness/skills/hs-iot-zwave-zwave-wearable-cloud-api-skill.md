@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-cloud-api-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 云端 API 滥用"
 metadata:

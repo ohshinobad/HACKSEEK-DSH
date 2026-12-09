@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-yguard-control-flow-skill
 description: "[CFR] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [CFR] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

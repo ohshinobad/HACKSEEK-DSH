@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-1-what-is-agentic-workflow
 description: "Agentic Workflow 基础概念指南｜# Agentic Workflow 基础概念指南"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-packet-lib-skill
 description: "[VERUS] 移动模拟 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 移动模拟 × Verus × ProtocolLib/PacketEvents"
 metadata:

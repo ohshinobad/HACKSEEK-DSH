@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-mappings-skill
 description: "[POLAR] 平滑转向 × Polar × MCP/Yarn 映射｜# [POLAR] 平滑转向 × Polar × MCP/Yarn 映射"
 metadata:

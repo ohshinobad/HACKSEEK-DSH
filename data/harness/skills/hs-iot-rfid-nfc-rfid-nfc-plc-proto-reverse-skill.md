@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-plc-proto-reverse-skill
 description: "[RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 协议逆向｜# [RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-plain-full-restore-skill
 description: "[JD-GUI] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原｜# [JD-GUI] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

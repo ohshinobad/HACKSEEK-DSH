@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-supply-chain-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 供应链固件后门"
 metadata:

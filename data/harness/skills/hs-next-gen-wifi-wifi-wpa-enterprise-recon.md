@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa-enterprise-recon
 description: "无线：WPA 企业网(EAP)（侦察）｜无线：WPA 企业网(EAP)（侦察）｜无线与网络·侦察阶段｜WPA 企业网(EAP) — 侦察手册"
 metadata:

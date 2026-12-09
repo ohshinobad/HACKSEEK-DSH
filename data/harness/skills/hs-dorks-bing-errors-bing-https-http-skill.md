@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-https-http-skill
 description: "[BING] 报错页信息泄露 —— Bing × 协议变体｜# [BING] 报错页信息泄露 —— Bing × 协议变体"
 metadata:

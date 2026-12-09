@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-signals-and-hardware
 description: "CTF Forensics - Signals and Hardware｜# CTF Forensics - Signals and Hardware"
 metadata:

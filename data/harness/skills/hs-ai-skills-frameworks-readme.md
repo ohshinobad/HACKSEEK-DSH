@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-readme
 description: "Frameworks｜# Frameworks"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-plc-fw-analyze-skill
 description: "[WIFI-IOT] 工控 PLC/SCADA 设备 × Wi-Fi (IoT 专属) × 固件分析｜# [WIFI-IOT] 工控 PLC/SCADA 设备 × Wi-Fi (IoT 专属) × 固件分析"
 metadata:

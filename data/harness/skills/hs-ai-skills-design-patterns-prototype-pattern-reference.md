@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-prototype-pattern-reference
 description: "Prototype Pattern - 完整参考实现｜# Prototype Pattern - 完整参考实现"
 metadata:

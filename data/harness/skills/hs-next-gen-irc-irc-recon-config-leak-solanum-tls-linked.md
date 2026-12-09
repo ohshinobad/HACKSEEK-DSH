@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-config-leak-solanum-tls-linked
 description: "IRC 协议与资产侦察：配置与面板泄露 · Solanum / TLS / 多服务器链路｜IRC 协议与资产侦察：配置与面板泄露 · Solanum / TLS / 多服务器链路｜IRC攻防·侦察阶段｜配置与面板泄露 —— Solanum / TLS / 多服务器链路实测"
 metadata:

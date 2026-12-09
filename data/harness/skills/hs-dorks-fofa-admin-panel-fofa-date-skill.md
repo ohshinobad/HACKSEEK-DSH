@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-date-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 时间窗口｜# [FOFA] 管理后台入口 —— FOFA × 时间窗口"
 metadata:

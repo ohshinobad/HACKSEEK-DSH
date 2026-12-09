@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-legacy-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 老旧系统｜# [FOFA] IoT 设备接口 —— FOFA × 老旧系统"
 metadata:

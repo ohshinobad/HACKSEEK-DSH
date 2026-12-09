@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-site-tld-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 限定站点/域｜# [FOFA] 报错页信息泄露 —— FOFA × 限定站点/域"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-event-sourcing-skill
 description: "事件溯源 (Event Sourcing)｜将状态变更存储为不可变的事件序列，通过重播事件重建状态，提供完整的审计追踪。"
 metadata:

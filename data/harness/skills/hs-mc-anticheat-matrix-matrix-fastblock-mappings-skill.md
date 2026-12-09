@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-mappings-skill
 description: "[MATRIX] 快速挖/放 × Matrix × MCP/Yarn 映射｜# [MATRIX] 快速挖/放 × Matrix × MCP/Yarn 映射"
 metadata:

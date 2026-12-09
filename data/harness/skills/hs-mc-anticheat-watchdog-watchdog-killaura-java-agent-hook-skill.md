@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-killaura-java-agent-hook-skill
 description: "[WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-bozo-string-decrypt-skill
 description: "[JEB] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改｜# [JEB] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改"
 metadata:

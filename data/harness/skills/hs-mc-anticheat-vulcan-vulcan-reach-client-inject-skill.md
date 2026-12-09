@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-reach-client-inject-skill
 description: "[VULCAN] 攻击距离建模 × Vulcan × 客户端注入｜# [VULCAN] 攻击距离建模 × Vulcan × 客户端注入"
 metadata:

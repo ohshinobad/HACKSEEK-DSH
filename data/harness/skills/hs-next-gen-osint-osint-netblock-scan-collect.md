@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-netblock-scan-collect
 description: "OSINT：网段存活测绘（收集）｜OSINT：网段存活测绘（收集）｜开源情报·收集阶段｜网段存活测绘 — 收集"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-bruteforce-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 路由器 设备 × Z-Wave × 服务爆破"
 metadata:

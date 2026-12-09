@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fly-java-agent-hook-skill
 description: "[GRIMAC] 飞行/悬浮模拟 × GrimAC × Java Agent Hook｜# [GRIMAC] 飞行/悬浮模拟 × GrimAC × Java Agent Hook"
 metadata:

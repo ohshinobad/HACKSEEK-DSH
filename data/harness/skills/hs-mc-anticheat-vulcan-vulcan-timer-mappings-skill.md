@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-timer-mappings-skill
 description: "[VULCAN] 定时器/Tick 加速 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 定时器/Tick 加速 × Vulcan × MCP/Yarn 映射"
 metadata:

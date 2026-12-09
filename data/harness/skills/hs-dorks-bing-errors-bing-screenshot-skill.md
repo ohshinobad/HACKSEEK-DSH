@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-screenshot-skill
 description: "[BING] 报错页信息泄露 —— Bing × 截图筛选｜# [BING] 报错页信息泄露 —— Bing × 截图筛选"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-rotation-smooth-mod-dev-skill
 description: "[INTAVE] 平滑转向 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 平滑转向 × Intave × Fabric/Forge Mod 开发"
 metadata:

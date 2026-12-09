@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-cache-poison-ctf
 description: "CTF·Web：缓存投毒（解法）｜CTF·Web：缓存投毒（解法）｜CTF实战·解题阶段｜缓存投毒 — 标准解法链"
 metadata:

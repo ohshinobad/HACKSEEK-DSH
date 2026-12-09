@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-ota-hijack-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × OTA 升级劫持｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × OTA 升级劫持"
 metadata:

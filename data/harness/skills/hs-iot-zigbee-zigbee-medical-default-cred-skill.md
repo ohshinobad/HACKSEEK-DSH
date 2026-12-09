@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-default-cred-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 医疗设备 设备 × Zigbee × 默认凭据"
 metadata:

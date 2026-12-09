@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-layered-architecture-principle-skill
 description: "分层架构原则 (Layered Architecture Principle)｜将系统划分为职责明确的层次，每层只与相邻层交互，实现关注点分离和独立变化。"
 metadata:

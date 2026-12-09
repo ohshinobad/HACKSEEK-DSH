@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-medical-chip-debug-skill
 description: "[THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 芯片级调试接口｜# [THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 芯片级调试接口"
 metadata:

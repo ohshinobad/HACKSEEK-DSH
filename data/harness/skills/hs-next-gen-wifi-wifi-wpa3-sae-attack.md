@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa3-sae-attack
 description: "无线：WPA3-SAE 评估（攻击）｜无线：WPA3-SAE 评估（攻击）｜无线与网络·攻击阶段｜WPA3-SAE 评估 — 攻击手册"
 metadata:

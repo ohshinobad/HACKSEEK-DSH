@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-router-fw-analyze-skill
 description: "[THREAD-MATTER] 路由器 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 路由器 设备 × Thread/Matter × 固件分析"
 metadata:

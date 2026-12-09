@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-fw-analyze-alt1-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 固件分析｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 固件分析"
 metadata:

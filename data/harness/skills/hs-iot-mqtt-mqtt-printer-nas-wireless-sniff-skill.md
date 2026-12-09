@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-wireless-sniff-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 无线嗅探｜# [MQTT] 打印机/NAS 设备 × MQTT × 无线嗅探"
 metadata:

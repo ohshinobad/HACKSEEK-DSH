@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-webshell-deploy-references-memory-webshell
 description: "Java 内存马（Memory Webshell）｜# Java 内存马（Memory Webshell）"
 metadata:

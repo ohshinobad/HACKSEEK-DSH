@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-ble-attack-skill
 description: "[HART] 传感器网关 设备 × HART × 蓝牙攻击｜# [HART] 传感器网关 设备 × HART × 蓝牙攻击"
 metadata:

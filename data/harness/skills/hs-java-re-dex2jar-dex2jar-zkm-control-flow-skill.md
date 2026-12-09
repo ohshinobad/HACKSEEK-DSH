@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-zkm-control-flow-skill
 description: "[DEX2JAR] 控制流平坦化还原 处理 ZKM 混淆 —— 网络协议还原｜# [DEX2JAR] 控制流平坦化还原 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-hardware-spi-skill
 description: "[MQTT] 路由器 设备 × MQTT × SPI/I2C 总线嗅探｜# [MQTT] 路由器 设备 × MQTT × SPI/I2C 总线嗅探"
 metadata:

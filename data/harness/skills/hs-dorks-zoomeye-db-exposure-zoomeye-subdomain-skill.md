@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-subdomain-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 子域变体｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 子域变体"
 metadata:

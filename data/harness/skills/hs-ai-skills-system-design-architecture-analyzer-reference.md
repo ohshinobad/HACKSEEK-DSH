@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-architecture-analyzer-reference
 description: "架构分析器参考文档｜# 架构分析器参考文档"
 metadata:

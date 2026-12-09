@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-evasion-references-defense-audit
 description: "Defense Audit and Coverage Analysis｜# Defense Audit and Coverage Analysis"
 metadata:

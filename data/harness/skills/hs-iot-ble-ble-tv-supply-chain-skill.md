@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-tv-supply-chain-skill
 description: "[BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 供应链固件后门｜# [BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 供应链固件后门"
 metadata:

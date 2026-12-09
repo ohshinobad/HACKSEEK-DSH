@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-reach-pcap-skill
 description: "[HAWK] 攻击距离建模 × Hawk × 抓包分析｜# [HAWK] 攻击距离建模 × Hawk × 抓包分析"
 metadata:

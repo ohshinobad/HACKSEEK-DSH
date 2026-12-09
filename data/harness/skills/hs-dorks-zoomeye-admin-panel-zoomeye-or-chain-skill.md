@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 同义扩展｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 同义扩展"
 metadata:

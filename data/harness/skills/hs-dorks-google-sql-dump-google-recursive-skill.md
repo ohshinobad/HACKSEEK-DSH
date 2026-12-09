@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-recursive-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 递归展开｜# [GOOGLE] SQL 转储直读 —— Google × 递归展开"
 metadata:

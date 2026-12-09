@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-fw-analyze-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × 固件分析｜# [NB-IOT] 无人机 设备 × NB-IoT × 固件分析"
 metadata:

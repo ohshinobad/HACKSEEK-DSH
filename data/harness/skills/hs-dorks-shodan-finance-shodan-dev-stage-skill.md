@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-finance-shodan-dev-stage-skill
 description: "[SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 开发环境｜# [SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 开发环境"
 metadata:

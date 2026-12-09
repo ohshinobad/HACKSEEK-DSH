@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-fw-extract-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 固件提取｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 固件提取"
 metadata:

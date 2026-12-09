@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-default-cred-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-yguard-poison-skill
 description: "[RECAF] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原｜# [RECAF] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

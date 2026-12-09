@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-sliver-c2-references-pivoting-proxy
 description: "网络穿透与代理｜# 网络穿透与代理"
 metadata:

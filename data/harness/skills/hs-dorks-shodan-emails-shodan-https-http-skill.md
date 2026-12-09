@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-https-http-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 协议变体｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 协议变体"
 metadata:

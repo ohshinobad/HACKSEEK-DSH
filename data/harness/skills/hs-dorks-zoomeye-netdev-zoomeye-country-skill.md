@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-country-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 限定国家/地区"
 metadata:

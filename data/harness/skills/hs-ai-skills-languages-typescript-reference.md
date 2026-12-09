@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-typescript-reference
 description: "TypeScript最佳实践参考文档｜# TypeScript最佳实践参考文档"
 metadata:

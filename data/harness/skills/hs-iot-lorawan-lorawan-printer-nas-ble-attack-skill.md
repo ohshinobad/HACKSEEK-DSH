@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-ble-attack-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 蓝牙攻击｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 蓝牙攻击"
 metadata:

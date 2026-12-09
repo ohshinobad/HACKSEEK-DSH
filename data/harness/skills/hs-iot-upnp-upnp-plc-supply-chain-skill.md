@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-supply-chain-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-serverless-attack-references-scf-techniques
 description: "腾讯云 SCF 攻击详解｜# 腾讯云 SCF 攻击详解"
 metadata:

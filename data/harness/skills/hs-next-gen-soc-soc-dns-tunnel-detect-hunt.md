@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-dns-tunnel-detect-hunt
 description: "蓝队狩猎：DNS 隧道检测（狩猎）｜蓝队狩猎：DNS 隧道检测（狩猎）｜蓝队检测·威胁狩猎阶段｜DNS 隧道检测 — 威胁狩猎"
 metadata:

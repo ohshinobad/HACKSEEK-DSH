@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-team-team-master-plan-skill
 description: "多 Agent 团队作战总纲（HACKSEEK 团队引擎使用手册）｜# 多 Agent 团队作战总纲（HACKSEEK 团队引擎使用手册）"
 metadata:

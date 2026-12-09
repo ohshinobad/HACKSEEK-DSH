@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-port-skill
 description: "[BING] SQL 转储直读 —— Bing × 端口组合｜# [BING] SQL 转储直读 —— Bing × 端口组合"
 metadata:

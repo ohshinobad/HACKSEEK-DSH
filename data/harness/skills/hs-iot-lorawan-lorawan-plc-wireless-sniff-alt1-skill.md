@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-plc-wireless-sniff-alt1-skill
 description: "[LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 无线嗅探｜# [LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 无线嗅探"
 metadata:

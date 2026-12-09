@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-control-flow-skill
 description: "[FERNFLOWER] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook｜# [FERNFLOWER] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook"
 metadata:

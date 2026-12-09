@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-obfuscation-ctf
 description: "CTF·逆向：混淆还原（解法）｜CTF·逆向：混淆还原（解法）｜CTF实战·解题阶段｜混淆还原 — 标准解法链"
 metadata:

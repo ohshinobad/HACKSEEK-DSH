@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-timer-mappings-skill
 description: "[POLAR] 定时器/Tick 加速 × Polar × MCP/Yarn 映射｜# [POLAR] 定时器/Tick 加速 × Polar × MCP/Yarn 映射"
 metadata:

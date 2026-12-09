@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-nosql-databases-forms
 description: "NoSQL数据库参数配置表单｜# NoSQL数据库参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-resource-encrypt-skill
 description: "[JEB] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建｜# [JEB] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-watermark-verify
 description: "OSINT：水印与溯源（验证）｜OSINT：水印与溯源（验证）｜开源情报·验证阶段｜水印与溯源 — 验证"
 metadata:

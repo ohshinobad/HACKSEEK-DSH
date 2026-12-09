@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-killaura-source-audit-skill
 description: "[VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

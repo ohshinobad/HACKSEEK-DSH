@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-full-restore-skill
 description: "[BYTECODE-VIEWER] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

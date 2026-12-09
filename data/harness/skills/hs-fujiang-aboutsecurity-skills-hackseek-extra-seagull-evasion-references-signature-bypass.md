@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-evasion-references-signature-bypass
 description: "Signature Bypass｜# Signature Bypass"
 metadata:

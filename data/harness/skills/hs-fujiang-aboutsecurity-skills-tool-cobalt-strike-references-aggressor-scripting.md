@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-cobalt-strike-references-aggressor-scripting
 description: "Aggressor Script 开发指南｜# Aggressor Script 开发指南"
 metadata:

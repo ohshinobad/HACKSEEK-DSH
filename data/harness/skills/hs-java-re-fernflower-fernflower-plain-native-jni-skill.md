@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-native-jni-skill
 description: "[FERNFLOWER] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试｜# [FERNFLOWER] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试"
 metadata:

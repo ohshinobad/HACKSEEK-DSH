@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-event-bus-pitfalls
 description: "EventBus（事件总线）：崩溃、误判与兼容性问题，含实现步骤、代码骨架与验证方法。"
 metadata:

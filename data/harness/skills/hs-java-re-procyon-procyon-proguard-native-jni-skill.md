@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-proguard-native-jni-skill
 description: "[PROCYON] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [PROCYON] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

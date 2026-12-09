@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-chip-debug-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

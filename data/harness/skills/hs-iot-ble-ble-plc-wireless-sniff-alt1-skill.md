@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-wireless-sniff-alt1-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 无线嗅探｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 无线嗅探"
 metadata:

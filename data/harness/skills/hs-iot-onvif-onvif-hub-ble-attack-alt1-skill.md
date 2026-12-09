@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-hub-ble-attack-alt1-skill
 description: "[ONVIF] 智能家居中枢 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 智能家居中枢 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

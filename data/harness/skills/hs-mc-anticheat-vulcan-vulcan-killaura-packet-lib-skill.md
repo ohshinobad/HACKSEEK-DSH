@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-killaura-packet-lib-skill
 description: "[VULCAN] KillAura 角度模拟 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] KillAura 角度模拟 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

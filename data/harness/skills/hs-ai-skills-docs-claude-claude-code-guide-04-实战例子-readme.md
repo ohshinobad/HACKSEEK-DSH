@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-readme
 description: "Claude Code 实战例子：5 个真实场景｜# Claude Code 实战例子：5 个真实场景"
 metadata:

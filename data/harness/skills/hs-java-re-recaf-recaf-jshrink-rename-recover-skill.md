@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-jshrink-rename-recover-skill
 description: "[RECAF] 类名/方法名混淆还原 处理 JSHRINK 混淆 —— 网络协议还原｜# [RECAF] 类名/方法名混淆还原 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

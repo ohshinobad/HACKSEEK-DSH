@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-string-decrypt-skill
 description: "[FERNFLOWER] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位"
 metadata:

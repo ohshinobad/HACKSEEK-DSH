@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-dev-stage-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 开发环境｜# [FOFA] 摄像头实时画面 —— FOFA × 开发环境"
 metadata:

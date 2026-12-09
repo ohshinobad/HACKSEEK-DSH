@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-proto-reverse-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 协议逆向"
 metadata:

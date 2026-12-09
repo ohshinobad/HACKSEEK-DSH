@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-site-tld-skill
 description: "[BING] 网络设备管理面 —— Bing × 限定站点/域｜# [BING] 网络设备管理面 —— Bing × 限定站点/域"
 metadata:

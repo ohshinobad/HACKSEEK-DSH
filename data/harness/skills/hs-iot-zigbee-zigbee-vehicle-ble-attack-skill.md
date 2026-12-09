@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-ble-attack-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 蓝牙攻击"
 metadata:

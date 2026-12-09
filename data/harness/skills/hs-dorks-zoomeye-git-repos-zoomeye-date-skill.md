@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-git-repos-zoomeye-date-skill
 description: "[ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 时间窗口｜# [ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 时间窗口"
 metadata:

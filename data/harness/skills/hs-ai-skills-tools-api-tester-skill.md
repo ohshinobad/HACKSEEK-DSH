@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-api-tester-skill
 description: "API测试器技能｜当测试API、发送HTTP请求、调试响应或验证端点时，在集成前测试HTTP API并验证响应。"
 metadata:

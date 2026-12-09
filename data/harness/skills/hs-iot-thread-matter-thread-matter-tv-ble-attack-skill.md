@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-ble-attack-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

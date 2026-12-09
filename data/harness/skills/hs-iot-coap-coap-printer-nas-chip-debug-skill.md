@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-chip-debug-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × 芯片级调试接口｜# [COAP] 打印机/NAS 设备 × CoAP × 芯片级调试接口"
 metadata:

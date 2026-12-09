@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-ota-hijack-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

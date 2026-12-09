@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-title-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 标题聚焦｜# [SHODAN] 管理后台入口 —— Shodan × 标题聚焦"
 metadata:

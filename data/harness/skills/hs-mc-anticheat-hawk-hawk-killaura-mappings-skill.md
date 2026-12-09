@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-killaura-mappings-skill
 description: "[HAWK] KillAura 角度模拟 × Hawk × MCP/Yarn 映射｜# [HAWK] KillAura 角度模拟 × Hawk × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-proto-reverse-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × 协议逆向｜# [BACNET] 智能电视/盒子 设备 × BACnet × 协议逆向"
 metadata:

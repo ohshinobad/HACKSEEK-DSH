@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-distributed-tracing-forms
 description: "分布式链路追踪参数配置表单｜# 分布式链路追踪参数配置表单"
 metadata:

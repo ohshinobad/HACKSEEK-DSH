@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-site-tld-skill
 description: "[BING] 摄像头实时画面 —— Bing × 限定站点/域｜# [BING] 摄像头实时画面 —— Bing × 限定站点/域"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-phase-mod-dev-skill
 description: "[WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

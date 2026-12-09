@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-plc-wireless-sniff-alt1-skill
 description: "[WIFI-IOT] 工控 PLC/SCADA 设备 × Wi-Fi (IoT 专属) × 无线嗅探｜# [WIFI-IOT] 工控 PLC/SCADA 设备 × Wi-Fi (IoT 专属) × 无线嗅探"
 metadata:

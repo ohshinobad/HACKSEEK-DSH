@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-base-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 基础查询｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-dasho-resource-encrypt-skill
 description: "[FERNFLOWER] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建｜# [FERNFLOWER] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-client-inject-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

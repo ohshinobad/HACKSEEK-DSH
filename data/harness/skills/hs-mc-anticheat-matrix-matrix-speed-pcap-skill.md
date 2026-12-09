@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-pcap-skill
 description: "[MATRIX] 速度控制 × Matrix × 抓包分析｜# [MATRIX] 速度控制 × Matrix × 抓包分析"
 metadata:

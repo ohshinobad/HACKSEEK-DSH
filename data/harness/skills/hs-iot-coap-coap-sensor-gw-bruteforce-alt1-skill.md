@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-bruteforce-alt1-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 服务爆破｜# [COAP] 传感器网关 设备 × CoAP × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-icon-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 图标指纹｜# [SHODAN] 摄像头实时画面 —— Shodan × 图标指纹"
 metadata:

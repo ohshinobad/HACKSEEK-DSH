@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-keyboard-usb
 description: "CTF·杂项：USB 流量还原（解法）｜CTF·杂项：USB 流量还原（解法）｜CTF实战·解题阶段｜USB 流量还原 — 标准解法链"
 metadata:

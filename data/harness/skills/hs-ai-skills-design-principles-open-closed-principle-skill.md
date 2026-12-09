@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-open-closed-principle-skill
 description: "开闭原则 (Open-Closed Principle, OCP)｜软件应该对扩展开放，对修改关闭。通过抽象和多态，支持通过添加新代码而非修改现有代码来扩展功能。"
 metadata:

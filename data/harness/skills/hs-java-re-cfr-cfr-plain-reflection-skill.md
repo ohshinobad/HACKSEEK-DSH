@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-plain-reflection-skill
 description: "[CFR] 反射调用还原 处理 PLAIN 混淆 —— 源码工程重建｜# [CFR] 反射调用还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

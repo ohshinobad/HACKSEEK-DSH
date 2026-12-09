@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-supply-chain-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 供应链固件后门"
 metadata:

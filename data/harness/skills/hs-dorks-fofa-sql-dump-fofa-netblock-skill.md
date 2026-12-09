@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-netblock-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 网段聚焦｜# [FOFA] SQL 转储直读 —— FOFA × 网段聚焦"
 metadata:

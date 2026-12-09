@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-hardware-spi-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

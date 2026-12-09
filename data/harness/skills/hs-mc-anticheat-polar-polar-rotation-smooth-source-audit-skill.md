@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-source-audit-skill
 description: "[POLAR] 平滑转向 × Polar × 反作弊源码审计｜# [POLAR] 平滑转向 × Polar × 反作弊源码审计"
 metadata:

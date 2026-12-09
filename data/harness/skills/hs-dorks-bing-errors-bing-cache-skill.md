@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-cache-skill
 description: "[BING] 报错页信息泄露 —— Bing × 缓存视角｜# [BING] 报错页信息泄露 —— Bing × 缓存视角"
 metadata:

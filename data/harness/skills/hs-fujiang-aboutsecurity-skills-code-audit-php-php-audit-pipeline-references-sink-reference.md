@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-audit-pipeline-references-sink-reference
 description: "PHP 危险函数分类速查表｜# PHP 危险函数分类速查表"
 metadata:

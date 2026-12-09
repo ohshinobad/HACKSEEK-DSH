@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-autoclicker-mappings-skill
 description: "[CUSTOM] AutoClicker 随机化 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] AutoClicker 随机化 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

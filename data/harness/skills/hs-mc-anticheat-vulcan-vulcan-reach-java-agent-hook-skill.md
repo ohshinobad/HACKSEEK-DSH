@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-reach-java-agent-hook-skill
 description: "[VULCAN] 攻击距离建模 × Vulcan × Java Agent Hook｜# [VULCAN] 攻击距离建模 × Vulcan × Java Agent Hook"
 metadata:

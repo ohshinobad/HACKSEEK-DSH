@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-movement-sim-packet-lib-skill
 description: "[CUSTOM] 移动模拟 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 移动模拟 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

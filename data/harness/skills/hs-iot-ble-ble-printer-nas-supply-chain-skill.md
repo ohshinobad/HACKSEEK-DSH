@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-supply-chain-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × 供应链固件后门｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × 供应链固件后门"
 metadata:

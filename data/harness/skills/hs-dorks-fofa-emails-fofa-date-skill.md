@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-date-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 时间窗口｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 时间窗口"
 metadata:

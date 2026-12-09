@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-timer-pcap-skill
 description: "[WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × 抓包分析"
 metadata:

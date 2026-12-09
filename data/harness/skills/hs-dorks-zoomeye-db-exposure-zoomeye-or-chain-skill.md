@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 同义扩展｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 同义扩展"
 metadata:

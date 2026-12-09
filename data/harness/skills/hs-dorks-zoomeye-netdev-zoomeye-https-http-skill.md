@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-https-http-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 协议变体｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 协议变体"
 metadata:

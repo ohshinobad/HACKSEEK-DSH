@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-phase-pcap-skill
 description: "[HAWK] 穿墙/幽灵 × Hawk × 抓包分析｜# [HAWK] 穿墙/幽灵 × Hawk × 抓包分析"
 metadata:

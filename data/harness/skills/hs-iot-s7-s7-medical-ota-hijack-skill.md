@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-medical-ota-hijack-skill
 description: "[S7] 医疗设备 设备 × Siemens S7 × OTA 升级劫持｜# [S7] 医疗设备 设备 × Siemens S7 × OTA 升级劫持"
 metadata:

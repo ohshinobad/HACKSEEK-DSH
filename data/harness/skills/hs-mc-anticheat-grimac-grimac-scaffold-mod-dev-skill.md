@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-mod-dev-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 自动搭路 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

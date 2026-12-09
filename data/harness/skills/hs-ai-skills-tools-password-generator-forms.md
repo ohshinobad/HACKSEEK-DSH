@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-password-generator-forms
 description: "密码生成器参数配置表单｜# 密码生成器参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-license-security-skill
 description: "Seagull License Security｜License/卡密/activation verification-flow recovery and implementation. Force-starts entry locate, dataflow, patch-point map, local verifier/harness, trial-state m"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-corp-registries-verify
 description: "OSINT：工商注册信息（验证）｜OSINT：工商注册信息（验证）｜开源情报·验证阶段｜工商注册信息 — 验证"
 metadata:

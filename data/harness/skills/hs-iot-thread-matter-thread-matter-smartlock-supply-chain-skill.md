@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-smartlock-supply-chain-skill
 description: "[THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 供应链固件后门｜# [THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 供应链固件后门"
 metadata:

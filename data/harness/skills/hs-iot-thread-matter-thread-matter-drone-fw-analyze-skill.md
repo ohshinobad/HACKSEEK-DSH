@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-drone-fw-analyze-skill
 description: "[THREAD-MATTER] 无人机 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 无人机 设备 × Thread/Matter × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-languages-compiled
 description: "CTF Reverse - Compiled Language Reversing (Go, Rust)｜# CTF Reverse - Compiled Language Reversing (Go, Rust)"
 metadata:

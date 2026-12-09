@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-site-tld-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 限定站点/域｜# [BING] 数据库管理面/转储 —— Bing × 限定站点/域"
 metadata:

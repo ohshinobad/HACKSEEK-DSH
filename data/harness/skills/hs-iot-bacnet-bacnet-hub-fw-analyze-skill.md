@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-hub-fw-analyze-skill
 description: "[BACNET] 智能家居中枢 设备 × BACnet × 固件分析｜# [BACNET] 智能家居中枢 设备 × BACnet × 固件分析"
 metadata:

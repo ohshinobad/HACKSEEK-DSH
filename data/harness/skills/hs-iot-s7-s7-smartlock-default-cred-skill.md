@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-smartlock-default-cred-skill
 description: "[S7] 智能门锁 设备 × Siemens S7 × 默认凭据｜# [S7] 智能门锁 设备 × Siemens S7 × 默认凭据"
 metadata:

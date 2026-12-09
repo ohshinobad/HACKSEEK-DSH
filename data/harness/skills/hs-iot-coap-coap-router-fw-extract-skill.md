@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-fw-extract-skill
 description: "[COAP] 路由器 设备 × CoAP × 固件提取｜# [COAP] 路由器 设备 × CoAP × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-port-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 端口组合｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 端口组合"
 metadata:

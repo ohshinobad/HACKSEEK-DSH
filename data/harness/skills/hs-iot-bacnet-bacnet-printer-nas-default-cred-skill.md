@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-default-cred-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × 默认凭据｜# [BACNET] 打印机/NAS 设备 × BACnet × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-allatori-resource-encrypt-skill
 description: "[JD-GUI] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JD-GUI] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

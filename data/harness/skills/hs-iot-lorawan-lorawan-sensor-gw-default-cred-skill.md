@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-sensor-gw-default-cred-skill
 description: "[LORAWAN] 传感器网关 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 传感器网关 设备 × LoRaWAN × 默认凭据"
 metadata:

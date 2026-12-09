@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-component-analyzer-reference
 description: "前端组件分析器参考文档｜# 前端组件分析器参考文档"
 metadata:

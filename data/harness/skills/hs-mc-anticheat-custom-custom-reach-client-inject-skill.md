@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-reach-client-inject-skill
 description: "[CUSTOM] 攻击距离建模 × 自研反作弊 × 客户端注入｜# [CUSTOM] 攻击距离建模 × 自研反作弊 × 客户端注入"
 metadata:

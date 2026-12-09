@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-dasho-native-jni-skill
 description: "[JADX] Native(JNI) 层配合分析 处理 DASHO 混淆 —— 静态分析｜# [JADX] Native(JNI) 层配合分析 处理 DASHO 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-port-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 端口组合｜# [SHODAN] IoT 设备接口 —— Shodan × 端口组合"
 metadata:

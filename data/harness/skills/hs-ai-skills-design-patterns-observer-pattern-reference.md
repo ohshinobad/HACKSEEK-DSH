@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-observer-pattern-reference
 description: "观察者模式完整参考实现｜# 观察者模式完整参考实现"
 metadata:

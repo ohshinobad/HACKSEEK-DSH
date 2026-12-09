@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-pcap-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × 抓包分析｜# [POLAR] KillAura 角度模拟 × Polar × 抓包分析"
 metadata:

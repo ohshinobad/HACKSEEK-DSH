@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-killaura-client-inject-skill
 description: "[VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 客户端注入｜# [VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 客户端注入"
 metadata:

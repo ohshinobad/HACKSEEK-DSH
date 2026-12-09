@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-agent-security-references-agent-attack-scenarios
 description: "Agent 安全 — 详细攻击场景与测试方法｜# Agent 安全 — 详细攻击场景与测试方法"
 metadata:

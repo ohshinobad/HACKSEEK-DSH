@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-fw-extract-alt1-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 固件提取｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 固件提取"
 metadata:

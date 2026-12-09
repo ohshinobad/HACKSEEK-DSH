@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-netblock-skill
 description: "[BING] 云存储桶枚举 —— Bing × 网段聚焦｜# [BING] 云存储桶枚举 —— Bing × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-source-audit-skill
 description: "[VERUS] 快速挖/放 × Verus × 反作弊源码审计｜# [VERUS] 快速挖/放 × Verus × 反作弊源码审计"
 metadata:

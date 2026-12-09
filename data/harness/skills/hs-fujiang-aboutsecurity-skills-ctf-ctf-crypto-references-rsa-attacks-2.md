@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-rsa-attacks-2
 description: "CTF Crypto - RSA Attacks (Part 2: Specialized Techniques)｜# CTF Crypto - RSA Attacks (Part 2: Specialized Techniques)"
 metadata:

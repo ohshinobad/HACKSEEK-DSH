@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-base-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 基础查询｜# [SHODAN] SQL 转储直读 —— Shodan × 基础查询"
 metadata:

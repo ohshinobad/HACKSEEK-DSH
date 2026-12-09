@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-plc-chip-debug-skill
 description: "[S7] 工控 PLC/SCADA 设备 × Siemens S7 × 芯片级调试接口｜# [S7] 工控 PLC/SCADA 设备 × Siemens S7 × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-scaffold-client-inject-skill
 description: "[VULCAN] 自动搭路 × Vulcan × 客户端注入｜# [VULCAN] 自动搭路 × Vulcan × 客户端注入"
 metadata:

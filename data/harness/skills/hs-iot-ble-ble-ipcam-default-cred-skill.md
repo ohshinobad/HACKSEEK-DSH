@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-default-cred-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

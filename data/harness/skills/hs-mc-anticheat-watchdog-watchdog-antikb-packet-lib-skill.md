@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-antikb-packet-lib-skill
 description: "[WATCHDOG] 击退规避 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 击退规避 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

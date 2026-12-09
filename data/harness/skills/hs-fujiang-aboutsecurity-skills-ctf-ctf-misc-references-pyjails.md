@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-pyjails
 description: "CTF Misc - Python Jails｜# CTF Misc - Python Jails"
 metadata:

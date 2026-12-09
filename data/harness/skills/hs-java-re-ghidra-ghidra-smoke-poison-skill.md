@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-smoke-poison-skill
 description: "[GHIDRA] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原｜# [GHIDRA] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

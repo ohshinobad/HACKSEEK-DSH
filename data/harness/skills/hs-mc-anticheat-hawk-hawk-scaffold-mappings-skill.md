@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-mappings-skill
 description: "[HAWK] 自动搭路 × Hawk × MCP/Yarn 映射｜# [HAWK] 自动搭路 × Hawk × MCP/Yarn 映射"
 metadata:

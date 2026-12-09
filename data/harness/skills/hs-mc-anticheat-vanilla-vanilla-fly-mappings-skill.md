@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fly-mappings-skill
 description: "[VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-finance-google-site-tld-skill
 description: "[GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 限定站点/域｜# [GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 限定站点/域"
 metadata:

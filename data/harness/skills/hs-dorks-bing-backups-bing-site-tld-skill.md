@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-site-tld-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 限定站点/域｜# [BING] 备份文件（整站/数据库） —— Bing × 限定站点/域"
 metadata:

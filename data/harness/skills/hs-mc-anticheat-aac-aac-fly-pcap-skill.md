@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-fly-pcap-skill
 description: "[AAC] 飞行/悬浮模拟 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 飞行/悬浮模拟 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fastblock-packet-lib-skill
 description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-country-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 限定国家/地区"
 metadata:

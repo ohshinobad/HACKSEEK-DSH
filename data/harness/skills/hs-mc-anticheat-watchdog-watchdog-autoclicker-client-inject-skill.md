@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-autoclicker-client-inject-skill
 description: "[WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × 客户端注入"
 metadata:

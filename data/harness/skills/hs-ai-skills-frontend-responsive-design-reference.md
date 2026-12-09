@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-responsive-design-reference
 description: "响应式设计技术参考｜# 响应式设计技术参考"
 metadata:

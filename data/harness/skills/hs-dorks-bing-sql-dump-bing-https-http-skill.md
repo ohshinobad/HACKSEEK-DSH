@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-https-http-skill
 description: "[BING] SQL 转储直读 —— Bing × 协议变体｜# [BING] SQL 转储直读 —— Bing × 协议变体"
 metadata:

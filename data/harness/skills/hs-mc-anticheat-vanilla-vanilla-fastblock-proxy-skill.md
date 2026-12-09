@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fastblock-proxy-skill
 description: "[VANILLA] 快速挖/放 × Vanilla 服务端 × Velocity/BungeeCord｜# [VANILLA] 快速挖/放 × Vanilla 服务端 × Velocity/BungeeCord"
 metadata:

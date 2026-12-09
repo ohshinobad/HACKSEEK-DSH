@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-ota-hijack-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × OTA 升级劫持｜# [BACNET] 传感器网关 设备 × BACnet × OTA 升级劫持"
 metadata:

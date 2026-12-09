@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-lang-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 语言本地化｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 语言本地化"
 metadata:

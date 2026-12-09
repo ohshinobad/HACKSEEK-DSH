@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-tool-defaults
 description: "工具默认值｜# 工具默认值"
 metadata:

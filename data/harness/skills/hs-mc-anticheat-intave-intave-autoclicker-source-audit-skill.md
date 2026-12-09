@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-source-audit-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × 反作弊源码审计｜# [INTAVE] AutoClicker 随机化 × Intave × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-title-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 标题聚焦｜# [SHODAN] 网络设备管理面 —— Shodan × 标题聚焦"
 metadata:

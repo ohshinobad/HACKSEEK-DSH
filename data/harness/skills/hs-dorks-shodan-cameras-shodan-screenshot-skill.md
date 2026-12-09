@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-screenshot-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 截图筛选｜# [SHODAN] 摄像头实时画面 —— Shodan × 截图筛选"
 metadata:

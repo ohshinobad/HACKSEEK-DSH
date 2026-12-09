@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-cloud-iam-audit-references-aws-escalation
 description: "AWS IAM 提权路径详解｜# AWS IAM 提权路径详解"
 metadata:

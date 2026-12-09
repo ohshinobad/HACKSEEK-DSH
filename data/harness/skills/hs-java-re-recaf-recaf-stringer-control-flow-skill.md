@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-control-flow-skill
 description: "[RECAF] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [RECAF] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

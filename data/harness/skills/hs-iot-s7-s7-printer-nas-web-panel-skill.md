@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-printer-nas-web-panel-skill
 description: "[S7] 打印机/NAS 设备 × Siemens S7 × Web 面板渗透｜# [S7] 打印机/NAS 设备 × Siemens S7 × Web 面板渗透"
 metadata:

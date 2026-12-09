@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-drozer-suite-harden
 description: "Android：Drozer 全套评估（加固）｜Android：Drozer 全套评估（加固）｜移动安全·加固阶段｜Drozer 全套评估 — 加固阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-timeline-build-harden
 description: "沙箱与取证：超级时间线（加固）｜沙箱与取证：超级时间线（加固）｜沙箱与取证·加固/归档阶段｜超级时间线 — 加固或归档"
 metadata:

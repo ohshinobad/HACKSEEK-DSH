@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-chip-debug-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 芯片级调试接口"
 metadata:

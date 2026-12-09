@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-consistency-principle-skill
 description: "一致性原则 (Consistency Principle)｜在整个系统中保持设计、命名、模式和行为的一致性，降低认知负担，提高可维护性。"
 metadata:

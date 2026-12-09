@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-captive-portal-recon
 description: "无线：门户认证绕过（侦察）｜无线：门户认证绕过（侦察）｜无线与网络·侦察阶段｜门户认证绕过 — 侦察手册"
 metadata:

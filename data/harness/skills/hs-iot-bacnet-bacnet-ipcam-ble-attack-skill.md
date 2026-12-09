@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-ble-attack-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 蓝牙攻击｜# [BACNET] 网络摄像头 设备 × BACnet × 蓝牙攻击"
 metadata:

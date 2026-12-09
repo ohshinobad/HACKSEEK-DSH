@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-screenshot-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 截图筛选｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 截图筛选"
 metadata:

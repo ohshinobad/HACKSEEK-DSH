@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-cred-skill
 description: "[BING] SQL 转储直读 —— Bing × 凭据联动｜# [BING] SQL 转储直读 —— Bing × 凭据联动"
 metadata:

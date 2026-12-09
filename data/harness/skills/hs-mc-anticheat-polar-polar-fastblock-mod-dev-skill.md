@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fastblock-mod-dev-skill
 description: "[POLAR] 快速挖/放 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 快速挖/放 × Polar × Fabric/Forge Mod 开发"
 metadata:

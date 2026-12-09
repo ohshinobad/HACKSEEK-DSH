@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-smartlock-proto-reverse-skill
 description: "[ZWAVE] 智能门锁 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 智能门锁 设备 × Z-Wave × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-plc-ota-hijack-skill
 description: "[RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

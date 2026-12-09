@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-sql-generator-reference
 description: "SQL Generator 技术参考｜# SQL Generator 技术参考"
 metadata:

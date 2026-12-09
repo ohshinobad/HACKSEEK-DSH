@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-source-audit-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × 反作弊源码审计｜# [HAWK] AutoClicker 随机化 × Hawk × 反作弊源码审计"
 metadata:

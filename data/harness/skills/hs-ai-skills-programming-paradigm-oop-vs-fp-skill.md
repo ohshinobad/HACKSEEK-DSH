@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-oop-vs-fp-skill
 description: "OOP vs FP 对比｜面向对象编程与函数式编程的深度对比，分析各自的优势、劣势和适用场景。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-zkm-license-skill
 description: "[JD-GUI] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原｜# [JD-GUI] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

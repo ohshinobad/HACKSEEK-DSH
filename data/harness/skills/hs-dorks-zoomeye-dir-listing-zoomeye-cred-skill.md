@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-cred-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 凭据联动｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 凭据联动"
 metadata:

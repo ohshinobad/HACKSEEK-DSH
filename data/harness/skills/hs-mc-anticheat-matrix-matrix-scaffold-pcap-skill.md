@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-scaffold-pcap-skill
 description: "[MATRIX] 自动搭路 × Matrix × 抓包分析｜# [MATRIX] 自动搭路 × Matrix × 抓包分析"
 metadata:

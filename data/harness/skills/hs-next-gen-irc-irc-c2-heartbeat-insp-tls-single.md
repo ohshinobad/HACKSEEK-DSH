@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-heartbeat-insp-tls-single
 description: "IRC 命令通道对抗：心跳与存活检测 · InspIRCd 3 / TLS / 单机｜IRC 命令通道对抗：心跳与存活检测 · InspIRCd 3 / TLS / 单机｜IRC攻防·C2对抗阶段｜心跳与存活检测 —— InspIRCd 3 / TLS / 单机实测"
 metadata:

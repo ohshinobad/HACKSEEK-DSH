@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-chip-debug-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 芯片级调试接口｜# [MQTT] 医疗设备 设备 × MQTT × 芯片级调试接口"
 metadata:

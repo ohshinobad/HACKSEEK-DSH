@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-fw-analyze-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 固件分析｜# [COAP] 智能电视/盒子 设备 × CoAP × 固件分析"
 metadata:

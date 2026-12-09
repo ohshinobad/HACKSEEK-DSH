@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-code-formatter-reference
 description: "代码格式化器参考文档｜# 代码格式化器参考文档"
 metadata:

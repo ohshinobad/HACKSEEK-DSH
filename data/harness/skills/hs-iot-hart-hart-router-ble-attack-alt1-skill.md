@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-ble-attack-alt1-skill
 description: "[HART] 路由器 设备 × HART × 蓝牙攻击｜# [HART] 路由器 设备 × HART × 蓝牙攻击"
 metadata:

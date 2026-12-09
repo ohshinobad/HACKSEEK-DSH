@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-humanization-client-inject-skill
 description: "[VERUS] 全面拟人化 × Verus × 客户端注入｜# [VERUS] 全面拟人化 × Verus × 客户端注入"
 metadata:

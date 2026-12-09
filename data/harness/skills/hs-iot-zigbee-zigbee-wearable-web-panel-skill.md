@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-web-panel-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × Web 面板渗透"
 metadata:

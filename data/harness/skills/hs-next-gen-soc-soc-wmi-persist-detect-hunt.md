@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-wmi-persist-detect-hunt
 description: "蓝队狩猎：WMI 订阅持久化（狩猎）｜蓝队狩猎：WMI 订阅持久化（狩猎）｜蓝队检测·威胁狩猎阶段｜WMI 订阅持久化 — 威胁狩猎"
 metadata:

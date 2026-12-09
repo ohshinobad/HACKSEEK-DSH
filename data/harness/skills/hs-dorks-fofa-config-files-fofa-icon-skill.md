@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-icon-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 图标指纹｜# [FOFA] 配置文件暴露 —— FOFA × 图标指纹"
 metadata:

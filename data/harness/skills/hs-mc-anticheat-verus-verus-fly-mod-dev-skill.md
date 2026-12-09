@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fly-mod-dev-skill
 description: "[VERUS] 飞行/悬浮模拟 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 飞行/悬浮模拟 × Verus × Fabric/Forge Mod 开发"
 metadata:

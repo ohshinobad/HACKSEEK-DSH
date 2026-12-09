@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-transaction-management-skill
 description: "事务管理技能｜当处理数据库事务时，管理事务边界，处理并发冲突，实现死锁检测。优化事务性能，保证数据一致性，和实现分布式事务。"
 metadata:

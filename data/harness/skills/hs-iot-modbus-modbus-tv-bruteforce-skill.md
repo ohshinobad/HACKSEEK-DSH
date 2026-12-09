@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-tv-bruteforce-skill
 description: "[MODBUS] 智能电视/盒子 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 智能电视/盒子 设备 × Modbus TCP × 服务爆破"
 metadata:

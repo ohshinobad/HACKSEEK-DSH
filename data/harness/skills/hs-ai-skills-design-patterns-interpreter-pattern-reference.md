@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-interpreter-pattern-reference
 description: "Interpreter Pattern - 完整参考实现｜# Interpreter Pattern - 完整参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-cred-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 凭据联动｜# [GOOGLE] SQL 转储直读 —— Google × 凭据联动"
 metadata:

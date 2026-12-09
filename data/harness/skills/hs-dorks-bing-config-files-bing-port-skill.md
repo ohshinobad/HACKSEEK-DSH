@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-port-skill
 description: "[BING] 配置文件暴露 —— Bing × 端口组合｜# [BING] 配置文件暴露 —— Bing × 端口组合"
 metadata:

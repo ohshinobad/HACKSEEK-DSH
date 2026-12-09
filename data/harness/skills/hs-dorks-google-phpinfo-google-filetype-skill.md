@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-filetype-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 文件类型组合｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 文件类型组合"
 metadata:

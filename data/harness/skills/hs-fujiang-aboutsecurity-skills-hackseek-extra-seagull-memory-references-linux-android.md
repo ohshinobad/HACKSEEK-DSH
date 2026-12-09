@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-memory-references-linux-android
 description: "Linux and Android Memory Workflow｜# Linux and Android Memory Workflow"
 metadata:

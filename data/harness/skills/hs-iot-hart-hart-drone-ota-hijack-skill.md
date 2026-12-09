@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-ota-hijack-skill
 description: "[HART] 无人机 设备 × HART × OTA 升级劫持｜# [HART] 无人机 设备 × HART × OTA 升级劫持"
 metadata:

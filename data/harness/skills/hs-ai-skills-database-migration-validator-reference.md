@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-migration-validator-reference
 description: "数据库迁移验证参考文档｜# 数据库迁移验证参考文档"
 metadata:

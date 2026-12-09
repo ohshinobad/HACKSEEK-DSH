@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-server-side-exec-2
 description: "CTF Web - Server-Side Code Execution & Access Attacks (Part 2)｜# CTF Web - Server-Side Code Execution & Access Attacks (Part 2)"
 metadata:

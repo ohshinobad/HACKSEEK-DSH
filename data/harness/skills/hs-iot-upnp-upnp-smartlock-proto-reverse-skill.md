@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-proto-reverse-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × 协议逆向"
 metadata:

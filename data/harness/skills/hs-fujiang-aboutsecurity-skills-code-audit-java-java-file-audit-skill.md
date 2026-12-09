@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-java-java-file-audit-skill
 description: "Java 文件操作类漏洞源码审计｜Java 源码文件操作类漏洞审计。当在 Java 白盒审计中需要检测文件相关漏洞时触发。覆盖 5 类文件风险: 任意文件上传(MultipartFile/Servlet Part/类型绕过)、任意文件读取(NIO/IO流/路径穿越)、任意文件写入(覆盖配置/WebShell落地)、归档提取漏洞(ZipInputStre"
 metadata:

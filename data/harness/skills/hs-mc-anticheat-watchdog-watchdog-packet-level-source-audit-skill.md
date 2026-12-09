@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-packet-level-source-audit-skill
 description: "[WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

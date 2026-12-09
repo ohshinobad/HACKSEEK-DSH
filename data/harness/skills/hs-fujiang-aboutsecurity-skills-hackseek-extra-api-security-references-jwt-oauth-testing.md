@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-api-security-references-jwt-oauth-testing
 description: "JWT + OAuth 2.0 安全测试｜# JWT + OAuth 2.0 安全测试"
 metadata:

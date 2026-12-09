@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-smartlock-web-panel-skill
 description: "[NB-IOT] 智能门锁 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 智能门锁 设备 × NB-IoT × Web 面板渗透"
 metadata:

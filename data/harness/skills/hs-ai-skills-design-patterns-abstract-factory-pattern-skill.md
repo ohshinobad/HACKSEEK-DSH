@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-abstract-factory-pattern-skill
 description: "抽象工厂模式 (Abstract Factory Pattern)｜为一族相关对象的创建提供一致的接口，无需指定其具体类。"
 metadata:

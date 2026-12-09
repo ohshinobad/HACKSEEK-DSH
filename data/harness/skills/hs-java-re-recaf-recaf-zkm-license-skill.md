@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-zkm-license-skill
 description: "[RECAF] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原｜# [RECAF] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

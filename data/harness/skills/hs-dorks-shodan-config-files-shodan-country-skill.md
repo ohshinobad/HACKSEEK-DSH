@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-country-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 限定国家/地区｜# [SHODAN] 配置文件暴露 —— Shodan × 限定国家/地区"
 metadata:

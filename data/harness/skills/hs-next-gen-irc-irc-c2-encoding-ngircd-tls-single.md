@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-encoding-ngircd-tls-single
 description: "IRC 命令通道对抗：指令编码与混淆 · ngircd / TLS / 单机｜IRC 命令通道对抗：指令编码与混淆 · ngircd / TLS / 单机｜IRC攻防·C2对抗阶段｜指令编码与混淆 —— ngircd / TLS / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-speed-client-inject-skill
 description: "[AAC] 速度控制 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] 速度控制 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-title-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 标题聚焦｜# [FOFA] 报错页信息泄露 —— FOFA × 标题聚焦"
 metadata:

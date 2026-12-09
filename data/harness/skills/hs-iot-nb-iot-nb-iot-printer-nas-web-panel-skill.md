@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-printer-nas-web-panel-skill
 description: "[NB-IOT] 打印机/NAS 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 打印机/NAS 设备 × NB-IoT × Web 面板渗透"
 metadata:

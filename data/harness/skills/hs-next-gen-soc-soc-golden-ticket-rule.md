@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-golden-ticket-rule
 description: "蓝队检测：黄金票据检测（规则）｜蓝队检测：黄金票据检测（规则）｜蓝队检测·检测规则阶段｜黄金票据检测 — 检测规则"
 metadata:

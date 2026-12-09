@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-drone-proto-reverse-skill
 description: "[DNP3] 无人机 设备 × DNP3 × 协议逆向｜# [DNP3] 无人机 设备 × DNP3 × 协议逆向"
 metadata:

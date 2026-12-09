@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-legacy-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 老旧系统｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 老旧系统"
 metadata:

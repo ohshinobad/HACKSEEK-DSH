@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-web-panel-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 无人机 设备 × NB-IoT × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-file-audit-references-file-vuln-patterns
 description: "PHP 文件操作类漏洞审计模式参考｜# PHP 文件操作类漏洞审计模式参考"
 metadata:

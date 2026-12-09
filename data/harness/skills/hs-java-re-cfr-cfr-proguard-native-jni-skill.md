@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-proguard-native-jni-skill
 description: "[CFR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [CFR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

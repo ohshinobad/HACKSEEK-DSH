@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-bouncer-recon-unreal-plain-single
 description: "IRC 协议与资产侦察：Bouncer（ZNC/soju）侦察 · UnrealIRCd 6 / 明文 / 单机｜IRC 协议与资产侦察：Bouncer（ZNC/soju）侦察 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·侦察阶段｜Bouncer（ZNC/soju）侦察 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

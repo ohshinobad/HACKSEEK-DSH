@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-hub-bruteforce-skill
 description: "[MQTT] 智能家居中枢 设备 × MQTT × 服务爆破｜# [MQTT] 智能家居中枢 设备 × MQTT × 服务爆破"
 metadata:

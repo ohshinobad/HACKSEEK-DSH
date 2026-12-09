@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-cred-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 凭据联动｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 凭据联动"
 metadata:

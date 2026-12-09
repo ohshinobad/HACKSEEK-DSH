@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-chip-debug-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 芯片级调试接口｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 芯片级调试接口"
 metadata:

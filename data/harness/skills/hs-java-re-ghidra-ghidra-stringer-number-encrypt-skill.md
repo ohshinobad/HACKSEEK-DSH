@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-stringer-number-encrypt-skill
 description: "[GHIDRA] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改｜# [GHIDRA] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-antikb-proxy-skill
 description: "[GRIMAC] 击退规避 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] 击退规避 × GrimAC × Velocity/BungeeCord"
 metadata:

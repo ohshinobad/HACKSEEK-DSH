@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-https-http-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 协议变体｜# [GOOGLE] 管理后台入口 —— Google × 协议变体"
 metadata:

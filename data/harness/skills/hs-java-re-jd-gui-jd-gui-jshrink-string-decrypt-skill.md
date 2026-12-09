@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-jshrink-string-decrypt-skill
 description: "[JD-GUI] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [JD-GUI] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

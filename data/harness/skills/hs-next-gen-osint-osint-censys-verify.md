@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-censys-verify
 description: "OSINT：Censys 证书与主机（验证）｜OSINT：Censys 证书与主机（验证）｜开源情报·验证阶段｜Censys 证书与主机 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-monitoring-alerting-forms
 description: "监控告警参数配置表单｜# 监控告警参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-security-references-incident-anal
 description: "Incident Analysis｜# Incident Analysis"
 metadata:

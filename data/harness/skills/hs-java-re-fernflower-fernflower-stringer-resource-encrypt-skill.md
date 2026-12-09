@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-stringer-resource-encrypt-skill
 description: "[FERNFLOWER] 资源/配置加密还原 处理 STRINGER 混淆 —— 静态分析｜# [FERNFLOWER] 资源/配置加密还原 处理 STRINGER 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-encapsulation-principle-reference
 description: "封装原则 - 参考实现｜# 封装原则 - 参考实现"
 metadata:

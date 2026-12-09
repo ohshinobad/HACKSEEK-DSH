@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-graphql-api-reference
 description: "GraphQL API参考文档｜# GraphQL API参考文档"
 metadata:

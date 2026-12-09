@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-poison-skill
 description: "[GHIDRA] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建｜# [GHIDRA] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

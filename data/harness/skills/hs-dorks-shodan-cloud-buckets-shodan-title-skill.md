@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-title-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 标题聚焦｜# [SHODAN] 云存储桶枚举 —— Shodan × 标题聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-dev-stage-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 开发环境｜# [FOFA] 数据库管理面/转储 —— FOFA × 开发环境"
 metadata:

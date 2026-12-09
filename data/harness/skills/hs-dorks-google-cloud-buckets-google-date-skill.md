@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-date-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 时间窗口｜# [GOOGLE] 云存储桶枚举 —— Google × 时间窗口"
 metadata:

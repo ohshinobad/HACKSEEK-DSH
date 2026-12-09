@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-scaffold-packet-lib-skill
 description: "[AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

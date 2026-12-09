@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-wireless-sniff-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 无线嗅探｜# [COAP] 车联网 TBox 设备 × CoAP × 无线嗅探"
 metadata:

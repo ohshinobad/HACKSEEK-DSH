@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-hardware-spi-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 打印机/NAS 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

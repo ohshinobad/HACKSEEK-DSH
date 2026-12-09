@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-pkcs7-padding-attack
 description: "密码学：PKCS7 填充错误面（攻击）｜密码学：PKCS7 填充错误面（攻击）｜密码学攻击·攻击阶段｜PKCS7 填充错误面 — 攻击"
 metadata:

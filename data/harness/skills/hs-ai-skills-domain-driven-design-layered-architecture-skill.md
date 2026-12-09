@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-layered-architecture-skill
 description: "DDD 分层架构 (Layered Architecture / COLA)｜以领域层为核心的应用分层架构，分为接口门面层、应用层、领域层、仓储层、基础设施层，保证高内聚低耦合和业务逻辑稳定。"
 metadata:

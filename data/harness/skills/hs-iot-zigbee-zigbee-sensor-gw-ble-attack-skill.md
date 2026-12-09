@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-ble-attack-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 蓝牙攻击"
 metadata:

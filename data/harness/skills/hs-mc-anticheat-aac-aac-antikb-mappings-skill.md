@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-antikb-mappings-skill
 description: "[AAC] 击退规避 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] 击退规避 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
 metadata:

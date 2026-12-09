@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-supply-chain-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 供应链固件后门｜# [COAP] 网络摄像头 设备 × CoAP × 供应链固件后门"
 metadata:

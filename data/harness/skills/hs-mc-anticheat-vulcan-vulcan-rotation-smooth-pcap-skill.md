@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-pcap-skill
 description: "[VULCAN] 平滑转向 × Vulcan × 抓包分析｜# [VULCAN] 平滑转向 × Vulcan × 抓包分析"
 metadata:

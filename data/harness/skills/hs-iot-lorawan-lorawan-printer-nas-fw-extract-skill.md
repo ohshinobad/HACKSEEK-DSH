@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-fw-extract-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 固件提取｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 固件提取"
 metadata:

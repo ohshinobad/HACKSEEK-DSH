@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-security-network-security-forms
 description: "网络安全参数配置表单｜# 网络安全参数配置表单"
 metadata:

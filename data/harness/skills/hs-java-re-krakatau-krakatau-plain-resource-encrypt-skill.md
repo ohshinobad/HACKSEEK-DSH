@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-plain-resource-encrypt-skill
 description: "[KRAKATAU] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建｜# [KRAKATAU] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

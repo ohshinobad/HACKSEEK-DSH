@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-netblock-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 网段聚焦｜# [GOOGLE] IoT 设备接口 —— Google × 网段聚焦"
 metadata:

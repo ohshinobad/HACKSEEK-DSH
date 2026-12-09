@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-ota-hijack-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

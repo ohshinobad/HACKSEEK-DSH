@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-testing-strategies-skill
 description: "测试策略与覆盖技能｜当设计测试策略时，分析测试需求，制定测试计划，实现测试覆盖。验证测试质量，设计测试框架，和最佳实践。"
 metadata:

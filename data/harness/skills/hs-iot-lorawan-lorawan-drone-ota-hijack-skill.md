@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-drone-ota-hijack-skill
 description: "[LORAWAN] 无人机 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 无人机 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

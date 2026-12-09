@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-bruteforce-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 服务爆破｜# [BACNET] 传感器网关 设备 × BACnet × 服务爆破"
 metadata:

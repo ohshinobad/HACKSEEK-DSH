@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-express-js-reference
 description: "Express.js服务参考文档｜# Express.js服务参考文档"
 metadata:

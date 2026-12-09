@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-azure-hybrid-lateral-references-identity-sync-attacks
 description: "身份同步类攻击详细技术参考｜# 身份同步类攻击详细技术参考"
 metadata:

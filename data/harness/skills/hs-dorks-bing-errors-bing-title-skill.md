@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-title-skill
 description: "[BING] 报错页信息泄露 —— Bing × 标题聚焦｜# [BING] 报错页信息泄露 —— Bing × 标题聚焦"
 metadata:

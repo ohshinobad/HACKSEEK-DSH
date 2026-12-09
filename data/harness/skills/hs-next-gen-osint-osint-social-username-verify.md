@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-social-username-verify
 description: "OSINT：用户名全网画像（验证）｜OSINT：用户名全网画像（验证）｜开源情报·验证阶段｜用户名全网画像 — 验证"
 metadata:

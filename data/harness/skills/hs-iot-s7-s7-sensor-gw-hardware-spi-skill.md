@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-sensor-gw-hardware-spi-skill
 description: "[S7] 传感器网关 设备 × Siemens S7 × SPI/I2C 总线嗅探｜# [S7] 传感器网关 设备 × Siemens S7 × SPI/I2C 总线嗅探"
 metadata:

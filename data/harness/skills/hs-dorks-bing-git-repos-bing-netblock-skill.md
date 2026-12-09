@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-netblock-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 网段聚焦｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 网段聚焦"
 metadata:

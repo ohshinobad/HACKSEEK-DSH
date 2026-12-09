@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-cred-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 凭据联动｜# [GOOGLE] 摄像头实时画面 —— Google × 凭据联动"
 metadata:

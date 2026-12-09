@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-proto-reverse-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

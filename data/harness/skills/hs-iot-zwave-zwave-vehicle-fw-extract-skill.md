@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-fw-extract-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 固件提取｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 固件提取"
 metadata:

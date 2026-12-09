@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-ota-hijack-skill
 description: "[HART] 智能电视/盒子 设备 × HART × OTA 升级劫持｜# [HART] 智能电视/盒子 设备 × HART × OTA 升级劫持"
 metadata:

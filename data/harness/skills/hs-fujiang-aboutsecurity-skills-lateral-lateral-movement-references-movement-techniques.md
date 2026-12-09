@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-lateral-movement-references-movement-techniques
 description: "Windows 横向移动技术详解｜# Windows 横向移动技术详解"
 metadata:

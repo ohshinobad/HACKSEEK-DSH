@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fastblock-packet-lib-skill
 description: "[NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents｜# [NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-pcap-skill
 description: "[INTAVE] 速度控制 × Intave × 抓包分析｜# [INTAVE] 速度控制 × Intave × 抓包分析"
 metadata:

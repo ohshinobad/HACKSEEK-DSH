@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-scaffold-packet-lib-skill
 description: "[VULCAN] 自动搭路 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 自动搭路 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

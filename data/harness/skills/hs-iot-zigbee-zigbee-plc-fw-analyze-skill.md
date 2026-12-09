@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-fw-analyze-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 固件分析｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 固件分析"
 metadata:

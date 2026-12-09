@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-jshrink-anti-debug-skill
 description: "[GHIDRA] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试｜# [GHIDRA] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-hardware-spi-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × SPI/I2C 总线嗅探｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × SPI/I2C 总线嗅探"
 metadata:

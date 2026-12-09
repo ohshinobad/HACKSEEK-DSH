@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-server-side-deser
 description: "CTF Web - Deserialization & Execution Attacks｜# CTF Web - Deserialization & Execution Attacks"
 metadata:

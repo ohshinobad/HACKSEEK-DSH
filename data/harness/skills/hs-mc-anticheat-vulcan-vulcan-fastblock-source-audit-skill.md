@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fastblock-source-audit-skill
 description: "[VULCAN] 快速挖/放 × Vulcan × 反作弊源码审计｜# [VULCAN] 快速挖/放 × Vulcan × 反作弊源码审计"
 metadata:

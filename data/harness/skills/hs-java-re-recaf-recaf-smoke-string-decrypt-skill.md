@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-smoke-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [RECAF] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

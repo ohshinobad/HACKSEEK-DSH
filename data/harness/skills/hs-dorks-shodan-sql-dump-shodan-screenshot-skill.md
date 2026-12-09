@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-screenshot-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 截图筛选｜# [SHODAN] SQL 转储直读 —— Shodan × 截图筛选"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-wearable-default-cred-skill
 description: "[THREAD-MATTER] 可穿戴设备 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 可穿戴设备 设备 × Thread/Matter × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-antikb-client-inject-skill
 description: "[POLAR] 击退规避 × Polar × 客户端注入｜# [POLAR] 击退规避 × Polar × 客户端注入"
 metadata:

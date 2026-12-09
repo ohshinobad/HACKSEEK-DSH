@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-icon-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 图标指纹｜# [FOFA] SQL 转储直读 —— FOFA × 图标指纹"
 metadata:

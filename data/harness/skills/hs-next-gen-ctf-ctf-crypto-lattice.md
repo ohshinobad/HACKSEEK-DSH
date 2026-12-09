@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-lattice
 description: "CTF·密码学：格攻击（解法）｜CTF·密码学：格攻击（解法）｜CTF实战·解题阶段｜格攻击 — 标准解法链"
 metadata:

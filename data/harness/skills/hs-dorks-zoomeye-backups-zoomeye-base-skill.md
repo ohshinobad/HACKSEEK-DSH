@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-base-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 基础查询｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 基础查询"
 metadata:

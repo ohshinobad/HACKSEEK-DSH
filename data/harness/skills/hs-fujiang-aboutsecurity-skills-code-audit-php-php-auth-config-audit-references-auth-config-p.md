@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-auth-config-audit-references-auth-config-p
 description: "PHP 认证配置与逻辑类漏洞审计模式参考｜# PHP 认证配置与逻辑类漏洞审计模式参考"
 metadata:

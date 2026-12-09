@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-ota-hijack-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

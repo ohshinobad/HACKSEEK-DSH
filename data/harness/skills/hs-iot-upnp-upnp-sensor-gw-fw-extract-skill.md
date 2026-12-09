@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-fw-extract-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 固件提取｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 固件提取"
 metadata:

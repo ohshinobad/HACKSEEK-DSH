@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-subdomain-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 子域变体｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 子域变体"
 metadata:

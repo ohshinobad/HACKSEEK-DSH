@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-velocity-pitfalls
 description: "Velocity（击退）：崩溃、误判与兼容性问题，含实现步骤、代码骨架与验证方法。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-acl-tamper-hunt
 description: "蓝队狩猎：ACL 篡改检测（狩猎）｜蓝队狩猎：ACL 篡改检测（狩猎）｜蓝队检测·威胁狩猎阶段｜ACL 篡改检测 — 威胁狩猎"
 metadata:

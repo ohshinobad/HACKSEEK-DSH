@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-dev-stage-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 开发环境｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 开发环境"
 metadata:

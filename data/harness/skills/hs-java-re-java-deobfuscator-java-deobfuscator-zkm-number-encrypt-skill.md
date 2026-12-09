@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-zkm-number-encrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

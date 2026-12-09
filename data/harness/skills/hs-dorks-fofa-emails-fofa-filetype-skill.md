@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-filetype-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 文件类型组合｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 文件类型组合"
 metadata:

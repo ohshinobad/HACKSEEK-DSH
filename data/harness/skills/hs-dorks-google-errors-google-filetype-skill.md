@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-filetype-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 文件类型组合｜# [GOOGLE] 报错页信息泄露 —— Google × 文件类型组合"
 metadata:

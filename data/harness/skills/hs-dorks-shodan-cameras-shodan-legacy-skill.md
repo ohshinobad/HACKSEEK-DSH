@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-legacy-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 老旧系统｜# [SHODAN] 摄像头实时画面 —— Shodan × 老旧系统"
 metadata:

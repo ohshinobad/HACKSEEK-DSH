@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-web-panel-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × Web 面板渗透"
 metadata:

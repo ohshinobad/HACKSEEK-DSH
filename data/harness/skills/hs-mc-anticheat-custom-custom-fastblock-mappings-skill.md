@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fastblock-mappings-skill
 description: "[CUSTOM] 快速挖/放 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 快速挖/放 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

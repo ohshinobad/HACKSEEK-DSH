@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-dev-stage-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 开发环境｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 开发环境"
 metadata:

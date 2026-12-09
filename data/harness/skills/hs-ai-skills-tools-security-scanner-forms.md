@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-security-scanner-forms
 description: "安全扫描器参数配置表单｜# 安全扫描器参数配置表单"
 metadata:

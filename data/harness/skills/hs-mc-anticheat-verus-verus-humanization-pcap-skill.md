@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-humanization-pcap-skill
 description: "[VERUS] 全面拟人化 × Verus × 抓包分析｜# [VERUS] 全面拟人化 × Verus × 抓包分析"
 metadata:

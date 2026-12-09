@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-client-script-ergo-tls-single
 description: "IRC 协议与资产侦察：客户端脚本面 · Ergo (soju) / TLS / 单机｜IRC 协议与资产侦察：客户端脚本面 · Ergo (soju) / TLS / 单机｜IRC攻防·侦察阶段｜客户端脚本面 —— Ergo (soju) / TLS / 单机实测"
 metadata:

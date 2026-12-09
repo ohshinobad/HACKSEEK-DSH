@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-git-repos-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 开发环境｜# [ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 开发环境"
 metadata:

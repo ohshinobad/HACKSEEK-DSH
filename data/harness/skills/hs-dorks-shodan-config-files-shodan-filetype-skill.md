@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-filetype-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 文件类型组合｜# [SHODAN] 配置文件暴露 —— Shodan × 文件类型组合"
 metadata:

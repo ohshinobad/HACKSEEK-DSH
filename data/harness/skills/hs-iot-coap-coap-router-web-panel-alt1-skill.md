@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-web-panel-alt1-skill
 description: "[COAP] 路由器 设备 × CoAP × Web 面板渗透｜# [COAP] 路由器 设备 × CoAP × Web 面板渗透"
 metadata:

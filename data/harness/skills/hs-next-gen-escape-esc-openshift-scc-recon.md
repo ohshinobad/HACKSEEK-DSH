@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-openshift-scc-recon
 description: "沙箱与取证：OpenShift SCC 逃逸（侦察）｜沙箱与取证：OpenShift SCC 逃逸（侦察）｜沙箱与取证·侦察阶段｜OpenShift SCC 逃逸 — 侦察"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-smoke-rename-recover-skill
 description: "[GHIDRA] 类名/方法名混淆还原 处理 SMOKE 混淆 —— 源码工程重建｜# [GHIDRA] 类名/方法名混淆还原 处理 SMOKE 混淆 —— 源码工程重建"
 metadata:

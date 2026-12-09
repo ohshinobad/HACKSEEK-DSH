@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-hub-ota-hijack-skill
 description: "[MODBUS] 智能家居中枢 设备 × Modbus TCP × OTA 升级劫持｜# [MODBUS] 智能家居中枢 设备 × Modbus TCP × OTA 升级劫持"
 metadata:

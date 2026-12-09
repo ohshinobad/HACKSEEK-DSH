@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 开发环境｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 开发环境"
 metadata:

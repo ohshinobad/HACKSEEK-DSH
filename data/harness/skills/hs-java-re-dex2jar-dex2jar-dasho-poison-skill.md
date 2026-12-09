@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-dasho-poison-skill
 description: "[DEX2JAR] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建｜# [DEX2JAR] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

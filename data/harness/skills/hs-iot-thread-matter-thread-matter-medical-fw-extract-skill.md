@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-medical-fw-extract-skill
 description: "[THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 固件提取｜# [THREAD-MATTER] 医疗设备 设备 × Thread/Matter × 固件提取"
 metadata:

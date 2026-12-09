@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-09-ai-mcp-security-skill
 description: "AI/MCP安全｜# AI/MCP安全"
 metadata:

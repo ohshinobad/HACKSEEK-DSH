@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-speed-pcap-skill
 description: "[CUSTOM] 速度控制 × 自研反作弊 × 抓包分析｜# [CUSTOM] 速度控制 × 自研反作弊 × 抓包分析"
 metadata:

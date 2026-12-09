@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-container-registry-skill
 description: "容器镜像管理技能｜当管理容器镜像仓库时，分析镜像存储策略，优化镜像分发性能，解决镜像安全问题。验证镜像架构，设计CI/CD流水线，和最佳实践。"
 metadata:

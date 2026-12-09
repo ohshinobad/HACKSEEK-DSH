@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-router-web-panel-skill
 description: "[LORAWAN] 路由器 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 路由器 设备 × LoRaWAN × Web 面板渗透"
 metadata:

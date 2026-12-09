@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-reach-verification
 description: "交互距离：构造对照实验与观测指标，含判定模型、对照实验与误报控制。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-cred-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 凭据联动｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 凭据联动"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-wearable-proto-reverse-skill
 description: "[WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × 协议逆向｜# [WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × 协议逆向"
 metadata:

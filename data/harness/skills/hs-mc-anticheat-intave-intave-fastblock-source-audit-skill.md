@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fastblock-source-audit-skill
 description: "[INTAVE] 快速挖/放 × Intave × 反作弊源码审计｜# [INTAVE] 快速挖/放 × Intave × 反作弊源码审计"
 metadata:

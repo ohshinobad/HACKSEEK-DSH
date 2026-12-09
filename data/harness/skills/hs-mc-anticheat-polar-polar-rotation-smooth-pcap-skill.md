@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-pcap-skill
 description: "[POLAR] 平滑转向 × Polar × 抓包分析｜# [POLAR] 平滑转向 × Polar × 抓包分析"
 metadata:

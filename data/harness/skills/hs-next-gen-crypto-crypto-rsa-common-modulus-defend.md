@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-rsa-common-modulus-defend
 description: "密码学：RSA 共模攻击（防御）｜密码学：RSA 共模攻击（防御）｜密码学攻击·防御阶段｜RSA 共模攻击 — 防御"
 metadata:

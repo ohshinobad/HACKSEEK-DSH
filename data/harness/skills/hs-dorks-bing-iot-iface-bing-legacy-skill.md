@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-legacy-skill
 description: "[BING] IoT 设备接口 —— Bing × 老旧系统｜# [BING] IoT 设备接口 —— Bing × 老旧系统"
 metadata:

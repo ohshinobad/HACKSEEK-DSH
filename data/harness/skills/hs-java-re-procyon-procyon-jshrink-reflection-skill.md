@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-jshrink-reflection-skill
 description: "[PROCYON] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析｜# [PROCYON] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

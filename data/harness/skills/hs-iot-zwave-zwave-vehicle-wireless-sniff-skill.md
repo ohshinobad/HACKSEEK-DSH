@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-wireless-sniff-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 无线嗅探｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 无线嗅探"
 metadata:

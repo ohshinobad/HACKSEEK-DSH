@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-chip-debug-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 芯片级调试接口｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 芯片级调试接口"
 metadata:

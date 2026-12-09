@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-lang-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 语言本地化｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 语言本地化"
 metadata:

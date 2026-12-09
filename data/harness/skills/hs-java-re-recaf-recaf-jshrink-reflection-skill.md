@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-jshrink-reflection-skill
 description: "[RECAF] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析｜# [RECAF] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

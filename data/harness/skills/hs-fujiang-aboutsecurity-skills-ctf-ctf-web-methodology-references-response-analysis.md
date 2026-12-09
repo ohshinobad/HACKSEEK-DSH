@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-response-analysis
 description: "HTTP 响应分析技巧｜# HTTP 响应分析技巧"
 metadata:

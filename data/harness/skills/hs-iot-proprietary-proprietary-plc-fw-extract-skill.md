@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-fw-extract-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 固件提取"
 metadata:

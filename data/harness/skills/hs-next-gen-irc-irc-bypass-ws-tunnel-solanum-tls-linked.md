@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-ws-tunnel-solanum-tls-linked
 description: "IRC 传输绕过：WebSocket 隧道 · Solanum / TLS / 多服务器链路｜IRC 传输绕过：WebSocket 隧道 · Solanum / TLS / 多服务器链路｜IRC攻防·绕过阶段｜WebSocket 隧道 —— Solanum / TLS / 多服务器链路实测"
 metadata:

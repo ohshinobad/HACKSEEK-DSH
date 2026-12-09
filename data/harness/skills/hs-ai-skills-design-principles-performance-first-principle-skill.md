@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-performance-first-principle-skill
 description: "性能优先原则 (Performance-First Principle)｜在性能关键路径上，以性能为首要考量进行设计和优化，同时避免过早优化。"
 metadata:

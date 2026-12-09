@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-pcap-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × 抓包分析｜# [GRIMAC] 平滑转向 × GrimAC × 抓包分析"
 metadata:

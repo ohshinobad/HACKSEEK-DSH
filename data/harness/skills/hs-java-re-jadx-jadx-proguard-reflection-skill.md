@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-reflection-skill
 description: "[JADX] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [JADX] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

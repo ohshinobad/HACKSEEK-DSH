@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-supply-chain-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 供应链固件后门"
 metadata:

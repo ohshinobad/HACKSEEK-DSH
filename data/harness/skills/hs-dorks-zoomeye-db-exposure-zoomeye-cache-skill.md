@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-cache-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 缓存视角｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 缓存视角"
 metadata:

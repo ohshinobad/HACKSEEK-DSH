@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-redteam-references-ace-esp-pipeli
 description: "ACE-class ESP Pipeline (Research Architecture)｜# ACE-class ESP Pipeline (Research Architecture)"
 metadata:

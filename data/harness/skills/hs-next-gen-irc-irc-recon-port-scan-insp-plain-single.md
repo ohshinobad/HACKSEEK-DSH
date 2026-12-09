@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-port-scan-insp-plain-single
 description: "IRC 协议与资产侦察：IRC 服务发现与端口扫描 · InspIRCd 3 / 明文 / 单机｜IRC 协议与资产侦察：IRC 服务发现与端口扫描 · InspIRCd 3 / 明文 / 单机｜IRC攻防·侦察阶段｜IRC 服务发现与端口扫描 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

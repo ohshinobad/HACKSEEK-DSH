@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-ssrf-redis-variant
 description: "CTF·Web：SSRF 打 Redis（变体）｜CTF·Web：SSRF 打 Redis（变体）｜CTF实战·变体阶段｜SSRF 打 Redis — 变体与进阶"
 metadata:

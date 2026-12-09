@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-frontend-audit-skill
 description: "PHP 前端交互类漏洞源码审计｜|"
 metadata:

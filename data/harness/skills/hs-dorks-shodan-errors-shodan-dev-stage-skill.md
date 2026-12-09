@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-dev-stage-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 开发环境｜# [SHODAN] 报错页信息泄露 —— Shodan × 开发环境"
 metadata:

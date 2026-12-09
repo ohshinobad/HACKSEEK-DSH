@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-screenshot-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 截图筛选｜# [FOFA] 配置文件暴露 —— FOFA × 截图筛选"
 metadata:

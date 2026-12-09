@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-401-403-bypass-references-path-manipulation-pa
 description: "路径操纵 Payload｜# 路径操纵 Payload"
 metadata:

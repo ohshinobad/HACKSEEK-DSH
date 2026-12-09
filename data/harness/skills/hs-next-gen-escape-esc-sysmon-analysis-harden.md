@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sysmon-analysis-harden
 description: "沙箱与取证：Sysmon 深度（加固）｜沙箱与取证：Sysmon 深度（加固）｜沙箱与取证·加固/归档阶段｜Sysmon 深度 — 加固或归档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-base-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 基础查询｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 基础查询"
 metadata:

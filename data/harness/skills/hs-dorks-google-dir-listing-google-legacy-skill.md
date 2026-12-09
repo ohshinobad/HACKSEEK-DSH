@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-legacy-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 老旧系统｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-proguard-native-jni-skill
 description: "[DEX2JAR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [DEX2JAR] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

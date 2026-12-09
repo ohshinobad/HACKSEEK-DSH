@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-chip-debug-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

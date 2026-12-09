@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-command-injection-methodology-references-injec
 description: "命令注入绕过技术大全｜# 命令注入绕过技术大全"
 metadata:

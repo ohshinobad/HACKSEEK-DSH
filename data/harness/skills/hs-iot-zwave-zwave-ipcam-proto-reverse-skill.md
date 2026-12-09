@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-proto-reverse-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × 协议逆向"
 metadata:

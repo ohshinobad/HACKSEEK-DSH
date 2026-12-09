@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-fronting-insp-plain-single
 description: "IRC 传输绕过：域名前置 · InspIRCd 3 / 明文 / 单机｜IRC 传输绕过：域名前置 · InspIRCd 3 / 明文 / 单机｜IRC攻防·绕过阶段｜域名前置 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

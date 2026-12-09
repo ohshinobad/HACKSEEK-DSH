@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-webview-rce-attack
 description: "Android：WebView 攻击面（利用）｜Android：WebView 攻击面（利用）｜移动安全·攻击阶段｜WebView 攻击面 — 利用阶段实操手册"
 metadata:

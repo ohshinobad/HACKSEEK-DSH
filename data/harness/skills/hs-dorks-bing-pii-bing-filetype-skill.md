@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-filetype-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 文件类型组合｜# [BING] 个人信息表格（合规红线） —— Bing × 文件类型组合"
 metadata:

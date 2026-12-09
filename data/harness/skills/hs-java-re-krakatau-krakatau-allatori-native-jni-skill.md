@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-allatori-native-jni-skill
 description: "[KRAKATAU] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原｜# [KRAKATAU] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原"
 metadata:

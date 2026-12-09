@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-netblock-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 网段聚焦｜# [FOFA] 报错页信息泄露 —— FOFA × 网段聚焦"
 metadata:

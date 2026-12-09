@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-smartlock-chip-debug-skill
 description: "[PROPRIETARY] 智能门锁 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 智能门锁 设备 × 私有协议 × 芯片级调试接口"
 metadata:

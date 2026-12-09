@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-hub-supply-chain-skill
 description: "[MODBUS] 智能家居中枢 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 智能家居中枢 设备 × Modbus TCP × 供应链固件后门"
 metadata:

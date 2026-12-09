@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-waf-bypass-methodology-references-encoding-byp
 description: "编码绕过 Payload｜# 编码绕过 Payload"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-brainfuck-variant
 description: "CTF·杂项：深奥语言执行（变体）｜CTF·杂项：深奥语言执行（变体）｜CTF实战·变体阶段｜深奥语言执行 — 变体与进阶"
 metadata:

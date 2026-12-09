@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-client-inject-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × 客户端注入｜# [MATRIX] KillAura 角度模拟 × Matrix × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-native-jni-skill
 description: "[GHIDRA] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析｜# [GHIDRA] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析"
 metadata:

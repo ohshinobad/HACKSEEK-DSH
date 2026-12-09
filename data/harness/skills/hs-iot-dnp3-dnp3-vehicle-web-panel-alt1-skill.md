@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-vehicle-web-panel-alt1-skill
 description: "[DNP3] 车联网 TBox 设备 × DNP3 × Web 面板渗透｜# [DNP3] 车联网 TBox 设备 × DNP3 × Web 面板渗透"
 metadata:

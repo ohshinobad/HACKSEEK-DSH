@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-proguard-reflection-skill
 description: "[DEX2JAR] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [DEX2JAR] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

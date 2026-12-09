@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-wireless-sniff-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 无线嗅探｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 无线嗅探"
 metadata:

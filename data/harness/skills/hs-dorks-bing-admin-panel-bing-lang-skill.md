@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-lang-skill
 description: "[BING] 管理后台入口 —— Bing × 语言本地化｜# [BING] 管理后台入口 —— Bing × 语言本地化"
 metadata:

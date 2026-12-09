@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-cred-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 凭据联动｜# [FOFA] 配置文件暴露 —— FOFA × 凭据联动"
 metadata:

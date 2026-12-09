@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-brainfuck
 description: "CTF·杂项：深奥语言执行（解法）｜CTF·杂项：深奥语言执行（解法）｜CTF实战·解题阶段｜深奥语言执行 — 标准解法链"
 metadata:

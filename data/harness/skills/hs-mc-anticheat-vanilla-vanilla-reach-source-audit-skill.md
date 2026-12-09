@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-reach-source-audit-skill
 description: "[VANILLA] 攻击距离建模 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 攻击距离建模 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

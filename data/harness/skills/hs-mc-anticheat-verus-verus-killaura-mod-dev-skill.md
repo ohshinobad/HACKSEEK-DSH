@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-mod-dev-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × Fabric/Forge Mod 开发｜# [VERUS] KillAura 角度模拟 × Verus × Fabric/Forge Mod 开发"
 metadata:

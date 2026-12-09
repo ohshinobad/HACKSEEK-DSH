@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-jshrink-full-restore-skill
 description: "[JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

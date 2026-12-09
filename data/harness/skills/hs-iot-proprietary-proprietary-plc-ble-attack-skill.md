@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-ble-attack-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-emails-google-netblock-skill
 description: "[GOOGLE] 邮箱/账号列表（合规红线） —— Google × 网段聚焦｜# [GOOGLE] 邮箱/账号列表（合规红线） —— Google × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-screenshot-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 截图筛选｜# [BING] 备份文件（整站/数据库） —— Bing × 截图筛选"
 metadata:

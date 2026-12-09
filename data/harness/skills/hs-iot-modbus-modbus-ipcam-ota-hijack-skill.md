@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-ota-hijack-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × OTA 升级劫持｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × OTA 升级劫持"
 metadata:

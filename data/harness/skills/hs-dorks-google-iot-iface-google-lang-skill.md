@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-lang-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 语言本地化｜# [GOOGLE] IoT 设备接口 —— Google × 语言本地化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-winrm-detect-hunt
 description: "蓝队狩猎：WinRM 横向检测（狩猎）｜蓝队狩猎：WinRM 横向检测（狩猎）｜蓝队检测·威胁狩猎阶段｜WinRM 横向检测 — 威胁狩猎"
 metadata:

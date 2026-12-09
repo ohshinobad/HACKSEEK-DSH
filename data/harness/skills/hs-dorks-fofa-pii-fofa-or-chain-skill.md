@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-or-chain-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 同义扩展｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 同义扩展"
 metadata:

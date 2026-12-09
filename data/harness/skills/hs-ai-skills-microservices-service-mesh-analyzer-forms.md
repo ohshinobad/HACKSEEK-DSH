@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-mesh-analyzer-forms
 description: "服务网格分析器参数配置表单｜# 服务网格分析器参数配置表单"
 metadata:

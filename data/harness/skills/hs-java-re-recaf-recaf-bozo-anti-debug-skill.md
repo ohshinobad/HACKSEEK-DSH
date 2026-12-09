@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-anti-debug-skill
 description: "[RECAF] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改｜# [RECAF] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改"
 metadata:

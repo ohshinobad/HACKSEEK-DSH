@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-mappings-skill
 description: "[INTAVE] 数据包级操作 × Intave × MCP/Yarn 映射｜# [INTAVE] 数据包级操作 × Intave × MCP/Yarn 映射"
 metadata:

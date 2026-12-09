@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-fw-analyze-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 固件分析"
 metadata:

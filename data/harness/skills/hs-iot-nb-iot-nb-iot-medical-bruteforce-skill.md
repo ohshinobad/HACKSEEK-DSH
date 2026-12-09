@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-medical-bruteforce-skill
 description: "[NB-IOT] 医疗设备 设备 × NB-IoT × 服务爆破｜# [NB-IOT] 医疗设备 设备 × NB-IoT × 服务爆破"
 metadata:

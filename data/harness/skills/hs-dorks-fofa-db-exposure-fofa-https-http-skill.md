@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-https-http-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 协议变体｜# [FOFA] 数据库管理面/转储 —— FOFA × 协议变体"
 metadata:

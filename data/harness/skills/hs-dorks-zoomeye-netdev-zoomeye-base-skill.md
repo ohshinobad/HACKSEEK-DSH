@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-base-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 基础查询｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 基础查询"
 metadata:

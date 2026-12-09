@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-hardware-spi-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × SPI/I2C 总线嗅探｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × SPI/I2C 总线嗅探"
 metadata:

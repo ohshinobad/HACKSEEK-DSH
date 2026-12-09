@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-attack-chain-skill
 description: "Attack Chain Orchestration Skill｜Multi-stage attack-path orchestration for CTF/red-team lab chains: recon to foothold to privilege to lateral to evidence packaging."
 metadata:

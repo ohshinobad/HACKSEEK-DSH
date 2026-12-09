@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-site-tld-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 限定站点/域｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 限定站点/域"
 metadata:

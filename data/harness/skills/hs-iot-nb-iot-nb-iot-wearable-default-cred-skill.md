@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-wearable-default-cred-skill
 description: "[NB-IOT] 可穿戴设备 设备 × NB-IoT × 默认凭据｜# [NB-IOT] 可穿戴设备 设备 × NB-IoT × 默认凭据"
 metadata:

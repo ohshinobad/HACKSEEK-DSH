@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-asn-mapping-collect
 description: "OSINT：ASN 与网段测绘（收集）｜OSINT：ASN 与网段测绘（收集）｜开源情报·收集阶段｜ASN 与网段测绘 — 收集"
 metadata:

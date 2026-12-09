@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-cloud-api-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 云端 API 滥用"
 metadata:

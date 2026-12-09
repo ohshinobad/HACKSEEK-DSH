@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-log-clear-hunt
 description: "蓝队狩猎：日志清除检测（狩猎）｜蓝队狩猎：日志清除检测（狩猎）｜蓝队检测·威胁狩猎阶段｜日志清除检测 — 威胁狩猎"
 metadata:

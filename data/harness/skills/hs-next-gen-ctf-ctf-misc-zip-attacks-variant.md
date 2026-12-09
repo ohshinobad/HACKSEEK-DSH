@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-zip-attacks-variant
 description: "CTF·杂项：压缩包攻击（变体）｜CTF·杂项：压缩包攻击（变体）｜CTF实战·变体阶段｜压缩包攻击 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-ota-hijack-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × OTA 升级劫持｜# [BACNET] 打印机/NAS 设备 × BACnet × OTA 升级劫持"
 metadata:

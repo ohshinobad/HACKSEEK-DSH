@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-exclude-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 排除噪声｜# [GOOGLE] 云存储桶枚举 —— Google × 排除噪声"
 metadata:

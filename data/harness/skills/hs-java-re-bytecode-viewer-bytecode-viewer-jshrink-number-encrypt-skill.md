@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-number-encrypt-skill
 description: "[BYTECODE-VIEWER] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

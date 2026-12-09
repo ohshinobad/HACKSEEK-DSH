@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-distributed-consistency-skill
 description: "分布式一致性技能｜当实现分布式一致性时，分析一致性算法，优化数据同步，解决冲突处理。验证一致性模型，设计协调机制，和最佳实践。"
 metadata:

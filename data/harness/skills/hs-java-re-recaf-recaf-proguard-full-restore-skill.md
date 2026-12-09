@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-full-restore-skill
 description: "[RECAF] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建｜# [RECAF] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-proguard-control-flow-skill
 description: "[FERNFLOWER] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原｜# [FERNFLOWER] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-java-agent-hook-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × Java Agent Hook｜# [VERUS] 穿墙/幽灵 × Verus × Java Agent Hook"
 metadata:

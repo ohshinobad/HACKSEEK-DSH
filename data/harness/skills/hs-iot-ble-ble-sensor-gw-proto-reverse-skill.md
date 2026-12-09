@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-proto-reverse-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

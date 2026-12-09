@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-legacy-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 老旧系统｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 老旧系统"
 metadata:

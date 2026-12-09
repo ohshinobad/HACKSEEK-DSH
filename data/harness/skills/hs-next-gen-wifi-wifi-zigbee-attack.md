@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-zigbee-attack
 description: "无线：Zigbee 评估（攻击）｜无线：Zigbee 评估（攻击）｜无线与网络·攻击阶段｜Zigbee 评估 — 攻击手册"
 metadata:

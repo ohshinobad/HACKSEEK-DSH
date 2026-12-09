@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-chain-of-responsibility-pattern-reference
 description: "Chain of Responsibility - 完整代码参考｜# Chain of Responsibility - 完整代码参考"
 metadata:

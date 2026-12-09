@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-fw-extract-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × 固件提取｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × 固件提取"
 metadata:

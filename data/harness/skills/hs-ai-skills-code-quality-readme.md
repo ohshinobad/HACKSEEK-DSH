@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-readme
 description: "Code Quality｜# Code Quality"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-hub-chip-debug-skill
 description: "[THREAD-MATTER] 智能家居中枢 设备 × Thread/Matter × 芯片级调试接口｜# [THREAD-MATTER] 智能家居中枢 设备 × Thread/Matter × 芯片级调试接口"
 metadata:

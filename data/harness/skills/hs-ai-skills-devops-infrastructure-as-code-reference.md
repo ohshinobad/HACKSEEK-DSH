@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-infrastructure-as-code-reference
 description: "基础设施即代码参考文档｜# 基础设施即代码参考文档"
 metadata:

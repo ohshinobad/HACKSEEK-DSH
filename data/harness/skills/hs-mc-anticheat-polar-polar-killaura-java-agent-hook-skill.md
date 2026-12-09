@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-java-agent-hook-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × Java Agent Hook｜# [POLAR] KillAura 角度模拟 × Polar × Java Agent Hook"
 metadata:

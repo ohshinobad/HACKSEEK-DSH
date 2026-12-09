@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-business-logic-attack-references-logic-flaw-pa
 description: "业务逻辑缺陷模式速查｜# 业务逻辑缺陷模式速查"
 metadata:

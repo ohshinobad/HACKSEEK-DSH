@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-country-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 限定国家/地区｜# [FOFA] 报错页信息泄露 —— FOFA × 限定国家/地区"
 metadata:

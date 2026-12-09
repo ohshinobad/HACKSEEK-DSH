@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-fw-extract-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 固件提取"
 metadata:

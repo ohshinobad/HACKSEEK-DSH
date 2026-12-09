@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-peripheral-capture
 description: "CTF Forensics - Peripheral Capture Analysis｜# CTF Forensics - Peripheral Capture Analysis"
 metadata:

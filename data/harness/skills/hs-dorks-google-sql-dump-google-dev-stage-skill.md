@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-dev-stage-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 开发环境｜# [GOOGLE] SQL 转储直读 —— Google × 开发环境"
 metadata:

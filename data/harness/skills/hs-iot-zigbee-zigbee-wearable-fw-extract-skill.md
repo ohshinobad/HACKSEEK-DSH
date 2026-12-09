@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-fw-extract-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 固件提取｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 固件提取"
 metadata:

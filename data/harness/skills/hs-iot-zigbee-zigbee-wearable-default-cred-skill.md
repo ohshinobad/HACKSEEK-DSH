@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-default-cred-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 默认凭据"
 metadata:

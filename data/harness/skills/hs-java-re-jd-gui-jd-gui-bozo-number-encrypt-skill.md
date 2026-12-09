@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-number-encrypt-skill
 description: "[JD-GUI] 数字常量混淆 处理 BOZO 混淆 —— 动态调试｜# [JD-GUI] 数字常量混淆 处理 BOZO 混淆 —— 动态调试"
 metadata:

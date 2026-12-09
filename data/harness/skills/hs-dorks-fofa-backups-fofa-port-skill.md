@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-port-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 端口组合｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 端口组合"
 metadata:

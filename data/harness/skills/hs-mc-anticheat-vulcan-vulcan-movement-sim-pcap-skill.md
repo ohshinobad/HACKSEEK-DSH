@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-movement-sim-pcap-skill
 description: "[VULCAN] 移动模拟 × Vulcan × 抓包分析｜# [VULCAN] 移动模拟 × Vulcan × 抓包分析"
 metadata:

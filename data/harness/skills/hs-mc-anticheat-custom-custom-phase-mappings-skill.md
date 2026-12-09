@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-mappings-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

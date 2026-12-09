@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-stringer-rename-recover-skill
 description: "[JEB] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [JEB] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-dependency-inversion-principle-skill
 description: "依赖倒置原则 (Dependency Inversion Principle, DIP)｜高层模块不应依赖低层模块，两者都应依赖于抽象。通过依赖抽象而非具体实现，降低模块间耦合。"
 metadata:

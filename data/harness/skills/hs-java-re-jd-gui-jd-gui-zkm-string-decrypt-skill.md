@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-zkm-string-decrypt-skill
 description: "[JD-GUI] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [JD-GUI] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

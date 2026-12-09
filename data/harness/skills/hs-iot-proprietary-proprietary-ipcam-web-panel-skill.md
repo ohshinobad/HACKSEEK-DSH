@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-ipcam-web-panel-skill
 description: "[PROPRIETARY] 网络摄像头 设备 × 私有协议 × Web 面板渗透｜# [PROPRIETARY] 网络摄像头 设备 × 私有协议 × Web 面板渗透"
 metadata:

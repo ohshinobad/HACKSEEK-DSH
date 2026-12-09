@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ssrf-methodology-references-cloud-ssrf
 description: "云环境 SSRF 进阶利用｜# 云环境 SSRF 进阶利用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-netblock-scan-verify
 description: "OSINT：网段存活测绘（验证）｜OSINT：网段存活测绘（验证）｜开源情报·验证阶段｜网段存活测绘 — 验证"
 metadata:

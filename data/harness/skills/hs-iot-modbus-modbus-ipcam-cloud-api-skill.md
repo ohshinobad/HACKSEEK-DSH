@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-cloud-api-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

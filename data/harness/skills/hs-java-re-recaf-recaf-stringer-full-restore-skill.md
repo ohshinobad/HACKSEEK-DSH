@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-full-restore-skill
 description: "[RECAF] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改｜# [RECAF] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

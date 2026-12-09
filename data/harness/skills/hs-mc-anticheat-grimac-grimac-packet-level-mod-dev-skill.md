@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-mod-dev-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 数据包级操作 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

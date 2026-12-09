@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-site-tld-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 限定站点/域｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 限定站点/域"
 metadata:

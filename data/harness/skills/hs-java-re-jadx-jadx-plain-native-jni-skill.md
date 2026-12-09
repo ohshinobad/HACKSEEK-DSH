@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-plain-native-jni-skill
 description: "[JADX] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试｜# [JADX] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试"
 metadata:

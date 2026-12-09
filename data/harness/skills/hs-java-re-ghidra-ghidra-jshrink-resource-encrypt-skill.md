@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-jshrink-resource-encrypt-skill
 description: "[GHIDRA] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [GHIDRA] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

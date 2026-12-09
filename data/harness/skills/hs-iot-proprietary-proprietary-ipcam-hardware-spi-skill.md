@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-ipcam-hardware-spi-skill
 description: "[PROPRIETARY] 网络摄像头 设备 × 私有协议 × SPI/I2C 总线嗅探｜# [PROPRIETARY] 网络摄像头 设备 × 私有协议 × SPI/I2C 总线嗅探"
 metadata:

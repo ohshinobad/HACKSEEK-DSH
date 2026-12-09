@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-fw-extract-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 固件提取｜# [MODBUS] 无人机 设备 × Modbus TCP × 固件提取"
 metadata:

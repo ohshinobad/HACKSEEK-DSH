@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-phase-pcap-skill
 description: "[GRIMAC] 穿墙/幽灵 × GrimAC × 抓包分析｜# [GRIMAC] 穿墙/幽灵 × GrimAC × 抓包分析"
 metadata:

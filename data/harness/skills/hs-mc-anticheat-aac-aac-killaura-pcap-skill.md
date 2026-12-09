@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-killaura-pcap-skill
 description: "[AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

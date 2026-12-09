@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-bruteforce-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 服务爆破｜# [MQTT] 打印机/NAS 设备 × MQTT × 服务爆破"
 metadata:

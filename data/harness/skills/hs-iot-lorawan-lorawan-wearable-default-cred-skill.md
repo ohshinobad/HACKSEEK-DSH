@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-default-cred-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × 默认凭据"
 metadata:

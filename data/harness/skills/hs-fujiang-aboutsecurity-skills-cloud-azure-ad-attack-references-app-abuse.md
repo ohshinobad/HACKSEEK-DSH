@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-azure-ad-attack-references-app-abuse
 description: "Azure AD Application 与 Service Principal 滥用详解｜# Azure AD Application 与 Service Principal 滥用详解"
 metadata:

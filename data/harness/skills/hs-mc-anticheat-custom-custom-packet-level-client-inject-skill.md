@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-packet-level-client-inject-skill
 description: "[CUSTOM] 数据包级操作 × 自研反作弊 × 客户端注入｜# [CUSTOM] 数据包级操作 × 自研反作弊 × 客户端注入"
 metadata:

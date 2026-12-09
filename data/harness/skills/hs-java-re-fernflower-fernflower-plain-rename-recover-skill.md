@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-rename-recover-skill
 description: "[FERNFLOWER] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建｜# [FERNFLOWER] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

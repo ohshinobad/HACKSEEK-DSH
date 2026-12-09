@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-humanization-source-audit-skill
 description: "[HAWK] 全面拟人化 × Hawk × 反作弊源码审计｜# [HAWK] 全面拟人化 × Hawk × 反作弊源码审计"
 metadata:

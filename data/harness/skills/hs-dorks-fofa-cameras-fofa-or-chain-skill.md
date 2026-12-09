@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-or-chain-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 同义扩展｜# [FOFA] 摄像头实时画面 —— FOFA × 同义扩展"
 metadata:

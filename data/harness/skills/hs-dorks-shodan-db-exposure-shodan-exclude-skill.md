@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-exclude-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 排除噪声｜# [SHODAN] 数据库管理面/转储 —— Shodan × 排除噪声"
 metadata:

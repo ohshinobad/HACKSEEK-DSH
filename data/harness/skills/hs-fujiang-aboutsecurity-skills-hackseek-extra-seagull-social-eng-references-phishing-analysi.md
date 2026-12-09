@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-social-eng-references-phishing-analysi
 description: "Phishing Kit Analysis｜# Phishing Kit Analysis"
 metadata:

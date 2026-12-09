@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-mft-analysis-recon
 description: "沙箱与取证：MFT 解析（侦察）｜沙箱与取证：MFT 解析（侦察）｜沙箱与取证·侦察阶段｜MFT 解析 — 侦察"
 metadata:

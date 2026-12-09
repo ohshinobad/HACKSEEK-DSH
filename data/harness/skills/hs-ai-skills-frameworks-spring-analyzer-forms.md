@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-spring-analyzer-forms
 description: "Spring分析器配置表单｜# Spring分析器配置表单"
 metadata:

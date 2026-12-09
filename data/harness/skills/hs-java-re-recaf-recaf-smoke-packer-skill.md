@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-smoke-packer-skill
 description: "[RECAF] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook｜# [RECAF] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-autoclicker-proxy-skill
 description: "[POLAR] AutoClicker 随机化 × Polar × Velocity/BungeeCord｜# [POLAR] AutoClicker 随机化 × Polar × Velocity/BungeeCord"
 metadata:

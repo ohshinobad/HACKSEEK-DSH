@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-spring-analyzer-reference
 description: "Spring Analyzer 技术参考｜# Spring Analyzer 技术参考"
 metadata:

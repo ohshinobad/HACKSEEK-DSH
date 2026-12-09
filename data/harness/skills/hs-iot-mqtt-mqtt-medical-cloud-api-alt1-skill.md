@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-cloud-api-alt1-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 云端 API 滥用｜# [MQTT] 医疗设备 设备 × MQTT × 云端 API 滥用"
 metadata:

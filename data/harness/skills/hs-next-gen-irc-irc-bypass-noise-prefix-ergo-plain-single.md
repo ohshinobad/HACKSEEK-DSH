@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-noise-prefix-ergo-plain-single
 description: "IRC 传输绕过：协议噪声前缀 · Ergo (soju) / 明文 / 单机｜IRC 传输绕过：协议噪声前缀 · Ergo (soju) / 明文 / 单机｜IRC攻防·绕过阶段｜协议噪声前缀 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-cloud-api-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × 云端 API 滥用｜# [BACNET] 打印机/NAS 设备 × BACnet × 云端 API 滥用"
 metadata:

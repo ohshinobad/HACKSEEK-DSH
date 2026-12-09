@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-recursive-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 递归展开｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 递归展开"
 metadata:

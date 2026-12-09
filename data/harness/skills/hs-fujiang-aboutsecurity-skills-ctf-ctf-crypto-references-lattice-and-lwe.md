@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-lattice-and-lwe
 description: "CTF Crypto - Lattice and LWE Attacks｜# CTF Crypto - Lattice and LWE Attacks"
 metadata:

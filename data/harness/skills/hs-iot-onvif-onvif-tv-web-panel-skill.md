@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-tv-web-panel-skill
 description: "[ONVIF] 智能电视/盒子 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 智能电视/盒子 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

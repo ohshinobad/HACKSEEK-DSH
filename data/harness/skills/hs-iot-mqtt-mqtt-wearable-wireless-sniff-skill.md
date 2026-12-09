@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-wireless-sniff-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 无线嗅探｜# [MQTT] 可穿戴设备 设备 × MQTT × 无线嗅探"
 metadata:

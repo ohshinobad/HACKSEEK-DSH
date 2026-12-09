@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-mappings-skill
 description: "[POLAR] 数据包级操作 × Polar × MCP/Yarn 映射｜# [POLAR] 数据包级操作 × Polar × MCP/Yarn 映射"
 metadata:

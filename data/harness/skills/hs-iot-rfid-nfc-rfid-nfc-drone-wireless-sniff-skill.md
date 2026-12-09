@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-wireless-sniff-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × 无线嗅探｜# [RFID-NFC] 无人机 设备 × RFID/NFC × 无线嗅探"
 metadata:

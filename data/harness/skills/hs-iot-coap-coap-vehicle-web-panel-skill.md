@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-web-panel-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × Web 面板渗透｜# [COAP] 车联网 TBox 设备 × CoAP × Web 面板渗透"
 metadata:

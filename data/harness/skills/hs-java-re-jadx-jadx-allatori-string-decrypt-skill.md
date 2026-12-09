@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-allatori-string-decrypt-skill
 description: "[JADX] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JADX] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-iterator-pattern-skill
 description: "Iterator Pattern (迭代器模式)｜提供一种方法顺序访问容器中的各个元素"
 metadata:

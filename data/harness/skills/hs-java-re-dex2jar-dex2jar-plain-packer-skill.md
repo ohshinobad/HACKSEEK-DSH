@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-plain-packer-skill
 description: "[DEX2JAR] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析｜# [DEX2JAR] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-ws-gateway-unreal-tls-linked
 description: "IRC 服务端利用：WebSocket 网关滥用 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC 服务端利用：WebSocket 网关滥用 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC攻防·利用阶段｜WebSocket 网关滥用 —— UnrealIRCd 6 / TLS / 多服务器链路实测"
 metadata:

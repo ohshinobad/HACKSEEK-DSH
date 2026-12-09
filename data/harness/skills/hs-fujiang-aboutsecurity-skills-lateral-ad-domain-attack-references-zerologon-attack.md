@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-domain-attack-references-zerologon-attack
 description: "CVE-2020-1472 ZeroLogon 攻击与恢复｜# CVE-2020-1472 ZeroLogon 攻击与恢复"
 metadata:

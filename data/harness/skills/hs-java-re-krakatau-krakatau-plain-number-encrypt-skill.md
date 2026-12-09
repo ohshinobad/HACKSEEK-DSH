@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-plain-number-encrypt-skill
 description: "[KRAKATAU] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [KRAKATAU] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

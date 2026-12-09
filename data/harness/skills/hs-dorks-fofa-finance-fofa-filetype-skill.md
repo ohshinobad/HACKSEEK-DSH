@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-finance-fofa-filetype-skill
 description: "[FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 文件类型组合｜# [FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-blockchain-ctf-variant
 description: "CTF·杂项：区块链题（变体）｜CTF·杂项：区块链题（变体）｜CTF实战·变体阶段｜区块链题 — 变体与进阶"
 metadata:

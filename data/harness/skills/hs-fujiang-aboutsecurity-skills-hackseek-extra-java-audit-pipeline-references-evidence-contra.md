@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-audit-pipeline-references-evidence-contra
 description: "证据合约系统｜# 证据合约系统"
 metadata:

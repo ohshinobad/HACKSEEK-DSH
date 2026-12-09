@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-cache-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 缓存视角｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 缓存视角"
 metadata:

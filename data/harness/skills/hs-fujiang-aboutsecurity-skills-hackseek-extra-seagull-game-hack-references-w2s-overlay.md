@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-references-w2s-overlay
 description: "World-to-Screen and ESP Overlay｜# World-to-Screen and ESP Overlay"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-refactoring-patterns-reference
 description: "重构模式参考文档｜# 重构模式参考文档"
 metadata:

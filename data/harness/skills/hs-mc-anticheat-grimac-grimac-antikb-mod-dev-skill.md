@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-antikb-mod-dev-skill
 description: "[GRIMAC] 击退规避 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 击退规避 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-mod-dev-skill
 description: "[INTAVE] 数据包级操作 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 数据包级操作 × Intave × Fabric/Forge Mod 开发"
 metadata:

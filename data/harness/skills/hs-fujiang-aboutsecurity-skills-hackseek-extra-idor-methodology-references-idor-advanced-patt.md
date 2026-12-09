@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-idor-methodology-references-idor-advanced-patt
 description: "IDOR 高级模式｜# IDOR 高级模式"
 metadata:

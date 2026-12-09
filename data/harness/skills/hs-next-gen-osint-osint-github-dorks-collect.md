@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-github-dorks-collect
 description: "OSINT：GitHub 代码泄露（收集）｜OSINT：GitHub 代码泄露（收集）｜开源情报·收集阶段｜GitHub 代码泄露 — 收集"
 metadata:

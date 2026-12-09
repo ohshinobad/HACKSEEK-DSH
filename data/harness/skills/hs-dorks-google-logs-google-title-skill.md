@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-title-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 标题聚焦｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 标题聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-default-cred-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 默认凭据"
 metadata:

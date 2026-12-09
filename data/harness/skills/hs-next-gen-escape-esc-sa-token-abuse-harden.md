@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sa-token-abuse-harden
 description: "沙箱与取证：ServiceAccount Token 滥用（加固）｜沙箱与取证：ServiceAccount Token 滥用（加固）｜沙箱与取证·加固/归档阶段｜ServiceAccount Token 滥用 — 加固或归档"
 metadata:

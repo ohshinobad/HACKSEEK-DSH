@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-jshrink-number-encrypt-skill
 description: "[GHIDRA] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析｜# [GHIDRA] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

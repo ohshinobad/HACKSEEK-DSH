@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-full-restore-skill
 description: "[BYTECODE-VIEWER] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析"
 metadata:

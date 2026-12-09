@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-fw-analyze-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × 固件分析｜# [UPNP] 路由器 设备 × UPnP/SSDP × 固件分析"
 metadata:

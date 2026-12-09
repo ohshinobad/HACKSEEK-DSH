@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-recursive-skill
 description: "[BING] 配置文件暴露 —— Bing × 递归展开｜# [BING] 配置文件暴露 —— Bing × 递归展开"
 metadata:

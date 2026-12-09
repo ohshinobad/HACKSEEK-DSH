@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-date-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 时间窗口｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-servicemesh-tactics-references-attack-techniqu
 description: "Service Mesh 攻击技术详解｜# Service Mesh 攻击技术详解"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-mfa-fatigue-hunt
 description: "蓝队狩猎：MFA 疲劳轰炸（狩猎）｜蓝队狩猎：MFA 疲劳轰炸（狩猎）｜蓝队检测·威胁狩猎阶段｜MFA 疲劳轰炸 — 威胁狩猎"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-state-management-skill
 description: "状态管理技能｜当设计前端状态管理时，分析状态结构，优化数据流，解决状态同步问题。验证状态管理架构，设计数据持久化，和最佳实践。"
 metadata:

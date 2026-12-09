@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-tv-supply-chain-skill
 description: "[NB-IOT] 智能电视/盒子 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 智能电视/盒子 设备 × NB-IoT × 供应链固件后门"
 metadata:

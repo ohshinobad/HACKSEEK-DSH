@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-web-panel-skill
 description: "[HART] 打印机/NAS 设备 × HART × Web 面板渗透｜# [HART] 打印机/NAS 设备 × HART × Web 面板渗透"
 metadata:

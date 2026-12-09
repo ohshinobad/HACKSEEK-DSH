@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-05-测试用例
 description: "例子 5：批量生成测试用例｜# 例子 5：批量生成测试用例"
 metadata:

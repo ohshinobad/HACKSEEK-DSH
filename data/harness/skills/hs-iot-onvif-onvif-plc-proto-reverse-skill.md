@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-proto-reverse-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 协议逆向｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 协议逆向"
 metadata:

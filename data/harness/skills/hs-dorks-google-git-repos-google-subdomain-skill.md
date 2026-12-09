@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-git-repos-google-subdomain-skill
 description: "[GOOGLE] Git 仓库暴露（可还原源码） —— Google × 子域变体｜# [GOOGLE] Git 仓库暴露（可还原源码） —— Google × 子域变体"
 metadata:

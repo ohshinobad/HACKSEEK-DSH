@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-emails-bing-recursive-skill
 description: "[BING] 邮箱/账号列表（合规红线） —— Bing × 递归展开｜# [BING] 邮箱/账号列表（合规红线） —— Bing × 递归展开"
 metadata:

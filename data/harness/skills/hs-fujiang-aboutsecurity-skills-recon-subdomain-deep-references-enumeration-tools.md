@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-subdomain-deep-references-enumeration-tools
 description: "子域名枚举工具详细参数｜# 子域名枚举工具详细参数"
 metadata:

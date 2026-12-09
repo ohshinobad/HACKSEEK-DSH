@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-waf-ids-ngircd-plain-single
 description: "IRC 服务加固：检测规则覆盖 · ngircd / 明文 / 单机｜IRC 服务加固：检测规则覆盖 · ngircd / 明文 / 单机｜IRC攻防·加固阶段｜检测规则覆盖 —— ngircd / 明文 / 单机实测"
 metadata:

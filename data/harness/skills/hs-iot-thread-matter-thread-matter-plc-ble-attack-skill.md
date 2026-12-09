@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-ble-attack-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-state-management-forms
 description: "状态管理配置表单｜# 状态管理配置表单"
 metadata:

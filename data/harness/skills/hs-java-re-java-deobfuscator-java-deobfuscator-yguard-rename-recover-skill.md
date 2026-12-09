@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-yguard-rename-recover-skill
 description: "[JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原｜# [JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

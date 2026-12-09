@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-title-skill
 description: "[BING] SQL 转储直读 —— Bing × 标题聚焦｜# [BING] SQL 转储直读 —— Bing × 标题聚焦"
 metadata:

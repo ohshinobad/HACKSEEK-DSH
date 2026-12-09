@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-web-panel-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × Web 面板渗透"
 metadata:

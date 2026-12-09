@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-hardware-spi-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × SPI/I2C 总线嗅探｜# [MQTT] 车联网 TBox 设备 × MQTT × SPI/I2C 总线嗅探"
 metadata:

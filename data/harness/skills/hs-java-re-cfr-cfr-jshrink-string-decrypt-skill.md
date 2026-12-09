@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-jshrink-string-decrypt-skill
 description: "[CFR] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [CFR] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

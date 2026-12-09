@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-ai-ml-references-adversarial-ml
 description: "CTF AI/ML - Adversarial ML｜# CTF AI/ML - Adversarial ML"
 metadata:

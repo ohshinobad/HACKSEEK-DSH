@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-padding-ctf
 description: "CTF·密码学：填充类题（解法）｜CTF·密码学：填充类题（解法）｜CTF实战·解题阶段｜填充类题 — 标准解法链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-test-generation-reference
 description: "测试生成参考文档｜# 测试生成参考文档"
 metadata:

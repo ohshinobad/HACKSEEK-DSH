@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-usnjrnl-recon
 description: "沙箱与取证：USN 日志分析（侦察）｜沙箱与取证：USN 日志分析（侦察）｜沙箱与取证·侦察阶段｜USN 日志分析 — 侦察"
 metadata:

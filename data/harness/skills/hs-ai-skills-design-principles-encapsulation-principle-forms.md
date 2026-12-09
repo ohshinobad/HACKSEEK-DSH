@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-encapsulation-principle-forms
 description: "封装原则 - 诊断与规划表｜# 封装原则 - 诊断与规划表"
 metadata:

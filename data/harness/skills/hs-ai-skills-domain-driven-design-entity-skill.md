@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-entity-skill
 description: "实体 (Entity)｜在DDD中具有唯一身份标识和生命周期的对象，通过身份而非属性值相等判断。"
 metadata:

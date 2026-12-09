@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-watermark-automate
 description: "OSINT：水印与溯源（自动化）｜OSINT：水印与溯源（自动化）｜开源情报·自动化阶段｜水印与溯源 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-default-cred-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 默认凭据"
 metadata:

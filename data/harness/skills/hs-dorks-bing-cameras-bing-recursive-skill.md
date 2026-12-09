@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-recursive-skill
 description: "[BING] 摄像头实时画面 —— Bing × 递归展开｜# [BING] 摄像头实时画面 —— Bing × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-supply-chain-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 供应链固件后门"
 metadata:

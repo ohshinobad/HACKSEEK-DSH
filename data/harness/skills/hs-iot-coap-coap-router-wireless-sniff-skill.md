@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-wireless-sniff-skill
 description: "[COAP] 路由器 设备 × CoAP × 无线嗅探｜# [COAP] 路由器 设备 × CoAP × 无线嗅探"
 metadata:

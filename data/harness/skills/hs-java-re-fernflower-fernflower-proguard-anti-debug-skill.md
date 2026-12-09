@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-proguard-anti-debug-skill
 description: "[FERNFLOWER] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建｜# [FERNFLOWER] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

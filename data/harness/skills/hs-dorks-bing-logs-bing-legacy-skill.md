@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-legacy-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 老旧系统｜# [BING] 日志泄露（含敏感行） —— Bing × 老旧系统"
 metadata:

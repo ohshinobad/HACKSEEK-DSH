@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-country-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 限定国家/地区｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 限定国家/地区"
 metadata:

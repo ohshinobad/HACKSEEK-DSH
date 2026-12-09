@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-proto-reverse-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

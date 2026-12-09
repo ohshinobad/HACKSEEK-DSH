@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-title-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 标题聚焦｜# [FOFA] 配置文件暴露 —— FOFA × 标题聚焦"
 metadata:

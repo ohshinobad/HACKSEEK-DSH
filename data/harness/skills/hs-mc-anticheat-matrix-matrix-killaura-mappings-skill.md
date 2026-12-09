@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-mappings-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × MCP/Yarn 映射｜# [MATRIX] KillAura 角度模拟 × Matrix × MCP/Yarn 映射"
 metadata:

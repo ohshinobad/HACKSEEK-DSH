@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-mappings-skill
 description: "[MATRIX] 平滑转向 × Matrix × MCP/Yarn 映射｜# [MATRIX] 平滑转向 × Matrix × MCP/Yarn 映射"
 metadata:

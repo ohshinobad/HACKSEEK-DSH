@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-dev-stage-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 开发环境｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 开发环境"
 metadata:

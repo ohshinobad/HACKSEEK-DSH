@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-tv-chip-debug-skill
 description: "[WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口｜# [WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口"
 metadata:

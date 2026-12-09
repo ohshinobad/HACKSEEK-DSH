@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-hardware-spi-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × SPI/I2C 总线嗅探｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × SPI/I2C 总线嗅探"
 metadata:

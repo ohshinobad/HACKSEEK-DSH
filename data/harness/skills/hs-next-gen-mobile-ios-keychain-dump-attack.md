@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-keychain-dump-attack
 description: "iOS：Keychain 提取（利用）｜iOS：Keychain 提取（利用）｜移动安全·攻击阶段｜Keychain 提取 — 利用阶段实操手册"
 metadata:

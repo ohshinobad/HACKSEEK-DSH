@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-plc-chip-debug-skill
 description: "[LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 芯片级调试接口｜# [LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 芯片级调试接口"
 metadata:

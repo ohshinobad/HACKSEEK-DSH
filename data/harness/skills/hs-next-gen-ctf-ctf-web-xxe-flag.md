@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-xxe-flag
 description: "CTF·Web：XXE 读取 flag（解法）｜CTF·Web：XXE 读取 flag（解法）｜CTF实战·解题阶段｜XXE 读取 flag — 标准解法链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-smoke-string-decrypt-skill
 description: "[CFR] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [CFR] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

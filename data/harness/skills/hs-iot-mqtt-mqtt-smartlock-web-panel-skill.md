@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-web-panel-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × Web 面板渗透｜# [MQTT] 智能门锁 设备 × MQTT × Web 面板渗透"
 metadata:

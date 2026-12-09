@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-rename-recover-skill
 description: "[FERNFLOWER] 类名/方法名混淆还原 处理 BOZO 混淆 —— 网络协议还原｜# [FERNFLOWER] 类名/方法名混淆还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

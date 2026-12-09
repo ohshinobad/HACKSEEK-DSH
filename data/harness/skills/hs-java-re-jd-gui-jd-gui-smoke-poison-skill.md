@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-poison-skill
 description: "[JD-GUI] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原｜# [JD-GUI] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

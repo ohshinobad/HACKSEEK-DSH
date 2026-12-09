@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-speed-source-audit-skill
 description: "[POLAR] 速度控制 × Polar × 反作弊源码审计｜# [POLAR] 速度控制 × Polar × 反作弊源码审计"
 metadata:

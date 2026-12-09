@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-ble-attack-alt1-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

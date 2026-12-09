@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-references-ollvm-deobfusca
 description: "OLLVM 反混淆 / Obfuscator-LLVM Deobfuscation｜# OLLVM 反混淆 / Obfuscator-LLVM Deobfuscation"
 metadata:

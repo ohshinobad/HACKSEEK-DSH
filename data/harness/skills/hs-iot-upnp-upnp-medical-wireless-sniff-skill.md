@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-wireless-sniff-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-msf-oneshot-references-msf-modules
 description: "Metasploit 常用模块速查表｜# Metasploit 常用模块速查表"
 metadata:

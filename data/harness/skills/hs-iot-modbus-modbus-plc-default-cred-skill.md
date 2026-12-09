@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-default-cred-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-fw-analyze-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × 固件分析｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-hub-wireless-sniff-skill
 description: "[ZIGBEE] 智能家居中枢 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 智能家居中枢 设备 × Zigbee × 无线嗅探"
 metadata:

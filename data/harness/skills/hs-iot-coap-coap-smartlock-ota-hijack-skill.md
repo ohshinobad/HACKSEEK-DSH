@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-ota-hijack-skill
 description: "[COAP] 智能门锁 设备 × CoAP × OTA 升级劫持｜# [COAP] 智能门锁 设备 × CoAP × OTA 升级劫持"
 metadata:

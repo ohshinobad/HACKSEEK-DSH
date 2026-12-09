@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-ipc-components-harden
 description: "Android：IPC 组件滥用（加固）｜Android：IPC 组件滥用（加固）｜移动安全·加固阶段｜IPC 组件滥用 — 加固阶段实操手册"
 metadata:

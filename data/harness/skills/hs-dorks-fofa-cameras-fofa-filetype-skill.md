@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-filetype-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 文件类型组合｜# [FOFA] 摄像头实时画面 —— FOFA × 文件类型组合"
 metadata:

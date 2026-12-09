@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-audit-pipeline-skill
 description: "Java 白盒审计总方法论｜|"
 metadata:

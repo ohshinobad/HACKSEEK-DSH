@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-test-generation-skill
 description: "测试生成技能｜当生成测试时，分析代码结构，设计测试用例，编写单元测试、集成测试，提高测试覆盖率。验证测试质量，设计测试策略，和最佳实践。"
 metadata:

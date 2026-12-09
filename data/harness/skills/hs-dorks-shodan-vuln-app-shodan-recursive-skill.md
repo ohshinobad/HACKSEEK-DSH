@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-vuln-app-shodan-recursive-skill
 description: "[SHODAN] 已知漏洞版本应用（对版本号打） —— Shodan × 递归展开｜# [SHODAN] 已知漏洞版本应用（对版本号打） —— Shodan × 递归展开"
 metadata:

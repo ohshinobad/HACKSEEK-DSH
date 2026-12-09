@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-proxy-skill
 description: "[MATRIX] 数据包级操作 × Matrix × Velocity/BungeeCord｜# [MATRIX] 数据包级操作 × Matrix × Velocity/BungeeCord"
 metadata:

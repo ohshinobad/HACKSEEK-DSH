@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-waf-bypass-methodology-references-payload-muta
 description: "Payload 变形（通用技术）｜# Payload 变形（通用技术）"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-recursive-skill
 description: "[BING] IoT 设备接口 —— Bing × 递归展开｜# [BING] IoT 设备接口 —— Bing × 递归展开"
 metadata:

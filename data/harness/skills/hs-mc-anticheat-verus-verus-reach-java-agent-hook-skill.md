@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-reach-java-agent-hook-skill
 description: "[VERUS] 攻击距离建模 × Verus × Java Agent Hook｜# [VERUS] 攻击距离建模 × Verus × Java Agent Hook"
 metadata:

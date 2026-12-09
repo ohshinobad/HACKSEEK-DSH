@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-smoke-packer-skill
 description: "[GHIDRA] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook｜# [GHIDRA] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

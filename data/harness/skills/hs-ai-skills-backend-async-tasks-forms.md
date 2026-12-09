@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-async-tasks-forms
 description: "异步任务参数配置表单｜# 异步任务参数配置表单"
 metadata:

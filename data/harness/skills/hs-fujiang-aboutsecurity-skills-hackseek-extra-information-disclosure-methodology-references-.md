@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-information-disclosure-methodology-references-
 description: "API 参数操控与信息泄露技巧｜# API 参数操控与信息泄露技巧"
 metadata:

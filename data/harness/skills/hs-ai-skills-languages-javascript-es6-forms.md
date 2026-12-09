@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-javascript-es6-forms
 description: "ES6+ JavaScript学习表单和检查清单｜# ES6+ JavaScript学习表单和检查清单"
 metadata:

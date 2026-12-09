@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-smoke-anti-debug-skill
 description: "[PROCYON] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位｜# [PROCYON] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

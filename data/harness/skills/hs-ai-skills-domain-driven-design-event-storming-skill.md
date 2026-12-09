@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-event-storming-skill
 description: "事件风暴建模 (Event Storming)｜通过多角色工作坊发散式探寻领域事件、命令和策略，快速建立业务共识并产出领域模型的轻量级建模方法。"
 metadata:

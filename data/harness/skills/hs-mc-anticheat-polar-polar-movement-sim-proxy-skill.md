@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-movement-sim-proxy-skill
 description: "[POLAR] 移动模拟 × Polar × Velocity/BungeeCord｜# [POLAR] 移动模拟 × Polar × Velocity/BungeeCord"
 metadata:

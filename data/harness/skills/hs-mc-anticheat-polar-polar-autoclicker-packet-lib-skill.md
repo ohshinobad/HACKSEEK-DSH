@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-autoclicker-packet-lib-skill
 description: "[POLAR] AutoClicker 随机化 × Polar × ProtocolLib/PacketEvents｜# [POLAR] AutoClicker 随机化 × Polar × ProtocolLib/PacketEvents"
 metadata:

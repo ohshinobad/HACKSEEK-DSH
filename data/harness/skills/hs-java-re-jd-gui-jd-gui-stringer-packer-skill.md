@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-stringer-packer-skill
 description: "[JD-GUI] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原｜# [JD-GUI] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原"
 metadata:

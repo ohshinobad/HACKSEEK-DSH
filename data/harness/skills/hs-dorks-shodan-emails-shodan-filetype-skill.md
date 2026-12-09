@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-filetype-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 文件类型组合｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 文件类型组合"
 metadata:

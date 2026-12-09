@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-proguard-native-jni-skill
 description: "[GHIDRA] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [GHIDRA] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

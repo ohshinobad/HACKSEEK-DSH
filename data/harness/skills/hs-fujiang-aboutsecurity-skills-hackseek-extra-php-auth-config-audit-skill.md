@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-auth-config-audit-skill
 description: "PHP 认证配置与逻辑类漏洞源码审计｜|"
 metadata:

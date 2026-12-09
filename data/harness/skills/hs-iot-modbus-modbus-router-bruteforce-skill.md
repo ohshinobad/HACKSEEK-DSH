@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-bruteforce-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 路由器 设备 × Modbus TCP × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-timer-client-inject-skill
 description: "[POLAR] 定时器/Tick 加速 × Polar × 客户端注入｜# [POLAR] 定时器/Tick 加速 × Polar × 客户端注入"
 metadata:

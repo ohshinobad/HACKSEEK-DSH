@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-recursive-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 递归展开｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 递归展开"
 metadata:

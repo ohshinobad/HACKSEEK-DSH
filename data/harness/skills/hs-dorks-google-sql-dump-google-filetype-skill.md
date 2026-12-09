@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-filetype-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 文件类型组合｜# [GOOGLE] SQL 转储直读 —— Google × 文件类型组合"
 metadata:

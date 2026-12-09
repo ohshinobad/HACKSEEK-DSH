@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-site-tld-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 限定站点/域｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 限定站点/域"
 metadata:

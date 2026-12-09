@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-source-audit-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × 反作弊源码审计｜# [GRIMAC] 快速挖/放 × GrimAC × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-port-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 端口组合｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 端口组合"
 metadata:

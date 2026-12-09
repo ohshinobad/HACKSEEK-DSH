@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-dev-stage-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 开发环境｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 开发环境"
 metadata:

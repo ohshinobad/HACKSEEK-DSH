@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-metadata-exif-collect
 description: "OSINT：文档元数据（收集）｜OSINT：文档元数据（收集）｜开源情报·收集阶段｜文档元数据 — 收集"
 metadata:

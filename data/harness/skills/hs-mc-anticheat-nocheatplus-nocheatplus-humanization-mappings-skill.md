@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-humanization-mappings-skill
 description: "[NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

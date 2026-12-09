@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-cloud-api-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 云端 API 滥用｜# [MQTT] 传感器网关 设备 × MQTT × 云端 API 滥用"
 metadata:

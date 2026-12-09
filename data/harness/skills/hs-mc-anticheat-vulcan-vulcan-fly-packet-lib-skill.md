@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fly-packet-lib-skill
 description: "[VULCAN] 飞行/悬浮模拟 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 飞行/悬浮模拟 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

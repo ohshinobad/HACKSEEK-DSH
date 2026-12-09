@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-forensics-audio-variant
 description: "CTF·杂项：音频隐写（变体）｜CTF·杂项：音频隐写（变体）｜CTF实战·变体阶段｜音频隐写 — 变体与进阶"
 metadata:

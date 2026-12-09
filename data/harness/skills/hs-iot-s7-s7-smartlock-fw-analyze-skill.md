@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-smartlock-fw-analyze-skill
 description: "[S7] 智能门锁 设备 × Siemens S7 × 固件分析｜# [S7] 智能门锁 设备 × Siemens S7 × 固件分析"
 metadata:

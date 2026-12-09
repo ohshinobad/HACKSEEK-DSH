@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-cloud-api-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

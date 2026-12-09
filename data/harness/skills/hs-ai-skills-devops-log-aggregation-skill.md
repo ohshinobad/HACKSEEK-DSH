@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-log-aggregation-skill
 description: "日志聚合分析技能｜当设计日志聚合系统时，收集分布式日志，分析日志数据，监控系统状态。验证日志配置，优化存储策略，和最佳实践。"
 metadata:

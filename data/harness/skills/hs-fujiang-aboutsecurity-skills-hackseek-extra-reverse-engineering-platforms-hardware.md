@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-platforms-hardware
 description: "CTF Reverse - Hardware and Advanced Architecture Reversing｜# CTF Reverse - Hardware and Advanced Architecture Reversing"
 metadata:

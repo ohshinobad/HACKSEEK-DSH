@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-rotation-smooth-source-audit-skill
 description: "[CUSTOM] 平滑转向 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 平滑转向 × 自研反作弊 × 反作弊源码审计"
 metadata:

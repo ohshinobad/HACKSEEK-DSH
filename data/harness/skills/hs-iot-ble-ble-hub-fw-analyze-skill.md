@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-hub-fw-analyze-skill
 description: "[BLE] 智能家居中枢 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 智能家居中枢 设备 × BLE 蓝牙 × 固件分析"
 metadata:

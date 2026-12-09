@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-reach-proxy-skill
 description: "[CUSTOM] 攻击距离建模 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] 攻击距离建模 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-movement-sim-proxy-skill
 description: "[WATCHDOG] 移动模拟 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 移动模拟 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

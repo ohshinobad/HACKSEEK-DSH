@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-site-tld-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 限定站点/域｜# [FOFA] 摄像头实时画面 —— FOFA × 限定站点/域"
 metadata:

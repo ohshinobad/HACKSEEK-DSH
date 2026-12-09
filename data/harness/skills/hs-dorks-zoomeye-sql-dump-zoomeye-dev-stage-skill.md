@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 开发环境｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 开发环境"
 metadata:

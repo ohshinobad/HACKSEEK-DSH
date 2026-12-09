@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-dev-stage-skill
 description: "[BING] 摄像头实时画面 —— Bing × 开发环境｜# [BING] 摄像头实时画面 —— Bing × 开发环境"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-site-tld-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 限定站点/域｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 限定站点/域"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-git-workflows-skill
 description: "Git工作流管理技能｜当管理Git工作流时，分析分支策略，优化协作流程，解决合并冲突。验证工作流架构，设计CI/CD集成，和最佳实践。"
 metadata:

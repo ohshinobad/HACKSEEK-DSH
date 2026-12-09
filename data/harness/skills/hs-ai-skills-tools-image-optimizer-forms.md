@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-image-optimizer-forms
 description: "图像优化器参数配置表单｜# 图像优化器参数配置表单"
 metadata:

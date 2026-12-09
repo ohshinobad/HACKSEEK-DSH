@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-cred-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 凭据联动｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 凭据联动"
 metadata:

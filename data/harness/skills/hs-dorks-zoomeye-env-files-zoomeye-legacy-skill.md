@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-legacy-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 老旧系统｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 老旧系统"
 metadata:

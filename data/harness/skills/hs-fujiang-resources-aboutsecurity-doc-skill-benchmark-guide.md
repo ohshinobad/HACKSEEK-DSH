@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-skill-benchmark-guide
 description: "Skill 质量基准测试指南｜# Skill 质量基准测试指南"
 metadata:

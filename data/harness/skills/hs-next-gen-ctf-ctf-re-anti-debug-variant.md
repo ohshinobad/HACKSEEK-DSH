@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-anti-debug-variant
 description: "CTF·逆向：反调试对抗（变体）｜CTF·逆向：反调试对抗（变体）｜CTF实战·变体阶段｜反调试对抗 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-cache-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 缓存视角｜# [SHODAN] 管理后台入口 —— Shodan × 缓存视角"
 metadata:

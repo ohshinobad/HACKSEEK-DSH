@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-bozo-packer-skill
 description: "[CFR] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [CFR] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

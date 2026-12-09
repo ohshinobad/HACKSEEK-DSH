@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-web-panel-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 无人机 设备 × Modbus TCP × Web 面板渗透"
 metadata:

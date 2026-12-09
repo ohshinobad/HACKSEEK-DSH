@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-killaura-mod-dev-skill
 description: "[INTAVE] KillAura 角度模拟 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] KillAura 角度模拟 × Intave × Fabric/Forge Mod 开发"
 metadata:

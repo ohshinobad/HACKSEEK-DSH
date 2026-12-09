@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-string-decrypt-skill
 description: "[BYTECODE-VIEWER] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [BYTECODE-VIEWER] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

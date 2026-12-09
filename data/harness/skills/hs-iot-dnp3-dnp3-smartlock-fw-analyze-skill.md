@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-smartlock-fw-analyze-skill
 description: "[DNP3] 智能门锁 设备 × DNP3 × 固件分析｜# [DNP3] 智能门锁 设备 × DNP3 × 固件分析"
 metadata:

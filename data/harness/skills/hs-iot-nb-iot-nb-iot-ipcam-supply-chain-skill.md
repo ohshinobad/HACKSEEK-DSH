@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-ipcam-supply-chain-skill
 description: "[NB-IOT] 网络摄像头 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 网络摄像头 设备 × NB-IoT × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-screenshot-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 截图筛选｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 截图筛选"
 metadata:

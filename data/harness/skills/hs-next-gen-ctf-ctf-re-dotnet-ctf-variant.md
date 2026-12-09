@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-dotnet-ctf-variant
 description: "CTF·逆向：.NET 逆向（变体）｜CTF·逆向：.NET 逆向（变体）｜CTF实战·变体阶段｜.NET 逆向 — 变体与进阶"
 metadata:

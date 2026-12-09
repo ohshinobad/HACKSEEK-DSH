@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-ota-hijack-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

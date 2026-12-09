@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-frida-ios-recon
 description: "iOS：iOS Frida 动态分析（侦察）｜iOS：iOS Frida 动态分析（侦察）｜移动安全·侦察阶段｜iOS Frida 动态分析 — 侦察阶段实操手册"
 metadata:

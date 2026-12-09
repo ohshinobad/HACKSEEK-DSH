@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-screenshot-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 截图筛选｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 截图筛选"
 metadata:

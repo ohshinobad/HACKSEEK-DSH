@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-country-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 限定国家/地区｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 限定国家/地区"
 metadata:

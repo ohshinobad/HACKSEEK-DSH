@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-allatori-packer-skill
 description: "[RECAF] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [RECAF] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

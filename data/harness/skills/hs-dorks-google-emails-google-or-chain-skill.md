@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-emails-google-or-chain-skill
 description: "[GOOGLE] 邮箱/账号列表（合规红线） —— Google × 同义扩展｜# [GOOGLE] 邮箱/账号列表（合规红线） —— Google × 同义扩展"
 metadata:

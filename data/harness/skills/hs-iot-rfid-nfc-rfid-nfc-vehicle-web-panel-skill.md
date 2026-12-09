@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-web-panel-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × Web 面板渗透"
 metadata:

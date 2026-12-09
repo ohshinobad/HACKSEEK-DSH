@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-dasho-full-restore-skill
 description: "[FERNFLOWER] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原｜# [FERNFLOWER] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

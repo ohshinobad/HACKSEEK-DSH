@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-smoke-string-decrypt-skill
 description: "[PROCYON] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [PROCYON] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

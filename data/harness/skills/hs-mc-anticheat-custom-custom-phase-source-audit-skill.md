@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-source-audit-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × 反作弊源码审计"
 metadata:

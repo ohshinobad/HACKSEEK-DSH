@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-command-pattern-skill
 description: "命令模式 (Command Pattern)｜将请求封装为对象。在需要参数化请求或支持撤销/重做时使用。"
 metadata:

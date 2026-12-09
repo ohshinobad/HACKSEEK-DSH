@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-jshrink-full-restore-skill
 description: "[PROCYON] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [PROCYON] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-proto-reverse-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 协议逆向｜# [MQTT] 医疗设备 设备 × MQTT × 协议逆向"
 metadata:

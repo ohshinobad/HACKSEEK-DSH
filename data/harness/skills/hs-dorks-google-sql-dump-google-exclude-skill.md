@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-exclude-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 排除噪声｜# [GOOGLE] SQL 转储直读 —— Google × 排除噪声"
 metadata:

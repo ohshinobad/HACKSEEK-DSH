@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-pcap-skill
 description: "[VERUS] 速度控制 × Verus × 抓包分析｜# [VERUS] 速度控制 × Verus × 抓包分析"
 metadata:

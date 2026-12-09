@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-anti-debug-skill
 description: "[JEB] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原｜# [JEB] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

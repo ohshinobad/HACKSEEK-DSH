@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-timer-source-audit-skill
 description: "[VERUS] 定时器/Tick 加速 × Verus × 反作弊源码审计｜# [VERUS] 定时器/Tick 加速 × Verus × 反作弊源码审计"
 metadata:

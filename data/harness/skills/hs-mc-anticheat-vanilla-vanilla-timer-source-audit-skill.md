@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-timer-source-audit-skill
 description: "[VANILLA] 定时器/Tick 加速 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 定时器/Tick 加速 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-rotation-smooth-source-audit-skill
 description: "[VERUS] 平滑转向 × Verus × 反作弊源码审计｜# [VERUS] 平滑转向 × Verus × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fly-mod-dev-skill
 description: "[NOCHEATPLUS] 飞行/悬浮模拟 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 飞行/悬浮模拟 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-packet-lib-skill
 description: "[MATRIX] 全面拟人化 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 全面拟人化 × Matrix × ProtocolLib/PacketEvents"
 metadata:

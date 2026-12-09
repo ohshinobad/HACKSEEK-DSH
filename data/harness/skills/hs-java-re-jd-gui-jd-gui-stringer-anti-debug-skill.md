@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-stringer-anti-debug-skill
 description: "[JD-GUI] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试｜# [JD-GUI] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试"
 metadata:

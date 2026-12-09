@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-llmnr-poison-detect-rule
 description: "蓝队检测：LLMNR 投毒检测（规则）｜蓝队检测：LLMNR 投毒检测（规则）｜蓝队检测·检测规则阶段｜LLMNR 投毒检测 — 检测规则"
 metadata:

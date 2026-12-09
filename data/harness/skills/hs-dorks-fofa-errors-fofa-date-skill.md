@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-date-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 时间窗口｜# [FOFA] 报错页信息泄露 —— FOFA × 时间窗口"
 metadata:

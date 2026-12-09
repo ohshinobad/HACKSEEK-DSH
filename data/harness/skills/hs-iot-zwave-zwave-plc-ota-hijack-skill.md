@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-ota-hijack-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × OTA 升级劫持"
 metadata:

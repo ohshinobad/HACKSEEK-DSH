@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-mediator-pattern-reference
 description: "Mediator Pattern - 完整参考实现｜# Mediator Pattern - 完整参考实现"
 metadata:

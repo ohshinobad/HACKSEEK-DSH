@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-cred-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 凭据联动｜# [GOOGLE] 管理后台入口 —— Google × 凭据联动"
 metadata:

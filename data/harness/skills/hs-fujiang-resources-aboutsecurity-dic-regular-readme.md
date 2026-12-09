@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-dic-regular-readme
 description: "Regular｜# Regular"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-allatori-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook｜# [FERNFLOWER] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

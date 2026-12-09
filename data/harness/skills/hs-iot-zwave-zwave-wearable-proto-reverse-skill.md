@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-proto-reverse-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 协议逆向"
 metadata:

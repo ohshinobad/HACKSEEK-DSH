@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-rename-recover-skill
 description: "[JD-GUI] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试｜# [JD-GUI] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

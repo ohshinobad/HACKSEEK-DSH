@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-code-formatter-skill
 description: "代码格式化器技能｜当格式化代码时，修复缩进，应用代码样式。提交前格式化和标准化代码。"
 metadata:

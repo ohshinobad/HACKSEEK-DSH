@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-ble-attack-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

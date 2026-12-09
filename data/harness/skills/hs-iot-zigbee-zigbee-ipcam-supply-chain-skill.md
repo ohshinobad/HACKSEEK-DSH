@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-supply-chain-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 供应链固件后门"
 metadata:

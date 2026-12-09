@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-recursive-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 递归展开｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 递归展开"
 metadata:

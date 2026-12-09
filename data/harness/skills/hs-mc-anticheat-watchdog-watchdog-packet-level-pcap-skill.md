@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-packet-level-pcap-skill
 description: "[WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × 抓包分析"
 metadata:

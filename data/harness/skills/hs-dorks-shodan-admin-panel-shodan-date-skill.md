@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-date-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 时间窗口｜# [SHODAN] 管理后台入口 —— Shodan × 时间窗口"
 metadata:

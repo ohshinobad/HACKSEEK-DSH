@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-lang-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 语言本地化｜# [GOOGLE] 摄像头实时画面 —— Google × 语言本地化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-allatori-packer-skill
 description: "[PROCYON] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [PROCYON] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

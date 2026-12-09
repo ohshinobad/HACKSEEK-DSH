@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-pii-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 开发环境｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 开发环境"
 metadata:

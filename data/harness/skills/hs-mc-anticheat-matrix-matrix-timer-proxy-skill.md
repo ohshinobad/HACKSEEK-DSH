@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-proxy-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × Velocity/BungeeCord｜# [MATRIX] 定时器/Tick 加速 × Matrix × Velocity/BungeeCord"
 metadata:

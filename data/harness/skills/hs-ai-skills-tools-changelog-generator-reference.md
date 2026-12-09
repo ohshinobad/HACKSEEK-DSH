@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-changelog-generator-reference
 description: "变更日志生成器参考文档｜# 变更日志生成器参考文档"
 metadata:

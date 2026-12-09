@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-stringer-string-decrypt-skill
 description: "[GHIDRA] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试｜# [GHIDRA] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试"
 metadata:

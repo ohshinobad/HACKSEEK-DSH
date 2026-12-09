@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-git-repos-google-cache-skill
 description: "[GOOGLE] Git 仓库暴露（可还原源码） —— Google × 缓存视角｜# [GOOGLE] Git 仓库暴露（可还原源码） —— Google × 缓存视角"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-web-panel-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × Web 面板渗透｜# [BACNET] 传感器网关 设备 × BACnet × Web 面板渗透"
 metadata:

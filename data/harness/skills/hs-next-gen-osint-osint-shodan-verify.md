@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-shodan-verify
 description: "OSINT：Shodan 资产测绘（验证）｜OSINT：Shodan 资产测绘（验证）｜开源情报·验证阶段｜Shodan 资产测绘 — 验证"
 metadata:

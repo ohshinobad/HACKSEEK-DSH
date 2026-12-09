@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-single-responsibility-principle-skill
 description: "单一职责原则 (Single Responsibility Principle, SRP)｜一个类应该只有一个职责，只有一个改变的理由。通过聚焦单一职责，提高代码的可维护性和复用性。"
 metadata:

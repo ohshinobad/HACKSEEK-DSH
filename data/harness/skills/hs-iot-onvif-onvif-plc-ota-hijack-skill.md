@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-ota-hijack-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × OTA 升级劫持｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × OTA 升级劫持"
 metadata:

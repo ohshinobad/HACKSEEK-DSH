@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-network-pcap-harden
 description: "沙箱与取证：PCAP 网络取证（加固）｜沙箱与取证：PCAP 网络取证（加固）｜沙箱与取证·加固/归档阶段｜PCAP 网络取证 — 加固或归档"
 metadata:

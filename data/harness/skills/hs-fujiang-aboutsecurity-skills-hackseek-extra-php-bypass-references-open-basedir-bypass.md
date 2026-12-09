@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-bypass-references-open-basedir-bypass
 description: "open_basedir 绕过方法｜# open_basedir 绕过方法"
 metadata:

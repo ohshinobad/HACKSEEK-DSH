@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-screenshot-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 截图筛选｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 截图筛选"
 metadata:

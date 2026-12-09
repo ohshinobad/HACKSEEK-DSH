@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-psexec-detect-hunt
 description: "蓝队狩猎：PsExec 横向检测（狩猎）｜蓝队狩猎：PsExec 横向检测（狩猎）｜蓝队检测·威胁狩猎阶段｜PsExec 横向检测 — 威胁狩猎"
 metadata:

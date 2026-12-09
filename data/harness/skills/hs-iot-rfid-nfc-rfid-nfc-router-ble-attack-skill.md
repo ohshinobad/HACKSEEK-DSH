@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-router-ble-attack-skill
 description: "[RFID-NFC] 路由器 设备 × RFID/NFC × 蓝牙攻击｜# [RFID-NFC] 路由器 设备 × RFID/NFC × 蓝牙攻击"
 metadata:

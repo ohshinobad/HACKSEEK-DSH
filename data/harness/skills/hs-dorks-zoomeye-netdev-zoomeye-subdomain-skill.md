@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-subdomain-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 子域变体｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 子域变体"
 metadata:

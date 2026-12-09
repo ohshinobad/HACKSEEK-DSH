@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-default-cred-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 默认凭据"
 metadata:

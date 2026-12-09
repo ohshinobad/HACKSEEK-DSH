@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-web-panel-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × Web 面板渗透｜# [COAP] 打印机/NAS 设备 × CoAP × Web 面板渗透"
 metadata:

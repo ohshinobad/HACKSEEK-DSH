@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-structure
 description: "中文AI Skills编程知识库大全 - 目录结构｜# 中文AI Skills编程知识库大全 - 目录结构"
 metadata:

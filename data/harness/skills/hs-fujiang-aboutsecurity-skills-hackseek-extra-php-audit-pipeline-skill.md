@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-audit-pipeline-skill
 description: "PHP 白盒审计总方法论｜|"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-powershell-logs-recon
 description: "沙箱与取证：PowerShell 痕迹（侦察）｜沙箱与取证：PowerShell 痕迹（侦察）｜沙箱与取证·侦察阶段｜PowerShell 痕迹 — 侦察"
 metadata:

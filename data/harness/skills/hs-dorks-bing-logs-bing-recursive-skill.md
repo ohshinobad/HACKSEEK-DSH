@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-recursive-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 递归展开｜# [BING] 日志泄露（含敏感行） —— Bing × 递归展开"
 metadata:

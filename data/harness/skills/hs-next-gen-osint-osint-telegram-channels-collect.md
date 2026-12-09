@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-telegram-channels-collect
 description: "OSINT：Telegram 情报群（收集）｜OSINT：Telegram 情报群（收集）｜开源情报·收集阶段｜Telegram 情报群 — 收集"
 metadata:

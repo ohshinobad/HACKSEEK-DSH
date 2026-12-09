@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-wearable-cloud-api-skill
 description: "[UPNP] 可穿戴设备 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 可穿戴设备 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

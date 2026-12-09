@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-mappings-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × MCP/Yarn 映射｜# [MATRIX] 穿墙/幽灵 × Matrix × MCP/Yarn 映射"
 metadata:

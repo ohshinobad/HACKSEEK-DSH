@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-velocity-model
 description: "Velocity 击退：服务器采样、阈值与预期值，含判定模型、对照实验与误报控制。"
 metadata:

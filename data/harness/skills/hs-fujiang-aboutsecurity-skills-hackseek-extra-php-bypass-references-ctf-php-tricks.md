@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-bypass-references-ctf-php-tricks
 description: "CTF PHP 技巧补充｜# CTF PHP 技巧补充"
 metadata:

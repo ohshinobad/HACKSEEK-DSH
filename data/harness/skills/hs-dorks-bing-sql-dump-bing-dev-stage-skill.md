@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-dev-stage-skill
 description: "[BING] SQL 转储直读 —— Bing × 开发环境｜# [BING] SQL 转储直读 —— Bing × 开发环境"
 metadata:

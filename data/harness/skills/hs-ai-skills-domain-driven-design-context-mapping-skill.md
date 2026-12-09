@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-context-mapping-skill
 description: "上下文映射 (Context Mapping)｜描述限界上下文之间的关系和集成方式，包括共享内核、防腐层、客户-供应商等模式。"
 metadata:

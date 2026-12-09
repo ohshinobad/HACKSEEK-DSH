@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-bruteforce-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 服务爆破"
 metadata:

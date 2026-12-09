@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-icon-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 图标指纹｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 图标指纹"
 metadata:

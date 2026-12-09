@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fastblock-mod-dev-skill
 description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

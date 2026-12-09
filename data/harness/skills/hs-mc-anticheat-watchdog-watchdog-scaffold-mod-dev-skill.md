@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-scaffold-mod-dev-skill
 description: "[WATCHDOG] 自动搭路 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 自动搭路 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

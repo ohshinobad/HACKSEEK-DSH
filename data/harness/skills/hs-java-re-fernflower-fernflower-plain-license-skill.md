@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改｜# [FERNFLOWER] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改"
 metadata:

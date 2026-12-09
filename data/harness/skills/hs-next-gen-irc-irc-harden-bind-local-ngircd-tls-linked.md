@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-bind-local-ngircd-tls-linked
 description: "IRC 服务加固：限制监听与访问 · ngircd / TLS / 多服务器链路｜IRC 服务加固：限制监听与访问 · ngircd / TLS / 多服务器链路｜IRC攻防·加固阶段｜限制监听与访问 —— ngircd / TLS / 多服务器链路实测"
 metadata:

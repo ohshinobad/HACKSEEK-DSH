@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-client-inject-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × 客户端注入｜# [MATRIX] AutoClicker 随机化 × Matrix × 客户端注入"
 metadata:

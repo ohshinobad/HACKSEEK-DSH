@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-fw-analyze-skill
 description: "[HART] 打印机/NAS 设备 × HART × 固件分析｜# [HART] 打印机/NAS 设备 × HART × 固件分析"
 metadata:

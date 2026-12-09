@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-job-postings-collect
 description: "OSINT：招聘情报（收集）｜OSINT：招聘情报（收集）｜开源情报·收集阶段｜招聘情报 — 收集"
 metadata:

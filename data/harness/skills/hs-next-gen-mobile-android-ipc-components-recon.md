@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-ipc-components-recon
 description: "Android：IPC 组件滥用（侦察）｜Android：IPC 组件滥用（侦察）｜移动安全·侦察阶段｜IPC 组件滥用 — 侦察阶段实操手册"
 metadata:

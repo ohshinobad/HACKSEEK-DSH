@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-client-disguise-ngircd-tls-single
 description: "IRC 命令通道对抗：客户端伪装 · ngircd / TLS / 单机｜IRC 命令通道对抗：客户端伪装 · ngircd / TLS / 单机｜IRC攻防·C2对抗阶段｜客户端伪装 —— ngircd / TLS / 单机实测"
 metadata:

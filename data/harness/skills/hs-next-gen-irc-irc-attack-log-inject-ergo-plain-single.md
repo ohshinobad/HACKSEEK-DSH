@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-log-inject-ergo-plain-single
 description: "IRC 服务端利用：日志注入与解析污染 · Ergo (soju) / 明文 / 单机｜IRC 服务端利用：日志注入与解析污染 · Ergo (soju) / 明文 / 单机｜IRC攻防·利用阶段｜日志注入与解析污染 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

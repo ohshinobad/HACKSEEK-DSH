@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-date-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 时间窗口｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 时间窗口"
 metadata:

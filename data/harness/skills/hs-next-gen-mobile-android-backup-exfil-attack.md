@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-backup-exfil-attack
 description: "Android：备份与私有数据导出（利用）｜Android：备份与私有数据导出（利用）｜移动安全·攻击阶段｜备份与私有数据导出 — 利用阶段实操手册"
 metadata:

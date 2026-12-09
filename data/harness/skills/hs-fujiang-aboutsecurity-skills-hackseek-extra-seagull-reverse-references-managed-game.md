@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-reverse-references-managed-game
 description: "Managed and Game Targets｜# Managed and Game Targets"
 metadata:

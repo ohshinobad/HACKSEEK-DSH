@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-zkm-license-skill
 description: "[JAVA-DEOBFUSCATOR] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原｜# [JAVA-DEOBFUSCATOR] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

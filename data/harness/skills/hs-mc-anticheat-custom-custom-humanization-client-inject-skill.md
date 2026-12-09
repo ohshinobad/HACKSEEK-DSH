@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-humanization-client-inject-skill
 description: "[CUSTOM] 全面拟人化 × 自研反作弊 × 客户端注入｜# [CUSTOM] 全面拟人化 × 自研反作弊 × 客户端注入"
 metadata:

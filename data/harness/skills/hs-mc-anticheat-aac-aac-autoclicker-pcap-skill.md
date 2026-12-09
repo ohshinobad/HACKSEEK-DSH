@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-autoclicker-pcap-skill
 description: "[AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

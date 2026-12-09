@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-git-repos-zoomeye-icon-skill
 description: "[ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 图标指纹｜# [ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 图标指纹"
 metadata:

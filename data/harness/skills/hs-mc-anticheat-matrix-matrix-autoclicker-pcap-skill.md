@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-pcap-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × 抓包分析｜# [MATRIX] AutoClicker 随机化 × Matrix × 抓包分析"
 metadata:

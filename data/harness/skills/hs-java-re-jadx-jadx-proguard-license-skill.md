@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-license-skill
 description: "[JADX] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试｜# [JADX] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

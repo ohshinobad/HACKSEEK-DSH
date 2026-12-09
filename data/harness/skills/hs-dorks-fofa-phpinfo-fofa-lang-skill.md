@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-phpinfo-fofa-lang-skill
 description: "[FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 语言本地化｜# [FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 语言本地化"
 metadata:

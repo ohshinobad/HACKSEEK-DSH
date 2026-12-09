@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-api-validator-reference
 description: "API验证器参考文档｜# API验证器参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-proto-reverse-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 协议逆向"
 metadata:

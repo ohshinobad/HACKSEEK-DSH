@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-cloud-api-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 云端 API 滥用"
 metadata:

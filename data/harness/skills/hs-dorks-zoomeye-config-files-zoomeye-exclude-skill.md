@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-exclude-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 排除噪声｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 排除噪声"
 metadata:

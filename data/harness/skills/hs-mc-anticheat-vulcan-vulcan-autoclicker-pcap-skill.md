@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-pcap-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × 抓包分析｜# [VULCAN] AutoClicker 随机化 × Vulcan × 抓包分析"
 metadata:

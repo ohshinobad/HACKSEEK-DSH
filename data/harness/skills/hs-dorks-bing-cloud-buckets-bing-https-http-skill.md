@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-https-http-skill
 description: "[BING] 云存储桶枚举 —— Bing × 协议变体｜# [BING] 云存储桶枚举 —— Bing × 协议变体"
 metadata:

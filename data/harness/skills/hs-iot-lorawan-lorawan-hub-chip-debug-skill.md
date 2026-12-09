@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-hub-chip-debug-skill
 description: "[LORAWAN] 智能家居中枢 设备 × LoRaWAN × 芯片级调试接口｜# [LORAWAN] 智能家居中枢 设备 × LoRaWAN × 芯片级调试接口"
 metadata:

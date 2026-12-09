@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-pcap-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × 抓包分析｜# [GRIMAC] AutoClicker 随机化 × GrimAC × 抓包分析"
 metadata:

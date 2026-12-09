@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-jshrink-full-restore-skill
 description: "[JD-GUI] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [JD-GUI] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

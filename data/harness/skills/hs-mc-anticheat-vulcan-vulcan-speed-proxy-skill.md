@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-proxy-skill
 description: "[VULCAN] 速度控制 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 速度控制 × Vulcan × Velocity/BungeeCord"
 metadata:

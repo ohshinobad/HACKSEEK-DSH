@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-ble-attack-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 蓝牙攻击｜# [COAP] 医疗设备 设备 × CoAP × 蓝牙攻击"
 metadata:

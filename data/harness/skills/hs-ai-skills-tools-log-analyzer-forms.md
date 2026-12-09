@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-log-analyzer-forms
 description: "日志分析器参数配置表单｜# 日志分析器参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-phase-packet-lib-skill
 description: "[HAWK] 穿墙/幽灵 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 穿墙/幽灵 × Hawk × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-legacy-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 老旧系统｜# [SHODAN] SQL 转储直读 —— Shodan × 老旧系统"
 metadata:

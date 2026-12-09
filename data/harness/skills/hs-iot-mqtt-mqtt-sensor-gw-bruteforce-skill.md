@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-bruteforce-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 服务爆破｜# [MQTT] 传感器网关 设备 × MQTT × 服务爆破"
 metadata:

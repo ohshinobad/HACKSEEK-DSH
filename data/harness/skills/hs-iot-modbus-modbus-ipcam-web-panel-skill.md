@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-web-panel-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × Web 面板渗透"
 metadata:

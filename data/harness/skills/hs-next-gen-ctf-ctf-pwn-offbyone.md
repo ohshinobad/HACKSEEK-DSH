@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-offbyone
 description: "CTF·二进制：Off-by-one/null 截断（解法）｜CTF·二进制：Off-by-one/null 截断（解法）｜CTF实战·解题阶段｜Off-by-one/null 截断 — 标准解法链"
 metadata:

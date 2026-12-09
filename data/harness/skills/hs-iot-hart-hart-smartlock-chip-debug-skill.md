@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-smartlock-chip-debug-skill
 description: "[HART] 智能门锁 设备 × HART × 芯片级调试接口｜# [HART] 智能门锁 设备 × HART × 芯片级调试接口"
 metadata:

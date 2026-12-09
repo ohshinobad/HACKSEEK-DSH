@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-payload-xss-readme
 description: "payload｜# payload"
 metadata:

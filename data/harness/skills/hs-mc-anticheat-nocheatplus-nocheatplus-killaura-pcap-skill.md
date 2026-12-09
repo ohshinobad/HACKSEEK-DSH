@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-pcap-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

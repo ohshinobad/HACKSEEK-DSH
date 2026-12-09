@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-domain-attack-references-domain-escalation
 description: "AD 域提权、委派攻击与持久化｜# AD 域提权、委派攻击与持久化"
 metadata:

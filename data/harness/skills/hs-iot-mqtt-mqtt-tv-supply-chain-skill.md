@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-tv-supply-chain-skill
 description: "[MQTT] 智能电视/盒子 设备 × MQTT × 供应链固件后门｜# [MQTT] 智能电视/盒子 设备 × MQTT × 供应链固件后门"
 metadata:

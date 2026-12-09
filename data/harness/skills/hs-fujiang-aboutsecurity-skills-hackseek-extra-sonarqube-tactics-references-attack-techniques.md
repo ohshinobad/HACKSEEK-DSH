@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sonarqube-tactics-references-attack-techniques
 description: "SonarQube 攻击技术参考｜# SonarQube 攻击技术参考"
 metadata:

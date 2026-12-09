@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-speed-pcap-skill
 description: "[HAWK] 速度控制 × Hawk × 抓包分析｜# [HAWK] 速度控制 × Hawk × 抓包分析"
 metadata:

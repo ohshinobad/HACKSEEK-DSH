@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-readme
 description: "Languages｜# Languages"
 metadata:

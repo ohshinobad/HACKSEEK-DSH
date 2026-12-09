@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-cloud-api-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 云端 API 滥用｜# [BACNET] 医疗设备 设备 × BACnet × 云端 API 滥用"
 metadata:

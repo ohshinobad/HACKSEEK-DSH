@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-https-http-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 协议变体｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 协议变体"
 metadata:

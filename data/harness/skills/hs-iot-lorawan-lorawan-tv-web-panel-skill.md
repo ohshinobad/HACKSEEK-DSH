@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-web-panel-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × Web 面板渗透"
 metadata:

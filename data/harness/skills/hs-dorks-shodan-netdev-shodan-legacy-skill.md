@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-legacy-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 老旧系统｜# [SHODAN] 网络设备管理面 —— Shodan × 老旧系统"
 metadata:

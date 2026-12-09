@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-bruteforce-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 服务爆破"
 metadata:

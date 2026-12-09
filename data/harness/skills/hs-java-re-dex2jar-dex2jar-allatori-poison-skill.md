@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-allatori-poison-skill
 description: "[DEX2JAR] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [DEX2JAR] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

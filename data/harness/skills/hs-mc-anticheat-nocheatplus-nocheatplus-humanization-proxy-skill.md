@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-humanization-proxy-skill
 description: "[NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

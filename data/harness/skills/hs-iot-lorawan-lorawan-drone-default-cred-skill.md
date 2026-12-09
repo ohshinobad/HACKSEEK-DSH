@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-drone-default-cred-skill
 description: "[LORAWAN] 无人机 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 无人机 设备 × LoRaWAN × 默认凭据"
 metadata:

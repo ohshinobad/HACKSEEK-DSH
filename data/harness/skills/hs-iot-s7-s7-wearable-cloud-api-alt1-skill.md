@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-wearable-cloud-api-alt1-skill
 description: "[S7] 可穿戴设备 设备 × Siemens S7 × 云端 API 滥用｜# [S7] 可穿戴设备 设备 × Siemens S7 × 云端 API 滥用"
 metadata:

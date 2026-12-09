@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-adcs-certipy-attack-references-certificate-persistenc
 description: "ADCS 证书持久化技术｜# ADCS 证书持久化技术"
 metadata:

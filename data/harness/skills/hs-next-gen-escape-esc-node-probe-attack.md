@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-node-probe-attack
 description: "沙箱与取证：节点服务探测（行动）｜沙箱与取证：节点服务探测（行动）｜沙箱与取证·逃逸/取证阶段｜节点服务探测 — 逃逸或取证操作"
 metadata:

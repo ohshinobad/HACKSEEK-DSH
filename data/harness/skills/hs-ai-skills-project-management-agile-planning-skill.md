@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-project-management-agile-planning-skill
 description: "敏捷项目管理技能｜当实施敏捷开发、规划Sprint、管理产品待办列表、组织Scrum会议或优化团队协作流程时，提供完整的敏捷项目管理指导。"
 metadata:

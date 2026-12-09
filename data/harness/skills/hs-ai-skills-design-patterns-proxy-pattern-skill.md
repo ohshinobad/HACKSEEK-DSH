@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-proxy-pattern-skill
 description: "Proxy 模式 (代理模式)｜为其他对象提供代理以控制其访问和行为。支持延迟加载、权限控制、远程访问和监控。"
 metadata:

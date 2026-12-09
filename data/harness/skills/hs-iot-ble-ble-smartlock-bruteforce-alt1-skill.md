@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-bruteforce-alt1-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

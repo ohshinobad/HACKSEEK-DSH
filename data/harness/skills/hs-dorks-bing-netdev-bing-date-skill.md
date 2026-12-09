@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-date-skill
 description: "[BING] 网络设备管理面 —— Bing × 时间窗口｜# [BING] 网络设备管理面 —— Bing × 时间窗口"
 metadata:

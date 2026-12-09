@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-email-harvest-collect
 description: "OSINT：邮箱收集（收集）｜OSINT：邮箱收集（收集）｜开源情报·收集阶段｜邮箱收集 — 收集"
 metadata:

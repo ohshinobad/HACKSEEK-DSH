@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-exclude-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 排除噪声｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 排除噪声"
 metadata:

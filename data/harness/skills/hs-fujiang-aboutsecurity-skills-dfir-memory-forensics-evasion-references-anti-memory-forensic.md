@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-memory-forensics-evasion-references-anti-memory-forensic
 description: "反内存取证技术实现细节｜# 反内存取证技术实现细节"
 metadata:

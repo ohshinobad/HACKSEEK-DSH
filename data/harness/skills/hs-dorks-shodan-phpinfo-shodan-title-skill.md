@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-title-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 标题聚焦｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 标题聚焦"
 metadata:

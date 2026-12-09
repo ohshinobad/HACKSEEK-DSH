@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-hub-wireless-sniff-skill
 description: "[MQTT] 智能家居中枢 设备 × MQTT × 无线嗅探｜# [MQTT] 智能家居中枢 设备 × MQTT × 无线嗅探"
 metadata:

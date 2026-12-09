@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-template-method-pattern-reference
 description: "Template Method - 参考实现｜# Template Method - 参考实现"
 metadata:

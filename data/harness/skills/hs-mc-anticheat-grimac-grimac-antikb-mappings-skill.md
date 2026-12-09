@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-antikb-mappings-skill
 description: "[GRIMAC] 击退规避 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 击退规避 × GrimAC × MCP/Yarn 映射"
 metadata:

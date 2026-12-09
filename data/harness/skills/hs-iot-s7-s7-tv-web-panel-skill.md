@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-tv-web-panel-skill
 description: "[S7] 智能电视/盒子 设备 × Siemens S7 × Web 面板渗透｜# [S7] 智能电视/盒子 设备 × Siemens S7 × Web 面板渗透"
 metadata:

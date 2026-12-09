@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-number-encrypt-skill
 description: "[BYTECODE-VIEWER] 数字常量混淆 处理 BOZO 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 数字常量混淆 处理 BOZO 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-bozo-control-flow-skill
 description: "[PROCYON] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原｜# [PROCYON] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

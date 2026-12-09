@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 截图筛选｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 截图筛选"
 metadata:

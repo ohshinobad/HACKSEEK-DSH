@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-ci-cd-pipeline-reference
 description: "CI/CD流水线参考文档｜# CI/CD流水线参考文档"
 metadata:

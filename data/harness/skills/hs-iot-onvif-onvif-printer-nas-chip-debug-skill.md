@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-printer-nas-chip-debug-skill
 description: "[ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 芯片级调试接口｜# [ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 芯片级调试接口"
 metadata:

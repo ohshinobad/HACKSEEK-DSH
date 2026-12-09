@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fastblock-java-agent-hook-skill
 description: "[NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

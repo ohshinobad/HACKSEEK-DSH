@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-mfa-fatigue-rule
 description: "蓝队检测：MFA 疲劳轰炸（规则）｜蓝队检测：MFA 疲劳轰炸（规则）｜蓝队检测·检测规则阶段｜MFA 疲劳轰炸 — 检测规则"
 metadata:

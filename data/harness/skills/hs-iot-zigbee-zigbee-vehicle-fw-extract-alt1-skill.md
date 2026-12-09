@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-fw-extract-alt1-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 固件提取｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 固件提取"
 metadata:

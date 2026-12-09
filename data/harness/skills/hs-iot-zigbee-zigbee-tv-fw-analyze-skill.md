@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-fw-analyze-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 固件分析｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 固件分析"
 metadata:

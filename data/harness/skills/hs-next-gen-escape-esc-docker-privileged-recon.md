@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-docker-privileged-recon
 description: "沙箱与取证：特权容器逃逸（侦察）｜沙箱与取证：特权容器逃逸（侦察）｜沙箱与取证·侦察阶段｜特权容器逃逸 — 侦察"
 metadata:

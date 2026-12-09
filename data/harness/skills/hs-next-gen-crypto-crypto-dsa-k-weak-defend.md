@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-dsa-k-weak-defend
 description: "密码学：DSA/ElGamal k 重用（防御）｜密码学：DSA/ElGamal k 重用（防御）｜密码学攻击·防御阶段｜DSA/ElGamal k 重用 — 防御"
 metadata:

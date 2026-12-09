@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-ai-agent-code-generation-system
 description: "AI Agent编程技实战：从需求分析到可执行代码｜# AI Agent编程技实战：从需求分析到可执行代码"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-ipcam-hardware-spi-skill
 description: "[S7] 网络摄像头 设备 × Siemens S7 × SPI/I2C 总线嗅探｜# [S7] 网络摄像头 设备 × Siemens S7 × SPI/I2C 总线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-recursive-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 递归展开｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 递归展开"
 metadata:

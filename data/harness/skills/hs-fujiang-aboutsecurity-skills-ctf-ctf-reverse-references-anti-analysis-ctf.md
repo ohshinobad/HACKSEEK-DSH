@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-anti-analysis-ctf
 description: "CTF Reverse - Anti-Analysis CTF Writeups｜# CTF Reverse - Anti-Analysis CTF Writeups"
 metadata:

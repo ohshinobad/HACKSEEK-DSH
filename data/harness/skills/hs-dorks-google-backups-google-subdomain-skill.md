@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-subdomain-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 子域变体｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 子域变体"
 metadata:

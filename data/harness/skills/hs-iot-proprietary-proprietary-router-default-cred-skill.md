@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-default-cred-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 默认凭据"
 metadata:

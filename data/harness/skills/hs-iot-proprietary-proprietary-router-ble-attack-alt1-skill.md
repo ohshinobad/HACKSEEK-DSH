@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-ble-attack-alt1-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 蓝牙攻击"
 metadata:

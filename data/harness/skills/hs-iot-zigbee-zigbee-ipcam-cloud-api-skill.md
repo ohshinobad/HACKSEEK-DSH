@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-cloud-api-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 云端 API 滥用"
 metadata:

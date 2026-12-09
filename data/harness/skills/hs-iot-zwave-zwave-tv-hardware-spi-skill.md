@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-tv-hardware-spi-skill
 description: "[ZWAVE] 智能电视/盒子 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 智能电视/盒子 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

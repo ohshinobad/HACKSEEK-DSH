@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-legacy-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 老旧系统｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 老旧系统"
 metadata:

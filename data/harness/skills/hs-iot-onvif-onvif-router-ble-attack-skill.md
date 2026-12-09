@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-router-ble-attack-skill
 description: "[ONVIF] 路由器 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 路由器 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

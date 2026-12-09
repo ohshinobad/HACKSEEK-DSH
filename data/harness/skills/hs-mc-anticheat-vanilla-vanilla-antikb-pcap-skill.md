@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-antikb-pcap-skill
 description: "[VANILLA] 击退规避 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 击退规避 × Vanilla 服务端 × 抓包分析"
 metadata:

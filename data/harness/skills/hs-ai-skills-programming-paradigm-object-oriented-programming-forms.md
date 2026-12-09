@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-object-oriented-programming-forms
 description: "面向对象编程 - 诊断与规划表｜# 面向对象编程 - 诊断与规划表"
 metadata:

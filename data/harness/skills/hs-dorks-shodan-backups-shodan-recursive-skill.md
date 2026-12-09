@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-recursive-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 递归展开｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 递归展开"
 metadata:

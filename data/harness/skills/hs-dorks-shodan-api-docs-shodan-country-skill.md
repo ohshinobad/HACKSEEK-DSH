@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-api-docs-shodan-country-skill
 description: "[SHODAN] API 文档（可测未授权接口） —— Shodan × 限定国家/地区｜# [SHODAN] API 文档（可测未授权接口） —— Shodan × 限定国家/地区"
 metadata:

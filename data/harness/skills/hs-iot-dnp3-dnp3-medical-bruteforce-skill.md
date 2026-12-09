@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-medical-bruteforce-skill
 description: "[DNP3] 医疗设备 设备 × DNP3 × 服务爆破｜# [DNP3] 医疗设备 设备 × DNP3 × 服务爆破"
 metadata:

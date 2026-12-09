@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-icon-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 图标指纹｜# [GOOGLE] 网络设备管理面 —— Google × 图标指纹"
 metadata:

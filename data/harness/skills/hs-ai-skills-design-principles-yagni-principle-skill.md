@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-yagni-principle-skill
 description: "YAGNI 原则 (You Aren't Gonna Need It)｜You Aren't Gonna Need It - 不要实现当前不需要的功能。专注于当前需求，避免推测性设计。"
 metadata:

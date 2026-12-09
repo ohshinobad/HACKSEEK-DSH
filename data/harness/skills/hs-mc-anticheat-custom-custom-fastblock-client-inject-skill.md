@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fastblock-client-inject-skill
 description: "[CUSTOM] 快速挖/放 × 自研反作弊 × 客户端注入｜# [CUSTOM] 快速挖/放 × 自研反作弊 × 客户端注入"
 metadata:

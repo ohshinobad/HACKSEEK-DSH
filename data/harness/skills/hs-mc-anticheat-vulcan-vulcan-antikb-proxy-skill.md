@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-antikb-proxy-skill
 description: "[VULCAN] 击退规避 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 击退规避 × Vulcan × Velocity/BungeeCord"
 metadata:

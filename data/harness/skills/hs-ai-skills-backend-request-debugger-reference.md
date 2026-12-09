@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-request-debugger-reference
 description: "请求调试器参考文档｜# 请求调试器参考文档"
 metadata:

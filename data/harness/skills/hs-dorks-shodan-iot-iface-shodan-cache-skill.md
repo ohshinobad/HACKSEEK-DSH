@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-cache-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 缓存视角｜# [SHODAN] IoT 设备接口 —— Shodan × 缓存视角"
 metadata:

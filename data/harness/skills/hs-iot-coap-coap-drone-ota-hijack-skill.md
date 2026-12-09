@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-ota-hijack-skill
 description: "[COAP] 无人机 设备 × CoAP × OTA 升级劫持｜# [COAP] 无人机 设备 × CoAP × OTA 升级劫持"
 metadata:

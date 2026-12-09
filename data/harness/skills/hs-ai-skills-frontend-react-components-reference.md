@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-react-components-reference
 description: "React组件技术参考｜# React组件技术参考"
 metadata:

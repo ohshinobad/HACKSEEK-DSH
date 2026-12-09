@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-proto-reverse-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 无人机 设备 × Modbus TCP × 协议逆向"
 metadata:

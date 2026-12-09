@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-nestjs-architecture-reference
 description: "NestJS架构技术参考｜# NestJS架构技术参考"
 metadata:

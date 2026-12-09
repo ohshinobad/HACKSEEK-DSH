@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-ble-attack-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

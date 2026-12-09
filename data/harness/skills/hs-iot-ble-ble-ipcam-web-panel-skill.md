@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-web-panel-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

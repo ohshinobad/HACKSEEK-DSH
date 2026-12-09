@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-web-panel-skill
 description: "[HART] 可穿戴设备 设备 × HART × Web 面板渗透｜# [HART] 可穿戴设备 设备 × HART × Web 面板渗透"
 metadata:

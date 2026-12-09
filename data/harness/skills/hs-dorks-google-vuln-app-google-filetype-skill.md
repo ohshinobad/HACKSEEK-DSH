@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-vuln-app-google-filetype-skill
 description: "[GOOGLE] 已知漏洞版本应用（对版本号打） —— Google × 文件类型组合｜# [GOOGLE] 已知漏洞版本应用（对版本号打） —— Google × 文件类型组合"
 metadata:

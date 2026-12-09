@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-icon-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 图标指纹｜# [GOOGLE] 报错页信息泄露 —— Google × 图标指纹"
 metadata:

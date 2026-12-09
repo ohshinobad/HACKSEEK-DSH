@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-proguard-number-encrypt-skill
 description: "[GHIDRA] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [GHIDRA] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

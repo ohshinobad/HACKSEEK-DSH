@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-reach-source-audit-skill
 description: "[MATRIX] 攻击距离建模 × Matrix × 反作弊源码审计｜# [MATRIX] 攻击距离建模 × Matrix × 反作弊源码审计"
 metadata:

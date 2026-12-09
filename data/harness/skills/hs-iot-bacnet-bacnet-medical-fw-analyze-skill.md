@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-fw-analyze-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 固件分析｜# [BACNET] 医疗设备 设备 × BACnet × 固件分析"
 metadata:

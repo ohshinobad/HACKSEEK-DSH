@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-sensor-gw-bruteforce-skill
 description: "[ZWAVE] 传感器网关 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 传感器网关 设备 × Z-Wave × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-quake-360-collect
 description: "OSINT：Quake 测绘（收集）｜OSINT：Quake 测绘（收集）｜开源情报·收集阶段｜Quake 测绘 — 收集"
 metadata:

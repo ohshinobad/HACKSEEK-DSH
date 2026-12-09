@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-subdomain-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 子域变体｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 子域变体"
 metadata:

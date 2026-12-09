@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-legacy-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 老旧系统｜# [GOOGLE] 网络设备管理面 —— Google × 老旧系统"
 metadata:

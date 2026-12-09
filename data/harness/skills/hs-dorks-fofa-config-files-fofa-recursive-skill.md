@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-recursive-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 递归展开｜# [FOFA] 配置文件暴露 —— FOFA × 递归展开"
 metadata:

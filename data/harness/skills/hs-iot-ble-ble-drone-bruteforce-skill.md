@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-bruteforce-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 无人机 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

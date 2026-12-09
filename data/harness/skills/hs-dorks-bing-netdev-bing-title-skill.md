@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-title-skill
 description: "[BING] 网络设备管理面 —— Bing × 标题聚焦｜# [BING] 网络设备管理面 —— Bing × 标题聚焦"
 metadata:

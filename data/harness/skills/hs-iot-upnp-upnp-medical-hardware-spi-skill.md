@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-hardware-spi-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × SPI/I2C 总线嗅探｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × SPI/I2C 总线嗅探"
 metadata:

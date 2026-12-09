@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-antikb-packet-lib-skill
 description: "[VULCAN] 击退规避 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 击退规避 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

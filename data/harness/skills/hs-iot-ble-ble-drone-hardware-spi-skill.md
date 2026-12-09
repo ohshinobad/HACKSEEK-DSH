@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-hardware-spi-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探｜# [BLE] 无人机 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探"
 metadata:

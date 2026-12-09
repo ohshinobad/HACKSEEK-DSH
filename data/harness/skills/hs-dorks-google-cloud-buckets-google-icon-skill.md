@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-icon-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 图标指纹｜# [GOOGLE] 云存储桶枚举 —— Google × 图标指纹"
 metadata:

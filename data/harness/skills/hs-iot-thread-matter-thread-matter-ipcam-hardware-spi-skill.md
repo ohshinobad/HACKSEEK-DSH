@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-hardware-spi-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × SPI/I2C 总线嗅探｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × SPI/I2C 总线嗅探"
 metadata:

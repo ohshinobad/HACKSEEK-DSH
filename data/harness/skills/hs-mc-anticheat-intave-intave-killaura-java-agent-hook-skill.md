@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-killaura-java-agent-hook-skill
 description: "[INTAVE] KillAura 角度模拟 × Intave × Java Agent Hook｜# [INTAVE] KillAura 角度模拟 × Intave × Java Agent Hook"
 metadata:

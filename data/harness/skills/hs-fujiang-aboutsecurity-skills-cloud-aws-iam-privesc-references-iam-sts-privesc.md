@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-aws-iam-privesc-references-iam-sts-privesc
 description: "IAM/STS/Organizations 核心提权｜# IAM/STS/Organizations 核心提权"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-apk-decompile-harden
 description: "Android：APK 反编译与分析（加固）｜Android：APK 反编译与分析（加固）｜移动安全·加固阶段｜APK 反编译与分析 — 加固阶段实操手册"
 metadata:

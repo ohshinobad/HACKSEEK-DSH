@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-icon-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 图标指纹｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 图标指纹"
 metadata:

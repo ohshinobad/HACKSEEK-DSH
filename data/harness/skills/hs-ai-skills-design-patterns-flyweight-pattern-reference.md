@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-flyweight-pattern-reference
 description: "Flyweight 模式 - 完整参考实现｜# Flyweight 模式 - 完整参考实现"
 metadata:

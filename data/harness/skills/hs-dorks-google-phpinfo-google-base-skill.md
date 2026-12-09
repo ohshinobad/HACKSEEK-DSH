@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-base-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 基础查询｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 基础查询"
 metadata:

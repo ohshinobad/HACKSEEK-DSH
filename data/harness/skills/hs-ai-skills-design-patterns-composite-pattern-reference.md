@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-composite-pattern-reference
 description: "Composite - 完整参考实现｜# Composite - 完整参考实现"
 metadata:

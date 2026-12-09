@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-remote-control-insp-plain-linked
 description: "IRC 命令通道对抗：远控功能（文件/截屏/键盘） · InspIRCd 3 / 明文 / 多服务器链路｜IRC 命令通道对抗：远控功能（文件/截屏/键盘） · InspIRCd 3 / 明文 / 多服务器链路｜IRC攻防·C2对抗阶段｜远控功能（文件/截屏/键盘） —— InspIRCd 3 / 明文 / 多服务器链路实测"
 metadata:

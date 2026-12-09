@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-humanization-mod-dev-skill
 description: "[NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

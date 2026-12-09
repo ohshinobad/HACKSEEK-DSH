@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-hardware-spi-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × SPI/I2C 总线嗅探｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × SPI/I2C 总线嗅探"
 metadata:

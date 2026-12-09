@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-supply-chain-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 无人机 设备 × Zigbee × 供应链固件后门"
 metadata:

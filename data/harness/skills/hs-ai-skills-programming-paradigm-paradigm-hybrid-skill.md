@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-paradigm-hybrid-skill
 description: "范式混合 (Paradigm Hybrid)｜在同一项目中结合多种编程范式的优势，根据场景选择最合适的范式。"
 metadata:

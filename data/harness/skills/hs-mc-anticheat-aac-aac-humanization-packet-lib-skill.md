@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-packet-lib-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

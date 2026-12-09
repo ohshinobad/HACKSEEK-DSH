@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-hub-bruteforce-skill
 description: "[COAP] 智能家居中枢 设备 × CoAP × 服务爆破｜# [COAP] 智能家居中枢 设备 × CoAP × 服务爆破"
 metadata:

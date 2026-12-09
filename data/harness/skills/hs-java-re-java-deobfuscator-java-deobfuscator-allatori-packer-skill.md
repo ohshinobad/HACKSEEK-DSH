@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-allatori-packer-skill
 description: "[JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

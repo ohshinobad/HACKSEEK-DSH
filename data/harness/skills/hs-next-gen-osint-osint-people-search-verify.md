@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-people-search-verify
 description: "OSINT：人员信息聚合（验证）｜OSINT：人员信息聚合（验证）｜开源情报·验证阶段｜人员信息聚合 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-screenshot-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 截图筛选｜# [FOFA] 摄像头实时画面 —— FOFA × 截图筛选"
 metadata:

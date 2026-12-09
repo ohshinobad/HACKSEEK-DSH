@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-bruteforce-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 服务爆破｜# [HART] 工控 PLC/SCADA 设备 × HART × 服务爆破"
 metadata:

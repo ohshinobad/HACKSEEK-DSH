@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-ble-attack-skill
 description: "[BACNET] 无人机 设备 × BACnet × 蓝牙攻击｜# [BACNET] 无人机 设备 × BACnet × 蓝牙攻击"
 metadata:

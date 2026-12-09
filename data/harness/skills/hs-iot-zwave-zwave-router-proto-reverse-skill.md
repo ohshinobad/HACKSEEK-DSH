@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-proto-reverse-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 路由器 设备 × Z-Wave × 协议逆向"
 metadata:

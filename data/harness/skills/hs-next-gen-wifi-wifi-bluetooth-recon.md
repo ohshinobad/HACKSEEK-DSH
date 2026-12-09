@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-bluetooth-recon
 description: "无线：蓝牙攻击面（侦察）｜无线：蓝牙攻击面（侦察）｜无线与网络·侦察阶段｜蓝牙攻击面 — 侦察手册"
 metadata:

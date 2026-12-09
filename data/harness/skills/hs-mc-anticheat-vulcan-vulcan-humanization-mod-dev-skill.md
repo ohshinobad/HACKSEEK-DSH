@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-mod-dev-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 全面拟人化 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-golden-ticket-hunt
 description: "蓝队狩猎：黄金票据检测（狩猎）｜蓝队狩猎：黄金票据检测（狩猎）｜蓝队检测·威胁狩猎阶段｜黄金票据检测 — 威胁狩猎"
 metadata:

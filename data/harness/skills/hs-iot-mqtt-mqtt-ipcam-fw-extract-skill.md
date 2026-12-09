@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-fw-extract-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 固件提取｜# [MQTT] 网络摄像头 设备 × MQTT × 固件提取"
 metadata:

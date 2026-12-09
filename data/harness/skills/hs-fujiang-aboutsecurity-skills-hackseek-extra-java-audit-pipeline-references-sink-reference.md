@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-audit-pipeline-references-sink-reference
 description: "Java 危险函数分类速查表｜# Java 危险函数分类速查表"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-security-scanner-skill
 description: "安全扫描器技能｜当扫描代码安全问题时，检测漏洞，分析安全。识别代码中的安全问题和漏洞。"
 metadata:

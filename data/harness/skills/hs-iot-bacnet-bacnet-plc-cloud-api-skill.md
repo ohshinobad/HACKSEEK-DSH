@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-cloud-api-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 云端 API 滥用｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 云端 API 滥用"
 metadata:

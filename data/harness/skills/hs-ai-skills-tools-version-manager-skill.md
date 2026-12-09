@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-version-manager-skill
 description: "版本管理器技能｜当管理版本时，分析版本号，优化发布流程，解决依赖冲突。验证版本规范，设计发布策略，和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-附录-最佳实践
 description: "附录：Claude Code 最佳实践｜# 附录：Claude Code 最佳实践"
 metadata:

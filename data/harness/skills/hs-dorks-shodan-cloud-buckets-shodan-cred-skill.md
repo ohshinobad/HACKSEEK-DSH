@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-cred-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 凭据联动｜# [SHODAN] 云存储桶枚举 —— Shodan × 凭据联动"
 metadata:

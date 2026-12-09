@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-exclude-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 排除噪声｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 排除噪声"
 metadata:

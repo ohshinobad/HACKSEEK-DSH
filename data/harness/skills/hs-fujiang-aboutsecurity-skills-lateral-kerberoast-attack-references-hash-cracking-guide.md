@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-kerberoast-attack-references-hash-cracking-guide
 description: "密码破解进阶指南｜# 密码破解进阶指南"
 metadata:

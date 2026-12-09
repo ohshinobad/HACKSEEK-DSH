@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-dry-principle-forms
 description: "DRY原则 - 诊断与规划表｜# DRY原则 - 诊断与规划表"
 metadata:

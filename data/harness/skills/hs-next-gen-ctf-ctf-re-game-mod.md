@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-game-mod
 description: "CTF·逆向：游戏修改器题（解法）｜CTF·逆向：游戏修改器题（解法）｜CTF实战·解题阶段｜游戏修改器题 — 标准解法链"
 metadata:

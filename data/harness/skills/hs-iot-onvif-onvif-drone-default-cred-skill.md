@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-default-cred-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × 默认凭据｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × 默认凭据"
 metadata:

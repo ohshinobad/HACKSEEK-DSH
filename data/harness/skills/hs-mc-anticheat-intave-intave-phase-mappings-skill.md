@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-mappings-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × MCP/Yarn 映射｜# [INTAVE] 穿墙/幽灵 × Intave × MCP/Yarn 映射"
 metadata:

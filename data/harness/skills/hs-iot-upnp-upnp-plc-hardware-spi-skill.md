@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-hardware-spi-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × SPI/I2C 总线嗅探｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × SPI/I2C 总线嗅探"
 metadata:

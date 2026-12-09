@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-triage-collect-recon
 description: "沙箱与取证：取证快速采集（侦察）｜沙箱与取证：取证快速采集（侦察）｜沙箱与取证·侦察阶段｜取证快速采集 — 侦察"
 metadata:

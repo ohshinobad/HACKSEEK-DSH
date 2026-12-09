@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-emails-bing-or-chain-skill
 description: "[BING] 邮箱/账号列表（合规红线） —— Bing × 同义扩展｜# [BING] 邮箱/账号列表（合规红线） —— Bing × 同义扩展"
 metadata:

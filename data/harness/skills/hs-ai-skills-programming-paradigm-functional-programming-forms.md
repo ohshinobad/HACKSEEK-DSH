@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-functional-programming-forms
 description: "函数式编程 - 诊断与规划表｜# 函数式编程 - 诊断与规划表"
 metadata:

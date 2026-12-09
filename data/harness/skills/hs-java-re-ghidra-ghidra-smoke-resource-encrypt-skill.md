@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-smoke-resource-encrypt-skill
 description: "[GHIDRA] 资源/配置加密还原 处理 SMOKE 混淆 —— Java Agent Hook｜# [GHIDRA] 资源/配置加密还原 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

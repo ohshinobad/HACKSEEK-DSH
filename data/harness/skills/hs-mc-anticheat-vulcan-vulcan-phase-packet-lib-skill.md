@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-phase-packet-lib-skill
 description: "[VULCAN] 穿墙/幽灵 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 穿墙/幽灵 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

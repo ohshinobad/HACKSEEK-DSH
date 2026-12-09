@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-api-validator-skill
 description: "API验证器技能｜当验证API实现、检查REST约定、分析API设计或调试API问题时使用。验证API结构、设计和最佳实践。"
 metadata:

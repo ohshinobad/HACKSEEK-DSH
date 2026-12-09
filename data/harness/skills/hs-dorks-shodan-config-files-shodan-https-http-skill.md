@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-https-http-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 协议变体｜# [SHODAN] 配置文件暴露 —— Shodan × 协议变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-hardware-spi-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 智能电视/盒子 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

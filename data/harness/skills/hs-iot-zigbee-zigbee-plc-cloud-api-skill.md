@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-cloud-api-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 云端 API 滥用"
 metadata:

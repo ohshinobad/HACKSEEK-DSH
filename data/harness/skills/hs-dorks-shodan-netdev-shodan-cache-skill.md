@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-cache-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 缓存视角｜# [SHODAN] 网络设备管理面 —— Shodan × 缓存视角"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-autoclicker-proxy-skill
 description: "[NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

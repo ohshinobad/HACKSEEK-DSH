@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-scaffold-mod-dev-skill
 description: "[CUSTOM] 自动搭路 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 自动搭路 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

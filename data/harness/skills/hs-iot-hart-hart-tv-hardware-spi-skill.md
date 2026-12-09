@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-hardware-spi-skill
 description: "[HART] 智能电视/盒子 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 智能电视/盒子 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

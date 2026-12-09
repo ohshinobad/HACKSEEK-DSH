@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-cred-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 凭据联动｜# [FOFA] 摄像头实时画面 —— FOFA × 凭据联动"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-movement-sim-source-audit-skill
 description: "[GRIMAC] 移动模拟 × GrimAC × 反作弊源码审计｜# [GRIMAC] 移动模拟 × GrimAC × 反作弊源码审计"
 metadata:

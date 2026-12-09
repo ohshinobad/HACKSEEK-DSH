@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-cloud-api-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

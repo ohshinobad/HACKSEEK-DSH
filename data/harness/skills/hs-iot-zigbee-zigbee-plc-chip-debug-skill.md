@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-chip-debug-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 芯片级调试接口"
 metadata:

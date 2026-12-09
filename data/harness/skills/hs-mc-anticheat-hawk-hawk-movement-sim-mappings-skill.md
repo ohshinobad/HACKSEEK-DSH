@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-movement-sim-mappings-skill
 description: "[HAWK] 移动模拟 × Hawk × MCP/Yarn 映射｜# [HAWK] 移动模拟 × Hawk × MCP/Yarn 映射"
 metadata:

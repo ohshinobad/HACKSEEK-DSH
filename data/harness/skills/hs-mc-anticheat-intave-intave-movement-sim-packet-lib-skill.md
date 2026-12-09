@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-movement-sim-packet-lib-skill
 description: "[INTAVE] 移动模拟 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 移动模拟 × Intave × ProtocolLib/PacketEvents"
 metadata:

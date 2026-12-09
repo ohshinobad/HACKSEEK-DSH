@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-clickgui-packet
 description: "ClickGUI（界面框架）：C0x 包序、事务与延迟补偿，含实现步骤、代码骨架与验证方法。"
 metadata:

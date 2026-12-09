@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-port-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 端口组合｜# [BING] API 文档（可测未授权接口） —— Bing × 端口组合"
 metadata:

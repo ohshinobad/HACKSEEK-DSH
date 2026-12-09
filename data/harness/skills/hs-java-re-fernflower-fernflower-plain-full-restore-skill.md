@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-full-restore-skill
 description: "[FERNFLOWER] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原｜# [FERNFLOWER] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

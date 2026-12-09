@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-ota-hijack-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × OTA 升级劫持｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × OTA 升级劫持"
 metadata:

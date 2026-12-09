@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-bruteforce-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 无人机 设备 × Zigbee × 服务爆破"
 metadata:

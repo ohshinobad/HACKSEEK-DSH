@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-log-evasion-references-linux-log-evasion
 description: "Linux 日志系统与逃逸技术｜# Linux 日志系统与逃逸技术"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-lang-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 语言本地化｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 语言本地化"
 metadata:

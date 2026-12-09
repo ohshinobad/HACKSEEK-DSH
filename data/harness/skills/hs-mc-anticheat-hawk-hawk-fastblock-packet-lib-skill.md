@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-packet-lib-skill
 description: "[HAWK] 快速挖/放 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 快速挖/放 × Hawk × ProtocolLib/PacketEvents"
 metadata:

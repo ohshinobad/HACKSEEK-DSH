@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-auth-bypass-ctf
 description: "CTF·Web：认证绕过（解法）｜CTF·Web：认证绕过（解法）｜CTF实战·解题阶段｜认证绕过 — 标准解法链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-default-cred-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 默认凭据｜# [MQTT] 网络摄像头 设备 × MQTT × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-csu-gadget-variant
 description: "CTF·二进制：__libc_csu_init 通用链（变体）｜CTF·二进制：__libc_csu_init 通用链（变体）｜CTF实战·变体阶段｜__libc_csu_init 通用链 — 变体与进阶"
 metadata:

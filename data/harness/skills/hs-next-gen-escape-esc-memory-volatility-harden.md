@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-memory-volatility-harden
 description: "沙箱与取证：Volatility 内存分析（加固）｜沙箱与取证：Volatility 内存分析（加固）｜沙箱与取证·加固/归档阶段｜Volatility 内存分析 — 加固或归档"
 metadata:

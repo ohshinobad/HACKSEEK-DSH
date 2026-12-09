@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-dasho-license-skill
 description: "[DEX2JAR] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建｜# [DEX2JAR] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

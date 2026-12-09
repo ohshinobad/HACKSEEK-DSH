@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-screenshot-skill
 description: "[BING] 网络设备管理面 —— Bing × 截图筛选｜# [BING] 网络设备管理面 —— Bing × 截图筛选"
 metadata:

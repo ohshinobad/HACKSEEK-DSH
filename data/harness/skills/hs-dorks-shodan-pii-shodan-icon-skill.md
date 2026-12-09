@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-icon-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 图标指纹｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 图标指纹"
 metadata:

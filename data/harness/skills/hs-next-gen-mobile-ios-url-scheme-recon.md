@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-url-scheme-recon
 description: "iOS：URL Scheme 劫持（侦察）｜iOS：URL Scheme 劫持（侦察）｜移动安全·侦察阶段｜URL Scheme 劫持 — 侦察阶段实操手册"
 metadata:

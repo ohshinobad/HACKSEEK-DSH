@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-redteam-skill
 description: "Seagull Game Red-Team｜Red-team game-security force-start for ESP/overlay, external/kernel memory read, ACE/anti-cheat surface mapping, IL2CPP/native engine recovery, inject/manual-ma"
 metadata:

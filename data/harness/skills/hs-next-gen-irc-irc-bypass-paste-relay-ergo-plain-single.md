@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-paste-relay-ergo-plain-single
 description: "IRC 传输绕过：粘贴站中继绕过 · Ergo (soju) / 明文 / 单机｜IRC 传输绕过：粘贴站中继绕过 · Ergo (soju) / 明文 / 单机｜IRC攻防·绕过阶段｜粘贴站中继绕过 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

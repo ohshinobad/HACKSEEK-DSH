@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-plain-anti-debug-skill
 description: "[DEX2JAR] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原｜# [DEX2JAR] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

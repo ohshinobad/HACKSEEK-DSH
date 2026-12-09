@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-web-panel-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × Web 面板渗透｜# [BACNET] 车联网 TBox 设备 × BACnet × Web 面板渗透"
 metadata:

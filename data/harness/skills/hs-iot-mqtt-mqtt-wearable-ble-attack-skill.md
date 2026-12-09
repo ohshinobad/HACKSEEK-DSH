@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-ble-attack-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 蓝牙攻击｜# [MQTT] 可穿戴设备 设备 × MQTT × 蓝牙攻击"
 metadata:

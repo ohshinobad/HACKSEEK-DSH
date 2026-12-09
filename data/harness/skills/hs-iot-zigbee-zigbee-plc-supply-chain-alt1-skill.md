@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-supply-chain-alt1-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 供应链固件后门"
 metadata:

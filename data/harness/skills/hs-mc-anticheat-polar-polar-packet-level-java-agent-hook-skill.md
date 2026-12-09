@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-java-agent-hook-skill
 description: "[POLAR] 数据包级操作 × Polar × Java Agent Hook｜# [POLAR] 数据包级操作 × Polar × Java Agent Hook"
 metadata:

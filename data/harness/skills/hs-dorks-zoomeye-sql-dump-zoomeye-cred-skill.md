@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-cred-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 凭据联动｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 凭据联动"
 metadata:

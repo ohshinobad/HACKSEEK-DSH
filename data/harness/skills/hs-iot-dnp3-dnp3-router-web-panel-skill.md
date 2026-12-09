@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-router-web-panel-skill
 description: "[DNP3] 路由器 设备 × DNP3 × Web 面板渗透｜# [DNP3] 路由器 设备 × DNP3 × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-jwt-authentication-reference
 description: "JWT认证参考文档｜# JWT认证参考文档"
 metadata:

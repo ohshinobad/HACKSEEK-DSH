@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-antikb-java-agent-hook-skill
 description: "[HAWK] 击退规避 × Hawk × Java Agent Hook｜# [HAWK] 击退规避 × Hawk × Java Agent Hook"
 metadata:

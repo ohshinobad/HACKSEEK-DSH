@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-chip-debug-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 芯片级调试接口｜# [BACNET] 车联网 TBox 设备 × BACnet × 芯片级调试接口"
 metadata:

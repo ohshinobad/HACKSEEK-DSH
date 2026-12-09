@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-pcap-skill
 description: "[MATRIX] 平滑转向 × Matrix × 抓包分析｜# [MATRIX] 平滑转向 × Matrix × 抓包分析"
 metadata:

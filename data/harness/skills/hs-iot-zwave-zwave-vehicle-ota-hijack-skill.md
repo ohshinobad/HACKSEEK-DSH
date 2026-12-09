@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-ota-hijack-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × OTA 升级劫持"
 metadata:

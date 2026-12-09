@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-hardware-spi-skill
 description: "[MQTT] 无人机 设备 × MQTT × SPI/I2C 总线嗅探｜# [MQTT] 无人机 设备 × MQTT × SPI/I2C 总线嗅探"
 metadata:

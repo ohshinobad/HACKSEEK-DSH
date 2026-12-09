@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-ipc-components-attack
 description: "Android：IPC 组件滥用（利用）｜Android：IPC 组件滥用（利用）｜移动安全·攻击阶段｜IPC 组件滥用 — 利用阶段实操手册"
 metadata:

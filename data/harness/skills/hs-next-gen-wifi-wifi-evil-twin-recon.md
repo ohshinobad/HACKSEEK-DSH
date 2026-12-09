@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-evil-twin-recon
 description: "无线： Evil Twin 双胞胎 AP（侦察）｜无线： Evil Twin 双胞胎 AP（侦察）｜无线与网络·侦察阶段｜ Evil Twin 双胞胎 AP — 侦察手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-web-panel-alt1-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 无人机 设备 × RFID/NFC × Web 面板渗透"
 metadata:

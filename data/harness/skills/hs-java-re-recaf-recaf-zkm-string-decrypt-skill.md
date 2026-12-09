@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-zkm-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [RECAF] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

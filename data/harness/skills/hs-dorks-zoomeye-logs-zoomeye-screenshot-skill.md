@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 截图筛选｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 截图筛选"
 metadata:

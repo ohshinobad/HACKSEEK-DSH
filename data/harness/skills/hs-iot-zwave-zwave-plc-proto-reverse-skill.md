@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-proto-reverse-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 协议逆向"
 metadata:

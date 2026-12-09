@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-antikb-source-audit-skill
 description: "[WATCHDOG] 击退规避 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 击退规避 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

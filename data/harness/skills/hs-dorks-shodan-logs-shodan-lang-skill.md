@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-lang-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 语言本地化｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 语言本地化"
 metadata:

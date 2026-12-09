@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-event-bus-testing
 description: "EventBus（事件总线）：单机复现、日志与对比基线，含实现步骤、代码骨架与验证方法。"
 metadata:

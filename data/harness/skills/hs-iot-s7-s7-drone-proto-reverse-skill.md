@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-drone-proto-reverse-skill
 description: "[S7] 无人机 设备 × Siemens S7 × 协议逆向｜# [S7] 无人机 设备 × Siemens S7 × 协议逆向"
 metadata:

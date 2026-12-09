@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-cgroup-release-agent-harden
 description: "沙箱与取证：cgroup 逃逸链（加固）｜沙箱与取证：cgroup 逃逸链（加固）｜沙箱与取证·加固/归档阶段｜cgroup 逃逸链 — 加固或归档"
 metadata:

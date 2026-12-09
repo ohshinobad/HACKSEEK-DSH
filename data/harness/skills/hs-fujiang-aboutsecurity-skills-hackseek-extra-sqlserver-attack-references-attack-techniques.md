@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sqlserver-attack-references-attack-techniques
 description: "SQL Server 攻击技术参考｜# SQL Server 攻击技术参考"
 metadata:

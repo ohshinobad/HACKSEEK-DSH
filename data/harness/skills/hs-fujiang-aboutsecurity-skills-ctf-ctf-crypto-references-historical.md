@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-historical
 description: "CTF Crypto - Historical Ciphers｜# CTF Crypto - Historical Ciphers"
 metadata:

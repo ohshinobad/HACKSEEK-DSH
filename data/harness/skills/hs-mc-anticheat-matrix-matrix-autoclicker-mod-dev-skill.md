@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-mod-dev-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] AutoClicker 随机化 × Matrix × Fabric/Forge Mod 开发"
 metadata:

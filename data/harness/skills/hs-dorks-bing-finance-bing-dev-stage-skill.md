@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-finance-bing-dev-stage-skill
 description: "[BING] 财务文档（合规红线：仅授权目标） —— Bing × 开发环境｜# [BING] 财务文档（合规红线：仅授权目标） —— Bing × 开发环境"
 metadata:

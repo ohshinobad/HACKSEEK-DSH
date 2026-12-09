@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-tv-web-panel-skill
 description: "[MQTT] 智能电视/盒子 设备 × MQTT × Web 面板渗透｜# [MQTT] 智能电视/盒子 设备 × MQTT × Web 面板渗透"
 metadata:

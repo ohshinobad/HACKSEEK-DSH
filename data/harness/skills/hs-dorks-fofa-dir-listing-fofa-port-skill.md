@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-port-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 端口组合｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 端口组合"
 metadata:

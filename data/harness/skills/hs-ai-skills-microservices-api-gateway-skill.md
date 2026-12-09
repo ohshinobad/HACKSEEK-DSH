@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-gateway-skill
 description: "API网关设计技能｜当设计API网关时，分析路由策略，优化性能负载，解决安全问题。验证网关架构，设计统一入口，和最佳实践。"
 metadata:

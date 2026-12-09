@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-title-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 标题聚焦｜# [GOOGLE] 云存储桶枚举 —— Google × 标题聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-checklist-zh-cn
 description: "Checklist｜# Checklist"
 metadata:

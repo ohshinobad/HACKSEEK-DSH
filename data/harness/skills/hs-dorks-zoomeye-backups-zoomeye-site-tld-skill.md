@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 限定站点/域"
 metadata:

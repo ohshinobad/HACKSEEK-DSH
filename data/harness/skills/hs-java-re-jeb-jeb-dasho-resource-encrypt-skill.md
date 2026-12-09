@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-dasho-resource-encrypt-skill
 description: "[JEB] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建｜# [JEB] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

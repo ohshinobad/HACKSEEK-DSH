@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: js-reverse
 description: "JavaScript reverse engineering: obfuscation recovery, signature/HMAC location, browser environment patching, and frontend crypto extraction."
 ---

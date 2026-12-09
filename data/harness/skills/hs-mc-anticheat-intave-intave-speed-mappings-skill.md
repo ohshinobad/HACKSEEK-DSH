@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-mappings-skill
 description: "[INTAVE] 速度控制 × Intave × MCP/Yarn 映射｜# [INTAVE] 速度控制 × Intave × MCP/Yarn 映射"
 metadata:

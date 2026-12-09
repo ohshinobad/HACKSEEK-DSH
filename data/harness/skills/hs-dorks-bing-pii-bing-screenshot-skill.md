@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-screenshot-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 截图筛选｜# [BING] 个人信息表格（合规红线） —— Bing × 截图筛选"
 metadata:

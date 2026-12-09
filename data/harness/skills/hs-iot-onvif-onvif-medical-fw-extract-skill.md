@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-medical-fw-extract-skill
 description: "[ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 固件提取｜# [ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 固件提取"
 metadata:

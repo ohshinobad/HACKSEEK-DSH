@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-smoke-poison-skill
 description: "[DEX2JAR] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原｜# [DEX2JAR] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

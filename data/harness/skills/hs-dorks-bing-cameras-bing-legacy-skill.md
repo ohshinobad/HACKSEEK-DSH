@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-legacy-skill
 description: "[BING] 摄像头实时画面 —— Bing × 老旧系统｜# [BING] 摄像头实时画面 —— Bing × 老旧系统"
 metadata:

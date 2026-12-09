@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-stringer-packer-skill
 description: "[BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原"
 metadata:

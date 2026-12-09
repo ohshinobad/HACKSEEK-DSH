@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-anti-debug-skill
 description: "[RECAF] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试｜# [RECAF] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试"
 metadata:

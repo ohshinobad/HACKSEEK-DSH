@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-proto-reverse-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-autoclicker-client-inject-skill
 description: "[POLAR] AutoClicker 随机化 × Polar × 客户端注入｜# [POLAR] AutoClicker 随机化 × Polar × 客户端注入"
 metadata:

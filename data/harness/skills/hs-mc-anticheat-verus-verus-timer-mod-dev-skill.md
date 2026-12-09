@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-timer-mod-dev-skill
 description: "[VERUS] 定时器/Tick 加速 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 定时器/Tick 加速 × Verus × Fabric/Forge Mod 开发"
 metadata:

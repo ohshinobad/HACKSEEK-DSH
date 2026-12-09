@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-resource-encrypt-skill
 description: "[BYTECODE-VIEWER] 资源/配置加密还原 处理 YGUARD 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 资源/配置加密还原 处理 YGUARD 混淆 —— 动态调试"
 metadata:

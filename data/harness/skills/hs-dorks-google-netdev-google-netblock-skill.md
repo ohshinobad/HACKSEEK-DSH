@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-netblock-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 网段聚焦｜# [GOOGLE] 网络设备管理面 —— Google × 网段聚焦"
 metadata:

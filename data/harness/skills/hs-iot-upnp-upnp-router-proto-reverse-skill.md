@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-proto-reverse-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 路由器 设备 × UPnP/SSDP × 协议逆向"
 metadata:

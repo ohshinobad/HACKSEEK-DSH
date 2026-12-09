@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-fastapi-setup-forms
 description: "FastAPI高性能API参数配置表单｜# FastAPI高性能API参数配置表单"
 metadata:

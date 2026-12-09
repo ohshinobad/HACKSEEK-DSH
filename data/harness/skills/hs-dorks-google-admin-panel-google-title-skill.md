@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-title-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 标题聚焦｜# [GOOGLE] 管理后台入口 —— Google × 标题聚焦"
 metadata:

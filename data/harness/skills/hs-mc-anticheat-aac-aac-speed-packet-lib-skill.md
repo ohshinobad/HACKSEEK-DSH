@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-speed-packet-lib-skill
 description: "[AAC] 速度控制 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] 速度控制 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

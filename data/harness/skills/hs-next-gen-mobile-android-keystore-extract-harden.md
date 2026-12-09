@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-keystore-extract-harden
 description: "Android：密钥与令牌提取（加固）｜Android：密钥与令牌提取（加固）｜移动安全·加固阶段｜密钥与令牌提取 — 加固阶段实操手册"
 metadata:

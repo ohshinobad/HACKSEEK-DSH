@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-firmware-re
 description: "CTF·逆向：固件逆向题（解法）｜CTF·逆向：固件逆向题（解法）｜CTF实战·解题阶段｜固件逆向题 — 标准解法链"
 metadata:

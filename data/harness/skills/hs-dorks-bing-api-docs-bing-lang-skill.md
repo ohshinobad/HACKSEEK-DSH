@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-lang-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 语言本地化｜# [BING] API 文档（可测未授权接口） —— Bing × 语言本地化"
 metadata:

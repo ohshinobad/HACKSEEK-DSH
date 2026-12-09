@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-fw-analyze-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 固件分析｜# [ZWAVE] 无人机 设备 × Z-Wave × 固件分析"
 metadata:

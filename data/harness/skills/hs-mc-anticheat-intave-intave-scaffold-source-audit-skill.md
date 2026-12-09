@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-scaffold-source-audit-skill
 description: "[INTAVE] 自动搭路 × Intave × 反作弊源码审计｜# [INTAVE] 自动搭路 × Intave × 反作弊源码审计"
 metadata:

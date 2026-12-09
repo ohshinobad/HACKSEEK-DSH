@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-packet-level-proxy-skill
 description: "[VULCAN] 数据包级操作 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 数据包级操作 × Vulcan × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-movement-sim-java-agent-hook-skill
 description: "[VANILLA] 移动模拟 × Vanilla 服务端 × Java Agent Hook｜# [VANILLA] 移动模拟 × Vanilla 服务端 × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-site-tld-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 限定站点/域｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 限定站点/域"
 metadata:

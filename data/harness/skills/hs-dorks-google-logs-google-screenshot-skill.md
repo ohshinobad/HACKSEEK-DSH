@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-screenshot-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 截图筛选｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 截图筛选"
 metadata:

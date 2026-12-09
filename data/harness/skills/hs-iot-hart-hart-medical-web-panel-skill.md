@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-web-panel-skill
 description: "[HART] 医疗设备 设备 × HART × Web 面板渗透｜# [HART] 医疗设备 设备 × HART × Web 面板渗透"
 metadata:

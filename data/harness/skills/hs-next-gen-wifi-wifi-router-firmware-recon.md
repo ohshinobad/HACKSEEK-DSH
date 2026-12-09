@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-router-firmware-recon
 description: "无线：路由器固件分析（侦察）｜无线：路由器固件分析（侦察）｜无线与网络·侦察阶段｜路由器固件分析 — 侦察手册"
 metadata:

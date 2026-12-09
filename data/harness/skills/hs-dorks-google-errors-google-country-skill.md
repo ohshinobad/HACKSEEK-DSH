@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-country-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 限定国家/地区｜# [GOOGLE] 报错页信息泄露 —— Google × 限定国家/地区"
 metadata:

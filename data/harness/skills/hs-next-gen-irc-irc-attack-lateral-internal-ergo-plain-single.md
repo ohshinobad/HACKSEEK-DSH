@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-lateral-internal-ergo-plain-single
 description: "IRC 服务端利用：内网横向（服务端为跳板） · Ergo (soju) / 明文 / 单机｜IRC 服务端利用：内网横向（服务端为跳板） · Ergo (soju) / 明文 / 单机｜IRC攻防·利用阶段｜内网横向（服务端为跳板） —— Ergo (soju) / 明文 / 单机实测"
 metadata:

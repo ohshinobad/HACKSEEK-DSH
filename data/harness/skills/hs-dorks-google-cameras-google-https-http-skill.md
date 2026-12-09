@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-https-http-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 协议变体｜# [GOOGLE] 摄像头实时画面 —— Google × 协议变体"
 metadata:

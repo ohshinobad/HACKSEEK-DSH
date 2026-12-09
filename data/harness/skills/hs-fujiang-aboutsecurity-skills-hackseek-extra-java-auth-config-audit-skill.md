@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-auth-config-audit-skill
 description: "Java 认证与配置安全源码审计｜|"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-cache-skill
 description: "[BING] 配置文件暴露 —— Bing × 缓存视角｜# [BING] 配置文件暴露 —— Bing × 缓存视角"
 metadata:

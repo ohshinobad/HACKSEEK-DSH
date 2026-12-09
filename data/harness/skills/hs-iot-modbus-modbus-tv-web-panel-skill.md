@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-tv-web-panel-skill
 description: "[MODBUS] 智能电视/盒子 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 智能电视/盒子 设备 × Modbus TCP × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-proguard-control-flow-skill
 description: "[JEB] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原｜# [JEB] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

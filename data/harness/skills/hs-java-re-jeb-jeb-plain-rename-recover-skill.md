@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-rename-recover-skill
 description: "[JEB] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建｜# [JEB] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-source-audit-skill
 description: "[INTAVE] 速度控制 × Intave × 反作弊源码审计｜# [INTAVE] 速度控制 × Intave × 反作弊源码审计"
 metadata:

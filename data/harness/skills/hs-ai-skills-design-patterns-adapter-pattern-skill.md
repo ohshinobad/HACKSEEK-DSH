@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-adapter-pattern-skill
 description: "适配器模式 (Adapter Pattern)｜将一个类的接口转换为客户端期望的另一个接口，解决不兼容问题。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-web-panel-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × Web 面板渗透"
 metadata:

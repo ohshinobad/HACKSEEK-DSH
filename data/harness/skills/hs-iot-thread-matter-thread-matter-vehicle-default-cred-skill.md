@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-default-cred-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-proto-reverse-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

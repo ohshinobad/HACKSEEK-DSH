@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-legacy-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 老旧系统｜# [FOFA] 管理后台入口 —— FOFA × 老旧系统"
 metadata:

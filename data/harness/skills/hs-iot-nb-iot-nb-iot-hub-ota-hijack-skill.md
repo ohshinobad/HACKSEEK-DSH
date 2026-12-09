@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-hub-ota-hijack-skill
 description: "[NB-IOT] 智能家居中枢 设备 × NB-IoT × OTA 升级劫持｜# [NB-IOT] 智能家居中枢 设备 × NB-IoT × OTA 升级劫持"
 metadata:

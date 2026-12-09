@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-speed-java-agent-hook-skill
 description: "[WATCHDOG] 速度控制 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] 速度控制 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

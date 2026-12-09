@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-reach-proxy-skill
 description: "[NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

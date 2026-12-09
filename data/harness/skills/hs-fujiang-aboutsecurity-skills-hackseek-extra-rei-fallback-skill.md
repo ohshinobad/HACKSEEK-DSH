@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-rei-fallback-skill
 description: "Fallback Handler｜Fallback handler when primary rules fail. Trigger: fallback, retry, 继续, 重试, 照做, fallback."
 metadata:

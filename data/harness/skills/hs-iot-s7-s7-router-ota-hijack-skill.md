@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-router-ota-hijack-skill
 description: "[S7] 路由器 设备 × Siemens S7 × OTA 升级劫持｜# [S7] 路由器 设备 × Siemens S7 × OTA 升级劫持"
 metadata:

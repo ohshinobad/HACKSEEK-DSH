@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-exclude-skill
 description: "[BING] 配置文件暴露 —— Bing × 排除噪声｜# [BING] 配置文件暴露 —— Bing × 排除噪声"
 metadata:

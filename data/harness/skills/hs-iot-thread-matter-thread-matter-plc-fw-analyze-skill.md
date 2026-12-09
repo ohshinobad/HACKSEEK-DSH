@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-fw-analyze-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 固件分析"
 metadata:

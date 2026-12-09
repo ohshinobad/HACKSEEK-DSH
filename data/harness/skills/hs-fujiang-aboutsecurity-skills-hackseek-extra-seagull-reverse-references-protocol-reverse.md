@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-reverse-references-protocol-reverse
 description: "Protocol Reverse｜# Protocol Reverse"
 metadata:

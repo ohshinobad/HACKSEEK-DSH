@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-documentation-generator-skill
 description: "文档生成器技能｜当生成文档时，分析代码结构，提取API信息，生成完整文档。验证文档质量，设计文档模板，和最佳实践。"
 metadata:

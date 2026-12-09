@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-screenshot-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 截图筛选｜# [FOFA] 网络设备管理面 —— FOFA × 截图筛选"
 metadata:

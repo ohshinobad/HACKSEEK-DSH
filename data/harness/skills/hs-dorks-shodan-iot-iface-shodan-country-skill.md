@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-country-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 限定国家/地区｜# [SHODAN] IoT 设备接口 —— Shodan × 限定国家/地区"
 metadata:

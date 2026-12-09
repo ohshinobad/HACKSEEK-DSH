@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-hardware-spi-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × SPI/I2C 总线嗅探｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × SPI/I2C 总线嗅探"
 metadata:

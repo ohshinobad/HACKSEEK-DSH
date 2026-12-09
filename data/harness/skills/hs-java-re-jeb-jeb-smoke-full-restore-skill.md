@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-smoke-full-restore-skill
 description: "[JEB] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位｜# [JEB] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

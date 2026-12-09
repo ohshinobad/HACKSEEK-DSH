@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-plain-anti-debug-skill
 description: "[PROCYON] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原｜# [PROCYON] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

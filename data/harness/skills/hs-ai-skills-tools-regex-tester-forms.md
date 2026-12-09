@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-regex-tester-forms
 description: "Regex 测试器配置表单｜# Regex 测试器配置表单"
 metadata:

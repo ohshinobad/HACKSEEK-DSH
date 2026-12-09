@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-humanization-packet-lib-skill
 description: "[VANILLA] 全面拟人化 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 全面拟人化 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

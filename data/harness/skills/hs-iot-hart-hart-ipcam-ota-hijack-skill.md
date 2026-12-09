@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-ota-hijack-skill
 description: "[HART] 网络摄像头 设备 × HART × OTA 升级劫持｜# [HART] 网络摄像头 设备 × HART × OTA 升级劫持"
 metadata:

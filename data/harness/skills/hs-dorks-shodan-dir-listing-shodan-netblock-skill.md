@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-netblock-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 网段聚焦｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 网段聚焦"
 metadata:

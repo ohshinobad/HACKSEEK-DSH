@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-performance-monitor-reference
 description: "性能监控器参考文档｜# 性能监控器参考文档"
 metadata:

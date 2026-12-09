@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-allatori-control-flow-skill
 description: "[PROCYON] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改｜# [PROCYON] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改"
 metadata:

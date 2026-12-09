@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-wireless-sniff-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 无线嗅探｜# [BACNET] 医疗设备 设备 × BACnet × 无线嗅探"
 metadata:

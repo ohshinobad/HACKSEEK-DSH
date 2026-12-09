@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-channel-cmd-unreal-plain-single
 description: "IRC 命令通道对抗：频道指令通道 · UnrealIRCd 6 / 明文 / 单机｜IRC 命令通道对抗：频道指令通道 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·C2对抗阶段｜频道指令通道 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-quick-reference
 description: "混合推荐系统 - 快速参考指南｜# 混合推荐系统 - 快速参考指南"
 metadata:

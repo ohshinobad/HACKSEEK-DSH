@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-autoclicker-pcap-skill
 description: "[VERUS] AutoClicker 随机化 × Verus × 抓包分析｜# [VERUS] AutoClicker 随机化 × Verus × 抓包分析"
 metadata:

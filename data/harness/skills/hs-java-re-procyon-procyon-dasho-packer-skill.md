@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-dasho-packer-skill
 description: "[PROCYON] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建｜# [PROCYON] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

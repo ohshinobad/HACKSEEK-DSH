@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-date-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 时间窗口｜# [FOFA] 摄像头实时画面 —— FOFA × 时间窗口"
 metadata:

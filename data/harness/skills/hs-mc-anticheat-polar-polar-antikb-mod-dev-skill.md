@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-antikb-mod-dev-skill
 description: "[POLAR] 击退规避 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 击退规避 × Polar × Fabric/Forge Mod 开发"
 metadata:

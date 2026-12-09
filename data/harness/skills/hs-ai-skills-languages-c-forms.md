@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-c-forms
 description: "C语言编程 参数配置表单｜# C语言编程 参数配置表单"
 metadata:

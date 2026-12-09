@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-subdomain-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 子域变体｜# [SHODAN] SQL 转储直读 —— Shodan × 子域变体"
 metadata:

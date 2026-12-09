@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-threat-intel-ioc-analysis-references-ioc-lifecycle
 description: "IOC 生命周期管理与分析方法｜# IOC 生命周期管理与分析方法"
 metadata:

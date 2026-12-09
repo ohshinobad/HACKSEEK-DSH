@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-social-eng-references-infrastructure-o
 description: "Infrastructure OSINT｜# Infrastructure OSINT"
 metadata:

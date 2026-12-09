@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-hardware-spi-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × SPI/I2C 总线嗅探｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × SPI/I2C 总线嗅探"
 metadata:

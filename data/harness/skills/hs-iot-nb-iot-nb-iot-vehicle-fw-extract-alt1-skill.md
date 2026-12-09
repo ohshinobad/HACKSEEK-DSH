@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-fw-extract-alt1-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × 固件提取｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × 固件提取"
 metadata:

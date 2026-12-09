@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-icon-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 图标指纹"
 metadata:

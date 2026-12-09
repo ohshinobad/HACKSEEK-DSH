@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-jshrink-string-decrypt-skill
 description: "[KRAKATAU] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [KRAKATAU] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

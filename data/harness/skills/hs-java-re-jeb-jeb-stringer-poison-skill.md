@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-stringer-poison-skill
 description: "[JEB] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析｜# [JEB] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-sensor-gw-chip-debug-skill
 description: "[WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口｜# [WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口"
 metadata:

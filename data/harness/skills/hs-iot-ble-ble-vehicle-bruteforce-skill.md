@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-bruteforce-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

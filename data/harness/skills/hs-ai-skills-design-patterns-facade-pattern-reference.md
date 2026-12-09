@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-facade-pattern-reference
 description: "Facade 模式 - 完整参考实现｜# Facade 模式 - 完整参考实现"
 metadata:

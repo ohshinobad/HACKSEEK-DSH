@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-drone-bruteforce-skill
 description: "[WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 服务爆破｜# [WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 服务爆破"
 metadata:

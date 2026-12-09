@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-cred-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 凭据联动｜# [GOOGLE] 配置文件暴露 —— Google × 凭据联动"
 metadata:

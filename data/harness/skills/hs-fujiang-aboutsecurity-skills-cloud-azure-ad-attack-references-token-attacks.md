@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-azure-ad-attack-references-token-attacks
 description: "Azure AD Token 窃取与刷新攻击详解｜# Azure AD Token 窃取与刷新攻击详解"
 metadata:

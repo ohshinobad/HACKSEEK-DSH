@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-exclude-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 排除噪声｜# [GOOGLE] 网络设备管理面 —— Google × 排除噪声"
 metadata:

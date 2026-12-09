@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-timeline-build-recon
 description: "沙箱与取证：超级时间线（侦察）｜沙箱与取证：超级时间线（侦察）｜沙箱与取证·侦察阶段｜超级时间线 — 侦察"
 metadata:

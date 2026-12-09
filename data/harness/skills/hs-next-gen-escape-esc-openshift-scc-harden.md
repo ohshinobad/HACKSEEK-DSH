@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-openshift-scc-harden
 description: "沙箱与取证：OpenShift SCC 逃逸（加固）｜沙箱与取证：OpenShift SCC 逃逸（加固）｜沙箱与取证·加固/归档阶段｜OpenShift SCC 逃逸 — 加固或归档"
 metadata:

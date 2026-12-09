@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-rotation-smooth-mappings-skill
 description: "[INTAVE] 平滑转向 × Intave × MCP/Yarn 映射｜# [INTAVE] 平滑转向 × Intave × MCP/Yarn 映射"
 metadata:

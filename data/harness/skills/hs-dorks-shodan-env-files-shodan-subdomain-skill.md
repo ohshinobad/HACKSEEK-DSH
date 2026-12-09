@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-subdomain-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 子域变体｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 子域变体"
 metadata:

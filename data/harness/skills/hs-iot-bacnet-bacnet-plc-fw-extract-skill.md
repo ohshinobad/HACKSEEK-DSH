@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-fw-extract-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 固件提取｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 固件提取"
 metadata:

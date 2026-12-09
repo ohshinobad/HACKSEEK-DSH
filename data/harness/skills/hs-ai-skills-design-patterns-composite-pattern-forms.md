@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-composite-pattern-forms
 description: "Composite - 诊断与规划表｜# Composite - 诊断与规划表"
 metadata:

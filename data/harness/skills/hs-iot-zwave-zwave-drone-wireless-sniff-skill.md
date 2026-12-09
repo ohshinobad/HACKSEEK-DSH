@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-wireless-sniff-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 无线嗅探｜# [ZWAVE] 无人机 设备 × Z-Wave × 无线嗅探"
 metadata:

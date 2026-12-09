@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa2-psk-attack
 description: "无线：WPA2-PSK 密钥获取（攻击）｜无线：WPA2-PSK 密钥获取（攻击）｜无线与网络·攻击阶段｜WPA2-PSK 密钥获取 — 攻击手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-cred-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 凭据联动｜# [FOFA] 报错页信息泄露 —— FOFA × 凭据联动"
 metadata:

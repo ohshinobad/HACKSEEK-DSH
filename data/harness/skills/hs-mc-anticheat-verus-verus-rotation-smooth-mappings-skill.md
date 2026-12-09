@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-rotation-smooth-mappings-skill
 description: "[VERUS] 平滑转向 × Verus × MCP/Yarn 映射｜# [VERUS] 平滑转向 × Verus × MCP/Yarn 映射"
 metadata:

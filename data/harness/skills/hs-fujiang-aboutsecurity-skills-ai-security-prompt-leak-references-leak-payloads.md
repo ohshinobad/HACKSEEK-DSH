@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-prompt-leak-references-leak-payloads
 description: "Prompt 泄露 — 各 Phase 详细 Payload｜# Prompt 泄露 — 各 Phase 详细 Payload"
 metadata:

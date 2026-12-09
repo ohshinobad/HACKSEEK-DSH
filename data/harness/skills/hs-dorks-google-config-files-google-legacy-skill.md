@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-legacy-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 老旧系统｜# [GOOGLE] 配置文件暴露 —— Google × 老旧系统"
 metadata:

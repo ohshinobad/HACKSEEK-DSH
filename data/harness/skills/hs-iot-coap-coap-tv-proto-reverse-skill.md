@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-proto-reverse-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 协议逆向｜# [COAP] 智能电视/盒子 设备 × CoAP × 协议逆向"
 metadata:

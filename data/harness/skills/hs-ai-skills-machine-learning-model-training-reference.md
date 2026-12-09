@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-machine-learning-model-training-reference
 description: "机器学习模型训练参考文档｜# 机器学习模型训练参考文档"
 metadata:

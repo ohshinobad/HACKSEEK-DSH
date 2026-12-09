@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-bruteforce-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 服务爆破"
 metadata:

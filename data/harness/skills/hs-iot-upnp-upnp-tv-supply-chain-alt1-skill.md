@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-supply-chain-alt1-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

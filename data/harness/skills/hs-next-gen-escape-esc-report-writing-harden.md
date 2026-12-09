@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-report-writing-harden
 description: "沙箱与取证：取证报告（加固）｜沙箱与取证：取证报告（加固）｜沙箱与取证·加固/归档阶段｜取证报告 — 加固或归档"
 metadata:

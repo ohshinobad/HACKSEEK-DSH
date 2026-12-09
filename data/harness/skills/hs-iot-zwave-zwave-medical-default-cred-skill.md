@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-default-cred-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 默认凭据"
 metadata:

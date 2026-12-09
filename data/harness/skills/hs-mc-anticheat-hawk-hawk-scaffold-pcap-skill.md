@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-pcap-skill
 description: "[HAWK] 自动搭路 × Hawk × 抓包分析｜# [HAWK] 自动搭路 × Hawk × 抓包分析"
 metadata:

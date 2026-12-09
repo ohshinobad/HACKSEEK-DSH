@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-router-wireless-sniff-skill
 description: "[BLE] 路由器 设备 × BLE 蓝牙 × 无线嗅探｜# [BLE] 路由器 设备 × BLE 蓝牙 × 无线嗅探"
 metadata:

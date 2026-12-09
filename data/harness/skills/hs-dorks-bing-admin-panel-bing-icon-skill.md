@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-icon-skill
 description: "[BING] 管理后台入口 —— Bing × 图标指纹｜# [BING] 管理后台入口 —— Bing × 图标指纹"
 metadata:

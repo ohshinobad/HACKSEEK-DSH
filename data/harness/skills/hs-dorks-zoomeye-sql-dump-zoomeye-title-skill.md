@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-title-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 标题聚焦｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 标题聚焦"
 metadata:

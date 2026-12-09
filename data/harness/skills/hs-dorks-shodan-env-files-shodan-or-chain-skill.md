@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-or-chain-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 同义扩展｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 同义扩展"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-capacity-solanum-plain-single
 description: "IRC 服务加固：容量与抗压 · Solanum / 明文 / 单机｜IRC 服务加固：容量与抗压 · Solanum / 明文 / 单机｜IRC攻防·加固阶段｜容量与抗压 —— Solanum / 明文 / 单机实测"
 metadata:

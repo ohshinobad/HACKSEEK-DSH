@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-site-tld-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 限定站点/域｜# [SHODAN] 网络设备管理面 —— Shodan × 限定站点/域"
 metadata:

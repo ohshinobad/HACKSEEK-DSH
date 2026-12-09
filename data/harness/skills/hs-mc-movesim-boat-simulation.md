@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-boat-simulation
 description: "Boat 船移动：用常数复现移动轨迹，含判定模型、对照实验与误报控制。"
 metadata:

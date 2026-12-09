@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-source-audit-skill
 description: "[VERUS] 速度控制 × Verus × 反作弊源码审计｜# [VERUS] 速度控制 × Verus × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-tv-chip-debug-skill
 description: "[ONVIF] 智能电视/盒子 设备 × ONVIF (摄像头) × 芯片级调试接口｜# [ONVIF] 智能电视/盒子 设备 × ONVIF (摄像头) × 芯片级调试接口"
 metadata:

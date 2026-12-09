@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-antikb-mappings-skill
 description: "[VERUS] 击退规避 × Verus × MCP/Yarn 映射｜# [VERUS] 击退规避 × Verus × MCP/Yarn 映射"
 metadata:

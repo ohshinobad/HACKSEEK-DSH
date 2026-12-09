@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-cap-theorem-reference
 description: "CAP定理技术参考｜# CAP定理技术参考"
 metadata:

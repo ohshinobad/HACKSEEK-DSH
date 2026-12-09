@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-finance-zoomeye-recursive-skill
 description: "[ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 递归展开｜# [ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 递归展开"
 metadata:

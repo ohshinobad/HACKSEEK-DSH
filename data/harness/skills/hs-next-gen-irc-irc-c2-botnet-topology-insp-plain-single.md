@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-botnet-topology-insp-plain-single
 description: "IRC 命令通道对抗：僵尸网络拓扑管理 · InspIRCd 3 / 明文 / 单机｜IRC 命令通道对抗：僵尸网络拓扑管理 · InspIRCd 3 / 明文 / 单机｜IRC攻防·C2对抗阶段｜僵尸网络拓扑管理 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

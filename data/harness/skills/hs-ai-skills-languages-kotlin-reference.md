@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-kotlin-reference
 description: "Kotlin编程 技术参考文档｜# Kotlin编程 技术参考文档"
 metadata:

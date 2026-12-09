@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-default-cred-skill
 description: "[HART] 医疗设备 设备 × HART × 默认凭据｜# [HART] 医疗设备 设备 × HART × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-plain-poison-skill
 description: "[RECAF] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原｜# [RECAF] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

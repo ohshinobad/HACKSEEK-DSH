@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-401-403-bypass-references-middleware-combo-byp
 description: "中间件特定绕过与组合攻击｜# 中间件特定绕过与组合攻击"
 metadata:

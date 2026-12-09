@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-waf-bypass-methodology-references-parameter-by
 description: "参数层绕过｜# 参数层绕过"
 metadata:

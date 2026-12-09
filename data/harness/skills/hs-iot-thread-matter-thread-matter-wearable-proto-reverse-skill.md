@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-wearable-proto-reverse-skill
 description: "[THREAD-MATTER] 可穿戴设备 设备 × Thread/Matter × 协议逆向｜# [THREAD-MATTER] 可穿戴设备 设备 × Thread/Matter × 协议逆向"
 metadata:

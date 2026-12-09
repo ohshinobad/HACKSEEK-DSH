@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-supply-chain-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 供应链固件后门｜# [COAP] 智能电视/盒子 设备 × CoAP × 供应链固件后门"
 metadata:

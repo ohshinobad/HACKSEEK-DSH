@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-base-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 基础查询｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 基础查询"
 metadata:

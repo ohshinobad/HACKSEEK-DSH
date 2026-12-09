@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-keychain-dump-harden
 description: "iOS：Keychain 提取（加固）｜iOS：Keychain 提取（加固）｜移动安全·加固阶段｜Keychain 提取 — 加固阶段实操手册"
 metadata:

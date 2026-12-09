@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-dev-stage-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 开发环境｜# [SHODAN] 摄像头实时画面 —— Shodan × 开发环境"
 metadata:

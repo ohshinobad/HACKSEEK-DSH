@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-reach-pcap-skill
 description: "[MATRIX] 攻击距离建模 × Matrix × 抓包分析｜# [MATRIX] 攻击距离建模 × Matrix × 抓包分析"
 metadata:

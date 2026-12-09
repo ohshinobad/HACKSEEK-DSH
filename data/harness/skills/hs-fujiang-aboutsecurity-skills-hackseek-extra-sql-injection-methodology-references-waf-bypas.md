@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sql-injection-methodology-references-waf-bypas
 description: "WAF 绕过与 sqlmap 高级用法｜# WAF 绕过与 sqlmap 高级用法"
 metadata:

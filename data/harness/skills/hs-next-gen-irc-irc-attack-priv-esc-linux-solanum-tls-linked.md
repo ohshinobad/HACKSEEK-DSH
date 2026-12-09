@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-priv-esc-linux-solanum-tls-linked
 description: "IRC 服务端利用：服务端 Linux 提权 · Solanum / TLS / 多服务器链路｜IRC 服务端利用：服务端 Linux 提权 · Solanum / TLS / 多服务器链路｜IRC攻防·利用阶段｜服务端 Linux 提权 —— Solanum / TLS / 多服务器链路实测"
 metadata:

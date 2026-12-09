@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-wireless-sniff-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 无线嗅探"
 metadata:

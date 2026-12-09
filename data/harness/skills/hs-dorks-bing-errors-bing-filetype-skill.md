@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-filetype-skill
 description: "[BING] 报错页信息泄露 —— Bing × 文件类型组合｜# [BING] 报错页信息泄露 —— Bing × 文件类型组合"
 metadata:

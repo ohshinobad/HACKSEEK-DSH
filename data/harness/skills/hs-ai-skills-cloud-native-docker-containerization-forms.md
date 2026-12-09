@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-docker-containerization-forms
 description: "Docker容器化参数配置表单｜# Docker容器化参数配置表单"
 metadata:

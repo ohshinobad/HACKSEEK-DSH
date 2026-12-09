@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-fw-analyze-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × 固件分析｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × 固件分析"
 metadata:

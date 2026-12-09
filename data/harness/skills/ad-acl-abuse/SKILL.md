@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ad-acl-abuse
 description: "Active Directory ACL 滥用攻击方法论。当 BloodHound 发现 GenericAll/WriteDACL/WriteOwner/GenericWrite/ForceChangePassword 等危险 ACE 时使用。覆盖 ACE 枚举、权限滥用链、Shadow Credentials、RBCD 攻击"
 metadata:

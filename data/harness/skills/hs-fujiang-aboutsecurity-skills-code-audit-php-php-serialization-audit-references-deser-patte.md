@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-serialization-audit-references-deser-patte
 description: "PHP 序列化与模板类漏洞审计模式参考｜# PHP 序列化与模板类漏洞审计模式参考"
 metadata:

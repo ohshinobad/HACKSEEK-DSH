@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-kubernetes-validator-reference
 description: "Kubernetes验证器参考文档｜# Kubernetes验证器参考文档"
 metadata:

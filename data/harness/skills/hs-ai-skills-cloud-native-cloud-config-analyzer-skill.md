@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-cloud-config-analyzer-skill
 description: "云配置分析器技能｜当分析云配置、审查基础设施、优化成本或审计安全时，在部署前验证云资源配置。"
 metadata:

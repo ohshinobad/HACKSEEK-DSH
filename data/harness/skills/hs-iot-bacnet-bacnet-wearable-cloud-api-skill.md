@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-cloud-api-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 云端 API 滥用｜# [BACNET] 可穿戴设备 设备 × BACnet × 云端 API 滥用"
 metadata:

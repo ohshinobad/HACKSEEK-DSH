@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-ble-attack-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 蓝牙攻击"
 metadata:

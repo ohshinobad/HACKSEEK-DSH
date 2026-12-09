@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-advanced-math
 description: "CTF Crypto - Advanced Mathematical Attacks｜# CTF Crypto - Advanced Mathematical Attacks"
 metadata:

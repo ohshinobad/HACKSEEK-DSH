@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-markdown-validator-skill
 description: "Markdown验证器技能｜当验证Markdown文件时，检查文档，查找损坏链接，改进文档。发布前验证Markdown。"
 metadata:

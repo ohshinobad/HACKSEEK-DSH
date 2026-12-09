@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-games-and-vms
 description: "CTF Misc - Games, VMs & Constraint Solving (Part 1)｜# CTF Misc - Games, VMs & Constraint Solving (Part 1)"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-icon-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 图标指纹｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 图标指纹"
 metadata:

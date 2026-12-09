@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-screenshot-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 截图筛选｜# [SHODAN] 管理后台入口 —— Shodan × 截图筛选"
 metadata:

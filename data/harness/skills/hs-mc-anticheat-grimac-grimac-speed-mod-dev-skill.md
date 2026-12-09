@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-speed-mod-dev-skill
 description: "[GRIMAC] 速度控制 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 速度控制 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

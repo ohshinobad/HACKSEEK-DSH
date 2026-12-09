@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-exclude-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 排除噪声｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 排除噪声"
 metadata:

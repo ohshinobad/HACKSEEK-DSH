@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-vuln-app-fofa-title-skill
 description: "[FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 标题聚焦｜# [FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 标题聚焦"
 metadata:

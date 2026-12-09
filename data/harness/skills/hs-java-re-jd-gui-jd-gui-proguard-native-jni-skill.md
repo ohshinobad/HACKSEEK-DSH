@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-native-jni-skill
 description: "[JD-GUI] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [JD-GUI] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

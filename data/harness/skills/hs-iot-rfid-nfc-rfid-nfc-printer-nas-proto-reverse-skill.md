@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-proto-reverse-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 协议逆向｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 协议逆向"
 metadata:

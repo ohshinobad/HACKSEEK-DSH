@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-version-manager-forms
 description: "版本管理器参数配置表单｜# 版本管理器参数配置表单"
 metadata:

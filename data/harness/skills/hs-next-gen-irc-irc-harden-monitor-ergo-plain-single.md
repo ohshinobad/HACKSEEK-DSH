@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-monitor-ergo-plain-single
 description: "IRC 服务加固：可用性与异常监控 · Ergo (soju) / 明文 / 单机｜IRC 服务加固：可用性与异常监控 · Ergo (soju) / 明文 / 单机｜IRC攻防·加固阶段｜可用性与异常监控 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

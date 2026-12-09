@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-exclude-skill
 description: "[BING] 管理后台入口 —— Bing × 排除噪声｜# [BING] 管理后台入口 —— Bing × 排除噪声"
 metadata:

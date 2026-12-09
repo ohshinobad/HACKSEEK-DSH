@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-proto-reverse-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

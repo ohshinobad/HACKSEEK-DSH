@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-router-wireless-sniff-skill
 description: "[WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × 无线嗅探｜# [WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-supply-chain-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 路由器 设备 × Modbus TCP × 供应链固件后门"
 metadata:

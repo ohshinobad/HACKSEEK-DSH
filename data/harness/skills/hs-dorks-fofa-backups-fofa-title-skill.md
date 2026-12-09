@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-title-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 标题聚焦｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 标题聚焦"
 metadata:

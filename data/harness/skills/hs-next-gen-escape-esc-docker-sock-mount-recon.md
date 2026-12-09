@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-docker-sock-mount-recon
 description: "沙箱与取证：Socket 挂载逃逸（侦察）｜沙箱与取证：Socket 挂载逃逸（侦察）｜沙箱与取证·侦察阶段｜Socket 挂载逃逸 — 侦察"
 metadata:

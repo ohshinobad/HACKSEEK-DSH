@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-native-jni-skill
 description: "[BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析｜# [BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-movement-sim-java-agent-hook-skill
 description: "[AAC] 移动模拟 × AAC (Advanced Anti-Cheat) × Java Agent Hook｜# [AAC] 移动模拟 × AAC (Advanced Anti-Cheat) × Java Agent Hook"
 metadata:

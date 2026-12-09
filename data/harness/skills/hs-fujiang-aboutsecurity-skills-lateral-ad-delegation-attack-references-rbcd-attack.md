@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-delegation-attack-references-rbcd-attack
 description: "基于资源的约束委派 (RBCD) 攻击详解｜# 基于资源的约束委派 (RBCD) 攻击详解"
 metadata:

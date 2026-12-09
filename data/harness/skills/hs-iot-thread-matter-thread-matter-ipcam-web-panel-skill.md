@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-web-panel-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × Web 面板渗透｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × Web 面板渗透"
 metadata:

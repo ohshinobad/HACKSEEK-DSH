@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-ota-hijack-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 路由器 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-wireless-sniff-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 无人机 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-security-references-cheat-archite
 description: "Cheat Architecture and Observables｜# Cheat Architecture and Observables"
 metadata:

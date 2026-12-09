@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-icon-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-performance-profiler-reference
 description: "性能分析参考文档｜# 性能分析参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-rotation-smooth-mod-dev-skill
 description: "[CUSTOM] 平滑转向 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 平滑转向 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

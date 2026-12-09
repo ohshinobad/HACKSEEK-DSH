@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-jshrink-poison-skill
 description: "[RECAF] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试｜# [RECAF] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

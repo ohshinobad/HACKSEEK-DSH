@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-web-panel-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × Web 面板渗透｜# [BACNET] 可穿戴设备 设备 × BACnet × Web 面板渗透"
 metadata:

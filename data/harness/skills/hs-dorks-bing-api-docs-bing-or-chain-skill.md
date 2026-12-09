@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-or-chain-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 同义扩展｜# [BING] API 文档（可测未授权接口） —— Bing × 同义扩展"
 metadata:

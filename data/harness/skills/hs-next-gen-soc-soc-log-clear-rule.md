@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-log-clear-rule
 description: "蓝队检测：日志清除检测（规则）｜蓝队检测：日志清除检测（规则）｜蓝队检测·检测规则阶段｜日志清除检测 — 检测规则"
 metadata:

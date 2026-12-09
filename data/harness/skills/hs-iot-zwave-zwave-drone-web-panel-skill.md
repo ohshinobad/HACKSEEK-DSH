@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-web-panel-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 无人机 设备 × Z-Wave × Web 面板渗透"
 metadata:

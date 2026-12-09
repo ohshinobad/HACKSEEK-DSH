@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-or-chain-skill
 description: "[BING] 摄像头实时画面 —— Bing × 同义扩展｜# [BING] 摄像头实时画面 —— Bing × 同义扩展"
 metadata:

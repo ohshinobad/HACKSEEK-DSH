@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-edr-bypass-re-references-hook-survey
 description: "EDR Hook 调研速查｜# EDR Hook 调研速查"
 metadata:

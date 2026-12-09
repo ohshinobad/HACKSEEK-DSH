@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-evil-twin-attack
 description: "无线： Evil Twin 双胞胎 AP（攻击）｜无线： Evil Twin 双胞胎 AP（攻击）｜无线与网络·攻击阶段｜ Evil Twin 双胞胎 AP — 攻击手册"
 metadata:

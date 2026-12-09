@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-date-skill
 description: "[BING] 报错页信息泄露 —— Bing × 时间窗口｜# [BING] 报错页信息泄露 —— Bing × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-reach-pcap-skill
 description: "[POLAR] 攻击距离建模 × Polar × 抓包分析｜# [POLAR] 攻击距离建模 × Polar × 抓包分析"
 metadata:

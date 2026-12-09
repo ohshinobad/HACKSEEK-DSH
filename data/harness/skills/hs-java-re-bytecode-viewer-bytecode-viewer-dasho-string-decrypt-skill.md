@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-dasho-string-decrypt-skill
 description: "[BYTECODE-VIEWER] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

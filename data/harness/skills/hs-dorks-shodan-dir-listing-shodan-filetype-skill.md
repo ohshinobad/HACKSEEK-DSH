@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-filetype-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 文件类型组合｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 文件类型组合"
 metadata:

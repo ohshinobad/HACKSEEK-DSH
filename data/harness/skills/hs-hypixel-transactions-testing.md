@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-transactions-testing
 description: "事务确认：基线、变体与回归清单，含判定模型、对照实验与误报控制。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-string-decrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试｜# [JAVA-DEOBFUSCATOR] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试"
 metadata:

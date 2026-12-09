@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-timer-source-audit-skill
 description: "[CUSTOM] 定时器/Tick 加速 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 定时器/Tick 加速 × 自研反作弊 × 反作弊源码审计"
 metadata:

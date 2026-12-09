@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-patterns-ctf-2
 description: "CTF Reverse - Competition-Specific Patterns (Part 2)｜# CTF Reverse - Competition-Specific Patterns (Part 2)"
 metadata:

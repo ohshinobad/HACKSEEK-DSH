@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-yguard-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位｜# [FERNFLOWER] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

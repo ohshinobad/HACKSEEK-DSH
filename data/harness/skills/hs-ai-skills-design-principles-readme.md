@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-readme
 description: "Design Principles｜# Design Principles"
 metadata:

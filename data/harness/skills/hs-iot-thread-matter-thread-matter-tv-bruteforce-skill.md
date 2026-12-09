@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-bruteforce-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 服务爆破｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 服务爆破"
 metadata:

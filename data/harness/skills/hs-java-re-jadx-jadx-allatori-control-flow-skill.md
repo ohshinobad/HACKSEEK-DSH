@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-allatori-control-flow-skill
 description: "[JADX] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改｜# [JADX] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改"
 metadata:

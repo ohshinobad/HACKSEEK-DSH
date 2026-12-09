@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-audit-pipeline-references-sast-toolchain
 description: "源码审计 SAST 工具链｜# 源码审计 SAST 工具链"
 metadata:

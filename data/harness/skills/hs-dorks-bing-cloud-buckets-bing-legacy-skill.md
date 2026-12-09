@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-legacy-skill
 description: "[BING] 云存储桶枚举 —— Bing × 老旧系统｜# [BING] 云存储桶枚举 —— Bing × 老旧系统"
 metadata:

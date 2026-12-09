@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-site-tld-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 限定站点/域"
 metadata:

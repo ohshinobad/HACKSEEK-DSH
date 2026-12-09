@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-web-panel-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × Web 面板渗透｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × Web 面板渗透"
 metadata:

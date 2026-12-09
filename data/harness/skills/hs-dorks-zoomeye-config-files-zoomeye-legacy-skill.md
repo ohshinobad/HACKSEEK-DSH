@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-legacy-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 老旧系统｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 老旧系统"
 metadata:

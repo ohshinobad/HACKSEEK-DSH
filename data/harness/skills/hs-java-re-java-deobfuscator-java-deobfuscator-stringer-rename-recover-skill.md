@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-rename-recover-skill
 description: "[JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-reach-pcap-skill
 description: "[WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × 抓包分析"
 metadata:

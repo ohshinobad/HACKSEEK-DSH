@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-hash-ctf-variant
 description: "CTF·密码学：哈希类题（变体）｜CTF·密码学：哈希类题（变体）｜CTF实战·变体阶段｜哈希类题 — 变体与进阶"
 metadata:

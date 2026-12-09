@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-killaura-pcap-skill
 description: "[INTAVE] KillAura 角度模拟 × Intave × 抓包分析｜# [INTAVE] KillAura 角度模拟 × Intave × 抓包分析"
 metadata:

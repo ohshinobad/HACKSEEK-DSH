@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-wireless-sniff-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 无线嗅探｜# [MQTT] 传感器网关 设备 × MQTT × 无线嗅探"
 metadata:

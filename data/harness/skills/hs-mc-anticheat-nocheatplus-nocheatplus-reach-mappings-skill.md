@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-reach-mappings-skill
 description: "[NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

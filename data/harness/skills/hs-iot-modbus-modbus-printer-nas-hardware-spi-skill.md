@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-hardware-spi-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × SPI/I2C 总线嗅探｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × SPI/I2C 总线嗅探"
 metadata:

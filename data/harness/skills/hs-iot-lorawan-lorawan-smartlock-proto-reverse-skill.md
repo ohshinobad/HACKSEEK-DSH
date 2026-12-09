@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-proto-reverse-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-bruteforce-alt1-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × 服务爆破"
 metadata:

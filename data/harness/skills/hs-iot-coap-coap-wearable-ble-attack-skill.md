@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-ble-attack-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 蓝牙攻击｜# [COAP] 可穿戴设备 设备 × CoAP × 蓝牙攻击"
 metadata:

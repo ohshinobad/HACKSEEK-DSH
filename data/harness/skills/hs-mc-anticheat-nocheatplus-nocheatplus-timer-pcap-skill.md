@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-timer-pcap-skill
 description: "[NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

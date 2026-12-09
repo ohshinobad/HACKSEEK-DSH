@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-sprint-logging
 description: "Sprint 冲刺：采样字段与回放，含判定模型、对照实验与误报控制。"
 metadata:

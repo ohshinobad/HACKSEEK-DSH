@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-dns-tunnel-detect-attack
 description: "沙箱与取证：DNS 隧道取证（行动）｜沙箱与取证：DNS 隧道取证（行动）｜沙箱与取证·逃逸/取证阶段｜DNS 隧道取证 — 逃逸或取证操作"
 metadata:

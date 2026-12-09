@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-kubernetes-validator-forms
 description: "Kubernetes验证器参数配置表单｜# Kubernetes验证器参数配置表单"
 metadata:

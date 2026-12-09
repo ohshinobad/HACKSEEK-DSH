@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-native-jni-skill
 description: "[RECAF] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改｜# [RECAF] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改"
 metadata:

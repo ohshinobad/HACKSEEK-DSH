@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-web-panel-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-net-snmp-attack
 description: "无线：SNMP 服务滥用（攻击）｜无线：SNMP 服务滥用（攻击）｜无线与网络·攻击阶段｜SNMP 服务滥用 — 攻击手册"
 metadata:

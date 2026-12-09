@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-report-writing-attack
 description: "沙箱与取证：取证报告（行动）｜沙箱与取证：取证报告（行动）｜沙箱与取证·逃逸/取证阶段｜取证报告 — 逃逸或取证操作"
 metadata:

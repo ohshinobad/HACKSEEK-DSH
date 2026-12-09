@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-data-engineering-data-pipeline-forms
 description: "数据流水线参数配置表单｜# 数据流水线参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-or-chain-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 同义扩展｜# [BING] 备份文件（整站/数据库） —— Bing × 同义扩展"
 metadata:

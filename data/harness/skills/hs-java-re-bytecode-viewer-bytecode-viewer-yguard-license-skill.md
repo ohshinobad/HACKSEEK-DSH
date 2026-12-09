@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-license-skill
 description: "[BYTECODE-VIEWER] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

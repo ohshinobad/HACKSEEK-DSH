@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-port-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 端口组合｜# [FOFA] 配置文件暴露 —— FOFA × 端口组合"
 metadata:

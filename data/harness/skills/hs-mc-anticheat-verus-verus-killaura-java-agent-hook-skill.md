@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-java-agent-hook-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × Java Agent Hook｜# [VERUS] KillAura 角度模拟 × Verus × Java Agent Hook"
 metadata:

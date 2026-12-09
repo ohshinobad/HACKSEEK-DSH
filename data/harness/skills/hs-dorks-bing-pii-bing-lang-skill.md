@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-lang-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 语言本地化｜# [BING] 个人信息表格（合规红线） —— Bing × 语言本地化"
 metadata:

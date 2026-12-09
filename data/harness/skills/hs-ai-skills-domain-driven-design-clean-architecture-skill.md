@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-clean-architecture-skill
 description: "清洁架构 (Clean Architecture)｜通过依赖规则将系统分为同心圆层次，内层不依赖外层，实现业务逻辑与技术细节的完全分离。"
 metadata:

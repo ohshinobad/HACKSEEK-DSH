@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-config-perm-insp-tls-linked
 description: "IRC 服务加固：配置与私钥权限 · InspIRCd 3 / TLS / 多服务器链路｜IRC 服务加固：配置与私钥权限 · InspIRCd 3 / TLS / 多服务器链路｜IRC攻防·加固阶段｜配置与私钥权限 —— InspIRCd 3 / TLS / 多服务器链路实测"
 metadata:

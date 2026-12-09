@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-hardware-spi-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探"
 metadata:

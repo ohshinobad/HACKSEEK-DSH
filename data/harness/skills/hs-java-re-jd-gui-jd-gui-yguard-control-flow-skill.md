@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-yguard-control-flow-skill
 description: "[JD-GUI] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [JD-GUI] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

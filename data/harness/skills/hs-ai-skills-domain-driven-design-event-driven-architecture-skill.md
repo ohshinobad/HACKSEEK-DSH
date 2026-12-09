@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-event-driven-architecture-skill
 description: "事件驱动架构 (Event-Driven Architecture, EDA)｜基于事件的异步通信架构，组件通过发布和订阅事件来交互，实现松耦合和高可扩展性。"
 metadata:

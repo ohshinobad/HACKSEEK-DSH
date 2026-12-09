@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fly-mod-dev-skill
 description: "[POLAR] 飞行/悬浮模拟 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 飞行/悬浮模拟 × Polar × Fabric/Forge Mod 开发"
 metadata:

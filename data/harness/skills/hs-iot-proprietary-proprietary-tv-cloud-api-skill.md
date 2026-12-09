@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-cloud-api-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 云端 API 滥用"
 metadata:

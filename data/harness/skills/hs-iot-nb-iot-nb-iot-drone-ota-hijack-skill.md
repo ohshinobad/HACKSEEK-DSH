@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-ota-hijack-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × OTA 升级劫持｜# [NB-IOT] 无人机 设备 × NB-IoT × OTA 升级劫持"
 metadata:

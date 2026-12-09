@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-supply-chain-alt1-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 供应链固件后门｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 供应链固件后门"
 metadata:

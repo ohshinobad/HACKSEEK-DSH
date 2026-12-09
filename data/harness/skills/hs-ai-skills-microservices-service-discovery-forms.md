@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-discovery-forms
 description: "服务发现参数配置表单｜# 服务发现参数配置表单"
 metadata:

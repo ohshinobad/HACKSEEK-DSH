@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-country-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 限定国家/地区｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 限定国家/地区"
 metadata:

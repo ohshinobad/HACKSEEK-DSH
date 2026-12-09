@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-control-flow-skill
 description: "[RECAF] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原｜# [RECAF] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

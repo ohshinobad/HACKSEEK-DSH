@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-cache-poison-ctf-variant
 description: "CTF·Web：缓存投毒（变体）｜CTF·Web：缓存投毒（变体）｜CTF实战·变体阶段｜缓存投毒 — 变体与进阶"
 metadata:

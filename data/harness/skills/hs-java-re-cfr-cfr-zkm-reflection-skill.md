@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-zkm-reflection-skill
 description: "[CFR] 反射调用还原 处理 ZKM 混淆 —— 静态分析｜# [CFR] 反射调用还原 处理 ZKM 混淆 —— 静态分析"
 metadata:

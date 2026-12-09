@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-infrastructure-as-code-forms
 description: "基础设施即代码参数配置表单｜# 基础设施即代码参数配置表单"
 metadata:

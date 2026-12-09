@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-java-agent-hook-skill
 description: "[MATRIX] 数据包级操作 × Matrix × Java Agent Hook｜# [MATRIX] 数据包级操作 × Matrix × Java Agent Hook"
 metadata:

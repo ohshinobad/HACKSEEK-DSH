@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-fw-analyze-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 固件分析｜# [BACNET] 智能门锁 设备 × BACnet × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-web-panel-skill
 description: "[COAP] 医疗设备 设备 × CoAP × Web 面板渗透｜# [COAP] 医疗设备 设备 × CoAP × Web 面板渗透"
 metadata:

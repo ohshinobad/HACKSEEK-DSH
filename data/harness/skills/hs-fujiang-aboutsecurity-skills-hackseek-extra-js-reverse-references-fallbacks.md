@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-fallbacks
 description: "回退策略｜# 回退策略"
 metadata:

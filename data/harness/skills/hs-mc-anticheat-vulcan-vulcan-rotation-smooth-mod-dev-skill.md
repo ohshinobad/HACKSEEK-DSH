@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-mod-dev-skill
 description: "[VULCAN] 平滑转向 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 平滑转向 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

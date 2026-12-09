@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-patterns-runtime
 description: "CTF Reverse - Runtime Patching and Oracle Techniques｜# CTF Reverse - Runtime Patching and Oracle Techniques"
 metadata:

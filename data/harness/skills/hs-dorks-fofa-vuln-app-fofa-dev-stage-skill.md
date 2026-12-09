@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-vuln-app-fofa-dev-stage-skill
 description: "[FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 开发环境｜# [FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 开发环境"
 metadata:

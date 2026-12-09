@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-eventlog-analysis-recon
 description: "沙箱与取证：Windows 事件日志（侦察）｜沙箱与取证：Windows 事件日志（侦察）｜沙箱与取证·侦察阶段｜Windows 事件日志 — 侦察"
 metadata:

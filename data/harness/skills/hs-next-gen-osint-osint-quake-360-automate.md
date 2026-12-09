@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-quake-360-automate
 description: "OSINT：Quake 测绘（自动化）｜OSINT：Quake 测绘（自动化）｜开源情报·自动化阶段｜Quake 测绘 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-rotation-manager-math
 description: "RotationManager（旋转管理）：向量、角度、GCD 与平滑曲线，含实现步骤、代码骨架与验证方法。"
 metadata:

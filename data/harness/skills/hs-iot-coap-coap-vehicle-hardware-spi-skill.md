@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-hardware-spi-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 车联网 TBox 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

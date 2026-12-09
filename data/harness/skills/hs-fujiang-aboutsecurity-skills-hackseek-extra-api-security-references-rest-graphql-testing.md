@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-api-security-references-rest-graphql-testing
 description: "REST + GraphQL 深度测试｜# REST + GraphQL 深度测试"
 metadata:

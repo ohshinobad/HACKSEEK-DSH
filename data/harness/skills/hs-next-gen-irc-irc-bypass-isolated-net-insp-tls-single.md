@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-isolated-net-insp-tls-single
 description: "IRC 传输绕过：隔离网络穿越（仅 DNS/HTTP） · InspIRCd 3 / TLS / 单机｜IRC 传输绕过：隔离网络穿越（仅 DNS/HTTP） · InspIRCd 3 / TLS / 单机｜IRC攻防·绕过阶段｜隔离网络穿越（仅 DNS/HTTP） —— InspIRCd 3 / TLS / 单机实测"
 metadata:

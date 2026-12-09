@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-fw-analyze-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 固件分析｜# [ZIGBEE] 无人机 设备 × Zigbee × 固件分析"
 metadata:

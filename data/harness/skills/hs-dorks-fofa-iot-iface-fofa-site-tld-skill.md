@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-site-tld-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 限定站点/域｜# [FOFA] IoT 设备接口 —— FOFA × 限定站点/域"
 metadata:

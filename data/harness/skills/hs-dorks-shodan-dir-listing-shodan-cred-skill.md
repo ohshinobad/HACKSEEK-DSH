@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-cred-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 凭据联动｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 凭据联动"
 metadata:

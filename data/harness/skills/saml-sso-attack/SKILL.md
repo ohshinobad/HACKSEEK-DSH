@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: saml-sso-attack
 description: "SAML 2.0 单点登录攻击方法论。当目标使用 SAML SSO（Okta/Azure AD/ADFS/Keycloak/OneLogin/金蝶/泛微等）、登录流程出现 SAMLResponse 或 RelayState 参数、存在 /saml/ /adfs/ls/ /sso/ 端点、POST 表单包含 base64 的 XML 时使用。覆盖 XML 签名包裹（XSW 全部变体）、签名剥离、断言伪造、Golden SAML、证书混淆、XXE、断言重放、NameID 注释截断、SubjectConfirmation 缺失"
 metadata:

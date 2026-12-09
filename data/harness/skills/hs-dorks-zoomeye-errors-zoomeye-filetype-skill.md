@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-filetype-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 文件类型组合"
 metadata:

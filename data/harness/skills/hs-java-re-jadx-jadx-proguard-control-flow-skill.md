@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-control-flow-skill
 description: "[JADX] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原｜# [JADX] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

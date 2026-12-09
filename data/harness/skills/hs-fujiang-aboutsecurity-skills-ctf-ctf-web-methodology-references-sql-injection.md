@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-sql-injection
 description: "CTF Web - SQL Injection Techniques｜# CTF Web - SQL Injection Techniques"
 metadata:

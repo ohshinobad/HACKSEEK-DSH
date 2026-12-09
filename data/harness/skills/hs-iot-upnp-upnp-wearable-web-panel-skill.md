@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-wearable-web-panel-skill
 description: "[UPNP] 可穿戴设备 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 可穿戴设备 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

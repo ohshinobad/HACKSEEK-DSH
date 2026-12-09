@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-gcm-nonce-reuse-attack
 description: "密码学：GCM Nonce 重用（攻击）｜密码学：GCM Nonce 重用（攻击）｜密码学攻击·攻击阶段｜GCM Nonce 重用 — 攻击"
 metadata:

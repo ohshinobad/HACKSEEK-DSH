@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-resource-encrypt-skill
 description: "[BYTECODE-VIEWER] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [BYTECODE-VIEWER] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-dasho-reflection-skill
 description: "[JAVA-DEOBFUSCATOR] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [JAVA-DEOBFUSCATOR] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sccm-attack-skill
 description: "SCCM / MECM 攻击｜Microsoft SCCM/MECM (Configuration Manager) 攻击方法论。当域环境中发现 SCCM 站点服务器、SMS_SITE 共享、SMS Provider、ccmexec、PXE 分发点，或 LDAP 中存在 System Management 容器时使用。覆盖站点与边界枚举、NAA 凭"
 metadata:

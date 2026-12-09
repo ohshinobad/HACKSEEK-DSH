@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-ble-attack-skill
 description: "[HART] 可穿戴设备 设备 × HART × 蓝牙攻击｜# [HART] 可穿戴设备 设备 × HART × 蓝牙攻击"
 metadata:

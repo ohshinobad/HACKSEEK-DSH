@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-filetype-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 文件类型组合"
 metadata:

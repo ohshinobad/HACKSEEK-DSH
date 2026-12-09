@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-hub-bruteforce-skill
 description: "[LORAWAN] 智能家居中枢 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 智能家居中枢 设备 × LoRaWAN × 服务爆破"
 metadata:

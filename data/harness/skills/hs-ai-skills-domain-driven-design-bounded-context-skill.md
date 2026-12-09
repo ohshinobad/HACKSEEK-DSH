@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-bounded-context-skill
 description: "限界上下文 (Bounded Context)｜领域模型的明确边界，同一术语在不同上下文中可以有不同含义，是DDD战略设计的核心。"
 metadata:

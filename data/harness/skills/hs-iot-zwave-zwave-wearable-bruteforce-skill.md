@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-bruteforce-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 服务爆破"
 metadata:

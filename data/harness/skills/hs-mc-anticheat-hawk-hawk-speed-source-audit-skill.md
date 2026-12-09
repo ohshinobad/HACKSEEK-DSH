@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-speed-source-audit-skill
 description: "[HAWK] 速度控制 × Hawk × 反作弊源码审计｜# [HAWK] 速度控制 × Hawk × 反作弊源码审计"
 metadata:

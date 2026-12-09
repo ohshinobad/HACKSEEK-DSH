@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-ota-hijack-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × OTA 升级劫持｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × OTA 升级劫持"
 metadata:

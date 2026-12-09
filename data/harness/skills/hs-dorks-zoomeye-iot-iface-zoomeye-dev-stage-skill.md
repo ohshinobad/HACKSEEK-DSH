@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 开发环境｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 开发环境"
 metadata:

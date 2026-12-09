@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-fw-analyze-skill
 description: "[MQTT] 路由器 设备 × MQTT × 固件分析｜# [MQTT] 路由器 设备 × MQTT × 固件分析"
 metadata:

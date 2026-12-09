@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-gitlab-leaks-verify
 description: "OSINT：GitLab/自建仓库（验证）｜OSINT：GitLab/自建仓库（验证）｜开源情报·验证阶段｜GitLab/自建仓库 — 验证"
 metadata:

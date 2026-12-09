@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-proxy-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × Velocity/BungeeCord｜# [HAWK] 定时器/Tick 加速 × Hawk × Velocity/BungeeCord"
 metadata:

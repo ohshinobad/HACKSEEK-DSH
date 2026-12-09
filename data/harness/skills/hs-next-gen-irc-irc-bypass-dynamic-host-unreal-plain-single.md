@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-dynamic-host-unreal-plain-single
 description: "IRC 传输绕过：动态服务器规避黑名单 · UnrealIRCd 6 / 明文 / 单机｜IRC 传输绕过：动态服务器规避黑名单 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·绕过阶段｜动态服务器规避黑名单 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

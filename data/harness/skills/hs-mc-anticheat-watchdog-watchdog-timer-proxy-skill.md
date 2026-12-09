@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-timer-proxy-skill
 description: "[WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

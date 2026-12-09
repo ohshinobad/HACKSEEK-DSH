@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-nosql-databases-reference
 description: "NoSQL数据库参考文档｜# NoSQL数据库参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-web-panel-skill
 description: "[HART] 车联网 TBox 设备 × HART × Web 面板渗透｜# [HART] 车联网 TBox 设备 × HART × Web 面板渗透"
 metadata:

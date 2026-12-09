@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-resource-encrypt-skill
 description: "[JD-GUI] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [JD-GUI] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-screenshot-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 截图筛选｜# [SHODAN] 网络设备管理面 —— Shodan × 截图筛选"
 metadata:

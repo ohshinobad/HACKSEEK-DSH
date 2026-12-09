@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-bridge-pattern-forms
 description: "Bridge Pattern - 诊断与规划表｜# Bridge Pattern - 诊断与规划表"
 metadata:

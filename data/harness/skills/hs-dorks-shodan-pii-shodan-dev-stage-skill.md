@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-dev-stage-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 开发环境｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 开发环境"
 metadata:

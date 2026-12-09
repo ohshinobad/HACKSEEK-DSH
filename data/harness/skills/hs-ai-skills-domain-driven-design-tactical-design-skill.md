@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-tactical-design-skill
 description: "战术设计 (Tactical Design)｜DDD战术设计总览：在限界上下文内部用实体、值对象、聚合、工厂、仓储、领域服务、领域事件等构件对业务进行精细化建模。"
 metadata:

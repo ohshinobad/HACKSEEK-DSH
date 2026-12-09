@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-country-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 限定国家/地区｜# [GOOGLE] 摄像头实时画面 —— Google × 限定国家/地区"
 metadata:

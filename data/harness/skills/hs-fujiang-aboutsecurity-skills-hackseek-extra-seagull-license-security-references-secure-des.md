@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-license-security-references-secure-des
 description: "Secure Design｜# Secure Design"
 metadata:

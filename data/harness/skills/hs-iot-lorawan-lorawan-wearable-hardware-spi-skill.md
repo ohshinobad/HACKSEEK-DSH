@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-hardware-spi-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × SPI/I2C 总线嗅探｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × SPI/I2C 总线嗅探"
 metadata:

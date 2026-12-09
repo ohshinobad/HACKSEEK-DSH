@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-trust-attack-references-child-parent-escalation
 description: "子域到父域提权详解｜# 子域到父域提权详解"
 metadata:

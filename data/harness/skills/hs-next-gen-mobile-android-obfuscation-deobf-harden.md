@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-obfuscation-deobf-harden
 description: "Android：混淆对抗（加固）｜Android：混淆对抗（加固）｜移动安全·加固阶段｜混淆对抗 — 加固阶段实操手册"
 metadata:

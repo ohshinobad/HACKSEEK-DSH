@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-jshrink-resource-encrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [JAVA-DEOBFUSCATOR] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

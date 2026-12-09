@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ssti-methodology-references-multi-engine-paylo
 description: "多引擎 RCE Payload 速查与沙箱逃逸｜# 多引擎 RCE Payload 速查与沙箱逃逸"
 metadata:

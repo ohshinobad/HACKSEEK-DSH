@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-license-skill
 description: "[JD-GUI] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试｜# [JD-GUI] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

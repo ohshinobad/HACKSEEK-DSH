@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-zkm-reflection-skill
 description: "[BYTECODE-VIEWER] 反射调用还原 处理 ZKM 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 反射调用还原 处理 ZKM 混淆 —— 静态分析"
 metadata:

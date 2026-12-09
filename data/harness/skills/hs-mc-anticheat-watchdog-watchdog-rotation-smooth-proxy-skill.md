@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-proxy-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

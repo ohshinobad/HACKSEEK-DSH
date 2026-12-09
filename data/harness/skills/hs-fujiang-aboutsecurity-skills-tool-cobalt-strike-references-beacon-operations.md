@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-cobalt-strike-references-beacon-operations
 description: "Beacon 命令详解与后渗透技术｜# Beacon 命令详解与后渗透技术"
 metadata:

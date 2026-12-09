@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-client-inject-skill
 description: "[VERUS] 移动模拟 × Verus × 客户端注入｜# [VERUS] 移动模拟 × Verus × 客户端注入"
 metadata:

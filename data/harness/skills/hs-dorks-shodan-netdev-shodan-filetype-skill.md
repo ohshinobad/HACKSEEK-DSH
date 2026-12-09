@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-filetype-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 文件类型组合｜# [SHODAN] 网络设备管理面 —— Shodan × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-functional-programming-skill
 description: "函数式编程 (Functional Programming, FP)｜通过函数作为一等公民，强调不可变数据和纯函数，实现更可靠和可测试的代码。"
 metadata:

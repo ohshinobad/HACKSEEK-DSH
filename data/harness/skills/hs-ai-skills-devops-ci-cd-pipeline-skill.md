@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-ci-cd-pipeline-skill
 description: "CI/CD流水线技能｜当构建CI/CD流水线时，分析构建流程，优化部署策略，解决集成问题。验证自动化测试，设计持续集成，和最佳实践。"
 metadata:

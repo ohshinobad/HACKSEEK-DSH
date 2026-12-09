@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-sensor-gw-cloud-api-skill
 description: "[WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用｜# [WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用"
 metadata:

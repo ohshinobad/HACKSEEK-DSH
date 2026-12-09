@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-ai-agent-code-generation-part3-advanced
 description: "AI Agent编程技巧大全｜第三篇：最佳实践与团队落地｜# AI Agent编程技巧大全｜第三篇：最佳实践与团队落地"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-movement-sim-mappings-skill
 description: "[NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

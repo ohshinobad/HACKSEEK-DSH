@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-site-tld-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 限定站点/域｜# [FOFA] SQL 转储直读 —— FOFA × 限定站点/域"
 metadata:

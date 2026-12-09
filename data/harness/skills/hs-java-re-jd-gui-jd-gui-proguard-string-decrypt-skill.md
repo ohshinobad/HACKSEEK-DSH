@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-proguard-string-decrypt-skill
 description: "[JD-GUI] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [JD-GUI] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

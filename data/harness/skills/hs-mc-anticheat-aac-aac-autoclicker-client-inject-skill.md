@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-autoclicker-client-inject-skill
 description: "[AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

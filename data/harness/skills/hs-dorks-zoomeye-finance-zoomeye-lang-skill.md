@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-finance-zoomeye-lang-skill
 description: "[ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 语言本地化｜# [ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 语言本地化"
 metadata:

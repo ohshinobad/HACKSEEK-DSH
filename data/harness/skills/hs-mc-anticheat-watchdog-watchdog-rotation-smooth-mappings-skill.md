@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-mappings-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

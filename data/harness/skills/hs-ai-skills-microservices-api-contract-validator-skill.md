@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-contract-validator-skill
 description: "API Contract 验证器 技能｜Enhanced skill for api-contract-validator"
 metadata:

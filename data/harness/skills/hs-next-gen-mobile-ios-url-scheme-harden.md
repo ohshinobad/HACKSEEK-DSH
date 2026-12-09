@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-url-scheme-harden
 description: "iOS：URL Scheme 劫持（加固）｜iOS：URL Scheme 劫持（加固）｜移动安全·加固阶段｜URL Scheme 劫持 — 加固阶段实操手册"
 metadata:

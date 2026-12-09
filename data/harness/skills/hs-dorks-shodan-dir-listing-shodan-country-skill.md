@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-country-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 限定国家/地区｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 限定国家/地区"
 metadata:

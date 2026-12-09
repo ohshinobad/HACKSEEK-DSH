@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-proxy-skill
 description: "[HAWK] 快速挖/放 × Hawk × Velocity/BungeeCord｜# [HAWK] 快速挖/放 × Hawk × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-anti-debug-skill
 description: "[BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改｜# [BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改"
 metadata:

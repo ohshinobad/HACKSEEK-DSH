@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-python-web-debug-references-werkzeug-pin-calcu
 description: "Werkzeug Debugger PIN 计算完整参考｜# Werkzeug Debugger PIN 计算完整参考"
 metadata:

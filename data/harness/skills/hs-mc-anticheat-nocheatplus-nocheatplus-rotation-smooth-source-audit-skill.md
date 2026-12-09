@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-rotation-smooth-source-audit-skill
 description: "[NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

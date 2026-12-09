@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-hostpath-mount-attack
 description: "沙箱与取证：hostPath 滥用（行动）｜沙箱与取证：hostPath 滥用（行动）｜沙箱与取证·逃逸/取证阶段｜hostPath 滥用 — 逃逸或取证操作"
 metadata:

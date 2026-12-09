@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-database-tactics-references-redis-attack
 description: "Redis 攻击详解｜# Redis 攻击详解"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-printer-nas-ota-hijack-skill
 description: "[ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × OTA 升级劫持｜# [ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × OTA 升级劫持"
 metadata:

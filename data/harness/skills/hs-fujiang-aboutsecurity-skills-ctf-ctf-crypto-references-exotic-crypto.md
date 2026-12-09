@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-exotic-crypto
 description: "CTF Crypto - Exotic Algebraic Structures｜# CTF Crypto - Exotic Algebraic Structures"
 metadata:

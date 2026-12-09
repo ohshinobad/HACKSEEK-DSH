@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-kubelet-readonly-harden
 description: "沙箱与取证：Kubelet 只读口（加固）｜沙箱与取证：Kubelet 只读口（加固）｜沙箱与取证·加固/归档阶段｜Kubelet 只读口 — 加固或归档"
 metadata:

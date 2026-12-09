@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-killaura-java-agent-hook-skill
 description: "[GRIMAC] KillAura 角度模拟 × GrimAC × Java Agent Hook｜# [GRIMAC] KillAura 角度模拟 × GrimAC × Java Agent Hook"
 metadata:

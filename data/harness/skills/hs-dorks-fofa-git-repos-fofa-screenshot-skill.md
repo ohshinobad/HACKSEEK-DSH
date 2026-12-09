@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-screenshot-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 截图筛选｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 截图筛选"
 metadata:

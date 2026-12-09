@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-recursive-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 递归展开｜# [SHODAN] 网络设备管理面 —— Shodan × 递归展开"
 metadata:

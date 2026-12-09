@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-cache-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 缓存视角｜# [GOOGLE] 管理后台入口 —— Google × 缓存视角"
 metadata:

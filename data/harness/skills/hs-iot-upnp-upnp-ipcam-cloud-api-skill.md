@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-cloud-api-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

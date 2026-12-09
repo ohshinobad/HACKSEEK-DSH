@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-medical-ota-hijack-skill
 description: "[LORAWAN] 医疗设备 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 医疗设备 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

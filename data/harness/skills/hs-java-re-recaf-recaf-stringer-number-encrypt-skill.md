@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-number-encrypt-skill
 description: "[RECAF] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改｜# [RECAF] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

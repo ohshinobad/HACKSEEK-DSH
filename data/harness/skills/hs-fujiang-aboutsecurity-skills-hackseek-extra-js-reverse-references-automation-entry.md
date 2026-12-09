@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-automation-entry
 description: "自动化入口｜# 自动化入口"
 metadata:

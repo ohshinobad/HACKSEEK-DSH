@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-default-cred-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-rotation-smooth-pcap-skill
 description: "[AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

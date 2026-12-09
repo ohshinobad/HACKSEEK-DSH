@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-supply-chain-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 供应链固件后门｜# [MQTT] 传感器网关 设备 × MQTT × 供应链固件后门"
 metadata:

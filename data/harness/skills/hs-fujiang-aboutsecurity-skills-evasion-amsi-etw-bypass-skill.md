@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-amsi-etw-bypass-skill
 description: "AMSI 与 ETW 绕过｜AMSI 与 ETW 绕过：AmsiScanBuffer 内存 patch、Provider 与 COM 劫持、EtwEventWrite 补丁、4104 规避、CLM 下的 LOLBins。 当 PowerShell 载荷被拦截、4104 触发告警或需要评估终端检测覆盖度时使用此 Skill。"
 metadata:

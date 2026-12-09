@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-cred-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 凭据联动｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 凭据联动"
 metadata:

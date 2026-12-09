@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-rate-jitter-unreal-tls-linked
 description: "IRC 传输绕过：速率抖动规避 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC 传输绕过：速率抖动规避 · UnrealIRCd 6 / TLS / 多服务器链路｜IRC攻防·绕过阶段｜速率抖动规避 —— UnrealIRCd 6 / TLS / 多服务器链路实测"
 metadata:

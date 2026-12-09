@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-reverse-references-ios-reverse-guide
 description: "iOS 逆向工程专项｜# iOS 逆向工程专项"
 metadata:

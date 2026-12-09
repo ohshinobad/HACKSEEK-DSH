@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-netblock-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 网段聚焦｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 网段聚焦"
 metadata:

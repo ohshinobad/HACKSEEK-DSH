@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-killaura-java-agent-hook-skill
 description: "[VULCAN] KillAura 角度模拟 × Vulcan × Java Agent Hook｜# [VULCAN] KillAura 角度模拟 × Vulcan × Java Agent Hook"
 metadata:

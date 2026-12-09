@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-backup-exfil-recon
 description: "Android：备份与私有数据导出（侦察）｜Android：备份与私有数据导出（侦察）｜移动安全·侦察阶段｜备份与私有数据导出 — 侦察阶段实操手册"
 metadata:

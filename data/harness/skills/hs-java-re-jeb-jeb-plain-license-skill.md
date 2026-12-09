@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-license-skill
 description: "[JEB] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改｜# [JEB] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改"
 metadata:

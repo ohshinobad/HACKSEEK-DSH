@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-pdf-puzzle-variant
 description: "CTF·杂项：PDF 谜题（变体）｜CTF·杂项：PDF 谜题（变体）｜CTF实战·变体阶段｜PDF 谜题 — 变体与进阶"
 metadata:

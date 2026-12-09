@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-filetype-skill
 description: "[BING] 管理后台入口 —— Bing × 文件类型组合｜# [BING] 管理后台入口 —— Bing × 文件类型组合"
 metadata:

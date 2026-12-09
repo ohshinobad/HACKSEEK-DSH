@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-fw-analyze-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 固件分析"
 metadata:

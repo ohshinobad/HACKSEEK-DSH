@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-bozo-reflection-skill
 description: "[JEB] 反射调用还原 处理 BOZO 混淆 —— 静态分析｜# [JEB] 反射调用还原 处理 BOZO 混淆 —— 静态分析"
 metadata:

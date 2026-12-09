@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-movement-sim-pcap-skill
 description: "[VANILLA] 移动模拟 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 移动模拟 × Vanilla 服务端 × 抓包分析"
 metadata:

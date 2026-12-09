@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-paste-osint-insp-plain-single
 description: "IRC 协议与资产侦察：历史泄露与 OSINT · InspIRCd 3 / 明文 / 单机｜IRC 协议与资产侦察：历史泄露与 OSINT · InspIRCd 3 / 明文 / 单机｜IRC攻防·侦察阶段｜历史泄露与 OSINT —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

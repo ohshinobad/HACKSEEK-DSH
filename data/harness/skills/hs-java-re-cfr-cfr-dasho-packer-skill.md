@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-dasho-packer-skill
 description: "[CFR] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建｜# [CFR] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

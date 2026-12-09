@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-fw-extract-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × 固件提取｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × 固件提取"
 metadata:

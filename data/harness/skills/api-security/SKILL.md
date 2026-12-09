@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: api-security
 description: "API security testing for REST/GraphQL/WebSocket/SOAP: discovery, authz, BOLA/IDOR, JWT/OAuth, rate-limit, and CI-oriented validation workflows."
 ---

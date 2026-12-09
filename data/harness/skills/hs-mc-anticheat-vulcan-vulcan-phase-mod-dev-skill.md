@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-phase-mod-dev-skill
 description: "[VULCAN] 穿墙/幽灵 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 穿墙/幽灵 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

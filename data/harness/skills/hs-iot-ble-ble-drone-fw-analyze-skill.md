@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-fw-analyze-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 无人机 设备 × BLE 蓝牙 × 固件分析"
 metadata:

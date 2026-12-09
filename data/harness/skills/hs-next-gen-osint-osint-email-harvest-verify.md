@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-email-harvest-verify
 description: "OSINT：邮箱收集（验证）｜OSINT：邮箱收集（验证）｜开源情报·验证阶段｜邮箱收集 — 验证"
 metadata:

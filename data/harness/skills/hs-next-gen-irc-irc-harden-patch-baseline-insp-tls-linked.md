@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-patch-baseline-insp-tls-linked
 description: "IRC 服务加固：补丁与版本基线 · InspIRCd 3 / TLS / 多服务器链路｜IRC 服务加固：补丁与版本基线 · InspIRCd 3 / TLS / 多服务器链路｜IRC攻防·加固阶段｜补丁与版本基线 —— InspIRCd 3 / TLS / 多服务器链路实测"
 metadata:

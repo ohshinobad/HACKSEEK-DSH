@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-ipcam-ota-hijack-skill
 description: "[ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × OTA 升级劫持｜# [ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × OTA 升级劫持"
 metadata:

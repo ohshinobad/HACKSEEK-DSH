@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-or-chain-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 同义扩展｜# [GOOGLE] 云存储桶枚举 —— Google × 同义扩展"
 metadata:

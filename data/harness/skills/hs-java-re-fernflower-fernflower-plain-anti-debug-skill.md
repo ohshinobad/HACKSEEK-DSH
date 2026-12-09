@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-anti-debug-skill
 description: "[FERNFLOWER] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原｜# [FERNFLOWER] 反调试/反Hook 绕过 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

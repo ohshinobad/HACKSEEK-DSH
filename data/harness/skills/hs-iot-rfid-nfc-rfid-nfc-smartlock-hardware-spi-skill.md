@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-hardware-spi-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × SPI/I2C 总线嗅探｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × SPI/I2C 总线嗅探"
 metadata:

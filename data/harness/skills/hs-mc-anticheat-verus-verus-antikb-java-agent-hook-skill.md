@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-antikb-java-agent-hook-skill
 description: "[VERUS] 击退规避 × Verus × Java Agent Hook｜# [VERUS] 击退规避 × Verus × Java Agent Hook"
 metadata:

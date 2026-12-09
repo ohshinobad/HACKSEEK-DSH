@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-wireless-sniff-skill
 description: "[HART] 智能电视/盒子 设备 × HART × 无线嗅探｜# [HART] 智能电视/盒子 设备 × HART × 无线嗅探"
 metadata:

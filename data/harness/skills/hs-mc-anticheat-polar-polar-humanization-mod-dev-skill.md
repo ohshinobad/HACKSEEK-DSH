@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-humanization-mod-dev-skill
 description: "[POLAR] 全面拟人化 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 全面拟人化 × Polar × Fabric/Forge Mod 开发"
 metadata:

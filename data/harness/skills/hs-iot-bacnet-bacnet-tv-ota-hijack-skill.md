@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-ota-hijack-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × OTA 升级劫持｜# [BACNET] 智能电视/盒子 设备 × BACnet × OTA 升级劫持"
 metadata:

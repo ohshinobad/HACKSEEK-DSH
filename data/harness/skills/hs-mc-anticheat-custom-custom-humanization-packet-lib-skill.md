@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-humanization-packet-lib-skill
 description: "[CUSTOM] 全面拟人化 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 全面拟人化 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

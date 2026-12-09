@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-source-audit-skill
 description: "[VULCAN] 速度控制 × Vulcan × 反作弊源码审计｜# [VULCAN] 速度控制 × Vulcan × 反作弊源码审计"
 metadata:

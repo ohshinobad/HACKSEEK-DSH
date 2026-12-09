@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-client-inject-skill
 description: "[HAWK] 平滑转向 × Hawk × 客户端注入｜# [HAWK] 平滑转向 × Hawk × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-ota-hijack-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × OTA 升级劫持｜# [HART] 工控 PLC/SCADA 设备 × HART × OTA 升级劫持"
 metadata:

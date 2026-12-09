@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-ci-cd-pipeline-forms
 description: "CI/CD流水线参数配置表单｜# CI/CD流水线参数配置表单"
 metadata:

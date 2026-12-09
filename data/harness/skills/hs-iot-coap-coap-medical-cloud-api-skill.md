@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-cloud-api-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 云端 API 滥用｜# [COAP] 医疗设备 设备 × CoAP × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-https-http-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 协议变体｜# [FOFA] SQL 转储直读 —— FOFA × 协议变体"
 metadata:

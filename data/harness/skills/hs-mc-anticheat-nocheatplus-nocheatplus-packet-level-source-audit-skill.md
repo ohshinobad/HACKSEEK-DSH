@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-packet-level-source-audit-skill
 description: "[NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

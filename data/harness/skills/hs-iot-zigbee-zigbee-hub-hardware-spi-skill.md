@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-hub-hardware-spi-skill
 description: "[ZIGBEE] 智能家居中枢 设备 × Zigbee × SPI/I2C 总线嗅探｜# [ZIGBEE] 智能家居中枢 设备 × Zigbee × SPI/I2C 总线嗅探"
 metadata:

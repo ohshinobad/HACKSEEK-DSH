@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-rename-recover-skill
 description: "[GHIDRA] 类名/方法名混淆还原 处理 DASHO 混淆 —— 网络协议还原｜# [GHIDRA] 类名/方法名混淆还原 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

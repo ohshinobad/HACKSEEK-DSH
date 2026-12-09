@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-bozo-native-jni-skill
 description: "[JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改"
 metadata:

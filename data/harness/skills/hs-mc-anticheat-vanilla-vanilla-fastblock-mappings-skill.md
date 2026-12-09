@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fastblock-mappings-skill
 description: "[VANILLA] 快速挖/放 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 快速挖/放 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

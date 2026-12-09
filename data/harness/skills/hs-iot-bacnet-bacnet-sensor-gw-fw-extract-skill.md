@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-fw-extract-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 固件提取｜# [BACNET] 传感器网关 设备 × BACnet × 固件提取"
 metadata:

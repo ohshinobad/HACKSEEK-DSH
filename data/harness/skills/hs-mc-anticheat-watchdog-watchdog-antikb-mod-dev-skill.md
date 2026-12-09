@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-antikb-mod-dev-skill
 description: "[WATCHDOG] 击退规避 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 击退规避 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-smoke-number-encrypt-skill
 description: "[KRAKATAU] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试｜# [KRAKATAU] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试"
 metadata:

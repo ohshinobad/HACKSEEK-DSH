@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-legacy-skill
 description: "[BING] SQL 转储直读 —— Bing × 老旧系统｜# [BING] SQL 转储直读 —— Bing × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-subdomain-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 子域变体｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 子域变体"
 metadata:

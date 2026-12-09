@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-default-cred-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 默认凭据｜# [BACNET] 可穿戴设备 设备 × BACnet × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-sensor-gw-fw-extract-skill
 description: "[S7] 传感器网关 设备 × Siemens S7 × 固件提取｜# [S7] 传感器网关 设备 × Siemens S7 × 固件提取"
 metadata:

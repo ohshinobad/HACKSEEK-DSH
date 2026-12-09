@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-pcap-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × 抓包分析｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × 抓包分析"
 metadata:

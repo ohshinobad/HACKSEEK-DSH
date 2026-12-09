@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-recursive-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 递归展开｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 递归展开"
 metadata:

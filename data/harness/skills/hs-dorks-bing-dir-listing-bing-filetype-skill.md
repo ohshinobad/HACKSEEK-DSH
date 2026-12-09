@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-dir-listing-bing-filetype-skill
 description: "[BING] 目录列表（敏感文件入口） —— Bing × 文件类型组合｜# [BING] 目录列表（敏感文件入口） —— Bing × 文件类型组合"
 metadata:

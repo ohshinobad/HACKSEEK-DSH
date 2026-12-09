@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-04-生成文档
 description: "例子 4：生成高质量设计文档｜# 例子 4：生成高质量设计文档"
 metadata:

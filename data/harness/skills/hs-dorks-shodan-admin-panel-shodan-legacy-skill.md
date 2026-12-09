@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-legacy-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 老旧系统｜# [SHODAN] 管理后台入口 —— Shodan × 老旧系统"
 metadata:

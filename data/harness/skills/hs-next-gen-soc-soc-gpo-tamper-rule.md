@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-gpo-tamper-rule
 description: "蓝队检测：GPO 篡改检测（规则）｜蓝队检测：GPO 篡改检测（规则）｜蓝队检测·检测规则阶段｜GPO 篡改检测 — 检测规则"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-hardware-spi-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 工控 PLC/SCADA 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

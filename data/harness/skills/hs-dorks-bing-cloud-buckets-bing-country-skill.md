@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-country-skill
 description: "[BING] 云存储桶枚举 —— Bing × 限定国家/地区｜# [BING] 云存储桶枚举 —— Bing × 限定国家/地区"
 metadata:

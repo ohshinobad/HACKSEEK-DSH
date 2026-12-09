@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-medical-ble-attack-skill
 description: "[LORAWAN] 医疗设备 设备 × LoRaWAN × 蓝牙攻击｜# [LORAWAN] 医疗设备 设备 × LoRaWAN × 蓝牙攻击"
 metadata:

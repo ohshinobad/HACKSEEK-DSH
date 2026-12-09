@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-kubernetes-basics-reference
 description: "Kubernetes基础参考文档｜# Kubernetes基础参考文档"
 metadata:

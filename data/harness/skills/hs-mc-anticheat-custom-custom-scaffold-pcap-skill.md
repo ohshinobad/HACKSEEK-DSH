@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-scaffold-pcap-skill
 description: "[CUSTOM] 自动搭路 × 自研反作弊 × 抓包分析｜# [CUSTOM] 自动搭路 × 自研反作弊 × 抓包分析"
 metadata:

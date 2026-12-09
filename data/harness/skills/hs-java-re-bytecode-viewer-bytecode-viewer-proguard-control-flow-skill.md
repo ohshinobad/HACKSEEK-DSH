@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-control-flow-skill
 description: "[BYTECODE-VIEWER] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

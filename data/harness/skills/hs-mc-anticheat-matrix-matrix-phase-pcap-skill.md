@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-pcap-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × 抓包分析｜# [MATRIX] 穿墙/幽灵 × Matrix × 抓包分析"
 metadata:

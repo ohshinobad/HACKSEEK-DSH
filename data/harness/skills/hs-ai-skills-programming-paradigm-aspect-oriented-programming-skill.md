@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-aspect-oriented-programming-skill
 description: "面向切面编程 (Aspect-Oriented Programming, AOP)｜将横切关注点（日志、事务、安全等）从业务逻辑中分离，通过切面统一处理。"
 metadata:

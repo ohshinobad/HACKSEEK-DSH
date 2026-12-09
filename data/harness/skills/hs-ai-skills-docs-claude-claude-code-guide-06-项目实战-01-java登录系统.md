@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-06-项目实战-01-java登录系统
 description: "项目 1：Java 用户登录系统｜# 项目 1：Java 用户登录系统"
 metadata:

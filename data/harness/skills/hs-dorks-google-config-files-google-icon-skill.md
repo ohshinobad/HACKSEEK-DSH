@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-icon-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 图标指纹｜# [GOOGLE] 配置文件暴露 —— Google × 图标指纹"
 metadata:

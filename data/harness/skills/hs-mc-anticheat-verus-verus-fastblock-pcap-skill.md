@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-pcap-skill
 description: "[VERUS] 快速挖/放 × Verus × 抓包分析｜# [VERUS] 快速挖/放 × Verus × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-fw-analyze-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × 固件分析｜# [ZIGBEE] 路由器 设备 × Zigbee × 固件分析"
 metadata:

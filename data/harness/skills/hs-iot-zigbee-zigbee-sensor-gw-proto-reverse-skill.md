@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-proto-reverse-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 协议逆向"
 metadata:

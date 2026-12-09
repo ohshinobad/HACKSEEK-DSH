@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-jshrink-license-skill
 description: "[JADX] License/授权校验定位 处理 JSHRINK 混淆 —— 网络协议还原｜# [JADX] License/授权校验定位 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

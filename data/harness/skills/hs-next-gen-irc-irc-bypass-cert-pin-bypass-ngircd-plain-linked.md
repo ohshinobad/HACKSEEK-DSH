@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-cert-pin-bypass-ngircd-plain-linked
 description: "IRC 传输绕过：证书校验场景绕过 · ngircd / 明文 / 多服务器链路｜IRC 传输绕过：证书校验场景绕过 · ngircd / 明文 / 多服务器链路｜IRC攻防·绕过阶段｜证书校验场景绕过 —— ngircd / 明文 / 多服务器链路实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-supply-chain-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 供应链固件后门｜# [MQTT] 智能门锁 设备 × MQTT × 供应链固件后门"
 metadata:

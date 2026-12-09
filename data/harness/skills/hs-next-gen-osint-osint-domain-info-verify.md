@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-domain-info-verify
 description: "OSINT：域名注册信息（验证）｜OSINT：域名注册信息（验证）｜开源情报·验证阶段｜域名注册信息 — 验证"
 metadata:

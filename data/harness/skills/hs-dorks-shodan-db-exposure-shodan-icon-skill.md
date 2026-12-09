@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-icon-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 图标指纹｜# [SHODAN] 数据库管理面/转储 —— Shodan × 图标指纹"
 metadata:

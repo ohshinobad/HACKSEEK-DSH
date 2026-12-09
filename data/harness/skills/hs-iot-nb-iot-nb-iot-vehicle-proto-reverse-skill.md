@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-proto-reverse-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × 协议逆向｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × 协议逆向"
 metadata:

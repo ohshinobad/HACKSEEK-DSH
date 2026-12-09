@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-cred-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 凭据联动｜# [SHODAN] 报错页信息泄露 —— Shodan × 凭据联动"
 metadata:

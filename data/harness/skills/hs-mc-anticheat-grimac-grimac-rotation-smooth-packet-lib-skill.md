@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-packet-lib-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 平滑转向 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

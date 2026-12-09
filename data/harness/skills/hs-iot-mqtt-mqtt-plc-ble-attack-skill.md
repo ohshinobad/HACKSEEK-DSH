@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-ble-attack-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 蓝牙攻击｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 蓝牙攻击"
 metadata:

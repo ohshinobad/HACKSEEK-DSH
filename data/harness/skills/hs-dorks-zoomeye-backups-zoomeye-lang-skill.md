@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-lang-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 语言本地化｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 语言本地化"
 metadata:

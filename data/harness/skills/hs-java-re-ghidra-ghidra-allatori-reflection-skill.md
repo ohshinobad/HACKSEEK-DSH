@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-allatori-reflection-skill
 description: "[GHIDRA] 反射调用还原 处理 ALLATORI 混淆 —— 静态分析｜# [GHIDRA] 反射调用还原 处理 ALLATORI 混淆 —— 静态分析"
 metadata:

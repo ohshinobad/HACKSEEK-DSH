@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-phase-proxy-skill
 description: "[POLAR] 穿墙/幽灵 × Polar × Velocity/BungeeCord｜# [POLAR] 穿墙/幽灵 × Polar × Velocity/BungeeCord"
 metadata:

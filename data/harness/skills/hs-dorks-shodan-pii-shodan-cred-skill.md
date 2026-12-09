@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-cred-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 凭据联动｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 凭据联动"
 metadata:

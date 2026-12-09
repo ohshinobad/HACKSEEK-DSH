@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-readme
 description: "DevOps｜# DevOps"
 metadata:

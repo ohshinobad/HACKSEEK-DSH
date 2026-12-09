@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-ota-hijack-skill
 description: "[HART] 可穿戴设备 设备 × HART × OTA 升级劫持｜# [HART] 可穿戴设备 设备 × HART × OTA 升级劫持"
 metadata:

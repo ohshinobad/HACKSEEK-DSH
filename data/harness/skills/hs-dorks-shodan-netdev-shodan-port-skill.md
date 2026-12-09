@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-port-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 端口组合｜# [SHODAN] 网络设备管理面 —— Shodan × 端口组合"
 metadata:

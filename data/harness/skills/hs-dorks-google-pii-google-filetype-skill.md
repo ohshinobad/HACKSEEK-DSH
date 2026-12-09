@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-filetype-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 文件类型组合｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-wireless-sniff-skill
 description: "[HART] 车联网 TBox 设备 × HART × 无线嗅探｜# [HART] 车联网 TBox 设备 × HART × 无线嗅探"
 metadata:

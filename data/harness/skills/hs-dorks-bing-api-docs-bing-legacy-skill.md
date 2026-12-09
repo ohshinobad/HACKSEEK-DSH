@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-legacy-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 老旧系统｜# [BING] API 文档（可测未授权接口） —— Bing × 老旧系统"
 metadata:

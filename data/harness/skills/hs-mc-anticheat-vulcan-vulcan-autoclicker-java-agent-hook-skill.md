@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-java-agent-hook-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × Java Agent Hook｜# [VULCAN] AutoClicker 随机化 × Vulcan × Java Agent Hook"
 metadata:

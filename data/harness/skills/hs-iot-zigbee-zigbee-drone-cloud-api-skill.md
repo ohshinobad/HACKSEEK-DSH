@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-cloud-api-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 无人机 设备 × Zigbee × 云端 API 滥用"
 metadata:

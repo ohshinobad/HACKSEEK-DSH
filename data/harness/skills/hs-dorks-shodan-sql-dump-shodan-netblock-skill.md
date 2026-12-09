@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-netblock-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 网段聚焦｜# [SHODAN] SQL 转储直读 —— Shodan × 网段聚焦"
 metadata:

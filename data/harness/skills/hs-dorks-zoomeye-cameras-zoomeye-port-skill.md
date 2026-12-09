@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-port-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 端口组合｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 端口组合"
 metadata:

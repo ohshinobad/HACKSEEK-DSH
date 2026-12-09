@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-proguard-rename-recover-skill
 description: "[JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试｜# [JAVA-DEOBFUSCATOR] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

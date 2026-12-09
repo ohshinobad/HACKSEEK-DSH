@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-dasho-control-flow-skill
 description: "[FERNFLOWER] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改｜# [FERNFLOWER] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改"
 metadata:

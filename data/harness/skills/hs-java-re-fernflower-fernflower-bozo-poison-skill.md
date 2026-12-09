@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-poison-skill
 description: "[FERNFLOWER] 反编译器毒化处理 处理 BOZO 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 反编译器毒化处理 处理 BOZO 混淆 —— 密钥/算法定位"
 metadata:

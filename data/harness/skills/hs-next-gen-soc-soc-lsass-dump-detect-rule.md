@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-lsass-dump-detect-rule
 description: "蓝队检测：LSASS 转储检测（规则）｜蓝队检测：LSASS 转储检测（规则）｜蓝队检测·检测规则阶段｜LSASS 转储检测 — 检测规则"
 metadata:

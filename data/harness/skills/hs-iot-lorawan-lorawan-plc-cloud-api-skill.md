@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-plc-cloud-api-skill
 description: "[LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 云端 API 滥用｜# [LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 云端 API 滥用"
 metadata:

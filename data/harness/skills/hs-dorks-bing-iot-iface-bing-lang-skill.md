@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-lang-skill
 description: "[BING] IoT 设备接口 —— Bing × 语言本地化｜# [BING] IoT 设备接口 —— Bing × 语言本地化"
 metadata:

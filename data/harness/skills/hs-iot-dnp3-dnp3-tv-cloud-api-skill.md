@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-tv-cloud-api-skill
 description: "[DNP3] 智能电视/盒子 设备 × DNP3 × 云端 API 滥用｜# [DNP3] 智能电视/盒子 设备 × DNP3 × 云端 API 滥用"
 metadata:

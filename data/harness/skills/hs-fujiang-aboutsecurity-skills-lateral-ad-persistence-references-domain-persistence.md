@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-persistence-references-domain-persistence
 description: "域级持久化技术｜# 域级持久化技术"
 metadata:

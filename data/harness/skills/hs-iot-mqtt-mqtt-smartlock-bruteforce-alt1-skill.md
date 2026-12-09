@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-bruteforce-alt1-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 服务爆破｜# [MQTT] 智能门锁 设备 × MQTT × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-dic-port-port-list
 description: "port-list｜| 服务名 | 端口 | 协议 |"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-netblock-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 网段聚焦｜# [FOFA] 配置文件暴露 —— FOFA × 网段聚焦"
 metadata:

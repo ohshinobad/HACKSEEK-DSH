@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-speed-mappings-skill
 description: "[GRIMAC] 速度控制 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 速度控制 × GrimAC × MCP/Yarn 映射"
 metadata:

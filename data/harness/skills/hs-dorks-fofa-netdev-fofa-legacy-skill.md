@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-legacy-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 老旧系统｜# [FOFA] 网络设备管理面 —— FOFA × 老旧系统"
 metadata:

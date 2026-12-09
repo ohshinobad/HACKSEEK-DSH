@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-lang-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 语言本地化｜# [SHODAN] 管理后台入口 —— Shodan × 语言本地化"
 metadata:

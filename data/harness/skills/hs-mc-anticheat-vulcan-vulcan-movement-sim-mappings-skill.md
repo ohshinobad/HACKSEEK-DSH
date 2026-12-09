@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-movement-sim-mappings-skill
 description: "[VULCAN] 移动模拟 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 移动模拟 × Vulcan × MCP/Yarn 映射"
 metadata:

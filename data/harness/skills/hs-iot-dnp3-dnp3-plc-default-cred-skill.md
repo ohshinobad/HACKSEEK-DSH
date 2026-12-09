@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-plc-default-cred-skill
 description: "[DNP3] 工控 PLC/SCADA 设备 × DNP3 × 默认凭据｜# [DNP3] 工控 PLC/SCADA 设备 × DNP3 × 默认凭据"
 metadata:

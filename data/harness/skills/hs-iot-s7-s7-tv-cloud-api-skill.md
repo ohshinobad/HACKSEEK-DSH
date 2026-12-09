@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-tv-cloud-api-skill
 description: "[S7] 智能电视/盒子 设备 × Siemens S7 × 云端 API 滥用｜# [S7] 智能电视/盒子 设备 × Siemens S7 × 云端 API 滥用"
 metadata:

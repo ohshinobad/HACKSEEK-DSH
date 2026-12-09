@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-wireless-sniff-skill
 description: "[HART] 路由器 设备 × HART × 无线嗅探｜# [HART] 路由器 设备 × HART × 无线嗅探"
 metadata:

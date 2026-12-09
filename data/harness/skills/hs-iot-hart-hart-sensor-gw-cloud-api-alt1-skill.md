@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-cloud-api-alt1-skill
 description: "[HART] 传感器网关 设备 × HART × 云端 API 滥用｜# [HART] 传感器网关 设备 × HART × 云端 API 滥用"
 metadata:

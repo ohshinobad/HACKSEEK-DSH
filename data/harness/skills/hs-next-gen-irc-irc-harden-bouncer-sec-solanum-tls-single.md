@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-bouncer-sec-solanum-tls-single
 description: "IRC 服务加固：Bouncer 安全 · Solanum / TLS / 单机｜IRC 服务加固：Bouncer 安全 · Solanum / TLS / 单机｜IRC攻防·加固阶段｜Bouncer 安全 —— Solanum / TLS / 单机实测"
 metadata:

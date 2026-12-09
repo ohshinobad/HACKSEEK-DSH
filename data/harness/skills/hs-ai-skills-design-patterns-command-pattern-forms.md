@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-command-pattern-forms
 description: "Command 模式应用规划表单｜# Command 模式应用规划表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-web-panel-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 智能门锁 设备 × Modbus TCP × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-chip-debug-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 芯片级调试接口｜# [COAP] 智能电视/盒子 设备 × CoAP × 芯片级调试接口"
 metadata:

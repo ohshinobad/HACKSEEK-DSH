@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-source-audit-references-dangerous-functions
 description: "各语言危险函数清单｜# 各语言危险函数清单"
 metadata:

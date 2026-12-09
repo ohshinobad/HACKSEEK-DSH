@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-sql-generator-forms
 description: "SQL生成器配置表单｜# SQL生成器配置表单"
 metadata:

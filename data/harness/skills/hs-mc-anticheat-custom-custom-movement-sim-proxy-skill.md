@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-movement-sim-proxy-skill
 description: "[CUSTOM] 移动模拟 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] 移动模拟 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

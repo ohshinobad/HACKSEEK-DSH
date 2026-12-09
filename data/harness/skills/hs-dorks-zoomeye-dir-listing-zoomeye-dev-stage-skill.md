@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 开发环境｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 开发环境"
 metadata:

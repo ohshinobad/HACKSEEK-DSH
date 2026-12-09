@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-chip-debug-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 芯片级调试接口｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 芯片级调试接口"
 metadata:

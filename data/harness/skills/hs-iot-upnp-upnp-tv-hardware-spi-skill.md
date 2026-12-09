@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-tv-hardware-spi-skill
 description: "[UPNP] 智能电视/盒子 设备 × UPnP/SSDP × SPI/I2C 总线嗅探｜# [UPNP] 智能电视/盒子 设备 × UPnP/SSDP × SPI/I2C 总线嗅探"
 metadata:

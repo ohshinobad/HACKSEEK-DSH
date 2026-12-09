@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-fw-extract-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 固件提取｜# [COAP] 传感器网关 设备 × CoAP × 固件提取"
 metadata:

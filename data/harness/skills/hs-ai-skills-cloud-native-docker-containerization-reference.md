@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-docker-containerization-reference
 description: "Docker容器化参考文档｜# Docker容器化参考文档"
 metadata:

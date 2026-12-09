@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-title-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 标题聚焦｜# [BING] 数据库管理面/转储 —— Bing × 标题聚焦"
 metadata:

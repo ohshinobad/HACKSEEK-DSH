@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-packet-lib-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] AutoClicker 随机化 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

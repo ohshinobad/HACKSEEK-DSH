@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-cloud-api-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × 云端 API 滥用｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × 云端 API 滥用"
 metadata:

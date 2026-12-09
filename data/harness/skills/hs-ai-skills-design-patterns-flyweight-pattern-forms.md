@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-flyweight-pattern-forms
 description: "Flyweight Pattern - 诊断与规划表｜# Flyweight Pattern - 诊断与规划表"
 metadata:

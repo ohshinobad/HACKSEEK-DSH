@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-reach-source-audit-skill
 description: "[HAWK] 攻击距离建模 × Hawk × 反作弊源码审计｜# [HAWK] 攻击距离建模 × Hawk × 反作弊源码审计"
 metadata:

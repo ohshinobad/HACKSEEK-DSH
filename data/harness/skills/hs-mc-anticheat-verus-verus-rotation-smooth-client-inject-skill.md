@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-rotation-smooth-client-inject-skill
 description: "[VERUS] 平滑转向 × Verus × 客户端注入｜# [VERUS] 平滑转向 × Verus × 客户端注入"
 metadata:

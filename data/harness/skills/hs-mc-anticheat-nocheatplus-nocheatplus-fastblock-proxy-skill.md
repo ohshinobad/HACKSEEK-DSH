@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fastblock-proxy-skill
 description: "[NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

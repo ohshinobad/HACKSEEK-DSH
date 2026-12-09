@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-kernel-techniques
 description: "CTF Pwn - Kernel Exploitation Techniques｜# CTF Pwn - Kernel Exploitation Techniques"
 metadata:

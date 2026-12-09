@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: binary-analysis
 description: Static binary reverse engineering, PE/ELF structural analysis, pattern scanning, disassembly, and binary patch generation.
 ---

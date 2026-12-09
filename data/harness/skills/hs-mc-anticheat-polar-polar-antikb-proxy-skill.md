@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-antikb-proxy-skill
 description: "[POLAR] 击退规避 × Polar × Velocity/BungeeCord｜# [POLAR] 击退规避 × Polar × Velocity/BungeeCord"
 metadata:

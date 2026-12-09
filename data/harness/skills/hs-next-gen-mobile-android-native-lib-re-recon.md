@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-native-lib-re-recon
 description: "Android：Native 库逆向（侦察）｜Android：Native 库逆向（侦察）｜移动安全·侦察阶段｜Native 库逆向 — 侦察阶段实操手册"
 metadata:

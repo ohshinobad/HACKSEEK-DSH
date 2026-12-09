@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-default-cred-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 默认凭据｜# [BACNET] 网络摄像头 设备 × BACnet × 默认凭据"
 metadata:

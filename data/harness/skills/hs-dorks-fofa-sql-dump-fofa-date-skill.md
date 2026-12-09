@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-date-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 时间窗口｜# [FOFA] SQL 转储直读 —— FOFA × 时间窗口"
 metadata:

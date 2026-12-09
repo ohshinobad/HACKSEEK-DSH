@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-jshrink-native-jni-skill
 description: "[PROCYON] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [PROCYON] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-scaffold-source-audit-skill
 description: "[NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

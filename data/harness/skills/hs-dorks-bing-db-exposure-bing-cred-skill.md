@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-cred-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 凭据联动｜# [BING] 数据库管理面/转储 —— Bing × 凭据联动"
 metadata:

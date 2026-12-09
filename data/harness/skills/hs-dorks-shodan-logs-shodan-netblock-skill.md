@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-netblock-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 网段聚焦｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 网段聚焦"
 metadata:

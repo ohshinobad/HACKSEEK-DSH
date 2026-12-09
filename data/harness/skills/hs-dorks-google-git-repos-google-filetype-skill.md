@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-git-repos-google-filetype-skill
 description: "[GOOGLE] Git 仓库暴露（可还原源码） —— Google × 文件类型组合｜# [GOOGLE] Git 仓库暴露（可还原源码） —— Google × 文件类型组合"
 metadata:

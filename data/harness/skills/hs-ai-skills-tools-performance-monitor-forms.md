@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-performance-monitor-forms
 description: "性能监控器参数配置表单｜# 性能监控器参数配置表单"
 metadata:

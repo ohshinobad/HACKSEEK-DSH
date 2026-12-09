@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-router-proto-reverse-skill
 description: "[WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × 协议逆向｜# [WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-emails-zoomeye-date-skill
 description: "[ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 时间窗口｜# [ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 时间窗口"
 metadata:

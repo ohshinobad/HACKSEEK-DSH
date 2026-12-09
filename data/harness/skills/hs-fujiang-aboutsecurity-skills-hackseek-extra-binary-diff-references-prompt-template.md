@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-binary-diff-references-prompt-template
 description: "Symbol Migration Prompt Template｜# Symbol Migration Prompt Template"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-bruteforce-alt1-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 服务爆破｜# [BACNET] 可穿戴设备 设备 × BACnet × 服务爆破"
 metadata:

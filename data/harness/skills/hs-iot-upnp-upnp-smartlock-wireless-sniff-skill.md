@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-wireless-sniff-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-proxy-skill
 description: "[MATRIX] 快速挖/放 × Matrix × Velocity/BungeeCord｜# [MATRIX] 快速挖/放 × Matrix × Velocity/BungeeCord"
 metadata:

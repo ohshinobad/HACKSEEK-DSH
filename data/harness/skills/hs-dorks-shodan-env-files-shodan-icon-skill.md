@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-icon-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 图标指纹｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 图标指纹"
 metadata:

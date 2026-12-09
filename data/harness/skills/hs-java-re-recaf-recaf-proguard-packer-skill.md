@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-packer-skill
 description: "[RECAF] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原｜# [RECAF] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

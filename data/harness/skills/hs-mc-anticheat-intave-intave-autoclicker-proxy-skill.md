@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-proxy-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × Velocity/BungeeCord｜# [INTAVE] AutoClicker 随机化 × Intave × Velocity/BungeeCord"
 metadata:

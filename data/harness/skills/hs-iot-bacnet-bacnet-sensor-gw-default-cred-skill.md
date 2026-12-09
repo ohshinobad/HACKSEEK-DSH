@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-default-cred-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 默认凭据｜# [BACNET] 传感器网关 设备 × BACnet × 默认凭据"
 metadata:

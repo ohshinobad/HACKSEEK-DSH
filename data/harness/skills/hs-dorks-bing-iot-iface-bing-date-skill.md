@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-date-skill
 description: "[BING] IoT 设备接口 —— Bing × 时间窗口｜# [BING] IoT 设备接口 —— Bing × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-timeline-build-attack
 description: "沙箱与取证：超级时间线（行动）｜沙箱与取证：超级时间线（行动）｜沙箱与取证·逃逸/取证阶段｜超级时间线 — 逃逸或取证操作"
 metadata:

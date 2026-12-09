@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-antikb-mod-dev-skill
 description: "[INTAVE] 击退规避 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 击退规避 × Intave × Fabric/Forge Mod 开发"
 metadata:

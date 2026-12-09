@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-completion-summary
 description: "知识库扩展完成总结｜# 知识库扩展完成总结"
 metadata:

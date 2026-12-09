@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-hub-chip-debug-skill
 description: "[HART] 智能家居中枢 设备 × HART × 芯片级调试接口｜# [HART] 智能家居中枢 设备 × HART × 芯片级调试接口"
 metadata:

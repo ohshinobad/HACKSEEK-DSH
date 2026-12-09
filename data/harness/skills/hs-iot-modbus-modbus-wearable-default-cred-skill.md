@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-default-cred-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × 默认凭据"
 metadata:

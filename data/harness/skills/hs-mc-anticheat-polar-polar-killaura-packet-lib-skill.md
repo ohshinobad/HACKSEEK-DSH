@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-packet-lib-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × ProtocolLib/PacketEvents｜# [POLAR] KillAura 角度模拟 × Polar × ProtocolLib/PacketEvents"
 metadata:

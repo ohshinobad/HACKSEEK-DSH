@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-ids-rule-analysis-ngircd-tls-single
 description: "IRC 传输绕过：IDS 规则分析与改写 · ngircd / TLS / 单机｜IRC 传输绕过：IDS 规则分析与改写 · ngircd / TLS / 单机｜IRC攻防·绕过阶段｜IDS 规则分析与改写 —— ngircd / TLS / 单机实测"
 metadata:

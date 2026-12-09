@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-killaura-proxy-skill
 description: "[GRIMAC] KillAura 角度模拟 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] KillAura 角度模拟 × GrimAC × Velocity/BungeeCord"
 metadata:

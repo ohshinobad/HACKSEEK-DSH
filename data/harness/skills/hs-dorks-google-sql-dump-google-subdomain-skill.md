@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-subdomain-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 子域变体｜# [GOOGLE] SQL 转储直读 —— Google × 子域变体"
 metadata:

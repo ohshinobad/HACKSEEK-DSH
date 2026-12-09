@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-country-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 限定国家/地区｜# [SHODAN] SQL 转储直读 —— Shodan × 限定国家/地区"
 metadata:

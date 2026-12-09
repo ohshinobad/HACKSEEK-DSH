@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-node-probe-recon
 description: "沙箱与取证：节点服务探测（侦察）｜沙箱与取证：节点服务探测（侦察）｜沙箱与取证·侦察阶段｜节点服务探测 — 侦察"
 metadata:

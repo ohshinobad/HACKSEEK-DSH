@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-base-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 基础查询｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 基础查询"
 metadata:

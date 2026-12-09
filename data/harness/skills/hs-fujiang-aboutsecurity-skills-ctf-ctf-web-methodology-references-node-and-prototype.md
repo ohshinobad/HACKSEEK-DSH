@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-node-and-prototype
 description: "CTF Web - Node.js Prototype Pollution & VM Escape｜# CTF Web - Node.js Prototype Pollution & VM Escape"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-jwt-none-attack
 description: "密码学：JWT alg:none（攻击）｜密码学：JWT alg:none（攻击）｜密码学攻击·攻击阶段｜JWT alg:none — 攻击"
 metadata:

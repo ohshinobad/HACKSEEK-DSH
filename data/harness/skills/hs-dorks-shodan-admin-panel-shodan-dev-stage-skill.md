@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-dev-stage-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 开发环境｜# [SHODAN] 管理后台入口 —— Shodan × 开发环境"
 metadata:

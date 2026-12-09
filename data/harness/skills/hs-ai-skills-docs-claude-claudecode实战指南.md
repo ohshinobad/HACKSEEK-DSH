@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claudecode实战指南
 description: "Claude Code 实战指南｜# Claude Code 实战指南"
 metadata:

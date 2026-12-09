@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-date-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 时间窗口｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 时间窗口"
 metadata:

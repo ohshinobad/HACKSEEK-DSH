@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-country-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 限定国家/地区｜# [FOFA] 配置文件暴露 —— FOFA × 限定国家/地区"
 metadata:

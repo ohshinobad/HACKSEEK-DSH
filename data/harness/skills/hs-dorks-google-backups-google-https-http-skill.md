@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-https-http-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 协议变体｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 协议变体"
 metadata:

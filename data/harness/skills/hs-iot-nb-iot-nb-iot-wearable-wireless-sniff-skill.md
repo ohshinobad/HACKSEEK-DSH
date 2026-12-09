@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-wearable-wireless-sniff-skill
 description: "[NB-IOT] 可穿戴设备 设备 × NB-IoT × 无线嗅探｜# [NB-IOT] 可穿戴设备 设备 × NB-IoT × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-cloud-metadata-references-credential-extraction
 description: "云凭据提取与利用｜# 云凭据提取与利用"
 metadata:

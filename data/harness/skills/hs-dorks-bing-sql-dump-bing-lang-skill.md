@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-lang-skill
 description: "[BING] SQL 转储直读 —— Bing × 语言本地化｜# [BING] SQL 转储直读 —— Bing × 语言本地化"
 metadata:

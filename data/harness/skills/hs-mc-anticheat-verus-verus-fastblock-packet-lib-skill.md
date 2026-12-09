@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-packet-lib-skill
 description: "[VERUS] 快速挖/放 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 快速挖/放 × Verus × ProtocolLib/PacketEvents"
 metadata:

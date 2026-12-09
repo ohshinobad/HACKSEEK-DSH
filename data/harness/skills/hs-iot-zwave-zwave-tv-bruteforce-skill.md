@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-tv-bruteforce-skill
 description: "[ZWAVE] 智能电视/盒子 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 智能电视/盒子 设备 × Z-Wave × 服务爆破"
 metadata:

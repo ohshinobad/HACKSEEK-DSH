@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-proxy-skill
 description: "[POLAR] 数据包级操作 × Polar × Velocity/BungeeCord｜# [POLAR] 数据包级操作 × Polar × Velocity/BungeeCord"
 metadata:

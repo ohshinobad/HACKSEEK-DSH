@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-subdomain-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 子域变体｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 子域变体"
 metadata:

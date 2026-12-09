@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-layered-architecture-principle-forms
 description: "分层架构原则 - 诊断与规划表｜# 分层架构原则 - 诊断与规划表"
 metadata:

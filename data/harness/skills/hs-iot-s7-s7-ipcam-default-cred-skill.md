@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-ipcam-default-cred-skill
 description: "[S7] 网络摄像头 设备 × Siemens S7 × 默认凭据｜# [S7] 网络摄像头 设备 × Siemens S7 × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-emails-zoomeye-icon-skill
 description: "[ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 图标指纹｜# [ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 图标指纹"
 metadata:

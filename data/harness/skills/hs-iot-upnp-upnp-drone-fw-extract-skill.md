@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-fw-extract-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 固件提取｜# [UPNP] 无人机 设备 × UPnP/SSDP × 固件提取"
 metadata:

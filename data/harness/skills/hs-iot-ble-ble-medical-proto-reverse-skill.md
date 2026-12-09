@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-medical-proto-reverse-skill
 description: "[BLE] 医疗设备 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 医疗设备 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-port-skill
 description: "[BING] 云存储桶枚举 —— Bing × 端口组合｜# [BING] 云存储桶枚举 —— Bing × 端口组合"
 metadata:

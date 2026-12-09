@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fastblock-java-agent-hook-skill
 description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

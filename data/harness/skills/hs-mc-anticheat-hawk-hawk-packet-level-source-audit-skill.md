@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-packet-level-source-audit-skill
 description: "[HAWK] 数据包级操作 × Hawk × 反作弊源码审计｜# [HAWK] 数据包级操作 × Hawk × 反作弊源码审计"
 metadata:

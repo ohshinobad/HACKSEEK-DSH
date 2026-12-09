@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-sensor-gw-default-cred-skill
 description: "[ZWAVE] 传感器网关 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 传感器网关 设备 × Z-Wave × 默认凭据"
 metadata:

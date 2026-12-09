@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-dasho-packer-skill
 description: "[DEX2JAR] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建｜# [DEX2JAR] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

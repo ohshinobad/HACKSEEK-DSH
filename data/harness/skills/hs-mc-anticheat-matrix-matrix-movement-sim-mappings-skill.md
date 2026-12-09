@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-mappings-skill
 description: "[MATRIX] 移动模拟 × Matrix × MCP/Yarn 映射｜# [MATRIX] 移动模拟 × Matrix × MCP/Yarn 映射"
 metadata:

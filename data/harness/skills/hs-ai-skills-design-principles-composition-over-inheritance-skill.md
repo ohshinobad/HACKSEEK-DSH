@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-composition-over-inheritance-skill
 description: "组合优于继承 (Composition over Inheritance)｜优先使用对象组合而非类继承来实现代码复用，获得更灵活的设计。"
 metadata:

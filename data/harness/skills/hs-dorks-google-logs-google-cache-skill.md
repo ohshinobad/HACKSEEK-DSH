@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-cache-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 缓存视角｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 缓存视角"
 metadata:

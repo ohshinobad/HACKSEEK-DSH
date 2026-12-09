@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-icon-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 图标指纹｜# [GOOGLE] SQL 转储直读 —— Google × 图标指纹"
 metadata:

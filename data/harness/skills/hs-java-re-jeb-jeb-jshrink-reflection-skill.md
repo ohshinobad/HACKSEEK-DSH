@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-jshrink-reflection-skill
 description: "[JEB] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析｜# [JEB] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

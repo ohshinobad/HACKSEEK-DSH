@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-scaffold-mappings-skill
 description: "[INTAVE] 自动搭路 × Intave × MCP/Yarn 映射｜# [INTAVE] 自动搭路 × Intave × MCP/Yarn 映射"
 metadata:

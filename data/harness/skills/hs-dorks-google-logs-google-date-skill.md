@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-date-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 时间窗口｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 时间窗口"
 metadata:

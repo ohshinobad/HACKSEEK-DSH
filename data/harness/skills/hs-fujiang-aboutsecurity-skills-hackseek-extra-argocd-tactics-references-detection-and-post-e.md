@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-argocd-tactics-references-detection-and-post-e
 description: "ArgoCD 检测脚本与后利用手法｜# ArgoCD 检测脚本与后利用手法"
 metadata:

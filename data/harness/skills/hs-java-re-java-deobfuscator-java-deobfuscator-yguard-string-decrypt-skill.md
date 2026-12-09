@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-yguard-string-decrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位｜# [JAVA-DEOBFUSCATOR] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

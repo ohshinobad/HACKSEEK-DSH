@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-fofa-collect
 description: "OSINT：FOFA 资产检索（收集）｜OSINT：FOFA 资产检索（收集）｜开源情报·收集阶段｜FOFA 资产检索 — 收集"
 metadata:

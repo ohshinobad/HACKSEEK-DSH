@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-framework-audit-references-laravel-pattern
 description: "Laravel 安全审计模式｜# Laravel 安全审计模式"
 metadata:

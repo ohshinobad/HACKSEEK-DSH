@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-autoclicker-mod-dev-skill
 description: "[AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发｜# [AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发"
 metadata:

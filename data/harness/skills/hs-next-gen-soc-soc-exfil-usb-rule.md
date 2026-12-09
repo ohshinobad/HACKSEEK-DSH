@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-exfil-usb-rule
 description: "蓝队检测：USB 外传检测（规则）｜蓝队检测：USB 外传检测（规则）｜蓝队检测·检测规则阶段｜USB 外传检测 — 检测规则"
 metadata:

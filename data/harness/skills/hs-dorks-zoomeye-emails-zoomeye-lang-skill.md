@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-emails-zoomeye-lang-skill
 description: "[ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 语言本地化｜# [ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 语言本地化"
 metadata:

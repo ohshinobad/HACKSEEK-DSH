@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-ipcam-default-cred-skill
 description: "[DNP3] 网络摄像头 设备 × DNP3 × 默认凭据｜# [DNP3] 网络摄像头 设备 × DNP3 × 默认凭据"
 metadata:

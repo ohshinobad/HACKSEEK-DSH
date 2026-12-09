@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-cert-transparency-osint-automate
 description: "OSINT：证书透明子域（自动化）｜OSINT：证书透明子域（自动化）｜开源情报·自动化阶段｜证书透明子域 — 自动化"
 metadata:

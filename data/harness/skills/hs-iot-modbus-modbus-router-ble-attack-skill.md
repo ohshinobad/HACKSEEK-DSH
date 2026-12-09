@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-ble-attack-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 路由器 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

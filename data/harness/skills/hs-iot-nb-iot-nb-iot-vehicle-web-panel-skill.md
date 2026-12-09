@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-web-panel-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × Web 面板渗透"
 metadata:

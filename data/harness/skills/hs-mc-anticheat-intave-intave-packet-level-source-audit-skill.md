@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-source-audit-skill
 description: "[INTAVE] 数据包级操作 × Intave × 反作弊源码审计｜# [INTAVE] 数据包级操作 × Intave × 反作弊源码审计"
 metadata:

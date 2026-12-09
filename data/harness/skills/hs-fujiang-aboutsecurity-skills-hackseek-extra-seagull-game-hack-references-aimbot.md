@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-references-aimbot
 description: "Aimbot and Aim Assistance｜# Aimbot and Aim Assistance"
 metadata:

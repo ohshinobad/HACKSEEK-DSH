@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-stringer-reflection-skill
 description: "[FERNFLOWER] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建｜# [FERNFLOWER] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建"
 metadata:

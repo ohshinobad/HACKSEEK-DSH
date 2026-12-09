@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-saga-pattern-skill
 description: "Saga 模式 (Saga Pattern)｜管理跨多个服务的分布式事务，通过编排或协调事件序列确保数据最终一致性。"
 metadata:

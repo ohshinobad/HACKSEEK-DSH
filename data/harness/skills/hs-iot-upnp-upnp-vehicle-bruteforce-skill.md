@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-bruteforce-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 服务爆破"
 metadata:

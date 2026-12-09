@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-phase-mappings-skill
 description: "[AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
 metadata:

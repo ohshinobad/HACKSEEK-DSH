@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-proto-reverse-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 协议逆向"
 metadata:

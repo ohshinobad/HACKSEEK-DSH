@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-legacy-skill
 description: "[BING] 报错页信息泄露 —— Bing × 老旧系统｜# [BING] 报错页信息泄露 —— Bing × 老旧系统"
 metadata:

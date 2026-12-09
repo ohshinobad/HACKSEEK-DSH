@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-full-restore-skill
 description: "[BYTECODE-VIEWER] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建｜# [BYTECODE-VIEWER] 完整源码工程重建 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

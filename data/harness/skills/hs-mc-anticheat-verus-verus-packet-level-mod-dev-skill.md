@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-mod-dev-skill
 description: "[VERUS] 数据包级操作 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 数据包级操作 × Verus × Fabric/Forge Mod 开发"
 metadata:

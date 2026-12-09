@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-default-cred-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 默认凭据｜# [MQTT] 医疗设备 设备 × MQTT × 默认凭据"
 metadata:

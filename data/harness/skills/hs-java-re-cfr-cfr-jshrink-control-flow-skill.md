@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-jshrink-control-flow-skill
 description: "[CFR] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [CFR] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

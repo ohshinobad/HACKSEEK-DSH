@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-dhcp-attacks-harden
 description: "无线：DHCP 攻击面（加固）｜无线：DHCP 攻击面（加固）｜无线与网络·加固阶段｜DHCP 攻击面 — 加固手册"
 metadata:

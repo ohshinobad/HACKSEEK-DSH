@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-redteam-references-manual-map-res
 description: "Manual-Map Research Skeleton｜# Manual-Map Research Skeleton"
 metadata:

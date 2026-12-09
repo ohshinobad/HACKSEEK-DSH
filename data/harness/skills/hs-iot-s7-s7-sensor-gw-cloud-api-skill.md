@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-sensor-gw-cloud-api-skill
 description: "[S7] 传感器网关 设备 × Siemens S7 × 云端 API 滥用｜# [S7] 传感器网关 设备 × Siemens S7 × 云端 API 滥用"
 metadata:

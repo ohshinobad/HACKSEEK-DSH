@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-allatori-string-decrypt-skill
 description: "[GHIDRA] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [GHIDRA] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

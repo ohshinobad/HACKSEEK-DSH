@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-ipcam-wireless-sniff-skill
 description: "[PROPRIETARY] 网络摄像头 设备 × 私有协议 × 无线嗅探｜# [PROPRIETARY] 网络摄像头 设备 × 私有协议 × 无线嗅探"
 metadata:

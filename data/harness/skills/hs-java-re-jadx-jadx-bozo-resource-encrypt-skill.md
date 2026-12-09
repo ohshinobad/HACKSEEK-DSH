@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-bozo-resource-encrypt-skill
 description: "[JADX] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原｜# [JADX] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

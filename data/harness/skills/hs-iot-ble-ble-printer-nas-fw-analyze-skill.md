@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-fw-analyze-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-proxy-skill
 description: "[HAWK] 自动搭路 × Hawk × Velocity/BungeeCord｜# [HAWK] 自动搭路 × Hawk × Velocity/BungeeCord"
 metadata:

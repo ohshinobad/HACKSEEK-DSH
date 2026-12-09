@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-timer-proxy-skill
 description: "[POLAR] 定时器/Tick 加速 × Polar × Velocity/BungeeCord｜# [POLAR] 定时器/Tick 加速 × Polar × Velocity/BungeeCord"
 metadata:

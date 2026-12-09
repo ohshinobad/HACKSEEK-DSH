@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-ota-hijack-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × OTA 升级劫持｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × OTA 升级劫持"
 metadata:

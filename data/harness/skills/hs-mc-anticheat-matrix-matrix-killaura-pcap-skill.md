@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-pcap-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × 抓包分析｜# [MATRIX] KillAura 角度模拟 × Matrix × 抓包分析"
 metadata:

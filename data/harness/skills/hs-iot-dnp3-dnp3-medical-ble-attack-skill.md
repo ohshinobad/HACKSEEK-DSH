@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-medical-ble-attack-skill
 description: "[DNP3] 医疗设备 设备 × DNP3 × 蓝牙攻击｜# [DNP3] 医疗设备 设备 × DNP3 × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-separation-of-concerns-skill
 description: "关注点分离 (Separation of Concerns, SoC)｜将程序分解为不同的部分，每个部分处理一个单独的关注点，减少耦合提高内聚。"
 metadata:

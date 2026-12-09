@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-mod-dev-skill
 description: "[VERUS] 移动模拟 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 移动模拟 × Verus × Fabric/Forge Mod 开发"
 metadata:

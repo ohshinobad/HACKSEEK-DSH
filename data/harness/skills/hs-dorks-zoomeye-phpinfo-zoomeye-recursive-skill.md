@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-recursive-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 递归展开｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 递归展开"
 metadata:

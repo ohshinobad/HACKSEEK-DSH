@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-dependency-analyzer-forms
 description: "依赖分析器参数配置表单｜# 依赖分析器参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-wearable-default-cred-skill
 description: "[DNP3] 可穿戴设备 设备 × DNP3 × 默认凭据｜# [DNP3] 可穿戴设备 设备 × DNP3 × 默认凭据"
 metadata:

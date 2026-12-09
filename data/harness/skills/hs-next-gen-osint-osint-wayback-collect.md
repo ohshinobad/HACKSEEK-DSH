@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-wayback-collect
 description: "OSINT：历史快照挖掘（收集）｜OSINT：历史快照挖掘（收集）｜开源情报·收集阶段｜历史快照挖掘 — 收集"
 metadata:

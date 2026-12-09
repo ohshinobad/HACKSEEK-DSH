@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-telegram-channels-verify
 description: "OSINT：Telegram 情报群（验证）｜OSINT：Telegram 情报群（验证）｜开源情报·验证阶段｜Telegram 情报群 — 验证"
 metadata:

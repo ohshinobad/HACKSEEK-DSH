@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-radare2-references-cheatsheet
 description: "radare2 速查表｜# radare2 速查表"
 metadata:

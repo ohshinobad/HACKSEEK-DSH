@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-ota-hijack-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × OTA 升级劫持｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fly-mappings-skill
 description: "[INTAVE] 飞行/悬浮模拟 × Intave × MCP/Yarn 映射｜# [INTAVE] 飞行/悬浮模拟 × Intave × MCP/Yarn 映射"
 metadata:

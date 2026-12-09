@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cloud-buckets-fofa-screenshot-skill
 description: "[FOFA] 云存储桶枚举 —— FOFA × 截图筛选｜# [FOFA] 云存储桶枚举 —— FOFA × 截图筛选"
 metadata:

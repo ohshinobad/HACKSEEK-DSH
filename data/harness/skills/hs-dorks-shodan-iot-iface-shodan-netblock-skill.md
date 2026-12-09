@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-netblock-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 网段聚焦｜# [SHODAN] IoT 设备接口 —— Shodan × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-mod-dev-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发"
 metadata:

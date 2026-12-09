@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-image-geo-verify
 description: "OSINT：图像地理定位（验证）｜OSINT：图像地理定位（验证）｜开源情报·验证阶段｜图像地理定位 — 验证"
 metadata:

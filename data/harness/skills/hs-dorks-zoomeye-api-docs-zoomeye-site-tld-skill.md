@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-api-docs-zoomeye-site-tld-skill
 description: "[ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 限定站点/域｜# [ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 限定站点/域"
 metadata:

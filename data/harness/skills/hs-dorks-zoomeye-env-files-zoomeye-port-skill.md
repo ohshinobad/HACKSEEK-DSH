@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-port-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 端口组合｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 端口组合"
 metadata:

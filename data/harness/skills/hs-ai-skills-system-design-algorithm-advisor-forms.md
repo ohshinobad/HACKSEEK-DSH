@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-forms
 description: "算法顾问参数配置表单｜# 算法顾问参数配置表单"
 metadata:

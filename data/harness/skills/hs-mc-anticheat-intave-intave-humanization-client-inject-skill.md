@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-humanization-client-inject-skill
 description: "[INTAVE] 全面拟人化 × Intave × 客户端注入｜# [INTAVE] 全面拟人化 × Intave × 客户端注入"
 metadata:

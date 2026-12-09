@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-cache-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 缓存视角｜# [FOFA] IoT 设备接口 —— FOFA × 缓存视角"
 metadata:

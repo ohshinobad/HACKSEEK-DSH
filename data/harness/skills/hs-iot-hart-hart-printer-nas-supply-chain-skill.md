@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-supply-chain-skill
 description: "[HART] 打印机/NAS 设备 × HART × 供应链固件后门｜# [HART] 打印机/NAS 设备 × HART × 供应链固件后门"
 metadata:

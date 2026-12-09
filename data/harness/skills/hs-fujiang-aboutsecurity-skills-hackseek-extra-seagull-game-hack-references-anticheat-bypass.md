@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-references-anticheat-bypass
 description: "Anti-Cheat Bypass Research｜# Anti-Cheat Bypass Research"
 metadata:

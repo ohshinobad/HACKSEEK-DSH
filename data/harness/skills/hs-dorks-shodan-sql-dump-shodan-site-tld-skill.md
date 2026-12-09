@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-site-tld-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 限定站点/域｜# [SHODAN] SQL 转储直读 —— Shodan × 限定站点/域"
 metadata:

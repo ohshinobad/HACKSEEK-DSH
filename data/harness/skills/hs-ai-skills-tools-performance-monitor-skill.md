@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-performance-monitor-skill
 description: "性能监控器技能｜当监控系统性能、分析资源使用、检测性能瓶颈、优化系统性能或生成性能报告时，提供全面的性能监控和分析解决方案。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-ota-hijack-skill
 description: "[HART] 车联网 TBox 设备 × HART × OTA 升级劫持｜# [HART] 车联网 TBox 设备 × HART × OTA 升级劫持"
 metadata:

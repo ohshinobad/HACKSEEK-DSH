@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-base-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 基础查询｜# [SHODAN] 网络设备管理面 —— Shodan × 基础查询"
 metadata:

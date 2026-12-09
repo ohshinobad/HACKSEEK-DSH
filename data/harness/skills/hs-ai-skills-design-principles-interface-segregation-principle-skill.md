@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-interface-segregation-principle-skill
 description: "接口隔离原则 (Interface Segregation Principle, ISP)｜客户端不应该被迫依赖它不使用的接口。多个专用接口优于一个通用接口。"
 metadata:

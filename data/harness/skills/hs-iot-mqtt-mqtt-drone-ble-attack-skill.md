@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-ble-attack-skill
 description: "[MQTT] 无人机 设备 × MQTT × 蓝牙攻击｜# [MQTT] 无人机 设备 × MQTT × 蓝牙攻击"
 metadata:

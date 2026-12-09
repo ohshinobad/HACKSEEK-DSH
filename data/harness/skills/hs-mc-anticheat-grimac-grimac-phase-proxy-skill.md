@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-phase-proxy-skill
 description: "[GRIMAC] 穿墙/幽灵 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] 穿墙/幽灵 × GrimAC × Velocity/BungeeCord"
 metadata:

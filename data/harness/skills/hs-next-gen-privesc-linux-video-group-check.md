@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-video-group-check
 description: "Linux 提权：video 组帧缓冲（检测）｜Linux 提权：video 组帧缓冲（检测）｜特权提升·检测阶段｜video 组帧缓冲 — 检测面"
 metadata:

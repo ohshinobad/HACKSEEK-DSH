@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-jshrink-control-flow-skill
 description: "[GHIDRA] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [GHIDRA] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

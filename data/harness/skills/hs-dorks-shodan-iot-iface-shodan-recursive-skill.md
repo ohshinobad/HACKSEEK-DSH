@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-recursive-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 递归展开｜# [SHODAN] IoT 设备接口 —— Shodan × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-yguard-poison-skill
 description: "[FERNFLOWER] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原｜# [FERNFLOWER] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

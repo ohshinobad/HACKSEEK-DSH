@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-zkm-native-jni-skill
 description: "[JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建｜# [JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建"
 metadata:

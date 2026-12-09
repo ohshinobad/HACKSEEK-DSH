@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-contract-validator-forms
 description: "API契约验证器参数配置表单｜# API契约验证器参数配置表单"
 metadata:

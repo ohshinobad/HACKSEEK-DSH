@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-https-http-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 协议变体｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 协议变体"
 metadata:

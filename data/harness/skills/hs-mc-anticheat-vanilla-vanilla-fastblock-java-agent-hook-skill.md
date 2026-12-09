@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fastblock-java-agent-hook-skill
 description: "[VANILLA] 快速挖/放 × Vanilla 服务端 × Java Agent Hook｜# [VANILLA] 快速挖/放 × Vanilla 服务端 × Java Agent Hook"
 metadata:

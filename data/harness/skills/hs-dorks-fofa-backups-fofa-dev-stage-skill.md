@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-dev-stage-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 开发环境｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 开发环境"
 metadata:

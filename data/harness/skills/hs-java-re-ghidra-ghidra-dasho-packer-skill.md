@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-packer-skill
 description: "[GHIDRA] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建｜# [GHIDRA] 加壳/自解密 JAR 处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-filetype-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 文件类型组合｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 文件类型组合"
 metadata:

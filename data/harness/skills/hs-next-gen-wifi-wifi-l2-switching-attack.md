@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-l2-switching-attack
 description: "无线：二层交换攻击（攻击）｜无线：二层交换攻击（攻击）｜无线与网络·攻击阶段｜二层交换攻击 — 攻击手册"
 metadata:

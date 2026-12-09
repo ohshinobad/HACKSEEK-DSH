@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-zkm-poison-skill
 description: "[JEB] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [JEB] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

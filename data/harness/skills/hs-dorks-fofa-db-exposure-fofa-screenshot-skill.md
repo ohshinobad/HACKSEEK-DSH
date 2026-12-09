@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-screenshot-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 截图筛选｜# [FOFA] 数据库管理面/转储 —— FOFA × 截图筛选"
 metadata:

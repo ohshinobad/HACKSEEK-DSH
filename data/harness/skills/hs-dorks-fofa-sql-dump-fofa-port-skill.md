@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-port-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 端口组合｜# [FOFA] SQL 转储直读 —— FOFA × 端口组合"
 metadata:

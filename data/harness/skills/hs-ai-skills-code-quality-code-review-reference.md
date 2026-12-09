@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-code-review-reference
 description: "代码审查参考文档｜# 代码审查参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fastblock-pcap-skill
 description: "[POLAR] 快速挖/放 × Polar × 抓包分析｜# [POLAR] 快速挖/放 × Polar × 抓包分析"
 metadata:

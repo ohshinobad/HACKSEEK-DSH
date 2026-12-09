@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-jwt-authentication-forms
 description: "JWT认证参数配置表单｜# JWT认证参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-chip-debug-skill
 description: "[COAP] 无人机 设备 × CoAP × 芯片级调试接口｜# [COAP] 无人机 设备 × CoAP × 芯片级调试接口"
 metadata:

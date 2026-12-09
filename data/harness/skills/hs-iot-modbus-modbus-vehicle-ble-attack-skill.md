@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-ble-attack-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

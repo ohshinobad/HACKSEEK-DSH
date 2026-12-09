@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-phpinfo-fofa-legacy-skill
 description: "[FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 老旧系统｜# [FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 老旧系统"
 metadata:

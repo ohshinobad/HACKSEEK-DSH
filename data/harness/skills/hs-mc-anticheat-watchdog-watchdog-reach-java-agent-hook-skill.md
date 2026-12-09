@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-reach-java-agent-hook-skill
 description: "[WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

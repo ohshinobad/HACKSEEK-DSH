@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-db-exposure-google-date-skill
 description: "[GOOGLE] 数据库管理面/转储 —— Google × 时间窗口｜# [GOOGLE] 数据库管理面/转储 —— Google × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fly-mod-dev-skill
 description: "[MATRIX] 飞行/悬浮模拟 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 飞行/悬浮模拟 × Matrix × Fabric/Forge Mod 开发"
 metadata:

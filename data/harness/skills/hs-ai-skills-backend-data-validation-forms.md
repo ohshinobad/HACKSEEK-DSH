@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-data-validation-forms
 description: "数据验证参数配置表单｜# 数据验证参数配置表单"
 metadata:

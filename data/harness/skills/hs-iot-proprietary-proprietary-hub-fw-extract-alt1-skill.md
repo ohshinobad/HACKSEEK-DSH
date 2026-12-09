@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-hub-fw-extract-alt1-skill
 description: "[PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 固件提取"
 metadata:

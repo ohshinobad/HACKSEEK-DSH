@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-smartlock-fw-extract-skill
 description: "[PROPRIETARY] 智能门锁 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 智能门锁 设备 × 私有协议 × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-reverse-references-extended-tool-routi
 description: "Extended tool/skill routing (absorbed)｜# Extended tool/skill routing (absorbed)"
 metadata:

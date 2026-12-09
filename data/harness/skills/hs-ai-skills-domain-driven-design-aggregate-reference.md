@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-aggregate-reference
 description: "聚合 - 参考实现｜# 聚合 - 参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-deeplink-abuse-harden
 description: "Android：Deep Link 劫持（加固）｜Android：Deep Link 劫持（加固）｜移动安全·加固阶段｜Deep Link 劫持 — 加固阶段实操手册"
 metadata:

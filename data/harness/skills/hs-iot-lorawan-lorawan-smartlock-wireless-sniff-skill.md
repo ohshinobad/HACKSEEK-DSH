@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-wireless-sniff-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × 无线嗅探｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-printer-nas-ota-hijack-skill
 description: "[S7] 打印机/NAS 设备 × Siemens S7 × OTA 升级劫持｜# [S7] 打印机/NAS 设备 × Siemens S7 × OTA 升级劫持"
 metadata:

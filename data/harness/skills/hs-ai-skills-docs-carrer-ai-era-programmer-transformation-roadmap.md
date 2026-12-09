@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-carrer-ai-era-programmer-transformation-roadmap
 description: "2026年，程序员面临的转型之路｜# 2026年，程序员面临的转型之路"
 metadata:

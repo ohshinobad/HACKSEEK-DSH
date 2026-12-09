@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-supply-chain-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 供应链固件后门"
 metadata:

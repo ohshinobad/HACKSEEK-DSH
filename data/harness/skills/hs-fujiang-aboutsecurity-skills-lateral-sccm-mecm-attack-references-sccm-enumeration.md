@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-sccm-mecm-attack-references-sccm-enumeration
 description: "SCCM 侦察方法与工具命令参考｜# SCCM 侦察方法与工具命令参考"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-tls-sni-solanum-tls-single
 description: "IRC 传输绕过：TLS SNI 伪装 · Solanum / TLS / 单机｜IRC 传输绕过：TLS SNI 伪装 · Solanum / TLS / 单机｜IRC攻防·绕过阶段｜TLS SNI 伪装 —— Solanum / TLS / 单机实测"
 metadata:

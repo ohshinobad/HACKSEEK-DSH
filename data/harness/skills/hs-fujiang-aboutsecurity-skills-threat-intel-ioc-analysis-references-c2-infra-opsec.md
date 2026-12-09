@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-threat-intel-ioc-analysis-references-c2-infra-opsec
 description: "C2 基础设施 OPSEC 清单｜# C2 基础设施 OPSEC 清单"
 metadata:

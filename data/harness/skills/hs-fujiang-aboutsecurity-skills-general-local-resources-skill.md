@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-general-local-resources-skill
 description: "本地资源库导航｜本地资源库导航——字典库(Dic)、Payload 库、Doc 速查与 POC 搜索的结构和用法。当需要用 ffuf/spray/zombie/hydra 做目录爆破与密码喷洒、构造 SQLi/XSS/LFI/SSRF 等 Fuzz payload、或按 CVE 找现成 PoC 时使用。覆盖字典选型决策树、Payloa"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-cloud-api-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 云端 API 滥用"
 metadata:

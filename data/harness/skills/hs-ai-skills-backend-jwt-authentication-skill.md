@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-jwt-authentication-skill
 description: "JWT身份验证技能｜当实现JWT身份验证时，设计令牌生成策略，优化身份验证流程，解决令牌安全问题。验证身份验证架构，设计授权机制，和最佳实践。"
 metadata:

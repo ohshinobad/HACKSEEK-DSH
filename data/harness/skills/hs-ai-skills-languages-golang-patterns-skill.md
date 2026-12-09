@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-golang-patterns-skill
 description: "Go语言模式技能｜当应用Go语言设计模式时，分析并发模式，优化性能策略，解决架构问题。验证模式实现，设计系统架构，和最佳实践。"
 metadata:

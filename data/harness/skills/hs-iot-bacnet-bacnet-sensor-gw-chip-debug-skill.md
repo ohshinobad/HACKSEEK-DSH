@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-chip-debug-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 芯片级调试接口｜# [BACNET] 传感器网关 设备 × BACnet × 芯片级调试接口"
 metadata:

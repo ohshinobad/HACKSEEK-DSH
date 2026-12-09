@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-bruteforce-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 服务爆破｜# [COAP] 医疗设备 设备 × CoAP × 服务爆破"
 metadata:

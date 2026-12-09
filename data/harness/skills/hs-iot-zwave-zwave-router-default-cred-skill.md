@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-default-cred-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 路由器 设备 × Z-Wave × 默认凭据"
 metadata:

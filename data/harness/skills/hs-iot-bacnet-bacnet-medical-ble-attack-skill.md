@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-ble-attack-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 蓝牙攻击｜# [BACNET] 医疗设备 设备 × BACnet × 蓝牙攻击"
 metadata:

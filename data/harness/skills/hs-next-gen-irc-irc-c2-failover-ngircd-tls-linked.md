@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-failover-ngircd-tls-linked
 description: "IRC 命令通道对抗：多频道冗余与故障切换 · ngircd / TLS / 多服务器链路｜IRC 命令通道对抗：多频道冗余与故障切换 · ngircd / TLS / 多服务器链路｜IRC攻防·C2对抗阶段｜多频道冗余与故障切换 —— ngircd / TLS / 多服务器链路实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-medical-bruteforce-skill
 description: "[ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 服务爆破｜# [ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 服务爆破"
 metadata:

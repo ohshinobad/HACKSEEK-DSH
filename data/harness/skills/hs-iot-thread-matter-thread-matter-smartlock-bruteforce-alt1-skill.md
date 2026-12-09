@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-smartlock-bruteforce-alt1-skill
 description: "[THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 服务爆破｜# [THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 服务爆破"
 metadata:

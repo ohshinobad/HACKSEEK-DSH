@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-ble-attack-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 蓝牙攻击｜# [COAP] 智能电视/盒子 设备 × CoAP × 蓝牙攻击"
 metadata:

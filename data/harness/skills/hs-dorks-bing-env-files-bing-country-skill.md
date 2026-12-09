@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-country-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 限定国家/地区｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 限定国家/地区"
 metadata:

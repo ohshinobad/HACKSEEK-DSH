@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-injection-audit-references-injection-patte
 description: "PHP 注入类漏洞审计模式参考｜# PHP 注入类漏洞审计模式参考"
 metadata:

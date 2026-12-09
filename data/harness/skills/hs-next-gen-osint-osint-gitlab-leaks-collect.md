@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-gitlab-leaks-collect
 description: "OSINT：GitLab/自建仓库（收集）｜OSINT：GitLab/自建仓库（收集）｜开源情报·收集阶段｜GitLab/自建仓库 — 收集"
 metadata:

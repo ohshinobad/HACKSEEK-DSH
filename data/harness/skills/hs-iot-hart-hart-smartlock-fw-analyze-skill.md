@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-smartlock-fw-analyze-skill
 description: "[HART] 智能门锁 设备 × HART × 固件分析｜# [HART] 智能门锁 设备 × HART × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-bruteforce-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 服务爆破｜# [BACNET] 车联网 TBox 设备 × BACnet × 服务爆破"
 metadata:

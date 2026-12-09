@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-site-tld-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 限定站点/域｜# [GOOGLE] 配置文件暴露 —— Google × 限定站点/域"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-mappings-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × MCP/Yarn 映射｜# [POLAR] KillAura 角度模拟 × Polar × MCP/Yarn 映射"
 metadata:

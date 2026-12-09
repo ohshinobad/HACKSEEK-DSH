@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-cred-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 凭据联动｜# [GOOGLE] IoT 设备接口 —— Google × 凭据联动"
 metadata:

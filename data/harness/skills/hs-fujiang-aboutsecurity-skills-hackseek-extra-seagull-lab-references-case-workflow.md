@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-lab-references-case-workflow
 description: "Case Workflow｜# Case Workflow"
 metadata:

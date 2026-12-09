@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-legacy-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 老旧系统｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 老旧系统"
 metadata:

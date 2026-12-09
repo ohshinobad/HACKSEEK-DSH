@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-log-analyzer-reference
 description: "日志分析器参考文档｜# 日志分析器参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-proto-reverse-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 协议逆向｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 协议逆向"
 metadata:

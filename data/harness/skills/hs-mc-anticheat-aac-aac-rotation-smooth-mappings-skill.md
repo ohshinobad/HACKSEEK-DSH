@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-rotation-smooth-mappings-skill
 description: "[AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
 metadata:

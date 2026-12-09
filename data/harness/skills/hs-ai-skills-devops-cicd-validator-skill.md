@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-cicd-validator-skill
 description: "CI/CD验证器技能｜当验证CI/CD流水线时，检查配置正确性，验证安全策略，分析性能瓶颈。审查工作流配置，检查部署流程，和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hardware-rfid-nfc-clone-skill
 description: "RFID/NFC 门禁卡识别与复制｜RFID/NFC 门禁卡识别与复制：125kHz EM4100/T5577、13.56MHz Mifare Classic、DesFire/iClass/HID Prox 的读卡、密钥恢复与写卡模拟。当拿到门禁卡/工牌、需要复制或模拟凭证、判断读卡器只读 UID 还是需认证时使用此 Skill。"
 metadata:

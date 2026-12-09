@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-payload-prompt-injection-prompt
 description: "prompt总结｜# prompt总结"
 metadata:

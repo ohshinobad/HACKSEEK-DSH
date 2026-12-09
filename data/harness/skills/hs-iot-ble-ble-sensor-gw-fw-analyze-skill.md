@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-fw-analyze-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × 固件分析"
 metadata:

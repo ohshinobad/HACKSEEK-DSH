@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-timer-mod-dev-skill
 description: "[INTAVE] 定时器/Tick 加速 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 定时器/Tick 加速 × Intave × Fabric/Forge Mod 开发"
 metadata:

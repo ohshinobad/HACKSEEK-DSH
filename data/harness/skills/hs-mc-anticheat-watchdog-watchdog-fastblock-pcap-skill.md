@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fastblock-pcap-skill
 description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × 抓包分析"
 metadata:

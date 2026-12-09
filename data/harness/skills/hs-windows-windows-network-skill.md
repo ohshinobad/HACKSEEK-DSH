@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-network-skill
 description: "Windows 网络 命令速查（侦察与诊断）｜# Windows 网络 命令速查（侦察与诊断）"
 metadata:

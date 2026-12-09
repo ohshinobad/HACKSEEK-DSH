@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-ota-hijack-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × OTA 升级劫持｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × OTA 升级劫持"
 metadata:

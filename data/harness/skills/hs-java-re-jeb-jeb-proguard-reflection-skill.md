@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-proguard-reflection-skill
 description: "[JEB] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [JEB] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

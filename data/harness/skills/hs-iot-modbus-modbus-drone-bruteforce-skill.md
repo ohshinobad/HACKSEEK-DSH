@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-bruteforce-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 无人机 设备 × Modbus TCP × 服务爆破"
 metadata:

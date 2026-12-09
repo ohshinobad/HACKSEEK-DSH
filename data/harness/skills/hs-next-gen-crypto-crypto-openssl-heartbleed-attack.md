@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-openssl-heartbleed-attack
 description: "密码学：Heartbleed 类内存泄露（攻击）｜密码学：Heartbleed 类内存泄露（攻击）｜密码学攻击·攻击阶段｜Heartbleed 类内存泄露 — 攻击"
 metadata:

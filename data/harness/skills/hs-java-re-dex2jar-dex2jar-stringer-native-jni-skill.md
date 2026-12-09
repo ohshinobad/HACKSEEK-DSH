@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-stringer-native-jni-skill
 description: "[DEX2JAR] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析｜# [DEX2JAR] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析"
 metadata:

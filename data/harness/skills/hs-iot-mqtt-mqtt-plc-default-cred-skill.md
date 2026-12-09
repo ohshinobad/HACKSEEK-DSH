@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-default-cred-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 默认凭据｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 默认凭据"
 metadata:

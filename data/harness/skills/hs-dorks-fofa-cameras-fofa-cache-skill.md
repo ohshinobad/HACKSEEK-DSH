@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-cache-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 缓存视角｜# [FOFA] 摄像头实时画面 —— FOFA × 缓存视角"
 metadata:

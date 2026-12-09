@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-plain-packer-skill
 description: "[BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析"
 metadata:

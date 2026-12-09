@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-supply-chain-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 供应链固件后门｜# [MQTT] 车联网 TBox 设备 × MQTT × 供应链固件后门"
 metadata:

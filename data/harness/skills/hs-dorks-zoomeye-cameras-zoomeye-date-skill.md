@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-date-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 时间窗口｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 时间窗口"
 metadata:

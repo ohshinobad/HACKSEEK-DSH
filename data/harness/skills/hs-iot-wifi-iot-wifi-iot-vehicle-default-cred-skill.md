@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-vehicle-default-cred-skill
 description: "[WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 默认凭据｜# [WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 默认凭据"
 metadata:

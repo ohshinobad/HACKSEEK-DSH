@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-proto-reverse-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 协议逆向"
 metadata:

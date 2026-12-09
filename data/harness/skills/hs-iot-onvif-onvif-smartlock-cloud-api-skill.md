@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-cloud-api-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 云端 API 滥用｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 云端 API 滥用"
 metadata:

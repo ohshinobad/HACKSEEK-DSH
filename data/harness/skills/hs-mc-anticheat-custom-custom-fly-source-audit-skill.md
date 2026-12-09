@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fly-source-audit-skill
 description: "[CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × 反作弊源码审计"
 metadata:

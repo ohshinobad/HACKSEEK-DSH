@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-ota-hijack-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × OTA 升级劫持｜# [COAP] 车联网 TBox 设备 × CoAP × OTA 升级劫持"
 metadata:

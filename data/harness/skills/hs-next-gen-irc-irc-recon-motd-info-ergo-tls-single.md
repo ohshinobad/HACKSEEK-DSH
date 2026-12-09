@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-motd-info-ergo-tls-single
 description: "IRC 协议与资产侦察：MOTD 与规则信息 · Ergo (soju) / TLS / 单机｜IRC 协议与资产侦察：MOTD 与规则信息 · Ergo (soju) / TLS / 单机｜IRC攻防·侦察阶段｜MOTD 与规则信息 —— Ergo (soju) / TLS / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-finance-shodan-cred-skill
 description: "[SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 凭据联动｜# [SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 凭据联动"
 metadata:

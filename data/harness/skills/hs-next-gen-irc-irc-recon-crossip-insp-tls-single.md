@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-crossip-insp-tls-single
 description: "IRC 协议与资产侦察：同 IP 关联资产 · InspIRCd 3 / TLS / 单机｜IRC 协议与资产侦察：同 IP 关联资产 · InspIRCd 3 / TLS / 单机｜IRC攻防·侦察阶段｜同 IP 关联资产 —— InspIRCd 3 / TLS / 单机实测"
 metadata:

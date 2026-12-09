@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-fw-extract-alt1-skill
 description: "[MQTT] 无人机 设备 × MQTT × 固件提取｜# [MQTT] 无人机 设备 × MQTT × 固件提取"
 metadata:

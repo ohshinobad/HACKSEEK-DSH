@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-chip-debug-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

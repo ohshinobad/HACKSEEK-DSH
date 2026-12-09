@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-cred-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 凭据联动｜# [BING] 备份文件（整站/数据库） —— Bing × 凭据联动"
 metadata:

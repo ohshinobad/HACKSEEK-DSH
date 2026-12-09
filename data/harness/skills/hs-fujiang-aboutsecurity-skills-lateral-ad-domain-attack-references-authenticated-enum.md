@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-domain-attack-references-authenticated-enum
 description: "认证后深度枚举｜# 认证后深度枚举"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-wireless-sniff-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 无线嗅探"
 metadata:

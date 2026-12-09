@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-proxy-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

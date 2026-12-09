@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-dynamic-instrumentation-skill
 description: "Dynamic Instrumentation Skill｜Frida dynamic hooking, memory patching, API parameter tracing, and anti-debug bypass script generation."
 metadata:

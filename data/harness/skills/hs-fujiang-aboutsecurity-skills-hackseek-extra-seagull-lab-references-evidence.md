@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-lab-references-evidence
 description: "Evidence and Reporting｜# Evidence and Reporting"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-fw-analyze-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 固件分析"
 metadata:

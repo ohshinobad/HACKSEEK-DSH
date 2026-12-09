@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-aws-iam-policy-analysis-references-aws-resource-policy-
 description: "Lambda / SNS / API Gateway 利用详解｜# Lambda / SNS / API Gateway 利用详解"
 metadata:

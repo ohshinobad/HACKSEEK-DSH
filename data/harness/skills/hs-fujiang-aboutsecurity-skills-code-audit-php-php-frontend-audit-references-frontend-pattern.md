@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-frontend-audit-references-frontend-pattern
 description: "PHP 前端交互类漏洞审计模式参考｜# PHP 前端交互类漏洞审计模式参考"
 metadata:

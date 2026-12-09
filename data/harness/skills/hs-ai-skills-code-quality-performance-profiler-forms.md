@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-performance-profiler-forms
 description: "性能分析参数配置表单｜# 性能分析参数配置表单"
 metadata:

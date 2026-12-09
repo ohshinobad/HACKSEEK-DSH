@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-base-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 基础查询｜# [SHODAN] 数据库管理面/转储 —— Shodan × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-triage-collect-harden
 description: "沙箱与取证：取证快速采集（加固）｜沙箱与取证：取证快速采集（加固）｜沙箱与取证·加固/归档阶段｜取证快速采集 — 加固或归档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-artifact-tampering-attack
 description: "沙箱与取证：痕迹篡改检测（行动）｜沙箱与取证：痕迹篡改检测（行动）｜沙箱与取证·逃逸/取证阶段｜痕迹篡改检测 — 逃逸或取证操作"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-exclude-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 排除噪声｜# [FOFA] 摄像头实时画面 —— FOFA × 排除噪声"
 metadata:

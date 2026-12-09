@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-tls-downgrade-defend
 description: "密码学：TLS 降级面（防御）｜密码学：TLS 降级面（防御）｜密码学攻击·防御阶段｜TLS 降级面 — 防御"
 metadata:

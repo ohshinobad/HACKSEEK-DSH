@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-dasho-license-skill
 description: "[JAVA-DEOBFUSCATOR] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建｜# [JAVA-DEOBFUSCATOR] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-zkm-native-jni-skill
 description: "[FERNFLOWER] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建｜# [FERNFLOWER] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建"
 metadata:

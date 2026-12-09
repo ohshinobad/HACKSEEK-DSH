@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-proxy-skill
 description: "[INTAVE] 速度控制 × Intave × Velocity/BungeeCord｜# [INTAVE] 速度控制 × Intave × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-vuln-app-fofa-country-skill
 description: "[FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 限定国家/地区｜# [FOFA] 已知漏洞版本应用（对版本号打） —— FOFA × 限定国家/地区"
 metadata:

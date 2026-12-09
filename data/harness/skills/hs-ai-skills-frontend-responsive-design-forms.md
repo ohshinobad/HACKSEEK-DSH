@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-responsive-design-forms
 description: "响应式设计配置表单｜# 响应式设计配置表单"
 metadata:

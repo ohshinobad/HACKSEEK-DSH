@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-autoclicker-mappings-skill
 description: "[VERUS] AutoClicker 随机化 × Verus × MCP/Yarn 映射｜# [VERUS] AutoClicker 随机化 × Verus × MCP/Yarn 映射"
 metadata:

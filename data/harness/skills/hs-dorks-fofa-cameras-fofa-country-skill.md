@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-country-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 限定国家/地区｜# [FOFA] 摄像头实时画面 —— FOFA × 限定国家/地区"
 metadata:

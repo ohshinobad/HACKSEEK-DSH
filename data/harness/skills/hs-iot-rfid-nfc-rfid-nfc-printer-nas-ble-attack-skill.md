@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-ble-attack-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 蓝牙攻击｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 蓝牙攻击"
 metadata:

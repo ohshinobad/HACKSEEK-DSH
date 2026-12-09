@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-icon-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 图标指纹"
 metadata:

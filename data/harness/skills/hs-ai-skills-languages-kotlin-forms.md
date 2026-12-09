@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-kotlin-forms
 description: "Kotlin编程 参数配置表单｜# Kotlin编程 参数配置表单"
 metadata:

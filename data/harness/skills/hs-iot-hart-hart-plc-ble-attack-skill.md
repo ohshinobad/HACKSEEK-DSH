@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-ble-attack-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 蓝牙攻击｜# [HART] 工控 PLC/SCADA 设备 × HART × 蓝牙攻击"
 metadata:

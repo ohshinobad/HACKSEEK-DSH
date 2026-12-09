@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-yguard-control-flow-skill
 description: "[KRAKATAU] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [KRAKATAU] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-dockerfile-analyzer-reference
 description: "Dockerfile分析器参考文档｜# Dockerfile分析器参考文档"
 metadata:

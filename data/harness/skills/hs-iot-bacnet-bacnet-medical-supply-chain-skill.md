@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-supply-chain-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 供应链固件后门｜# [BACNET] 医疗设备 设备 × BACnet × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 开发环境｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 开发环境"
 metadata:

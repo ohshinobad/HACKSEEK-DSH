@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-packet-level-mappings-skill
 description: "[VULCAN] 数据包级操作 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 数据包级操作 × Vulcan × MCP/Yarn 映射"
 metadata:

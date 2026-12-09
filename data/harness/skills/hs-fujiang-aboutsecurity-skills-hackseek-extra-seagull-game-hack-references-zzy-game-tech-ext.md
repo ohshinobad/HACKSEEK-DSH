@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-references-zzy-game-tech-ext
 description: "Game tech extract (from external skill pack)｜# Game tech extract (from external skill pack)"
 metadata:

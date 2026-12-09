@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-ota-hijack-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × OTA 升级劫持｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-bypass-selftest-solanum-plain-single
 description: "IRC 传输绕过：绕过有效性自测 · Solanum / 明文 / 单机｜IRC 传输绕过：绕过有效性自测 · Solanum / 明文 / 单机｜IRC攻防·绕过阶段｜绕过有效性自测 —— Solanum / 明文 / 单机实测"
 metadata:

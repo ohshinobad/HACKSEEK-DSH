@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-cloud-api-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 云端 API 滥用｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 云端 API 滥用"
 metadata:

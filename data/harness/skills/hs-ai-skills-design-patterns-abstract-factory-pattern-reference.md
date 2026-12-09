@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-abstract-factory-pattern-reference
 description: "Abstract Factory Pattern - 完整参考实现｜# Abstract Factory Pattern - 完整参考实现"
 metadata:

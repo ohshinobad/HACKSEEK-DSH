@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-movement-sim-proxy-skill
 description: "[INTAVE] 移动模拟 × Intave × Velocity/BungeeCord｜# [INTAVE] 移动模拟 × Intave × Velocity/BungeeCord"
 metadata:

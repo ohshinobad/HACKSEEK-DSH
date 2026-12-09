@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-cache-poisoning-smuggling-references-cache-smu
 description: "缓存投毒/走私高级技术｜# 缓存投毒/走私高级技术"
 metadata:

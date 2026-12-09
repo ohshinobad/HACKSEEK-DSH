@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-lang-skill
 description: "[BING] 报错页信息泄露 —— Bing × 语言本地化｜# [BING] 报错页信息泄露 —— Bing × 语言本地化"
 metadata:

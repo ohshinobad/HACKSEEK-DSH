@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-zkm-resource-encrypt-skill
 description: "[JADX] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [JADX] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

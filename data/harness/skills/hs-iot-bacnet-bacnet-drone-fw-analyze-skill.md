@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-fw-analyze-skill
 description: "[BACNET] 无人机 设备 × BACnet × 固件分析｜# [BACNET] 无人机 设备 × BACnet × 固件分析"
 metadata:

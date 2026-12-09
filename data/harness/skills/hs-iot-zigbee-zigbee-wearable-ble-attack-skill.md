@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-ble-attack-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 蓝牙攻击"
 metadata:

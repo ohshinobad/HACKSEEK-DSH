@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-dir-listing-shodan-site-tld-skill
 description: "[SHODAN] 目录列表（敏感文件入口） —— Shodan × 限定站点/域｜# [SHODAN] 目录列表（敏感文件入口） —— Shodan × 限定站点/域"
 metadata:

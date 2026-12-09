@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-filetype-skill
 description: "[BING] IoT 设备接口 —— Bing × 文件类型组合｜# [BING] IoT 设备接口 —— Bing × 文件类型组合"
 metadata:

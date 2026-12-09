@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-mediator-pattern-forms
 description: "Memento Pattern - 诊断与规划表（350行）｜# Memento Pattern - 诊断与规划表（350行）"
 metadata:

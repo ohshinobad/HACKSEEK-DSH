@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-subdomain-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 子域变体｜# [GOOGLE] 网络设备管理面 —— Google × 子域变体"
 metadata:

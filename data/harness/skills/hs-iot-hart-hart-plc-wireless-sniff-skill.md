@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-wireless-sniff-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 无线嗅探｜# [HART] 工控 PLC/SCADA 设备 × HART × 无线嗅探"
 metadata:

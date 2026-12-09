@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-country-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 限定国家/地区｜# [FOFA] 网络设备管理面 —— FOFA × 限定国家/地区"
 metadata:

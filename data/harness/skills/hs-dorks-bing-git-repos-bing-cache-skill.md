@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-cache-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 缓存视角｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 缓存视角"
 metadata:

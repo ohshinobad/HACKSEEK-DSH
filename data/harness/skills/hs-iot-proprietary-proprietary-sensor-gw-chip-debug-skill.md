@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-sensor-gw-chip-debug-skill
 description: "[PROPRIETARY] 传感器网关 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 传感器网关 设备 × 私有协议 × 芯片级调试接口"
 metadata:

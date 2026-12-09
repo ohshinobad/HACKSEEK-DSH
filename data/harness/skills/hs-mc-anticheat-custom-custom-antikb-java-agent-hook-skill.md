@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-antikb-java-agent-hook-skill
 description: "[CUSTOM] 击退规避 × 自研反作弊 × Java Agent Hook｜# [CUSTOM] 击退规避 × 自研反作弊 × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-xor-repeating-identify
 description: "密码学：重复密钥异或（识别）｜密码学：重复密钥异或（识别）｜密码学攻击·识别阶段｜重复密钥异或 — 识别"
 metadata:

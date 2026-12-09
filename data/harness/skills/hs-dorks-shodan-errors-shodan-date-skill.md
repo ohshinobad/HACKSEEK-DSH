@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-date-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 时间窗口｜# [SHODAN] 报错页信息泄露 —— Shodan × 时间窗口"
 metadata:

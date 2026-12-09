@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-sensor-gw-cloud-api-skill
 description: "[RFID-NFC] 传感器网关 设备 × RFID/NFC × 云端 API 滥用｜# [RFID-NFC] 传感器网关 设备 × RFID/NFC × 云端 API 滥用"
 metadata:

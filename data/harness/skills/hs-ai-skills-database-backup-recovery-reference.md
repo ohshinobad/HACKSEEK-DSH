@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-backup-recovery-reference
 description: "数据库备份恢复参考文档｜# 数据库备份恢复参考文档"
 metadata:

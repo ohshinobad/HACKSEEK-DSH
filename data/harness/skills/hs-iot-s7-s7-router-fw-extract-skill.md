@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-router-fw-extract-skill
 description: "[S7] 路由器 设备 × Siemens S7 × 固件提取｜# [S7] 路由器 设备 × Siemens S7 × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-subdomain-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 子域变体｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 子域变体"
 metadata:

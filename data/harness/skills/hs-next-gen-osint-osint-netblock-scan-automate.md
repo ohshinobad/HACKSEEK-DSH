@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-netblock-scan-automate
 description: "OSINT：网段存活测绘（自动化）｜OSINT：网段存活测绘（自动化）｜开源情报·自动化阶段｜网段存活测绘 — 自动化"
 metadata:

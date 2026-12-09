@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-fw-analyze-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 固件分析｜# [ZWAVE] 路由器 设备 × Z-Wave × 固件分析"
 metadata:

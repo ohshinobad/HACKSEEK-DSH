@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-acl-abuse-references-ace-abuse-chains
 description: "ACE 滥用完整利用链参考｜# ACE 滥用完整利用链参考"
 metadata:

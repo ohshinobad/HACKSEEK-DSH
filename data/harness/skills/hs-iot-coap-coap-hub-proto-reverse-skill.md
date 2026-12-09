@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-hub-proto-reverse-skill
 description: "[COAP] 智能家居中枢 设备 × CoAP × 协议逆向｜# [COAP] 智能家居中枢 设备 × CoAP × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-java-agent-hook-skill
 description: "[POLAR] 平滑转向 × Polar × Java Agent Hook｜# [POLAR] 平滑转向 × Polar × Java Agent Hook"
 metadata:

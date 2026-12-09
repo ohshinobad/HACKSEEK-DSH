@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-default-cred-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

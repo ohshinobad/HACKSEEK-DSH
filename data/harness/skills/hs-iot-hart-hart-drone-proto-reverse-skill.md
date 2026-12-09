@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-proto-reverse-skill
 description: "[HART] 无人机 设备 × HART × 协议逆向｜# [HART] 无人机 设备 × HART × 协议逆向"
 metadata:

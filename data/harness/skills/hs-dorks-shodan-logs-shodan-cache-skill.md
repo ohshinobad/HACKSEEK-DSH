@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-cache-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 缓存视角｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 缓存视角"
 metadata:

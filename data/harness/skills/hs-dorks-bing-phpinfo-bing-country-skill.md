@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-country-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 限定国家/地区｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 限定国家/地区"
 metadata:

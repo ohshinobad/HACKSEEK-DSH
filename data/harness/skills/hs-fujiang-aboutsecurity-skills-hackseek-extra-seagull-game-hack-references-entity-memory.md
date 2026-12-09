@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-references-entity-memory
 description: "Entity Memory Layout｜# Entity Memory Layout"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-exclude-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 排除噪声｜# [FOFA] 数据库管理面/转储 —— FOFA × 排除噪声"
 metadata:

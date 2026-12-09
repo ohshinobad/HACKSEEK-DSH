@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-speed-mod-dev-skill
 description: "[POLAR] 速度控制 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 速度控制 × Polar × Fabric/Forge Mod 开发"
 metadata:

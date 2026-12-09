@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ssrf-methodology-references-ssrf-bypass
 description: "SSRF IP 过滤绕过与协议利用｜# SSRF IP 过滤绕过与协议利用"
 metadata:

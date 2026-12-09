@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-domain-info-collect
 description: "OSINT：域名注册信息（收集）｜OSINT：域名注册信息（收集）｜开源情报·收集阶段｜域名注册信息 — 收集"
 metadata:

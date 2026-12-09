@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-legacy-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 老旧系统｜# [FOFA] 数据库管理面/转储 —— FOFA × 老旧系统"
 metadata:

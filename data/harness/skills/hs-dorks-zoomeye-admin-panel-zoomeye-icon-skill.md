@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-icon-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 图标指纹"
 metadata:

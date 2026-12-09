@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-emails-google-exclude-skill
 description: "[GOOGLE] 邮箱/账号列表（合规红线） —— Google × 排除噪声｜# [GOOGLE] 邮箱/账号列表（合规红线） —— Google × 排除噪声"
 metadata:

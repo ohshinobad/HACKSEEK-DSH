@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-github-dorks-automate
 description: "OSINT：GitHub 代码泄露（自动化）｜OSINT：GitHub 代码泄露（自动化）｜开源情报·自动化阶段｜GitHub 代码泄露 — 自动化"
 metadata:

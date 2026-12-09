@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-data-validation-skill
 description: "数据验证与序列化技能｜当处理数据验证和序列化时，分析验证策略，优化数据完整性，解决数据格式问题。验证数据架构，设计验证规则，和最佳实践。"
 metadata:

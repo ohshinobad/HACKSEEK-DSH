@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-web-panel-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × Web 面板渗透"
 metadata:

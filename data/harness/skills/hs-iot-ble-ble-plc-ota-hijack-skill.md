@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-ota-hijack-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

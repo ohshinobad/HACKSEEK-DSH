@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-aes-cbc-bitflip-identify
 description: "密码学：AES-CBC 位翻转（识别）｜密码学：AES-CBC 位翻转（识别）｜密码学攻击·识别阶段｜AES-CBC 位翻转 — 识别"
 metadata:

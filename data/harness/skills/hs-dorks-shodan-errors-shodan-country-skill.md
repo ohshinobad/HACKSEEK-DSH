@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-country-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 限定国家/地区｜# [SHODAN] 报错页信息泄露 —— Shodan × 限定国家/地区"
 metadata:

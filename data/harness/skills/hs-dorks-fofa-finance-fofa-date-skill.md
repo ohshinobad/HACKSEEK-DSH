@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-finance-fofa-date-skill
 description: "[FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 时间窗口｜# [FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 时间窗口"
 metadata:

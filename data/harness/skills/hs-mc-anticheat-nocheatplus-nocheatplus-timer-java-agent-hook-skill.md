@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-timer-java-agent-hook-skill
 description: "[NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

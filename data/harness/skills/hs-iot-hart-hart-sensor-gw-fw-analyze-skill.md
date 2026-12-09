@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-fw-analyze-skill
 description: "[HART] 传感器网关 设备 × HART × 固件分析｜# [HART] 传感器网关 设备 × HART × 固件分析"
 metadata:

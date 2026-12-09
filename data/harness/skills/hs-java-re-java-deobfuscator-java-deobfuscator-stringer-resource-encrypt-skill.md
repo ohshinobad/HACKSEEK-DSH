@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-resource-encrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 资源/配置加密还原 处理 STRINGER 混淆 —— 静态分析｜# [JAVA-DEOBFUSCATOR] 资源/配置加密还原 处理 STRINGER 混淆 —— 静态分析"
 metadata:

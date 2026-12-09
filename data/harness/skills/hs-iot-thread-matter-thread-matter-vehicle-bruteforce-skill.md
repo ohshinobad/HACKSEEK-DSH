@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-bruteforce-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 服务爆破｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-lattice-variant
 description: "CTF·密码学：格攻击（变体）｜CTF·密码学：格攻击（变体）｜CTF实战·变体阶段｜格攻击 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-api-docs-zoomeye-filetype-skill
 description: "[ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 文件类型组合｜# [ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 文件类型组合"
 metadata:

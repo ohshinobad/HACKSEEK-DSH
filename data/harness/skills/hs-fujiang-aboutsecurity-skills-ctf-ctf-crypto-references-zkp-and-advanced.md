@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-zkp-and-advanced
 description: "CTF Crypto - ZKP, Solvers & Advanced Techniques｜# CTF Crypto - ZKP, Solvers & Advanced Techniques"
 metadata:

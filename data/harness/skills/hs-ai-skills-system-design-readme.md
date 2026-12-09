@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-readme
 description: "System Design｜# System Design"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-drone-ble-attack-skill
 description: "[WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 蓝牙攻击｜# [WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 蓝牙攻击"
 metadata:

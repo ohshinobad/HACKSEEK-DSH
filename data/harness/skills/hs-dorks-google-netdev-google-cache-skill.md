@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-cache-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 缓存视角｜# [GOOGLE] 网络设备管理面 —— Google × 缓存视角"
 metadata:

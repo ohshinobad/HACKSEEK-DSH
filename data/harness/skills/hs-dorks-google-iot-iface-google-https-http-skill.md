@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-https-http-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 协议变体｜# [GOOGLE] IoT 设备接口 —— Google × 协议变体"
 metadata:

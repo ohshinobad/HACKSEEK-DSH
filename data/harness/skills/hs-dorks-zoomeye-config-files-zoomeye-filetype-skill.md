@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-filetype-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 文件类型组合"
 metadata:

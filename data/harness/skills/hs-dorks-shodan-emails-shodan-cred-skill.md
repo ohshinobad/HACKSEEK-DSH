@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-cred-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 凭据联动｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 凭据联动"
 metadata:

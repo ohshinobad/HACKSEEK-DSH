@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-wireless-sniff-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 无线嗅探｜# [COAP] 医疗设备 设备 × CoAP × 无线嗅探"
 metadata:

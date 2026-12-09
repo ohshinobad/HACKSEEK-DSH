@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-zkm-rename-recover-skill
 description: "[KRAKATAU] 类名/方法名混淆还原 处理 ZKM 混淆 —— 动态调试｜# [KRAKATAU] 类名/方法名混淆还原 处理 ZKM 混淆 —— 动态调试"
 metadata:

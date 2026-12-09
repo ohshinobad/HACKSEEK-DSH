@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-lang-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 语言本地化｜# [FOFA] SQL 转储直读 —— FOFA × 语言本地化"
 metadata:

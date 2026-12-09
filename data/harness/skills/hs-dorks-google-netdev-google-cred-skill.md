@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-cred-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 凭据联动｜# [GOOGLE] 网络设备管理面 —— Google × 凭据联动"
 metadata:

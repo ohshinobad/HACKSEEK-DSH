@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-movement-sim-mappings-skill
 description: "[POLAR] 移动模拟 × Polar × MCP/Yarn 映射｜# [POLAR] 移动模拟 × Polar × MCP/Yarn 映射"
 metadata:

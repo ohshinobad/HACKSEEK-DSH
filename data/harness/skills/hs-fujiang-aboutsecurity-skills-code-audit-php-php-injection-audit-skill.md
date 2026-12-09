@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-injection-audit-skill
 description: "PHP 注入类漏洞源码审计｜PHP 源码注入类漏洞审计。当在 PHP 白盒审计中需要检测注入类漏洞时触发。覆盖 6 种注入: SQL 注入(PDO/MySQLi/ORM)、NoSQL 注入(MongoDB)、命令注入(system/exec/passthru)、LDAP 注入、表达式注入(eval/preg_replace /e)、SSRF。需要"
 metadata:

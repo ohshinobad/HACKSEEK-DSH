@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-smoke-string-decrypt-skill
 description: "[KRAKATAU] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [KRAKATAU] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

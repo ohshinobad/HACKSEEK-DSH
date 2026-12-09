@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-bruteforce-rule
 description: "蓝队检测：登录爆破检测（规则）｜蓝队检测：登录爆破检测（规则）｜蓝队检测·检测规则阶段｜登录爆破检测 — 检测规则"
 metadata:

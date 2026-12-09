@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pasteboard-creds-recon
 description: "iOS：剪贴板敏感数据（侦察）｜iOS：剪贴板敏感数据（侦察）｜移动安全·侦察阶段｜剪贴板敏感数据 — 侦察阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-cred-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 凭据联动｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 凭据联动"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-timer-source-audit-skill
 description: "[GRIMAC] 定时器/Tick 加速 × GrimAC × 反作弊源码审计｜# [GRIMAC] 定时器/Tick 加速 × GrimAC × 反作弊源码审计"
 metadata:

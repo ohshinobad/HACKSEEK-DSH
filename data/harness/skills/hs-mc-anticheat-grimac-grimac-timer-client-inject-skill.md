@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-timer-client-inject-skill
 description: "[GRIMAC] 定时器/Tick 加速 × GrimAC × 客户端注入｜# [GRIMAC] 定时器/Tick 加速 × GrimAC × 客户端注入"
 metadata:

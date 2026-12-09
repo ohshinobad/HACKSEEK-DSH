@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-persistence-run-rule
 description: "蓝队检测：Run 键持久化（规则）｜蓝队检测：Run 键持久化（规则）｜蓝队检测·检测规则阶段｜Run 键持久化 — 检测规则"
 metadata:

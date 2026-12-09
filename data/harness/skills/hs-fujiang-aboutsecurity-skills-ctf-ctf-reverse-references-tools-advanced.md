@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-tools-advanced
 description: "CTF Reverse - Advanced Tools & Deobfuscation｜# CTF Reverse - Advanced Tools & Deobfuscation"
 metadata:

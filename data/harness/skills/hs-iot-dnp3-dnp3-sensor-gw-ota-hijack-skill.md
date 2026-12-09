@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-sensor-gw-ota-hijack-skill
 description: "[DNP3] 传感器网关 设备 × DNP3 × OTA 升级劫持｜# [DNP3] 传感器网关 设备 × DNP3 × OTA 升级劫持"
 metadata:

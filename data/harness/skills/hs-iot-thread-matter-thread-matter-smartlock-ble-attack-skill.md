@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-smartlock-ble-attack-skill
 description: "[THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

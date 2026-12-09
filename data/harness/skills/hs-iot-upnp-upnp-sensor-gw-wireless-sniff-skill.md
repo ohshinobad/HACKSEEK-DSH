@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-wireless-sniff-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

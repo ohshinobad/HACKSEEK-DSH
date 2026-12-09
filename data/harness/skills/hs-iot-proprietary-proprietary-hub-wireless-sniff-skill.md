@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-hub-wireless-sniff-skill
 description: "[PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 无线嗅探｜# [PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 无线嗅探"
 metadata:

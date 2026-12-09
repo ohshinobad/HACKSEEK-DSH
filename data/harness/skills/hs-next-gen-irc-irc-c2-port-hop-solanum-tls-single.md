@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-port-hop-solanum-tls-single
 description: "IRC 命令通道对抗：端口跳跃 · Solanum / TLS / 单机｜IRC 命令通道对抗：端口跳跃 · Solanum / TLS / 单机｜IRC攻防·C2对抗阶段｜端口跳跃 —— Solanum / TLS / 单机实测"
 metadata:

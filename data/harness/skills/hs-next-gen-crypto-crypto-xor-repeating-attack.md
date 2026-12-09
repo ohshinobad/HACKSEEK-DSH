@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-xor-repeating-attack
 description: "密码学：重复密钥异或（攻击）｜密码学：重复密钥异或（攻击）｜密码学攻击·攻击阶段｜重复密钥异或 — 攻击"
 metadata:

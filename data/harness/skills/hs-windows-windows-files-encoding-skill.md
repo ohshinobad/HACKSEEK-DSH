@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-files-encoding-skill
 description: "Windows 文件操作与编码 速查｜# Windows 文件操作与编码 速查"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fly-pcap-skill
 description: "[HAWK] 飞行/悬浮模拟 × Hawk × 抓包分析｜# [HAWK] 飞行/悬浮模拟 × Hawk × 抓包分析"
 metadata:

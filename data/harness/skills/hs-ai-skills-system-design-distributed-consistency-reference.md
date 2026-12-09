@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-distributed-consistency-reference
 description: "分布式一致性技术参考｜# 分布式一致性技术参考"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-advanced-pwn
 description: "CTF Pwn - Advanced Exploit Techniques｜# CTF Pwn - Advanced Exploit Techniques"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-ssti-flag
 description: "CTF·Web：SSTI 注入取 flag（解法）｜CTF·Web：SSTI 注入取 flag（解法）｜CTF实战·解题阶段｜SSTI 注入取 flag — 标准解法链"
 metadata:

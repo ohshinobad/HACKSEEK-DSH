@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-default-cred-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 默认凭据"
 metadata:

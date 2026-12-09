@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-hardware-spi-skill
 description: "[COAP] 路由器 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 路由器 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

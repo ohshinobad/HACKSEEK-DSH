@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-proto-reverse-skill
 description: "[HART] 智能电视/盒子 设备 × HART × 协议逆向｜# [HART] 智能电视/盒子 设备 × HART × 协议逆向"
 metadata:

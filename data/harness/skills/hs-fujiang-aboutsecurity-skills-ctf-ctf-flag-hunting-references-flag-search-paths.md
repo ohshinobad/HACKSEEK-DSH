@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-flag-hunting-references-flag-search-paths
 description: "CTF Flag 搜索完整路径｜# CTF Flag 搜索完整路径"
 metadata:

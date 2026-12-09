@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-fly-client-inject-skill
 description: "[AAC] 飞行/悬浮模拟 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] 飞行/悬浮模拟 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

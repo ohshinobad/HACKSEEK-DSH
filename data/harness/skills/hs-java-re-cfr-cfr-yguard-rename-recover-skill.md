@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-yguard-rename-recover-skill
 description: "[CFR] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原｜# [CFR] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

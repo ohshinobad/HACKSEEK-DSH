@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-prng-variant
 description: "CTF·密码学：伪随机数预测（变体）｜CTF·密码学：伪随机数预测（变体）｜CTF实战·变体阶段｜伪随机数预测 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-wireless-sniff-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 无线嗅探｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 无线嗅探"
 metadata:

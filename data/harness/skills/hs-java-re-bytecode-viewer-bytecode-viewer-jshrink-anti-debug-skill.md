@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-anti-debug-skill
 description: "[BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

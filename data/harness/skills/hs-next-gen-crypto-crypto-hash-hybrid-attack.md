@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-hash-hybrid-attack
 description: "密码学：混合哈希注入面（攻击）｜密码学：混合哈希注入面（攻击）｜密码学攻击·攻击阶段｜混合哈希注入面 — 攻击"
 metadata:

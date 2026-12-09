@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-memento-pattern-reference
 description: "Memento Pattern - 完整参考实现｜# Memento Pattern - 完整参考实现"
 metadata:

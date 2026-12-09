@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-proguard-license-skill
 description: "[JEB] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试｜# [JEB] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-bruteforce-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 服务爆破｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 服务爆破"
 metadata:

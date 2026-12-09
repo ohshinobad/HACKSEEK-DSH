@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-smoke-string-decrypt-skill
 description: "[DEX2JAR] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原｜# [DEX2JAR] 字符串加密还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

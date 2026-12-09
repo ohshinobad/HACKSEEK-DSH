@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-cert-pin-bypass-solanum-plain-single
 description: "IRC 传输绕过：证书校验场景绕过 · Solanum / 明文 / 单机｜IRC 传输绕过：证书校验场景绕过 · Solanum / 明文 / 单机｜IRC攻防·绕过阶段｜证书校验场景绕过 —— Solanum / 明文 / 单机实测"
 metadata:

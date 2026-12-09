@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-sqlmap-advanced-references-advanced-usage
 description: "sqlmap 高级用法详细命令｜# sqlmap 高级用法详细命令"
 metadata:

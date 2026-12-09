@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-bozo-number-encrypt-skill
 description: "[CFR] 数字常量混淆 处理 BOZO 混淆 —— 动态调试｜# [CFR] 数字常量混淆 处理 BOZO 混淆 —— 动态调试"
 metadata:

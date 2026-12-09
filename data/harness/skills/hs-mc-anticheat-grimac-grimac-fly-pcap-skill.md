@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fly-pcap-skill
 description: "[GRIMAC] 飞行/悬浮模拟 × GrimAC × 抓包分析｜# [GRIMAC] 飞行/悬浮模拟 × GrimAC × 抓包分析"
 metadata:

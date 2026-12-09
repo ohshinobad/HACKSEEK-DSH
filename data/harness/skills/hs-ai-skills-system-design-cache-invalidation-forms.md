@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-cache-invalidation-forms
 description: "缓存失效策略配置表单｜# 缓存失效策略配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-facade-pattern-forms
 description: "Facade 模式 - 诊断与规划表｜# Facade 模式 - 诊断与规划表"
 metadata:

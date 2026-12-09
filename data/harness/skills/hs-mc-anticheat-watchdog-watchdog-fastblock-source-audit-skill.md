@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fastblock-source-audit-skill
 description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

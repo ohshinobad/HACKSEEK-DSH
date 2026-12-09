@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-graphql-api-forms
 description: "GraphQL API参数配置表单｜# GraphQL API参数配置表单"
 metadata:

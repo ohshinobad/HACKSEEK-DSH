@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-ble-attack-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 蓝牙攻击｜# [COAP] 传感器网关 设备 × CoAP × 蓝牙攻击"
 metadata:

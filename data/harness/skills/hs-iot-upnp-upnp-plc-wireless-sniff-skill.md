@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-wireless-sniff-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

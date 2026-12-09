@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-cred-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 凭据联动｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 凭据联动"
 metadata:

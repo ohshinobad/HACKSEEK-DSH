@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-sensor-gw-fw-analyze-skill
 description: "[LORAWAN] 传感器网关 设备 × LoRaWAN × 固件分析｜# [LORAWAN] 传感器网关 设备 × LoRaWAN × 固件分析"
 metadata:

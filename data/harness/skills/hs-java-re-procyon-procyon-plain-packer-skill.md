@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-plain-packer-skill
 description: "[PROCYON] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析｜# [PROCYON] 加壳/自解密 JAR 处理 处理 PLAIN 混淆 —— 静态分析"
 metadata:

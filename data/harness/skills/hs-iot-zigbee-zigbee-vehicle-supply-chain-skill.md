@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-supply-chain-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 供应链固件后门"
 metadata:

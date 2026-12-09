@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-ble-attack-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 蓝牙攻击"
 metadata:

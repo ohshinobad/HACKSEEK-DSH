@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-date-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 时间窗口｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-fw-extract-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 固件提取｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 固件提取"
 metadata:

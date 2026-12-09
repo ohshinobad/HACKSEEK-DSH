@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-finance-fofa-cred-skill
 description: "[FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 凭据联动｜# [FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 凭据联动"
 metadata:

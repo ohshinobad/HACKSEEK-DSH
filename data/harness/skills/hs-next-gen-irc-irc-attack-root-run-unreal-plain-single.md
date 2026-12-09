@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-root-run-unreal-plain-single
 description: "IRC 服务端利用：以 root 运行的提权面 · UnrealIRCd 6 / 明文 / 单机｜IRC 服务端利用：以 root 运行的提权面 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·利用阶段｜以 root 运行的提权面 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

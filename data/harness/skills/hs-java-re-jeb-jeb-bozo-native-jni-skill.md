@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-bozo-native-jni-skill
 description: "[JEB] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改｜# [JEB] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改"
 metadata:

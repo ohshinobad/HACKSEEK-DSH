@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-hub-ota-hijack-skill
 description: "[PROPRIETARY] 智能家居中枢 设备 × 私有协议 × OTA 升级劫持｜# [PROPRIETARY] 智能家居中枢 设备 × 私有协议 × OTA 升级劫持"
 metadata:

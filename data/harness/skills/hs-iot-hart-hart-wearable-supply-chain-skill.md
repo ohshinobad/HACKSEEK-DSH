@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-supply-chain-skill
 description: "[HART] 可穿戴设备 设备 × HART × 供应链固件后门｜# [HART] 可穿戴设备 设备 × HART × 供应链固件后门"
 metadata:

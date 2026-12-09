@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pin-bypass-ios-harden
 description: "iOS：iOS 证书校验绕过（加固）｜iOS：iOS 证书校验绕过（加固）｜移动安全·加固阶段｜iOS 证书校验绕过 — 加固阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-printer-nas-wireless-sniff-skill
 description: "[WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 无线嗅探｜# [WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-go-reverse
 description: "Go 二进制逆向指南｜# Go 二进制逆向指南"
 metadata:

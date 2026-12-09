@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-bruteforce-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 服务爆破"
 metadata:

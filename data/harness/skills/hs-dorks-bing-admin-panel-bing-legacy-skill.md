@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-legacy-skill
 description: "[BING] 管理后台入口 —— Bing × 老旧系统｜# [BING] 管理后台入口 —— Bing × 老旧系统"
 metadata:

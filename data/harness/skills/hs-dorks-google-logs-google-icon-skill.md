@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-icon-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 图标指纹｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 图标指纹"
 metadata:

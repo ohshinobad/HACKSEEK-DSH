@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-filetype-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 文件类型组合｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 文件类型组合"
 metadata:

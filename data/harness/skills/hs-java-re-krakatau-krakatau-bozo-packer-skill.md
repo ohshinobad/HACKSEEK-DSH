@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-bozo-packer-skill
 description: "[KRAKATAU] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [KRAKATAU] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

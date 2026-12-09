@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-netblock-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 网段聚焦｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 网段聚焦"
 metadata:

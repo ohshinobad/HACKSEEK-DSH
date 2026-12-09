@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-cloud-api-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 云端 API 滥用"
 metadata:

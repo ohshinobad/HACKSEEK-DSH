@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-mappings-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 全面拟人化 × Vulcan × MCP/Yarn 映射"
 metadata:

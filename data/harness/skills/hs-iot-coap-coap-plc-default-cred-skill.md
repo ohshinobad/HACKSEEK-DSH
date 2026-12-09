@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-plc-default-cred-skill
 description: "[COAP] 工控 PLC/SCADA 设备 × CoAP × 默认凭据｜# [COAP] 工控 PLC/SCADA 设备 × CoAP × 默认凭据"
 metadata:

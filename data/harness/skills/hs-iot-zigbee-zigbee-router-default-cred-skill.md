@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-default-cred-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 路由器 设备 × Zigbee × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-tools
 description: "CTF Reverse - Tools Reference｜# CTF Reverse - Tools Reference"
 metadata:

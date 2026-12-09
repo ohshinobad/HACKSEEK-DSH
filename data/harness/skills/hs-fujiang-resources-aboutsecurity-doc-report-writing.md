@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-report-writing
 description: "出报告专用｜# 出报告专用"
 metadata:

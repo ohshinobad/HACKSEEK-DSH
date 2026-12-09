@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-autoclicker-java-agent-hook-skill
 description: "[WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

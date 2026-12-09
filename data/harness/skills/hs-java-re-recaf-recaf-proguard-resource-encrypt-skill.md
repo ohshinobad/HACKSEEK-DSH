@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-resource-encrypt-skill
 description: "[RECAF] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [RECAF] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

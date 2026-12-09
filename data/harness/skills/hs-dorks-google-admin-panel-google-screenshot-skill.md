@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-screenshot-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 截图筛选｜# [GOOGLE] 管理后台入口 —— Google × 截图筛选"
 metadata:

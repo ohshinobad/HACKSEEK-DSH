@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-caching-strategies-skill
 description: "缓存策略与实现技能｜当设计和实现缓存系统时，分析缓存策略，优化缓存性能，解决缓存相关问题。验证缓存架构，设计缓存模式，和最佳实践。"
 metadata:

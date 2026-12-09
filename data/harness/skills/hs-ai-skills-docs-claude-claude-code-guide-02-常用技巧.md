@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-02-常用技巧
 description: "Claude Code 常用技巧：11 个高效编程技巧｜# Claude Code 常用技巧：11 个高效编程技巧"
 metadata:

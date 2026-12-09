@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-subdomain-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 子域变体｜# [FOFA] 配置文件暴露 —— FOFA × 子域变体"
 metadata:

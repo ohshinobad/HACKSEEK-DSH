@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-screenshot-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 截图筛选｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 截图筛选"
 metadata:

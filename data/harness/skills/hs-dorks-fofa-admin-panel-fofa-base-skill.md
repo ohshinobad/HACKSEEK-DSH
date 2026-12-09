@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-base-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 基础查询｜# [FOFA] 管理后台入口 —— FOFA × 基础查询"
 metadata:

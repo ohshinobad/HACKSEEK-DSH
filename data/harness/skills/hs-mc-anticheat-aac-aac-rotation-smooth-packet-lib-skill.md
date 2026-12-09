@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-rotation-smooth-packet-lib-skill
 description: "[AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

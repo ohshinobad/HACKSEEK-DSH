@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-k8s-rbac-privesc-skill
 description: "Kubernetes RBAC 提权（token → can-i → 危险权限 → Node）｜K8s RBAC 提权：危险权限对照（secrets/pods/exec/impersonate/escalate/bind/nodes-proxy）、token 横向、hostPath/nsenter 打 Node。 当 Pod 内有 SA token 或 kubeconfig 时使用此 Skill。"
 metadata:

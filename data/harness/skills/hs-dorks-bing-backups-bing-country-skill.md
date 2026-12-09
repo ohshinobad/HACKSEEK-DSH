@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-country-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 限定国家/地区｜# [BING] 备份文件（整站/数据库） —— Bing × 限定国家/地区"
 metadata:

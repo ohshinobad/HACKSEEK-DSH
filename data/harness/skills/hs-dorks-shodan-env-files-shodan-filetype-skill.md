@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-filetype-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 文件类型组合｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 文件类型组合"
 metadata:

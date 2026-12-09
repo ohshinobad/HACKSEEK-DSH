@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-nestjs-architecture-forms
 description: "NestJS架构配置表单｜# NestJS架构配置表单"
 metadata:

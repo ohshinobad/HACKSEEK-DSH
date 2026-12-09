@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-oper-takeover-insp-plain-single
 description: "IRC 服务端利用：Oper 权限夺取 · InspIRCd 3 / 明文 / 单机｜IRC 服务端利用：Oper 权限夺取 · InspIRCd 3 / 明文 / 单机｜IRC攻防·利用阶段｜Oper 权限夺取 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

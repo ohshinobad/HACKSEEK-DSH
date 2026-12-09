@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-fw-analyze-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 固件分析｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 固件分析"
 metadata:

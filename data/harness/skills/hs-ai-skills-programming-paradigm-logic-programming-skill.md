@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-logic-programming-skill
 description: "逻辑编程 (Logic Programming)｜基于形式逻辑的编程范式，通过声明事实和规则，让推理引擎自动推导结论。"
 metadata:

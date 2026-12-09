@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-wireless-sniff-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 无线嗅探｜# [MODBUS] 路由器 设备 × Modbus TCP × 无线嗅探"
 metadata:

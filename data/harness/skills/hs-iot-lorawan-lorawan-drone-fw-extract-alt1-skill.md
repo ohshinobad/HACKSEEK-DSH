@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-drone-fw-extract-alt1-skill
 description: "[LORAWAN] 无人机 设备 × LoRaWAN × 固件提取｜# [LORAWAN] 无人机 设备 × LoRaWAN × 固件提取"
 metadata:

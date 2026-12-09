@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-icon-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 图标指纹｜# [SHODAN] SQL 转储直读 —— Shodan × 图标指纹"
 metadata:

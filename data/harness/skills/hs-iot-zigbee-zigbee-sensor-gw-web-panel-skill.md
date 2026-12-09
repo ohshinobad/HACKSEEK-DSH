@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-web-panel-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 传感器网关 设备 × Zigbee × Web 面板渗透"
 metadata:

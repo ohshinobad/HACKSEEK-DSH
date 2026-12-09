@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-drone-fw-extract-alt1-skill
 description: "[THREAD-MATTER] 无人机 设备 × Thread/Matter × 固件提取｜# [THREAD-MATTER] 无人机 设备 × Thread/Matter × 固件提取"
 metadata:

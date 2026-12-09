@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa3-sae-harden
 description: "无线：WPA3-SAE 评估（加固）｜无线：WPA3-SAE 评估（加固）｜无线与网络·加固阶段｜WPA3-SAE 评估 — 加固手册"
 metadata:

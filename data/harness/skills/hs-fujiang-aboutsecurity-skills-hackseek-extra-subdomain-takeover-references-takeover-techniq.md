@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-subdomain-takeover-references-takeover-techniq
 description: "云服务商接管模式与 DNS 记录类型速查｜# 云服务商接管模式与 DNS 记录类型速查"
 metadata:

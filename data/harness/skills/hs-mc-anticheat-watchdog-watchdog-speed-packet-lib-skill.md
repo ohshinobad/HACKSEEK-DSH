@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-speed-packet-lib-skill
 description: "[WATCHDOG] 速度控制 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 速度控制 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

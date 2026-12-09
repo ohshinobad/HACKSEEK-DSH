@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-default-cred-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 默认凭据"
 metadata:

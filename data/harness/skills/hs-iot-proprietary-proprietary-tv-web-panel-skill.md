@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-web-panel-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × Web 面板渗透｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × Web 面板渗透"
 metadata:

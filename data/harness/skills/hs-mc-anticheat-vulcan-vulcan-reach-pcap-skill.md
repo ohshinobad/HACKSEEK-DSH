@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-reach-pcap-skill
 description: "[VULCAN] 攻击距离建模 × Vulcan × 抓包分析｜# [VULCAN] 攻击距离建模 × Vulcan × 抓包分析"
 metadata:

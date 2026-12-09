@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-config-leak-unreal-plain-single
 description: "IRC 协议与资产侦察：配置与面板泄露 · UnrealIRCd 6 / 明文 / 单机｜IRC 协议与资产侦察：配置与面板泄露 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·侦察阶段｜配置与面板泄露 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

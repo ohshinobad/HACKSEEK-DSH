@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-ble-attack-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 智能门锁 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-fw-extract-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × 固件提取｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × 固件提取"
 metadata:

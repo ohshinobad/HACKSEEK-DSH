@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-fw-extract-skill
 description: "[HART] 可穿戴设备 设备 × HART × 固件提取｜# [HART] 可穿戴设备 设备 × HART × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-root-detect-bypass-harden
 description: "Android：Root 检测绕过（加固）｜Android：Root 检测绕过（加固）｜移动安全·加固阶段｜Root 检测绕过 — 加固阶段实操手册"
 metadata:

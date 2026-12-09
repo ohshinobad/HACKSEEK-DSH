@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-web-panel-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 路由器 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

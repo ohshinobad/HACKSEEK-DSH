@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fly-packet-lib-skill
 description: "[VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

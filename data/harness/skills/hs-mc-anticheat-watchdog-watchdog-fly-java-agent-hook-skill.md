@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-java-agent-hook-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

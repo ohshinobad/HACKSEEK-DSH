@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-pin-bypass-recon
 description: "Android：SSL Pinning 绕过（侦察）｜Android：SSL Pinning 绕过（侦察）｜移动安全·侦察阶段｜SSL Pinning 绕过 — 侦察阶段实操手册"
 metadata:

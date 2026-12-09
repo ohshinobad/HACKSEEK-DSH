@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-exclude-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 排除噪声｜# [GOOGLE] 管理后台入口 —— Google × 排除噪声"
 metadata:

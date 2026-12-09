@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-ipcam-ble-attack-skill
 description: "[S7] 网络摄像头 设备 × Siemens S7 × 蓝牙攻击｜# [S7] 网络摄像头 设备 × Siemens S7 × 蓝牙攻击"
 metadata:

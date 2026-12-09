@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-netblock-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 网段聚焦｜# [FOFA] 摄像头实时画面 —— FOFA × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-subdomain-skill
 description: "[BING] SQL 转储直读 —— Bing × 子域变体｜# [BING] SQL 转储直读 —— Bing × 子域变体"
 metadata:

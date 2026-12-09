@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-scaffold-render
 description: "Scaffold（搭桥）：WorldRender 事件、缓冲与性能，含实现步骤、代码骨架与验证方法。"
 metadata:

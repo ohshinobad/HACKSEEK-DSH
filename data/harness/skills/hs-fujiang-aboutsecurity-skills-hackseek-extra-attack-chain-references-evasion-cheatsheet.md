@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-attack-chain-references-evasion-cheatsheet
 description: "EDR/AV 绕过与隐蔽操作速查｜# EDR/AV 绕过与隐蔽操作速查"
 metadata:

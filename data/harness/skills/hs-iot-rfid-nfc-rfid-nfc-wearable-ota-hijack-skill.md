@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-wearable-ota-hijack-skill
 description: "[RFID-NFC] 可穿戴设备 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 可穿戴设备 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

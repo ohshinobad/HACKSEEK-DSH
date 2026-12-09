@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-or-chain-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 同义扩展｜# [BING] 个人信息表格（合规红线） —— Bing × 同义扩展"
 metadata:

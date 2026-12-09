@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-cred-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 凭据联动｜# [SHODAN] 摄像头实时画面 —— Shodan × 凭据联动"
 metadata:

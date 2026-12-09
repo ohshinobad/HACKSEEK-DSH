@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-chip-debug-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × 芯片级调试接口｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × 芯片级调试接口"
 metadata:

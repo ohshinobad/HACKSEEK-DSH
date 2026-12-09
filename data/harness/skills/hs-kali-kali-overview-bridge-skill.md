@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-kali-kali-overview-bridge-skill
 description: "Kali Linux 作战总览与 VM 桥接（机主有 Kali 虚拟机时的驱动方式）｜# Kali Linux 作战总览与 VM 桥接（机主有 Kali 虚拟机时的驱动方式）"
 metadata:

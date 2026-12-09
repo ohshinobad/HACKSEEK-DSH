@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-performance-optimization-skill
 description: "前端性能优化技能｜当优化前端性能时，分析页面加载速度，识别性能瓶颈，实施优化策略。监控性能指标，优化资源加载，和用户体验提升。"
 metadata:

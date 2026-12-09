@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-full-restore-skill
 description: "[RECAF] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook｜# [RECAF] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook"
 metadata:

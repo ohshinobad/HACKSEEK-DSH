@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-08-mobile-security-skill
 description: "移动安全｜# 移动安全"
 metadata:

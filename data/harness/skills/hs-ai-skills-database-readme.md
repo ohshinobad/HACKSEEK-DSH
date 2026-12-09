@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-readme
 description: "Database｜# Database"
 metadata:

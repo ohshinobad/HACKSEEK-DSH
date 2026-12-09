@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-port-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 端口组合｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 端口组合"
 metadata:

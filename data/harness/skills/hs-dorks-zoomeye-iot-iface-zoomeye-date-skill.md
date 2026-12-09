@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-date-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 时间窗口｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 时间窗口"
 metadata:

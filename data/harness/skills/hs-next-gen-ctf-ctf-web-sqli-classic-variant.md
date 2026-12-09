@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-sqli-classic-variant
 description: "CTF·Web：SQLi 经典注入题（变体）｜CTF·Web：SQLi 经典注入题（变体）｜CTF实战·变体阶段｜SQLi 经典注入题 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-domain-service-skill
 description: "领域服务 (Domain Service)｜封装不属于任何单个实体或值对象的领域逻辑，是无状态的纯业务操作。"
 metadata:

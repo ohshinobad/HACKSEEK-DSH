@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-country-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 限定国家/地区｜# [BING] 数据库管理面/转储 —— Bing × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-yguard-string-decrypt-skill
 description: "[JADX] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位｜# [JADX] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

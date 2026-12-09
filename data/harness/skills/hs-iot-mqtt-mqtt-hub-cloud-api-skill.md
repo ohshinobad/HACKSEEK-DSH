@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-hub-cloud-api-skill
 description: "[MQTT] 智能家居中枢 设备 × MQTT × 云端 API 滥用｜# [MQTT] 智能家居中枢 设备 × MQTT × 云端 API 滥用"
 metadata:

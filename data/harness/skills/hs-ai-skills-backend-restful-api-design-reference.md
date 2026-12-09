@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-restful-api-design-reference
 description: "RESTful API设计参考文档｜# RESTful API设计参考文档"
 metadata:

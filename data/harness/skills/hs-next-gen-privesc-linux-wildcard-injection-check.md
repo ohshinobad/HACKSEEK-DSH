@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-wildcard-injection-check
 description: "Linux 提权：通配符注入（检测）｜Linux 提权：通配符注入（检测）｜特权提升·检测阶段｜通配符注入 — 检测面"
 metadata:

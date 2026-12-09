@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-mod-dev-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

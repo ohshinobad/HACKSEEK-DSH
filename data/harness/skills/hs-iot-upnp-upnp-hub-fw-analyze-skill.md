@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-fw-analyze-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × 固件分析｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × 固件分析"
 metadata:

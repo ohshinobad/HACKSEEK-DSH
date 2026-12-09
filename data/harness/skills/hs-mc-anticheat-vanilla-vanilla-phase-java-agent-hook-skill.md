@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-phase-java-agent-hook-skill
 description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × Java Agent Hook｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-site-tld-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 限定站点/域｜# [GOOGLE] 管理后台入口 —— Google × 限定站点/域"
 metadata:

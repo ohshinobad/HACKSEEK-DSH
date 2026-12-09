@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-fmt-string
 description: "CTF·二进制：格式化字符串（解法）｜CTF·二进制：格式化字符串（解法）｜CTF实战·解题阶段｜格式化字符串 — 标准解法链"
 metadata:

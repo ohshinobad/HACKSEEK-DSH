@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-c2-evasion-methodology-references-rule-analysis
 description: "Rule Analysis and Evasion Planning｜# Rule Analysis and Evasion Planning"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-value-object-forms
 description: "值对象 - 诊断与规划表｜# 值对象 - 诊断与规划表"
 metadata:

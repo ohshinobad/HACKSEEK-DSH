@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-module-load-ngircd-tls-linked
 description: "IRC 服务端利用：恶意模块加载 · ngircd / TLS / 多服务器链路｜IRC 服务端利用：恶意模块加载 · ngircd / TLS / 多服务器链路｜IRC攻防·利用阶段｜恶意模块加载 —— ngircd / TLS / 多服务器链路实测"
 metadata:

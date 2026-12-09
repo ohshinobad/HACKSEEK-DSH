@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-supply-chain-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 路由器 设备 × Zigbee × 供应链固件后门"
 metadata:

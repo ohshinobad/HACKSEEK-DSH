@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-ident-spoof-solanum-plain-single
 description: "IRC 服务端利用：ident 伪造信任绕过 · Solanum / 明文 / 单机｜IRC 服务端利用：ident 伪造信任绕过 · Solanum / 明文 / 单机｜IRC攻防·利用阶段｜ident 伪造信任绕过 —— Solanum / 明文 / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-reverse-references-frida-objection-deep
 description: "Frida + Objection 深度用法｜# Frida + Objection 深度用法"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mongodb-attack-references-attack-techniques
 description: "MongoDB 攻击技术参考｜# MongoDB 攻击技术参考"
 metadata:

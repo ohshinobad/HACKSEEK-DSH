@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-ota-hijack-skill
 description: "[BACNET] 无人机 设备 × BACnet × OTA 升级劫持｜# [BACNET] 无人机 设备 × BACnet × OTA 升级劫持"
 metadata:

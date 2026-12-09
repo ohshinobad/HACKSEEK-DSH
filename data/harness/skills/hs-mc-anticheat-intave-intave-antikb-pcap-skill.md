@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-antikb-pcap-skill
 description: "[INTAVE] 击退规避 × Intave × 抓包分析｜# [INTAVE] 击退规避 × Intave × 抓包分析"
 metadata:

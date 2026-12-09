@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-2-agentic-workflow-design-guide
 description: "Agentic Workflow 设计与实战指南｜# Agentic Workflow 设计与实战指南"
 metadata:

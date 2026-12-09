@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-pcap-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × 抓包分析｜# [INTAVE] AutoClicker 随机化 × Intave × 抓包分析"
 metadata:

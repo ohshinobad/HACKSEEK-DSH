@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-ctcp-version-ngircd-plain-single
 description: "IRC 协议与资产侦察：CTCP 客户端信息收集 · ngircd / 明文 / 单机｜IRC 协议与资产侦察：CTCP 客户端信息收集 · ngircd / 明文 / 单机｜IRC攻防·侦察阶段｜CTCP 客户端信息收集 —— ngircd / 明文 / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-idor-methodology-references-idor-bypass-techni
 description: "IDOR 绕过技巧详解｜# IDOR 绕过技巧详解"
 metadata:

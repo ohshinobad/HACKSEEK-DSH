@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-mediator-pattern-skill
 description: "Mediator Pattern (Mediator Mediator)｜定义一个对象封装一组对象之间的交互"
 metadata:

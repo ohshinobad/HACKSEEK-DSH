@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-chip-debug-skill
 description: "[MQTT] 无人机 设备 × MQTT × 芯片级调试接口｜# [MQTT] 无人机 设备 × MQTT × 芯片级调试接口"
 metadata:

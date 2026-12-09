@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-paradigm-selection-skill
 description: "范式选择指南 (Paradigm Selection Guide)｜根据项目特征、团队能力和技术需求，系统性地选择最合适的编程范式。"
 metadata:

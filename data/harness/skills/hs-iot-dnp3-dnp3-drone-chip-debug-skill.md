@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-drone-chip-debug-skill
 description: "[DNP3] 无人机 设备 × DNP3 × 芯片级调试接口｜# [DNP3] 无人机 设备 × DNP3 × 芯片级调试接口"
 metadata:

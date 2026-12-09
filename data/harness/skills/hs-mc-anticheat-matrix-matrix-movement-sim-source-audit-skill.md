@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-source-audit-skill
 description: "[MATRIX] 移动模拟 × Matrix × 反作弊源码审计｜# [MATRIX] 移动模拟 × Matrix × 反作弊源码审计"
 metadata:

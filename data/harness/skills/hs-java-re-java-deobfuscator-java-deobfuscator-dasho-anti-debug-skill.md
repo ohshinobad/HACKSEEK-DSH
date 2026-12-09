@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-dasho-anti-debug-skill
 description: "[JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建｜# [JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

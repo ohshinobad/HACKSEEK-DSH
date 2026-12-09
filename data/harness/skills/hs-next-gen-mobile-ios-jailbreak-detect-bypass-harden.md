@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-jailbreak-detect-bypass-harden
 description: "iOS：越狱检测绕过（加固）｜iOS：越狱检测绕过（加固）｜移动安全·加固阶段｜越狱检测绕过 — 加固阶段实操手册"
 metadata:

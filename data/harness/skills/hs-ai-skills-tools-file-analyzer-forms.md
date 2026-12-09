@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-file-analyzer-forms
 description: "文件分析器参数配置表单｜# 文件分析器参数配置表单"
 metadata:

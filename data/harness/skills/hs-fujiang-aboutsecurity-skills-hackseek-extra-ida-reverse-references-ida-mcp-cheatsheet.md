@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ida-reverse-references-ida-mcp-cheatsheet
 description: "IDA Pro MCP 工具速查｜# IDA Pro MCP 工具速查"
 metadata:

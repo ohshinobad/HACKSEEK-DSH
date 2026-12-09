@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-reach-mod-dev-skill
 description: "[VERUS] 攻击距离建模 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 攻击距离建模 × Verus × Fabric/Forge Mod 开发"
 metadata:

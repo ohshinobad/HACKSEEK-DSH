@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-https-http-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 协议变体｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 协议变体"
 metadata:

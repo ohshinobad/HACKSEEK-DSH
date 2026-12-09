@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-port-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 端口组合｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 端口组合"
 metadata:

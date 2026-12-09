@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-hub-default-cred-skill
 description: "[COAP] 智能家居中枢 设备 × CoAP × 默认凭据｜# [COAP] 智能家居中枢 设备 × CoAP × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-https-http-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 协议变体｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 协议变体"
 metadata:

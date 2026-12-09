@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-07-reverse-engineering-skill
 description: "逆向工程｜# 逆向工程"
 metadata:

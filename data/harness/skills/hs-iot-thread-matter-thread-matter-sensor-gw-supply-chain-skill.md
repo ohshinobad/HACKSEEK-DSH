@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-supply-chain-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 供应链固件后门｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 供应链固件后门"
 metadata:

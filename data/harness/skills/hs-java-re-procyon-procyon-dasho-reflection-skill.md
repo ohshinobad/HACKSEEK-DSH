@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-dasho-reflection-skill
 description: "[PROCYON] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [PROCYON] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

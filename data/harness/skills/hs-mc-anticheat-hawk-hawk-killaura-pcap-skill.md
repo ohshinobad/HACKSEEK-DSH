@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-killaura-pcap-skill
 description: "[HAWK] KillAura 角度模拟 × Hawk × 抓包分析｜# [HAWK] KillAura 角度模拟 × Hawk × 抓包分析"
 metadata:

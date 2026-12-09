@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-yguard-packer-skill
 description: "[RECAF] 加壳/自解密 JAR 处理 处理 YGUARD 混淆 —— Java Agent Hook｜# [RECAF] 加壳/自解密 JAR 处理 处理 YGUARD 混淆 —— Java Agent Hook"
 metadata:

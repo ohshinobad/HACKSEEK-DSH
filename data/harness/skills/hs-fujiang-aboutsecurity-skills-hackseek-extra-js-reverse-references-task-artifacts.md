@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-task-artifacts
 description: "任务产物｜# 任务产物"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-binary-analysis-skill
 description: "Binary Analysis Skill｜Static binary reverse engineering, PE/ELF structural analysis, pattern scanning, disassembly, and binary patch generation."
 metadata:

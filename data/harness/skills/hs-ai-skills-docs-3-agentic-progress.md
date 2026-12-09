@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-3-agentic-progress
 description: "Agentic Progress - Agent 进度管理的新范式｜# Agentic Progress - Agent 进度管理的新范式"
 metadata:

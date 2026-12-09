@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-medical-cloud-api-skill
 description: "[ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 云端 API 滥用｜# [ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 云端 API 滥用"
 metadata:

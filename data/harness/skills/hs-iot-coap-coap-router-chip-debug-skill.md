@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-chip-debug-skill
 description: "[COAP] 路由器 设备 × CoAP × 芯片级调试接口｜# [COAP] 路由器 设备 × CoAP × 芯片级调试接口"
 metadata:

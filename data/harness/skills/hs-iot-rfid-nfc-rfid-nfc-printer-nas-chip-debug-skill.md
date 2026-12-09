@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-chip-debug-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

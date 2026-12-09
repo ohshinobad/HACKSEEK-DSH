@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-reflection-skill
 description: "[FERNFLOWER] 反射调用还原 处理 BOZO 混淆 —— 静态分析｜# [FERNFLOWER] 反射调用还原 处理 BOZO 混淆 —— 静态分析"
 metadata:

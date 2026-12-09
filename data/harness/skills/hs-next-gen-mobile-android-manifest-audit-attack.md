@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-manifest-audit-attack
 description: "Android：Manifest 组件审计（利用）｜Android：Manifest 组件审计（利用）｜移动安全·攻击阶段｜Manifest 组件审计 — 利用阶段实操手册"
 metadata:

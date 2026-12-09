@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-country-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 限定国家/地区｜# [SHODAN] 网络设备管理面 —— Shodan × 限定国家/地区"
 metadata:

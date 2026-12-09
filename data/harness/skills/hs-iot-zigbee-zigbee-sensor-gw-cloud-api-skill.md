@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-cloud-api-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 云端 API 滥用"
 metadata:

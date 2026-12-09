@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-exclude-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 排除噪声｜# [GOOGLE] 配置文件暴露 —— Google × 排除噪声"
 metadata:

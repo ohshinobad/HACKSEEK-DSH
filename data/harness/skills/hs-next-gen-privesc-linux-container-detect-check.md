@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-container-detect-check
 description: "Linux 提权：容器内检测与逃逸（检测）｜Linux 提权：容器内检测与逃逸（检测）｜特权提升·检测阶段｜容器内检测与逃逸 — 检测面"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ssrf-methodology-references-gopherus-payloads
 description: "Gopherus Gopher 协议 Payload 参考｜# Gopherus Gopher 协议 Payload 参考"
 metadata:

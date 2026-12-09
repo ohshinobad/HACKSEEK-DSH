@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: dsl-vm-reverse
 description: "Reverse custom JavaScript/WASM DSL virtual machines, recover opcodes, state transitions, and runtime behavior in authorized local artifacts."
 author: SeaGull

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-drozer-suite-attack
 description: "Android：Drozer 全套评估（利用）｜Android：Drozer 全套评估（利用）｜移动安全·攻击阶段｜Drozer 全套评估 — 利用阶段实操手册"
 metadata:

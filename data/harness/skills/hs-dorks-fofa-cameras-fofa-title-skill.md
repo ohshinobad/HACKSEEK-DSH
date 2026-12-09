@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-title-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 标题聚焦｜# [FOFA] 摄像头实时画面 —— FOFA × 标题聚焦"
 metadata:

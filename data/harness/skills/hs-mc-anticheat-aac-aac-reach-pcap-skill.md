@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-reach-pcap-skill
 description: "[AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

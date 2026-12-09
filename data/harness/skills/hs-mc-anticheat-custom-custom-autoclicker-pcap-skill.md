@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-autoclicker-pcap-skill
 description: "[CUSTOM] AutoClicker 随机化 × 自研反作弊 × 抓包分析｜# [CUSTOM] AutoClicker 随机化 × 自研反作弊 × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-movement-sim-client-inject-skill
 description: "[NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

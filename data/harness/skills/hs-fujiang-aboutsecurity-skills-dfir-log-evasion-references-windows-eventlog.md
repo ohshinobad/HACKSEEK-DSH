@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-log-evasion-references-windows-eventlog
 description: "Windows Event Log 红蓝对抗完整参考｜# Windows Event Log 红蓝对抗完整参考"
 metadata:

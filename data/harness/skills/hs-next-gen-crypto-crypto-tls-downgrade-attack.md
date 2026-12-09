@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-tls-downgrade-attack
 description: "密码学：TLS 降级面（攻击）｜密码学：TLS 降级面（攻击）｜密码学攻击·攻击阶段｜TLS 降级面 — 攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-filetype-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 文件类型组合｜# [BING] 数据库管理面/转储 —— Bing × 文件类型组合"
 metadata:

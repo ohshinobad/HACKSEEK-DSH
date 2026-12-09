@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-screenshot-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 截图筛选｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 截图筛选"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-hub-chip-debug-skill
 description: "[ZWAVE] 智能家居中枢 设备 × Z-Wave × 芯片级调试接口｜# [ZWAVE] 智能家居中枢 设备 × Z-Wave × 芯片级调试接口"
 metadata:

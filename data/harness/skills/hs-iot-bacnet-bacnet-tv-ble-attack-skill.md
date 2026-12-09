@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-ble-attack-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × 蓝牙攻击｜# [BACNET] 智能电视/盒子 设备 × BACnet × 蓝牙攻击"
 metadata:

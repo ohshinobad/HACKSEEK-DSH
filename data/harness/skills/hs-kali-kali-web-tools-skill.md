@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-kali-kali-web-tools-skill
 description: "Kali Web 攻击工具集（sqlmap 深度 / burp / CMS 专项）｜# Kali Web 攻击工具集（sqlmap 深度 / burp / CMS 专项）"
 metadata:

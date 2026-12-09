@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-chip-debug-skill
 description: "[HART] 传感器网关 设备 × HART × 芯片级调试接口｜# [HART] 传感器网关 设备 × HART × 芯片级调试接口"
 metadata:

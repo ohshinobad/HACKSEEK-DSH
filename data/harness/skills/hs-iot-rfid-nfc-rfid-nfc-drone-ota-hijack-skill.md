@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-ota-hijack-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 无人机 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

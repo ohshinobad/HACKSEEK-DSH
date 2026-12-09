@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-dotnet-reverse-references-sharp-tools
 description: "红队 Sharp* 工具分析 & 工具安装矩阵 & dnSpy MCP｜# 红队 Sharp* 工具分析 & 工具安装矩阵 & dnSpy MCP"
 metadata:

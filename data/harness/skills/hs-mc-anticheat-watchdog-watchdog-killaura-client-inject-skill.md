@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-killaura-client-inject-skill
 description: "[WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × 客户端注入"
 metadata:

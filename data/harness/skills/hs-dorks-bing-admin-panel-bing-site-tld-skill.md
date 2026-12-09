@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-site-tld-skill
 description: "[BING] 管理后台入口 —— Bing × 限定站点/域｜# [BING] 管理后台入口 —— Bing × 限定站点/域"
 metadata:

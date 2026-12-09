@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-cobalt-strike-references-beacon-types-and-kits
 description: "Cobalt Strike Beacon 类型与 Arsenal Kit 选择｜# Cobalt Strike Beacon 类型与 Arsenal Kit 选择"
 metadata:

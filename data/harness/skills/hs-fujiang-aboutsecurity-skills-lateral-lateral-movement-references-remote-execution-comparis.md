@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-lateral-movement-references-remote-execution-comparis
 description: "远程执行方法对比详解｜# 远程执行方法对比详解"
 metadata:

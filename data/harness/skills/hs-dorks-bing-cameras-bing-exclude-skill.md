@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-exclude-skill
 description: "[BING] 摄像头实时画面 —— Bing × 排除噪声｜# [BING] 摄像头实时画面 —— Bing × 排除噪声"
 metadata:

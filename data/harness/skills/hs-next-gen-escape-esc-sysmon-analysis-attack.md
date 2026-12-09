@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sysmon-analysis-attack
 description: "沙箱与取证：Sysmon 深度（行动）｜沙箱与取证：Sysmon 深度（行动）｜沙箱与取证·逃逸/取证阶段｜Sysmon 深度 — 逃逸或取证操作"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-refactoring-patterns-forms
 description: "重构模式参数配置表单｜# 重构模式参数配置表单"
 metadata:

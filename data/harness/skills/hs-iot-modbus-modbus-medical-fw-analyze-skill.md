@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-fw-analyze-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × 固件分析｜# [MODBUS] 医疗设备 设备 × Modbus TCP × 固件分析"
 metadata:

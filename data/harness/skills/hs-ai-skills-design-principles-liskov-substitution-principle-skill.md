@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-liskov-substitution-principle-skill
 description: "里氏替换原则 (Liskov Substitution Principle, LSP)｜子类型必须能够替换其基类型而不改变程序的正确性。所有引用基类的地方必须能透明地使用其子类对象。"
 metadata:

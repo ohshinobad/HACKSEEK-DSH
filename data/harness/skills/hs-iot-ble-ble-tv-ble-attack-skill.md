@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-tv-ble-attack-skill
 description: "[BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 蓝牙攻击｜# [BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-domain-types-skill
 description: "核心域、支撑域、通用域 (Domain Types)｜按业务价值和差异化程度将子域分为核心域、支撑域和通用域，指导资源分配和技术决策。"
 metadata:

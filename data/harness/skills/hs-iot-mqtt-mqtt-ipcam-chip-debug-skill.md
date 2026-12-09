@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-chip-debug-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 芯片级调试接口｜# [MQTT] 网络摄像头 设备 × MQTT × 芯片级调试接口"
 metadata:

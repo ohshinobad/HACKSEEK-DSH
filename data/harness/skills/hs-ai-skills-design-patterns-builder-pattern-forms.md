@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-builder-pattern-forms
 description: "Builder 模式应用规划表单｜# Builder 模式应用规划表单"
 metadata:

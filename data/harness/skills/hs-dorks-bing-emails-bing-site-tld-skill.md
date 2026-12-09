@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-emails-bing-site-tld-skill
 description: "[BING] 邮箱/账号列表（合规红线） —— Bing × 限定站点/域｜# [BING] 邮箱/账号列表（合规红线） —— Bing × 限定站点/域"
 metadata:

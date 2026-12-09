@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-speed-source-audit-skill
 description: "[NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

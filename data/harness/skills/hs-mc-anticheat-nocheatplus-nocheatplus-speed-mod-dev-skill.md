@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-speed-mod-dev-skill
 description: "[NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

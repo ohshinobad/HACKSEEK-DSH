@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-chip-debug-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 芯片级调试接口｜# [COAP] 网络摄像头 设备 × CoAP × 芯片级调试接口"
 metadata:

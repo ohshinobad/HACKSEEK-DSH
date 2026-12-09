@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-rotation-smooth-mod-dev-skill
 description: "[POLAR] 平滑转向 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 平滑转向 × Polar × Fabric/Forge Mod 开发"
 metadata:

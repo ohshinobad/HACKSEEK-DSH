@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-port-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 端口组合｜# [BING] 日志泄露（含敏感行） —— Bing × 端口组合"
 metadata:

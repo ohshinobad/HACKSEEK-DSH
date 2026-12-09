@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-ioc-unreal-plain-linked
 description: "IRC 服务加固：IOC 与检测特征 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 服务加固：IOC 与检测特征 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·加固阶段｜IOC 与检测特征 —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

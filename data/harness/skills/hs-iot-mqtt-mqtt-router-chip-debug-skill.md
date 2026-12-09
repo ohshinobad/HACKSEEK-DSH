@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-chip-debug-skill
 description: "[MQTT] 路由器 设备 × MQTT × 芯片级调试接口｜# [MQTT] 路由器 设备 × MQTT × 芯片级调试接口"
 metadata:

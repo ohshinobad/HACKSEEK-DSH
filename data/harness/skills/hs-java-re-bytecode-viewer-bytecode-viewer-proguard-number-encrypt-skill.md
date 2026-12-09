@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-number-encrypt-skill
 description: "[BYTECODE-VIEWER] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [BYTECODE-VIEWER] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

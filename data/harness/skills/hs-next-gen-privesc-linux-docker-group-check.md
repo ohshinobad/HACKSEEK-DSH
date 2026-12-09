@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-docker-group-check
 description: "Linux 提权：Docker 组提权（检测）｜Linux 提权：Docker 组提权（检测）｜特权提升·检测阶段｜Docker 组提权 — 检测面"
 metadata:

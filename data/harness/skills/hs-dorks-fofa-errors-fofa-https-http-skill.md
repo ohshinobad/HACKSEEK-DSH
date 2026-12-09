@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-https-http-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 协议变体｜# [FOFA] 报错页信息泄露 —— FOFA × 协议变体"
 metadata:

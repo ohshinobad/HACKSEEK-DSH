@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-emails-bing-subdomain-skill
 description: "[BING] 邮箱/账号列表（合规红线） —— Bing × 子域变体｜# [BING] 邮箱/账号列表（合规红线） —— Bing × 子域变体"
 metadata:

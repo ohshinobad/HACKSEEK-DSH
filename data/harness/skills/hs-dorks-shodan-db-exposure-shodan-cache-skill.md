@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-cache-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 缓存视角｜# [SHODAN] 数据库管理面/转储 —— Shodan × 缓存视角"
 metadata:

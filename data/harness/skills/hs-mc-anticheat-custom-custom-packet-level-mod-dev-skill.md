@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-packet-level-mod-dev-skill
 description: "[CUSTOM] 数据包级操作 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 数据包级操作 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

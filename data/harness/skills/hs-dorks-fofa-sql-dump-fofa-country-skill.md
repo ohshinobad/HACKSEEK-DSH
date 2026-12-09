@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-country-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 限定国家/地区｜# [FOFA] SQL 转储直读 —— FOFA × 限定国家/地区"
 metadata:

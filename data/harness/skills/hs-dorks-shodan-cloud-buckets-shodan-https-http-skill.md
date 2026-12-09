@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-https-http-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 协议变体｜# [SHODAN] 云存储桶枚举 —— Shodan × 协议变体"
 metadata:

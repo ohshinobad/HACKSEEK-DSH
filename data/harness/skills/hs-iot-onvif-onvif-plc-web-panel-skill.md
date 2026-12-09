@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-web-panel-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

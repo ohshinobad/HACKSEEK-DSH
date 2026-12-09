@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-ota-hijack-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-date-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 时间窗口｜# [FOFA] 网络设备管理面 —— FOFA × 时间窗口"
 metadata:

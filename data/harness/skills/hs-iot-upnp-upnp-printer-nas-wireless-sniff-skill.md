@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-wireless-sniff-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 无线嗅探｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 无线嗅探"
 metadata:

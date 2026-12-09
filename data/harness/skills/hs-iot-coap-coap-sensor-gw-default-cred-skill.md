@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-default-cred-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 默认凭据｜# [COAP] 传感器网关 设备 × CoAP × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-humanization-mappings-skill
 description: "[POLAR] 全面拟人化 × Polar × MCP/Yarn 映射｜# [POLAR] 全面拟人化 × Polar × MCP/Yarn 映射"
 metadata:

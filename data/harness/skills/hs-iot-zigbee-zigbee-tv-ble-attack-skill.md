@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-ble-attack-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 蓝牙攻击"
 metadata:

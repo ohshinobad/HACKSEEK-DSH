@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-screenshot-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 截图筛选｜# [FOFA] SQL 转储直读 —— FOFA × 截图筛选"
 metadata:

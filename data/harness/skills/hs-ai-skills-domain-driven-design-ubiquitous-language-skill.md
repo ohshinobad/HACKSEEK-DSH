@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-ubiquitous-language-skill
 description: "通用语言 (Ubiquitous Language)｜团队共享的业务语言，开发者与领域专家使用相同的术语沟通，代码直接反映业务概念。"
 metadata:

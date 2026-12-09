@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-information-disclosure-methodology-references--2
 description: "源码恢复与信息泄露深度利用｜# 源码恢复与信息泄露深度利用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-default-cred-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 默认凭据｜# [COAP] 可穿戴设备 设备 × CoAP × 默认凭据"
 metadata:

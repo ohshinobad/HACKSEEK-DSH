@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-web-panel-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 无人机 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

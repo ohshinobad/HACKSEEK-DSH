@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-source-audit-skill
 description: "[VERUS] 数据包级操作 × Verus × 反作弊源码审计｜# [VERUS] 数据包级操作 × Verus × 反作弊源码审计"
 metadata:

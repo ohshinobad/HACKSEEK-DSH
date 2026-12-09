@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-osint-references-geolocation-and-media
 description: "Geolocation and Media Analysis｜# Geolocation and Media Analysis"
 metadata:

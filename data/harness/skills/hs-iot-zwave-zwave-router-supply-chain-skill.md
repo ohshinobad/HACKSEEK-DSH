@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-supply-chain-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 路由器 设备 × Z-Wave × 供应链固件后门"
 metadata:

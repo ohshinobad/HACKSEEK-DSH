@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-jshrink-anti-debug-skill
 description: "[JADX] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试｜# [JADX] 反调试/反Hook 绕过 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-string-decrypt-skill
 description: "[GHIDRA] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位｜# [GHIDRA] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

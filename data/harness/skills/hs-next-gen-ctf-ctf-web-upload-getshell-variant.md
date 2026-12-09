@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-upload-getshell-variant
 description: "CTF·Web：上传 getshell（变体）｜CTF·Web：上传 getshell（变体）｜CTF实战·变体阶段｜上传 getshell — 变体与进阶"
 metadata:

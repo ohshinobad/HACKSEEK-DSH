@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-dir-listing-bing-site-tld-skill
 description: "[BING] 目录列表（敏感文件入口） —— Bing × 限定站点/域｜# [BING] 目录列表（敏感文件入口） —— Bing × 限定站点/域"
 metadata:

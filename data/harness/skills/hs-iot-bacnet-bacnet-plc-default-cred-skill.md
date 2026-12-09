@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-default-cred-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 默认凭据｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 默认凭据"
 metadata:

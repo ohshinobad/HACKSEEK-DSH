@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-client-inject-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × 客户端注入｜# [GRIMAC] 自动搭路 × GrimAC × 客户端注入"
 metadata:

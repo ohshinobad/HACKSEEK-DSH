@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-killaura-pcap-skill
 description: "[CUSTOM] KillAura 角度模拟 × 自研反作弊 × 抓包分析｜# [CUSTOM] KillAura 角度模拟 × 自研反作弊 × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-google-dorks-verify
 description: "OSINT：Google 高级搜索（验证）｜OSINT：Google 高级搜索（验证）｜开源情报·验证阶段｜Google 高级搜索 — 验证"
 metadata:

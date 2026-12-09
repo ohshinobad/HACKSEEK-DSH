@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-drone-cloud-api-skill
 description: "[WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用｜# [WIFI-IOT] 无人机 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用"
 metadata:

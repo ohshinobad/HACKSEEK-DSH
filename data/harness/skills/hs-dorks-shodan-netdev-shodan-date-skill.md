@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-date-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 时间窗口｜# [SHODAN] 网络设备管理面 —— Shodan × 时间窗口"
 metadata:

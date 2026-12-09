@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-bcrypt-trunc-identify
 description: "密码学：bcrypt 截断与成本（识别）｜密码学：bcrypt 截断与成本（识别）｜密码学攻击·识别阶段｜bcrypt 截断与成本 — 识别"
 metadata:

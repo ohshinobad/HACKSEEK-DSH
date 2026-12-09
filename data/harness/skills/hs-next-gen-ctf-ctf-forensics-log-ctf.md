@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-forensics-log-ctf
 description: "CTF·取证：日志分析题（解法）｜CTF·取证：日志分析题（解法）｜CTF实战·解题阶段｜日志分析题 — 标准解法链"
 metadata:

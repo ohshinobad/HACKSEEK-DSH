@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-killaura-mappings-skill
 description: "[VANILLA] KillAura 角度模拟 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] KillAura 角度模拟 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-ota-hijack-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × OTA 升级劫持｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-cred-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 凭据联动｜# [SHODAN] IoT 设备接口 —— Shodan × 凭据联动"
 metadata:

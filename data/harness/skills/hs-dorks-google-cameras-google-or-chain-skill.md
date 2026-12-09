@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-or-chain-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 同义扩展｜# [GOOGLE] 摄像头实时画面 —— Google × 同义扩展"
 metadata:

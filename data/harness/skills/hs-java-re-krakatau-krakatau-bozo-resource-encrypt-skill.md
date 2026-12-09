@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-bozo-resource-encrypt-skill
 description: "[KRAKATAU] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原｜# [KRAKATAU] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

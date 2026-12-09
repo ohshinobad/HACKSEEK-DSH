@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-field-notes
 description: "Reverse Engineering Field Notes｜# Reverse Engineering Field Notes"
 metadata:

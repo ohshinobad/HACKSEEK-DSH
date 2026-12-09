@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-web-panel-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 无人机 设备 × Zigbee × Web 面板渗透"
 metadata:

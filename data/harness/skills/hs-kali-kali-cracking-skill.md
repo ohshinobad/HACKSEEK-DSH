@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-kali-kali-cracking-skill
 description: "Kali 密码破解工具集（hashcat / hydra / john）｜# Kali 密码破解工具集（hashcat / hydra / john）"
 metadata:

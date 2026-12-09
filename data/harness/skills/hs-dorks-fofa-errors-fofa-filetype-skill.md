@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-filetype-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 文件类型组合｜# [FOFA] 报错页信息泄露 —— FOFA × 文件类型组合"
 metadata:

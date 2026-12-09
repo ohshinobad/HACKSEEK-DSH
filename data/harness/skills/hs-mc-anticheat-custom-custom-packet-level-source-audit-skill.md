@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-packet-level-source-audit-skill
 description: "[CUSTOM] 数据包级操作 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 数据包级操作 × 自研反作弊 × 反作弊源码审计"
 metadata:

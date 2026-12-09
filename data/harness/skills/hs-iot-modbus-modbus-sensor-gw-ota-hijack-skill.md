@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-ota-hijack-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × OTA 升级劫持｜# [MODBUS] 传感器网关 设备 × Modbus TCP × OTA 升级劫持"
 metadata:

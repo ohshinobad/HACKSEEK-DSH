@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-scaffold-mappings-skill
 description: "[VERUS] 自动搭路 × Verus × MCP/Yarn 映射｜# [VERUS] 自动搭路 × Verus × MCP/Yarn 映射"
 metadata:

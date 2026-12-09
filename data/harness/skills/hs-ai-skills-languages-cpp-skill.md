@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-cpp-skill
 description: "C++编程技能｜当进行C++开发、性能优化、内存管理或现代C++应用时，分析代码质量、设计模式和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-tv-wireless-sniff-alt1-skill
 description: "[NB-IOT] 智能电视/盒子 设备 × NB-IoT × 无线嗅探｜# [NB-IOT] 智能电视/盒子 设备 × NB-IoT × 无线嗅探"
 metadata:

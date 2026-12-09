@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 限定站点/域"
 metadata:

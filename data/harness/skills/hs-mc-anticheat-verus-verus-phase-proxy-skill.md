@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-proxy-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × Velocity/BungeeCord｜# [VERUS] 穿墙/幽灵 × Verus × Velocity/BungeeCord"
 metadata:

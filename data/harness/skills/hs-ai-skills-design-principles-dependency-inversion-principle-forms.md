@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-dependency-inversion-principle-forms
 description: "依赖倒置原则 - 诊断与规划表｜# 依赖倒置原则 - 诊断与规划表"
 metadata:

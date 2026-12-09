@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-date-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 时间窗口｜# [FOFA] IoT 设备接口 —— FOFA × 时间窗口"
 metadata:

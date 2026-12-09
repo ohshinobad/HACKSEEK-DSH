@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-legacy-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 老旧系统｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 老旧系统"
 metadata:

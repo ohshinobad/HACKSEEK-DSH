@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-stringer-string-decrypt-skill
 description: "[PROCYON] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试｜# [PROCYON] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试"
 metadata:

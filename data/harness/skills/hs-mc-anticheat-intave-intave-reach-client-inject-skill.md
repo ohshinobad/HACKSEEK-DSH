@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-reach-client-inject-skill
 description: "[INTAVE] 攻击距离建模 × Intave × 客户端注入｜# [INTAVE] 攻击距离建模 × Intave × 客户端注入"
 metadata:

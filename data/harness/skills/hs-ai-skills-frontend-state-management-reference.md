@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-state-management-reference
 description: "状态管理技术参考｜# 状态管理技术参考"
 metadata:

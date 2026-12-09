@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-default-cred-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 无人机 设备 × Modbus TCP × 默认凭据"
 metadata:

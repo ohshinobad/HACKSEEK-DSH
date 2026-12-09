@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-subdomain-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 子域变体｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 子域变体"
 metadata:

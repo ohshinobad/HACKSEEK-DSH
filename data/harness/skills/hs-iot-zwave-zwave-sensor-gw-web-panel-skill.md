@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-sensor-gw-web-panel-skill
 description: "[ZWAVE] 传感器网关 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 传感器网关 设备 × Z-Wave × Web 面板渗透"
 metadata:

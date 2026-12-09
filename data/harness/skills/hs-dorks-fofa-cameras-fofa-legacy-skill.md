@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-legacy-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 老旧系统｜# [FOFA] 摄像头实时画面 —— FOFA × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-native-jni-skill
 description: "[FERNFLOWER] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改｜# [FERNFLOWER] Native(JNI) 层配合分析 处理 BOZO 混淆 —— Patch 修改"
 metadata:

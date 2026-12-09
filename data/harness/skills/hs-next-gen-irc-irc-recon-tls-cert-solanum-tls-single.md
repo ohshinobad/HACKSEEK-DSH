@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-tls-cert-solanum-tls-single
 description: "IRC 协议与资产侦察：TLS 证书与配置审计 · Solanum / TLS / 单机｜IRC 协议与资产侦察：TLS 证书与配置审计 · Solanum / TLS / 单机｜IRC攻防·侦察阶段｜TLS 证书与配置审计 —— Solanum / TLS / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-bruteforce-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 无人机 设备 × UPnP/SSDP × 服务爆破"
 metadata:

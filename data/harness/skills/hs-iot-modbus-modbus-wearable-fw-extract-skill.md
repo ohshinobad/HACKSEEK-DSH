@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-fw-extract-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × 固件提取｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × 固件提取"
 metadata:

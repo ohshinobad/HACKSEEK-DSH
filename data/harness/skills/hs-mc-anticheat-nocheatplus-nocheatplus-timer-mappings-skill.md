@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-timer-mappings-skill
 description: "[NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

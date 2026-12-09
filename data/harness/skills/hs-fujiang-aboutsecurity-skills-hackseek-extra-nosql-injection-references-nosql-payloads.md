@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-nosql-injection-references-nosql-payloads
 description: "NoSQL 注入 Payload 速查与自动化脚本｜# NoSQL 注入 Payload 速查与自动化脚本"
 metadata:

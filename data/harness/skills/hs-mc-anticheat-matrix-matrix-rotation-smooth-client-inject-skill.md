@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-client-inject-skill
 description: "[MATRIX] 平滑转向 × Matrix × 客户端注入｜# [MATRIX] 平滑转向 × Matrix × 客户端注入"
 metadata:

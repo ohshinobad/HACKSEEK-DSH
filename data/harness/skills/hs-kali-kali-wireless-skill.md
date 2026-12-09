@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-kali-kali-wireless-skill
 description: "Kali 无线攻击套件（aircrack-ng 全家桶）｜# Kali 无线攻击套件（aircrack-ng 全家桶）"
 metadata:

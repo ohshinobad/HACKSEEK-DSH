@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-plc-supply-chain-skill
 description: "[COAP] 工控 PLC/SCADA 设备 × CoAP × 供应链固件后门｜# [COAP] 工控 PLC/SCADA 设备 × CoAP × 供应链固件后门"
 metadata:

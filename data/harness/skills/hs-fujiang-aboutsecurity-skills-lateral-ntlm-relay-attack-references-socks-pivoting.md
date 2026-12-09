@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ntlm-relay-attack-references-socks-pivoting
 description: "SOCKS 代理横向移动｜# SOCKS 代理横向移动"
 metadata:

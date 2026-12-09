@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-router-firmware-attack
 description: "无线：路由器固件分析（攻击）｜无线：路由器固件分析（攻击）｜无线与网络·攻击阶段｜路由器固件分析 — 攻击手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-security-network-security-skill
 description: "网络安全技能｜当保护网络基础设施、检测安全威胁、实施安全策略、进行漏洞评估或响应安全事件时，提供全面的网络安全防护指导。"
 metadata:

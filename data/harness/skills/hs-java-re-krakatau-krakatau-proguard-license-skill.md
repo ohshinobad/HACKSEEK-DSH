@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-proguard-license-skill
 description: "[KRAKATAU] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试｜# [KRAKATAU] License/授权校验定位 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

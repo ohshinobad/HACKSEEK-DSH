@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-rename-recover-skill
 description: "[BYTECODE-VIEWER] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] 类名/方法名混淆还原 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

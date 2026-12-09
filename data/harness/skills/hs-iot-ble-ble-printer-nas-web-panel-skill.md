@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-web-panel-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

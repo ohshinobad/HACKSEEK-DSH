@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-ble-attack-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × 蓝牙攻击｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × 蓝牙攻击"
 metadata:

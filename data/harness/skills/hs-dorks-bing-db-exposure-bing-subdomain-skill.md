@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-subdomain-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 子域变体｜# [BING] 数据库管理面/转储 —— Bing × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-pastebin-verify
 description: "OSINT：Paste 泄露面（验证）｜OSINT：Paste 泄露面（验证）｜开源情报·验证阶段｜Paste 泄露面 — 验证"
 metadata:

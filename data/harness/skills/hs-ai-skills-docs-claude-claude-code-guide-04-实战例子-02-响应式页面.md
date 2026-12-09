@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-02-响应式页面
 description: "例子 2：设计响应式页面｜# 例子 2：设计响应式页面"
 metadata:

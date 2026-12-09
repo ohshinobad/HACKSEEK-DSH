@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-lang-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 语言本地化｜# [GOOGLE] 网络设备管理面 —— Google × 语言本地化"
 metadata:

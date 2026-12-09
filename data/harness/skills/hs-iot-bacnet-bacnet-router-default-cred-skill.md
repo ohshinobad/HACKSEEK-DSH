@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-default-cred-skill
 description: "[BACNET] 路由器 设备 × BACnet × 默认凭据｜# [BACNET] 路由器 设备 × BACnet × 默认凭据"
 metadata:

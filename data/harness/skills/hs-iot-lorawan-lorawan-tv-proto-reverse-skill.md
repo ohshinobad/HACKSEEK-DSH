@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-proto-reverse-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 协议逆向"
 metadata:

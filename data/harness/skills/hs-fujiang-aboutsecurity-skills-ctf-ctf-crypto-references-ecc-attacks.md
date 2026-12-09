@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-ecc-attacks
 description: "CTF Crypto - Elliptic Curve Attacks｜# CTF Crypto - Elliptic Curve Attacks"
 metadata:

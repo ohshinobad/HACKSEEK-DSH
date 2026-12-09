@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-base-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 基础查询｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 基础查询"
 metadata:

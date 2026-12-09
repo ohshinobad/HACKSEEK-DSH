@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-subdomain-enum-collect
 description: "OSINT：子域名枚举（收集）｜OSINT：子域名枚举（收集）｜开源情报·收集阶段｜子域名枚举 — 收集"
 metadata:

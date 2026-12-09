@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-ota-hijack-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

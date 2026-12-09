@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-cloud-api-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 云端 API 滥用｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 云端 API 滥用"
 metadata:

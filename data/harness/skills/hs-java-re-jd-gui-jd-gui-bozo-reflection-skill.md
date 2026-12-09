@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-reflection-skill
 description: "[JD-GUI] 反射调用还原 处理 BOZO 混淆 —— 静态分析｜# [JD-GUI] 反射调用还原 处理 BOZO 混淆 —— 静态分析"
 metadata:

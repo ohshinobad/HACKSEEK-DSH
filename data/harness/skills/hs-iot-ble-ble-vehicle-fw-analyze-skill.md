@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-fw-analyze-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-packet-lib-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 快速挖/放 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

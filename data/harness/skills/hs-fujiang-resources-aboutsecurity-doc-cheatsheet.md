@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-cheatsheet
 description: "CheatSheet｜# CheatSheet"
 metadata:

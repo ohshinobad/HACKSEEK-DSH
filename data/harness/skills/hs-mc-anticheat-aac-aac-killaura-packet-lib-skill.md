@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-killaura-packet-lib-skill
 description: "[AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

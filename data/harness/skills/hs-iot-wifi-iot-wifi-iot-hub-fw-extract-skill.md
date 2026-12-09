@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-hub-fw-extract-skill
 description: "[WIFI-IOT] 智能家居中枢 设备 × Wi-Fi (IoT 专属) × 固件提取｜# [WIFI-IOT] 智能家居中枢 设备 × Wi-Fi (IoT 专属) × 固件提取"
 metadata:

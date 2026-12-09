@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-database-lateral-pivot-references-dblink-lateral
 description: "数据库横向移动详解｜# 数据库横向移动详解"
 metadata:

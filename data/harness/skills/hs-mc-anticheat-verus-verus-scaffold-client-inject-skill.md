@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-scaffold-client-inject-skill
 description: "[VERUS] 自动搭路 × Verus × 客户端注入｜# [VERUS] 自动搭路 × Verus × 客户端注入"
 metadata:

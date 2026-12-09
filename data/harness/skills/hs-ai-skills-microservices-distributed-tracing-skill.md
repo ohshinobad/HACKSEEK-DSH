@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-distributed-tracing-skill
 description: "分布式链路追踪技能｜当实现分布式链路追踪时，分析请求链路，优化系统监控，解决性能问题。验证追踪架构，设计监控系统，和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-smartlock-web-panel-skill
 description: "[ZWAVE] 智能门锁 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 智能门锁 设备 × Z-Wave × Web 面板渗透"
 metadata:

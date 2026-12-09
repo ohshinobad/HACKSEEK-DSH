@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-whois-history-verify
 description: "OSINT：WHOIS 历史变迁（验证）｜OSINT：WHOIS 历史变迁（验证）｜开源情报·验证阶段｜WHOIS 历史变迁 — 验证"
 metadata:

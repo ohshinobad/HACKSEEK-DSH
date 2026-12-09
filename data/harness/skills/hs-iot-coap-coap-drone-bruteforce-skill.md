@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-bruteforce-skill
 description: "[COAP] 无人机 设备 × CoAP × 服务爆破｜# [COAP] 无人机 设备 × CoAP × 服务爆破"
 metadata:

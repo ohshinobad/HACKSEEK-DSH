@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-fw-analyze-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 固件分析"
 metadata:

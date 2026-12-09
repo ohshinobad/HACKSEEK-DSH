@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-medical-fw-analyze-skill
 description: "[S7] 医疗设备 设备 × Siemens S7 × 固件分析｜# [S7] 医疗设备 设备 × Siemens S7 × 固件分析"
 metadata:

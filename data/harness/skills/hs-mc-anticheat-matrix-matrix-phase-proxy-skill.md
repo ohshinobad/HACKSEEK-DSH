@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-proxy-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × Velocity/BungeeCord｜# [MATRIX] 穿墙/幽灵 × Matrix × Velocity/BungeeCord"
 metadata:

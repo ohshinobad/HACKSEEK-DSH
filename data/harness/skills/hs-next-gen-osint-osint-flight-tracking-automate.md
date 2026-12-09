@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-flight-tracking-automate
 description: "OSINT：航班追踪（自动化）｜OSINT：航班追踪（自动化）｜开源情报·自动化阶段｜航班追踪 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-edr-bypass-re-skill
 description: "EDR 绕过：从防御方实现逆向到红队绕过｜|"
 metadata:

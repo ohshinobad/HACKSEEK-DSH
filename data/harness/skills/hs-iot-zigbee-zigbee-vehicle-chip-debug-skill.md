@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-chip-debug-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 芯片级调试接口"
 metadata:

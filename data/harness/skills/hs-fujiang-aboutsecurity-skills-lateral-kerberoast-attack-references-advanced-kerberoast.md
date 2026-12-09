@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-kerberoast-attack-references-advanced-kerberoast
 description: "高级 Kerberoasting 与防御绕过｜# 高级 Kerberoasting 与防御绕过"
 metadata:

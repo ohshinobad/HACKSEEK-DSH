@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-rotation-smooth-proxy-skill
 description: "[NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

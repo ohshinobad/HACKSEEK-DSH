@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-ipcam-supply-chain-skill
 description: "[ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 供应链固件后门｜# [ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 供应链固件后门"
 metadata:

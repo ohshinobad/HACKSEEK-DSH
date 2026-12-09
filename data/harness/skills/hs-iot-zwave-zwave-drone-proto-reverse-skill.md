@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-proto-reverse-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 无人机 设备 × Z-Wave × 协议逆向"
 metadata:

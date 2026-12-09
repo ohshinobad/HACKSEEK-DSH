@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-ble-attack-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 蓝牙攻击｜# [MQTT] 车联网 TBox 设备 × MQTT × 蓝牙攻击"
 metadata:

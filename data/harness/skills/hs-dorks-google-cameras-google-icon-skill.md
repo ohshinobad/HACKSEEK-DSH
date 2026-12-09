@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-icon-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 图标指纹｜# [GOOGLE] 摄像头实时画面 —— Google × 图标指纹"
 metadata:

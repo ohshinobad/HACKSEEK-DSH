@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-cloud-api-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 云端 API 滥用｜# [COAP] 智能电视/盒子 设备 × CoAP × 云端 API 滥用"
 metadata:

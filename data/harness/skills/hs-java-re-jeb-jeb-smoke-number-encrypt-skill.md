@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-smoke-number-encrypt-skill
 description: "[JEB] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试｜# [JEB] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试"
 metadata:

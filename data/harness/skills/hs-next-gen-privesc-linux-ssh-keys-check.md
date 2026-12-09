@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-ssh-keys-check
 description: "Linux 提权：SSH 私钥收割（检测）｜Linux 提权：SSH 私钥收割（检测）｜特权提升·检测阶段｜SSH 私钥收割 — 检测面"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-cache-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 缓存视角｜# [SHODAN] 摄像头实时画面 —— Shodan × 缓存视角"
 metadata:

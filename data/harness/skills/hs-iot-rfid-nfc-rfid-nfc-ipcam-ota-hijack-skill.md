@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-ota-hijack-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

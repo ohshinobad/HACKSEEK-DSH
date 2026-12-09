@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-flask-django-analyzer-forms
 description: "Flask/Django分析器配置表单｜# Flask/Django分析器配置表单"
 metadata:

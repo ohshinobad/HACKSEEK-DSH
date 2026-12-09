@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-proto-reverse-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 协议逆向｜# [BACNET] 可穿戴设备 设备 × BACnet × 协议逆向"
 metadata:

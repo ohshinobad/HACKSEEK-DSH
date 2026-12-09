@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-dasho-control-flow-skill
 description: "[RECAF] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改｜# [RECAF] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改"
 metadata:

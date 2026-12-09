@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-ota-hijack-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × OTA 升级劫持｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × OTA 升级劫持"
 metadata:

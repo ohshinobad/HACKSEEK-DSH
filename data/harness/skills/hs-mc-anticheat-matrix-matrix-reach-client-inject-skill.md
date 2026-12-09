@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-reach-client-inject-skill
 description: "[MATRIX] 攻击距离建模 × Matrix × 客户端注入｜# [MATRIX] 攻击距离建模 × Matrix × 客户端注入"
 metadata:

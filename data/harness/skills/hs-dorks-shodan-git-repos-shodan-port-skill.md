@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-git-repos-shodan-port-skill
 description: "[SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 端口组合｜# [SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 端口组合"
 metadata:

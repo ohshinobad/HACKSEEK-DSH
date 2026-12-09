@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-country-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 限定国家/地区｜# [BING] API 文档（可测未授权接口） —— Bing × 限定国家/地区"
 metadata:

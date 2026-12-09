@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-dev-stage-skill
 description: "[BING] 云存储桶枚举 —— Bing × 开发环境｜# [BING] 云存储桶枚举 —— Bing × 开发环境"
 metadata:

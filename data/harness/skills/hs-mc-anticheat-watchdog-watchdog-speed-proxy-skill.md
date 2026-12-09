@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-speed-proxy-skill
 description: "[WATCHDOG] 速度控制 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 速度控制 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

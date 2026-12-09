@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-or-chain-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 同义扩展｜# [GOOGLE] 配置文件暴露 —— Google × 同义扩展"
 metadata:

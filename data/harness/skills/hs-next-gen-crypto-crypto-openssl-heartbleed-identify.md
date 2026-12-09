@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-openssl-heartbleed-identify
 description: "密码学：Heartbleed 类内存泄露（识别）｜密码学：Heartbleed 类内存泄露（识别）｜密码学攻击·识别阶段｜Heartbleed 类内存泄露 — 识别"
 metadata:

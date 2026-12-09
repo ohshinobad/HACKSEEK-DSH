@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-recursive-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 递归展开｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 递归展开"
 metadata:

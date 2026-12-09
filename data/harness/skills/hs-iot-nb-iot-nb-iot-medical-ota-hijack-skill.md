@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-medical-ota-hijack-skill
 description: "[NB-IOT] 医疗设备 设备 × NB-IoT × OTA 升级劫持｜# [NB-IOT] 医疗设备 设备 × NB-IoT × OTA 升级劫持"
 metadata:

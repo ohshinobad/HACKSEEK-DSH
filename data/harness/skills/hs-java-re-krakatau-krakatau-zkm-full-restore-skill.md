@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-zkm-full-restore-skill
 description: "[KRAKATAU] 完整源码工程重建 处理 ZKM 混淆 —— 静态分析｜# [KRAKATAU] 完整源码工程重建 处理 ZKM 混淆 —— 静态分析"
 metadata:

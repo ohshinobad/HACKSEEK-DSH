@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-server-side-advanced
 description: "CTF Web - Advanced Server-Side Techniques｜# CTF Web - Advanced Server-Side Techniques"
 metadata:

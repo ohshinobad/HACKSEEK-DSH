@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-java-agent-hook-skill
 description: "[HAWK] 快速挖/放 × Hawk × Java Agent Hook｜# [HAWK] 快速挖/放 × Hawk × Java Agent Hook"
 metadata:

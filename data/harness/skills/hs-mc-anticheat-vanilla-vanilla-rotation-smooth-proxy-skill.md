@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-proxy-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × Velocity/BungeeCord｜# [VANILLA] 平滑转向 × Vanilla 服务端 × Velocity/BungeeCord"
 metadata:

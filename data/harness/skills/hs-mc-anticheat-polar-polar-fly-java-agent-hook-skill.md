@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fly-java-agent-hook-skill
 description: "[POLAR] 飞行/悬浮模拟 × Polar × Java Agent Hook｜# [POLAR] 飞行/悬浮模拟 × Polar × Java Agent Hook"
 metadata:

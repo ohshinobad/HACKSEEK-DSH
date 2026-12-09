@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-killaura-proxy-skill
 description: "[INTAVE] KillAura 角度模拟 × Intave × Velocity/BungeeCord｜# [INTAVE] KillAura 角度模拟 × Intave × Velocity/BungeeCord"
 metadata:

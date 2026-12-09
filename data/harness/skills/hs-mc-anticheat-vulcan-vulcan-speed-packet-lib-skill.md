@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-packet-lib-skill
 description: "[VULCAN] 速度控制 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 速度控制 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

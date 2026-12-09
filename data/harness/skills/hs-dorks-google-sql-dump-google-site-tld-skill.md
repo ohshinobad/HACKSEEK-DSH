@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-site-tld-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 限定站点/域｜# [GOOGLE] SQL 转储直读 —— Google × 限定站点/域"
 metadata:

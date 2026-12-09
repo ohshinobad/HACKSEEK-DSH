@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-plain-license-skill
 description: "[JADX] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改｜# [JADX] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改"
 metadata:

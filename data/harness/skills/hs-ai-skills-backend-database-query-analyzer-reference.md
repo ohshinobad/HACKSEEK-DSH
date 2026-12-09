@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-database-query-analyzer-reference
 description: "数据库查询分析器参考文档｜# 数据库查询分析器参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-bruteforce-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 服务爆破｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 服务爆破"
 metadata:

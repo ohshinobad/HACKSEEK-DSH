@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-lang-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 语言本地化｜# [GOOGLE] 管理后台入口 —— Google × 语言本地化"
 metadata:

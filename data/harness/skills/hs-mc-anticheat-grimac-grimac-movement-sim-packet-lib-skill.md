@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-movement-sim-packet-lib-skill
 description: "[GRIMAC] 移动模拟 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 移动模拟 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

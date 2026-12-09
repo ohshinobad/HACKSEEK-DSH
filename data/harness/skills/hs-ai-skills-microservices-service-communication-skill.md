@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-communication-skill
 description: "服务间通信技能｜当设计服务间通信时，分析通信协议，优化消息传递，解决网络问题。验证通信架构，设计可靠传输，和最佳实践。"
 metadata:

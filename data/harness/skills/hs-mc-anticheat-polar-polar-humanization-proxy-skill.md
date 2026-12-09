@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-humanization-proxy-skill
 description: "[POLAR] 全面拟人化 × Polar × Velocity/BungeeCord｜# [POLAR] 全面拟人化 × Polar × Velocity/BungeeCord"
 metadata:

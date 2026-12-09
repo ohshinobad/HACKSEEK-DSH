@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-default-cred-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 默认凭据｜# [HART] 工控 PLC/SCADA 设备 × HART × 默认凭据"
 metadata:

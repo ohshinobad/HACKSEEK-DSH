@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-or-chain-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 同义扩展｜# [FOFA] SQL 转储直读 —— FOFA × 同义扩展"
 metadata:

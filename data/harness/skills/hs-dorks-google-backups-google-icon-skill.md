@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-icon-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 图标指纹｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 图标指纹"
 metadata:

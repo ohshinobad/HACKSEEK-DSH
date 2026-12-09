@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-cache-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 缓存视角｜# [FOFA] 网络设备管理面 —— FOFA × 缓存视角"
 metadata:

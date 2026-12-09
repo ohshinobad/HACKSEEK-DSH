@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hardware-firmware-analysis-references-firmware-analysis-techn
 description: "固件分析技术详细参考｜# 固件分析技术详细参考"
 metadata:

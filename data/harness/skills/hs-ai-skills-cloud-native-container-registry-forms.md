@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-container-registry-forms
 description: "容器镜像仓库参数配置表单｜# 容器镜像仓库参数配置表单"
 metadata:

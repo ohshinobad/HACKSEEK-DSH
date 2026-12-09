@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-azure-hybrid-lateral-references-token-credential-attack
 description: "令牌与凭据类攻击详细技术参考｜# 令牌与凭据类攻击详细技术参考"
 metadata:

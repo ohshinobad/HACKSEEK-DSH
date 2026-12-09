@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-default-cred-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 默认凭据"
 metadata:

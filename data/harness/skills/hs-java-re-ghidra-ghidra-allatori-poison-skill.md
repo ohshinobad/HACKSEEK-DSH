@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-allatori-poison-skill
 description: "[GHIDRA] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [GHIDRA] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

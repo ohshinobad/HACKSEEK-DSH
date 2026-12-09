@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-11-reporting-skill
 description: "报告编写｜# 报告编写"
 metadata:

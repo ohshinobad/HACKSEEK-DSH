@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-mappings-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 快速挖/放 × GrimAC × MCP/Yarn 映射"
 metadata:

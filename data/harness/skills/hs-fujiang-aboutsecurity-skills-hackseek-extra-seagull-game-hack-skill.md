@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-hack-skill
 description: "Seagull Game Hack｜Game runtime analysis and interactive overlay research — process memory structure recovery, entity-component inspection, coordinate projection visualization, in"
 metadata:

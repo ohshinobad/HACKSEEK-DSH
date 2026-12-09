@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-database-sharding-reference
 description: "数据库分片技术参考｜# 数据库分片技术参考"
 metadata:

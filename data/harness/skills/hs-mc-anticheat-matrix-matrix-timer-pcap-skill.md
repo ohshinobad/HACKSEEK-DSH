@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-pcap-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × 抓包分析｜# [MATRIX] 定时器/Tick 加速 × Matrix × 抓包分析"
 metadata:

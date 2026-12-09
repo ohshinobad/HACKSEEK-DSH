@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-cloud-api-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 云端 API 滥用｜# [COAP] 网络摄像头 设备 × CoAP × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-dic-auth-device-default-readme
 description: "政府/政务设备默认口令（Dic/auth/device-default）｜# 政府/政务设备默认口令（Dic/auth/device-default）"
 metadata:

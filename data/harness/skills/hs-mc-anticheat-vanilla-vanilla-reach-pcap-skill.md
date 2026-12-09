@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-reach-pcap-skill
 description: "[VANILLA] 攻击距离建模 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 攻击距离建模 × Vanilla 服务端 × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-bruteforce-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 服务爆破｜# [MQTT] 医疗设备 设备 × MQTT × 服务爆破"
 metadata:

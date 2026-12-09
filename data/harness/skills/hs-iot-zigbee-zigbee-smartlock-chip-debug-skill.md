@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-smartlock-chip-debug-skill
 description: "[ZIGBEE] 智能门锁 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 智能门锁 设备 × Zigbee × 芯片级调试接口"
 metadata:

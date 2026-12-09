@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-log-analyzer-skill
 description: "日志分析器技能｜当分析日志、解析错误、查找模式或调试问题时，分析应用程序日志以识别问题和模式。"
 metadata:

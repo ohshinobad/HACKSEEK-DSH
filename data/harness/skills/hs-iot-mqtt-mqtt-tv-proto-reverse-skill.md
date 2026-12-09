@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-tv-proto-reverse-skill
 description: "[MQTT] 智能电视/盒子 设备 × MQTT × 协议逆向｜# [MQTT] 智能电视/盒子 设备 × MQTT × 协议逆向"
 metadata:

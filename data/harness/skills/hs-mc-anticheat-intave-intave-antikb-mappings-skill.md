@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-antikb-mappings-skill
 description: "[INTAVE] 击退规避 × Intave × MCP/Yarn 映射｜# [INTAVE] 击退规避 × Intave × MCP/Yarn 映射"
 metadata:

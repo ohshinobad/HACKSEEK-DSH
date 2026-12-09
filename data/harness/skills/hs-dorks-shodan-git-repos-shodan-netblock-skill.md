@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-git-repos-shodan-netblock-skill
 description: "[SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 网段聚焦｜# [SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 网段聚焦"
 metadata:

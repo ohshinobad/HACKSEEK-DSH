@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-or-chain-skill
 description: "[BING] 网络设备管理面 —— Bing × 同义扩展｜# [BING] 网络设备管理面 —— Bing × 同义扩展"
 metadata:

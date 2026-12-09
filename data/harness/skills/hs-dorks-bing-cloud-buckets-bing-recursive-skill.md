@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-recursive-skill
 description: "[BING] 云存储桶枚举 —— Bing × 递归展开｜# [BING] 云存储桶枚举 —— Bing × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-event-bus-bypass
 description: "EventBus（事件总线）：启发式特征、随机化与人类化，含实现步骤、代码骨架与验证方法。"
 metadata:

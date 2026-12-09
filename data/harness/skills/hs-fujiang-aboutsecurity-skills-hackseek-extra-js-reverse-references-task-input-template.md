@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-task-input-template
 description: "任务输入模板｜# 任务输入模板"
 metadata:

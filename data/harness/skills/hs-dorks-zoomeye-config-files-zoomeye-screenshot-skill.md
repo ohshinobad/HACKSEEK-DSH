@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 截图筛选｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 截图筛选"
 metadata:

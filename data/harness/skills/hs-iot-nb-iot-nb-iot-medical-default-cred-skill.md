@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-medical-default-cred-skill
 description: "[NB-IOT] 医疗设备 设备 × NB-IoT × 默认凭据｜# [NB-IOT] 医疗设备 设备 × NB-IoT × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-chip-debug-skill
 description: "[BACNET] 路由器 设备 × BACnet × 芯片级调试接口｜# [BACNET] 路由器 设备 × BACnet × 芯片级调试接口"
 metadata:

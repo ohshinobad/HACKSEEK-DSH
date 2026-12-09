@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-webview-rce-harden
 description: "Android：WebView 攻击面（加固）｜Android：WebView 攻击面（加固）｜移动安全·加固阶段｜WebView 攻击面 — 加固阶段实操手册"
 metadata:

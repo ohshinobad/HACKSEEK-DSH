@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-timer-packet-lib-skill
 description: "[GRIMAC] 定时器/Tick 加速 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 定时器/Tick 加速 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

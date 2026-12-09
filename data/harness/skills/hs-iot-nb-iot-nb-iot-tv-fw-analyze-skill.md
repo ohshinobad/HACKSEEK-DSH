@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-tv-fw-analyze-skill
 description: "[NB-IOT] 智能电视/盒子 设备 × NB-IoT × 固件分析｜# [NB-IOT] 智能电视/盒子 设备 × NB-IoT × 固件分析"
 metadata:

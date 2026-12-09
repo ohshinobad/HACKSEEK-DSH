@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-pwn-chain-references-kernel-pwn
 description: "内核 Pwn (Kernel Pwn)｜# 内核 Pwn (Kernel Pwn)"
 metadata:

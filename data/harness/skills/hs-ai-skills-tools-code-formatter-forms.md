@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-code-formatter-forms
 description: "代码格式化器参数配置表单｜# 代码格式化器参数配置表单"
 metadata:

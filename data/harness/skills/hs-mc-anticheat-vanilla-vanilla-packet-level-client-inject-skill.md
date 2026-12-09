@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-packet-level-client-inject-skill
 description: "[VANILLA] 数据包级操作 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 数据包级操作 × Vanilla 服务端 × 客户端注入"
 metadata:

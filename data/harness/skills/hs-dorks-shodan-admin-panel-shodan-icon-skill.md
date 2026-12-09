@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-icon-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 图标指纹｜# [SHODAN] 管理后台入口 —— Shodan × 图标指纹"
 metadata:

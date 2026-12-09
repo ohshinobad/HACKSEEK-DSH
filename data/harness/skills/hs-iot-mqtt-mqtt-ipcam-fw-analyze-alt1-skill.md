@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-fw-analyze-alt1-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 固件分析｜# [MQTT] 网络摄像头 设备 × MQTT × 固件分析"
 metadata:

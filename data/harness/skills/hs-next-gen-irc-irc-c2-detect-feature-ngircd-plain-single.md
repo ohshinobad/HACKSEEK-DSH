@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-detect-feature-ngircd-plain-single
 description: "IRC 命令通道对抗：C2 流量特征分析（检测视角） · ngircd / 明文 / 单机｜IRC 命令通道对抗：C2 流量特征分析（检测视角） · ngircd / 明文 / 单机｜IRC攻防·C2对抗阶段｜C2 流量特征分析（检测视角） —— ngircd / 明文 / 单机实测"
 metadata:

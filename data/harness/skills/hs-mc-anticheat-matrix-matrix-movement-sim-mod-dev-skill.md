@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-mod-dev-skill
 description: "[MATRIX] 移动模拟 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 移动模拟 × Matrix × Fabric/Forge Mod 开发"
 metadata:

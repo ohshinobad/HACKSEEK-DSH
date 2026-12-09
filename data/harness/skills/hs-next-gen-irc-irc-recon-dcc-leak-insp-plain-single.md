@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-dcc-leak-insp-plain-single
 description: "IRC 协议与资产侦察：DCC 与真实 IP 泄露 · InspIRCd 3 / 明文 / 单机｜IRC 协议与资产侦察：DCC 与真实 IP 泄露 · InspIRCd 3 / 明文 / 单机｜IRC攻防·侦察阶段｜DCC 与真实 IP 泄露 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

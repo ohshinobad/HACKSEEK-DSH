@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-rotation-smooth-packet-lib-skill
 description: "[INTAVE] 平滑转向 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 平滑转向 × Intave × ProtocolLib/PacketEvents"
 metadata:

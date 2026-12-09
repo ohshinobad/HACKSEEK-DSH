@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-filetype-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 文件类型组合｜# [BING] API 文档（可测未授权接口） —— Bing × 文件类型组合"
 metadata:

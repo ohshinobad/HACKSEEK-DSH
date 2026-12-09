@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-default-cred-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 默认凭据"
 metadata:

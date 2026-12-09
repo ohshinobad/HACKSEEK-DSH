@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-tv-ble-attack-skill
 description: "[DNP3] 智能电视/盒子 设备 × DNP3 × 蓝牙攻击｜# [DNP3] 智能电视/盒子 设备 × DNP3 × 蓝牙攻击"
 metadata:

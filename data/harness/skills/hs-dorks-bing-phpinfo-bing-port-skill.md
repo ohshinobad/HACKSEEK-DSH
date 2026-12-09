@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-port-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 端口组合｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 端口组合"
 metadata:

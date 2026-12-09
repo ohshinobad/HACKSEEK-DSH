@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-password-generator-skill
 description: "密码生成器技能｜当生成安全密码、创建随机字符串、管理密码策略、验证密码强度或批量生成密码时，提供全面的密码生成和安全管理解决方案。"
 metadata:

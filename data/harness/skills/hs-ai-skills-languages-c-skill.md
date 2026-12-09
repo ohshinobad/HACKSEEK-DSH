@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-c-skill
 description: "C语言编程技能｜当进行C语言开发、性能优化、内存管理或系统编程时，分析代码质量、设计模式和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 限定站点/域"
 metadata:

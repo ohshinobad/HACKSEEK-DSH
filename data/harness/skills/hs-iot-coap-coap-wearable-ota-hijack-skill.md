@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-ota-hijack-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × OTA 升级劫持｜# [COAP] 可穿戴设备 设备 × CoAP × OTA 升级劫持"
 metadata:

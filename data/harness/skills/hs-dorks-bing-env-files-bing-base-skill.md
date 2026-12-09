@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-base-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 基础查询｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 基础查询"
 metadata:

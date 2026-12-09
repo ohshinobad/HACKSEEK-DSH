@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-supply-chain-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × 供应链固件后门｜# [RFID-NFC] 无人机 设备 × RFID/NFC × 供应链固件后门"
 metadata:

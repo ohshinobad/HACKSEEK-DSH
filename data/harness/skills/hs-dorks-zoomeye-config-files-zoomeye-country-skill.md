@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-country-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 限定国家/地区"
 metadata:

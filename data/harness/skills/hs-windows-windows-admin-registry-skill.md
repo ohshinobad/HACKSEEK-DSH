@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-admin-registry-skill
 description: "Windows 提权状态 / 注册表 / UAC 速查｜# Windows 提权状态 / 注册表 / UAC 速查"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-concurrent-programming-skill
 description: "并发编程 (Concurrent Programming)｜多线程、异步和并行处理的编程范式，解决并发安全、同步和协调问题。"
 metadata:

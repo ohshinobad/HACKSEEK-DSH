@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-dasho-reflection-skill
 description: "[RECAF] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [RECAF] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

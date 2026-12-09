@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-bruteforce-alt1-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 服务爆破"
 metadata:

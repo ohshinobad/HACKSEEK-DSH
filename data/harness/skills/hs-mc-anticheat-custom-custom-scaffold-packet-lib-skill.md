@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-scaffold-packet-lib-skill
 description: "[CUSTOM] 自动搭路 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 自动搭路 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

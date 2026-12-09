@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-router-bruteforce-skill
 description: "[THREAD-MATTER] 路由器 设备 × Thread/Matter × 服务爆破｜# [THREAD-MATTER] 路由器 设备 × Thread/Matter × 服务爆破"
 metadata:

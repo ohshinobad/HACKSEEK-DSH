@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-legacy-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 老旧系统｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 老旧系统"
 metadata:

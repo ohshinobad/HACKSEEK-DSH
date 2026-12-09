@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fastblock-packet-lib-skill
 description: "[CUSTOM] 快速挖/放 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 快速挖/放 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-rotation-smooth-pcap-skill
 description: "[VERUS] 平滑转向 × Verus × 抓包分析｜# [VERUS] 平滑转向 × Verus × 抓包分析"
 metadata:

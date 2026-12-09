@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-kiss-principle-forms
 description: "KISS原则 - 诊断与规划表｜# KISS原则 - 诊断与规划表"
 metadata:

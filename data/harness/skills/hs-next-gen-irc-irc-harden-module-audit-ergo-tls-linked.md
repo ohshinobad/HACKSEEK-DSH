@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-module-audit-ergo-tls-linked
 description: "IRC 服务加固：模块与插件审计 · Ergo (soju) / TLS / 多服务器链路｜IRC 服务加固：模块与插件审计 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·加固阶段｜模块与插件审计 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

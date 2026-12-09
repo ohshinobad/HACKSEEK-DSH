@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-legacy-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 老旧系统｜# [FOFA] SQL 转储直读 —— FOFA × 老旧系统"
 metadata:

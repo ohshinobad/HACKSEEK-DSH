@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-netblock-skill
 description: "[BING] 配置文件暴露 —— Bing × 网段聚焦｜# [BING] 配置文件暴露 —— Bing × 网段聚焦"
 metadata:

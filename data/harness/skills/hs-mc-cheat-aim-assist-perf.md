@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-aim-assist-perf
 description: "AimAssist（瞄准辅助）：每帧预算、对象复用与降级，含实现步骤、代码骨架与验证方法。"
 metadata:

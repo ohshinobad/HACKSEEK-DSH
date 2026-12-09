@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-proxy-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × Velocity/BungeeCord｜# [VERUS] KillAura 角度模拟 × Verus × Velocity/BungeeCord"
 metadata:

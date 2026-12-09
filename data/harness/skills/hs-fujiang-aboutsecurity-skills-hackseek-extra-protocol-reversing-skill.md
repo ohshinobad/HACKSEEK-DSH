@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-protocol-reversing-skill
 description: "Protocol Reversing Skill｜Network traffic dissection, Protobuf wire format parsing, TLV binary packet analysis, and API simulation."
 metadata:

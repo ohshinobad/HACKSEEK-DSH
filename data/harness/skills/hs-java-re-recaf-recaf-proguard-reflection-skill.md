@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-reflection-skill
 description: "[RECAF] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [RECAF] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

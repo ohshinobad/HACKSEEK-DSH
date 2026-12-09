@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-speed-source-audit-skill
 description: "[CUSTOM] 速度控制 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 速度控制 × 自研反作弊 × 反作弊源码审计"
 metadata:

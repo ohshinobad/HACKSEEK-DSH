@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-legacy-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 老旧系统｜# [GOOGLE] IoT 设备接口 —— Google × 老旧系统"
 metadata:

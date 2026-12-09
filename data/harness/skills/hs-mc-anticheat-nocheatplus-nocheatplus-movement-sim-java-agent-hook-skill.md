@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-movement-sim-java-agent-hook-skill
 description: "[NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

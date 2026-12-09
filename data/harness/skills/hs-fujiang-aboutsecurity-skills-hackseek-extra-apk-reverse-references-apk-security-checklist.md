@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-apk-reverse-references-apk-security-checklist
 description: "APK 安全测试速查｜# APK 安全测试速查"
 metadata:

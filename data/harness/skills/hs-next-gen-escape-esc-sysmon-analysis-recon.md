@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sysmon-analysis-recon
 description: "沙箱与取证：Sysmon 深度（侦察）｜沙箱与取证：Sysmon 深度（侦察）｜沙箱与取证·侦察阶段｜Sysmon 深度 — 侦察"
 metadata:

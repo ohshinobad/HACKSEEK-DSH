@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-port-scanner-reference
 description: "端口扫描器参考文档｜# 端口扫描器参考文档"
 metadata:

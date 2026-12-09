@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-plc-bruteforce-skill
 description: "[S7] 工控 PLC/SCADA 设备 × Siemens S7 × 服务爆破｜# [S7] 工控 PLC/SCADA 设备 × Siemens S7 × 服务爆破"
 metadata:

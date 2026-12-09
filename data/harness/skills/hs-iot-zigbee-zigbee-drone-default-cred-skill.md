@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-default-cred-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 无人机 设备 × Zigbee × 默认凭据"
 metadata:

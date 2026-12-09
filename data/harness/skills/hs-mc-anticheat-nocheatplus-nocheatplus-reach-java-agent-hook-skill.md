@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-reach-java-agent-hook-skill
 description: "[NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

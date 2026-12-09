@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-cred-skill
 description: "[BING] 管理后台入口 —— Bing × 凭据联动｜# [BING] 管理后台入口 —— Bing × 凭据联动"
 metadata:

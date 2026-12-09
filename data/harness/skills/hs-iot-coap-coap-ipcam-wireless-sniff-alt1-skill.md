@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-wireless-sniff-alt1-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 无线嗅探｜# [COAP] 网络摄像头 设备 × CoAP × 无线嗅探"
 metadata:

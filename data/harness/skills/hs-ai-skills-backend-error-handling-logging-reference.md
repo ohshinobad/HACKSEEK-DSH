@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-error-handling-logging-reference
 description: "错误处理和日志参考文档｜# 错误处理和日志参考文档"
 metadata:

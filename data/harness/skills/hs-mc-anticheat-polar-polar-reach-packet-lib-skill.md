@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-reach-packet-lib-skill
 description: "[POLAR] 攻击距离建模 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 攻击距离建模 × Polar × ProtocolLib/PacketEvents"
 metadata:

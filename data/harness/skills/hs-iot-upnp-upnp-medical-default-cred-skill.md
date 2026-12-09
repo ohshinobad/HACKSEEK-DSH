@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-default-cred-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 默认凭据"
 metadata:

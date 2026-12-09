@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-emails-google-subdomain-skill
 description: "[GOOGLE] 邮箱/账号列表（合规红线） —— Google × 子域变体｜# [GOOGLE] 邮箱/账号列表（合规红线） —— Google × 子域变体"
 metadata:

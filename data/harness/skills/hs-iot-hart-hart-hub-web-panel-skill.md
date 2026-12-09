@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-hub-web-panel-skill
 description: "[HART] 智能家居中枢 设备 × HART × Web 面板渗透｜# [HART] 智能家居中枢 设备 × HART × Web 面板渗透"
 metadata:

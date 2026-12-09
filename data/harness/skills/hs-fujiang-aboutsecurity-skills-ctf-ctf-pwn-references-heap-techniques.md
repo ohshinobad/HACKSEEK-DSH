@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-heap-techniques
 description: "CTF Pwn - Heap Techniques｜# CTF Pwn - Heap Techniques"
 metadata:

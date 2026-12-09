@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-01-快速入门
 description: "Claude Code 快速入门：5 分钟了解核心概念｜# Claude Code 快速入门：5 分钟了解核心概念"
 metadata:

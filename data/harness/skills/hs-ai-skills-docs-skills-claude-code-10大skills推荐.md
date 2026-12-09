@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-skills-claude-code-10大skills推荐
 description: "Claude Code Skills 推荐：2026年最值得安装的10个AI技能｜# Claude Code Skills 推荐：2026年最值得安装的10个AI技能"
 metadata:

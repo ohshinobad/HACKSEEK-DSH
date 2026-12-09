@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-traffic-intercept-attack
 description: "Android：流量拦截全流程（利用）｜Android：流量拦截全流程（利用）｜移动安全·攻击阶段｜流量拦截全流程 — 利用阶段实操手册"
 metadata:

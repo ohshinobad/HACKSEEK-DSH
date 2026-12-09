@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-memory-forensics-evasion-references-volatility3-cheatshe
 description: "Volatility3 完整插件速查手册｜# Volatility3 完整插件速查手册"
 metadata:

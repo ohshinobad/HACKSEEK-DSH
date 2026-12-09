@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-docker-privileged-harden
 description: "沙箱与取证：特权容器逃逸（加固）｜沙箱与取证：特权容器逃逸（加固）｜沙箱与取证·加固/归档阶段｜特权容器逃逸 — 加固或归档"
 metadata:

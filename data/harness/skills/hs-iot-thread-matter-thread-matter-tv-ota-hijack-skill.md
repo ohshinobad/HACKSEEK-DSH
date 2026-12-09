@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-ota-hijack-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × OTA 升级劫持｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × OTA 升级劫持"
 metadata:

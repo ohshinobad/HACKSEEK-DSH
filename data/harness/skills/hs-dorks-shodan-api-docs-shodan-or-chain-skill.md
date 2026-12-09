@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-api-docs-shodan-or-chain-skill
 description: "[SHODAN] API 文档（可测未授权接口） —— Shodan × 同义扩展｜# [SHODAN] API 文档（可测未授权接口） —— Shodan × 同义扩展"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-screenshot-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 截图筛选｜# [GOOGLE] IoT 设备接口 —— Google × 截图筛选"
 metadata:

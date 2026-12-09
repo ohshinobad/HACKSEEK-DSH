@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-or-chain-skill
 description: "[BING] 报错页信息泄露 —— Bing × 同义扩展｜# [BING] 报错页信息泄露 —— Bing × 同义扩展"
 metadata:

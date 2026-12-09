@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-fw-extract-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 固件提取｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 固件提取"
 metadata:

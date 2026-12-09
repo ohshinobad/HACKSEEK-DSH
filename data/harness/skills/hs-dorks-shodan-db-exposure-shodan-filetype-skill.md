@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-filetype-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 文件类型组合｜# [SHODAN] 数据库管理面/转储 —— Shodan × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-kerberos-advanced-attack-references-rodc-attack
 description: "RODC 攻击完整参考｜# RODC 攻击完整参考"
 metadata:

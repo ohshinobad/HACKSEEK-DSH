@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-cache-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 缓存视角｜# [GOOGLE] 云存储桶枚举 —— Google × 缓存视角"
 metadata:

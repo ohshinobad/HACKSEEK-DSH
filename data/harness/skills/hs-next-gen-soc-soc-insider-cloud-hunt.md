@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-insider-cloud-hunt
 description: "蓝队狩猎：云内部威胁（狩猎）｜蓝队狩猎：云内部威胁（狩猎）｜蓝队检测·威胁狩猎阶段｜云内部威胁 — 威胁狩猎"
 metadata:

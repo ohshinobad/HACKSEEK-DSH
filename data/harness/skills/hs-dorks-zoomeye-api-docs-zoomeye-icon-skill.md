@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-api-docs-zoomeye-icon-skill
 description: "[ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 图标指纹｜# [ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 图标指纹"
 metadata:

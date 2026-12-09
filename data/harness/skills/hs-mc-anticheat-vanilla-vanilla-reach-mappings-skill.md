@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-reach-mappings-skill
 description: "[VANILLA] 攻击距离建模 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 攻击距离建模 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

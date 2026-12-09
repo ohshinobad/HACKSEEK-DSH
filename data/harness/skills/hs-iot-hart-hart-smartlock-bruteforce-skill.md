@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-smartlock-bruteforce-skill
 description: "[HART] 智能门锁 设备 × HART × 服务爆破｜# [HART] 智能门锁 设备 × HART × 服务爆破"
 metadata:

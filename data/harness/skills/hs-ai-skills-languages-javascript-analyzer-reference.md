@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-javascript-analyzer-reference
 description: "JavaScript Analyzer 技术参考｜# JavaScript Analyzer 技术参考"
 metadata:

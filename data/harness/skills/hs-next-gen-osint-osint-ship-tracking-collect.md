@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-ship-tracking-collect
 description: "OSINT：船舶追踪（收集）｜OSINT：船舶追踪（收集）｜开源情报·收集阶段｜船舶追踪 — 收集"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-ble-attack-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

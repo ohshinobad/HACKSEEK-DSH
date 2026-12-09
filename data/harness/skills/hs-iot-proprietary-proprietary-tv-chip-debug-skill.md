@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-chip-debug-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sql-injection-methodology-references-db-specif
 description: "数据库特定注入技术｜# 数据库特定注入技术"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-fw-analyze-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 固件分析｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 固件分析"
 metadata:

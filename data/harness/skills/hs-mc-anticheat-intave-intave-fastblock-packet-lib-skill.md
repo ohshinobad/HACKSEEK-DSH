@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fastblock-packet-lib-skill
 description: "[INTAVE] 快速挖/放 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 快速挖/放 × Intave × ProtocolLib/PacketEvents"
 metadata:

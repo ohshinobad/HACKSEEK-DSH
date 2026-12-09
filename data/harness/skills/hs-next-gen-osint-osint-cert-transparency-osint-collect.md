@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-cert-transparency-osint-collect
 description: "OSINT：证书透明子域（收集）｜OSINT：证书透明子域（收集）｜开源情报·收集阶段｜证书透明子域 — 收集"
 metadata:

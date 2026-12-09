@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-readme
 description: "Programming Paradigm｜# Programming Paradigm"
 metadata:

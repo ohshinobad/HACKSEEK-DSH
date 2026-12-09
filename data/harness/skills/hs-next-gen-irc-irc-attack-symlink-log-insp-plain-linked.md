@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-symlink-log-insp-plain-linked
 description: "IRC 服务端利用：日志符号链接攻击 · InspIRCd 3 / 明文 / 多服务器链路｜IRC 服务端利用：日志符号链接攻击 · InspIRCd 3 / 明文 / 多服务器链路｜IRC攻防·利用阶段｜日志符号链接攻击 —— InspIRCd 3 / 明文 / 多服务器链路实测"
 metadata:

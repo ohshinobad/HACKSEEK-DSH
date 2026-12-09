@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-supply-chain-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-https-http-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 协议变体｜# [SHODAN] SQL 转储直读 —— Shodan × 协议变体"
 metadata:

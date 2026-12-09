@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-medical-ble-attack-skill
 description: "[ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 医疗设备 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

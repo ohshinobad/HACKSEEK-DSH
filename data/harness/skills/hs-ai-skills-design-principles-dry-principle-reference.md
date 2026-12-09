@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-dry-principle-reference
 description: "DRY原则 - 参考实现｜# DRY原则 - 参考实现"
 metadata:

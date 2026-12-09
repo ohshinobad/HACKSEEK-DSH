@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-recursive-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 递归展开｜# [FOFA] 摄像头实时画面 —— FOFA × 递归展开"
 metadata:

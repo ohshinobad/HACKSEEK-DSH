@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-binary-diff-skill
 description: "跨版本符号迁移 (Binary Diff)｜|"
 metadata:

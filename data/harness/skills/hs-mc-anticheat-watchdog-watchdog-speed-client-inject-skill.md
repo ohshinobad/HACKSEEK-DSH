@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-speed-client-inject-skill
 description: "[WATCHDOG] 速度控制 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 速度控制 × Watchdog (Hypixel) × 客户端注入"
 metadata:

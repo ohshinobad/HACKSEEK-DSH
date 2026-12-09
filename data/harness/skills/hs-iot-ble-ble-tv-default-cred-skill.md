@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-tv-default-cred-skill
 description: "[BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

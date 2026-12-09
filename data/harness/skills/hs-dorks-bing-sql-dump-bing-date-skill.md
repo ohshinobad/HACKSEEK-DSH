@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-date-skill
 description: "[BING] SQL 转储直读 —— Bing × 时间窗口｜# [BING] SQL 转储直读 —— Bing × 时间窗口"
 metadata:

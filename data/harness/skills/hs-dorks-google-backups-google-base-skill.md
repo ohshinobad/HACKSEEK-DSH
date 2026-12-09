@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-base-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 基础查询｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 基础查询"
 metadata:

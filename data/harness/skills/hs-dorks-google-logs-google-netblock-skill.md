@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-netblock-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 网段聚焦｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 网段聚焦"
 metadata:

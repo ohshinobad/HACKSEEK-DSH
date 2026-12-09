@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-default-cred-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 默认凭据"
 metadata:

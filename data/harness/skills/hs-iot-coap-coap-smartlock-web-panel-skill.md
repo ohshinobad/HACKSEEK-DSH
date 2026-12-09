@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-web-panel-skill
 description: "[COAP] 智能门锁 设备 × CoAP × Web 面板渗透｜# [COAP] 智能门锁 设备 × CoAP × Web 面板渗透"
 metadata:

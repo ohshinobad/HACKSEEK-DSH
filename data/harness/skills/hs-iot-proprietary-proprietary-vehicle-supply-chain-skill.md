@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-supply-chain-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 供应链固件后门｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 供应链固件后门"
 metadata:

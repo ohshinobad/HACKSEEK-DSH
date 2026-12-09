@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-api-tester-reference
 description: "API测试器参考文档｜# API测试器参考文档"
 metadata:

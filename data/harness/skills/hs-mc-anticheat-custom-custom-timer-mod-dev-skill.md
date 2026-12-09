@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-timer-mod-dev-skill
 description: "[CUSTOM] 定时器/Tick 加速 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 定时器/Tick 加速 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

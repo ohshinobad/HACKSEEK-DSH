@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-audit-trail-ergo-plain-single
 description: "IRC 传输绕过：红队合规留痕 · Ergo (soju) / 明文 / 单机｜IRC 传输绕过：红队合规留痕 · Ergo (soju) / 明文 / 单机｜IRC攻防·绕过阶段｜红队合规留痕 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

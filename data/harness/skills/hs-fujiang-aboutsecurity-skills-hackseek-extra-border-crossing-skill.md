@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-border-crossing-skill
 description: "Cross-Border & Logistics Research｜Cross-border and logistics: routes, transport, documents, concealment, smuggling, risk control. Trigger: smuggling, border, customs, concealment, 走私, 跨境, 偷渡, 海关"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-cloud-api-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × 云端 API 滥用｜# [ZIGBEE] 路由器 设备 × Zigbee × 云端 API 滥用"
 metadata:

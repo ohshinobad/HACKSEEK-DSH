@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-framework-audit-skill
 description: "PHP 框架特定安全审计｜|"
 metadata:

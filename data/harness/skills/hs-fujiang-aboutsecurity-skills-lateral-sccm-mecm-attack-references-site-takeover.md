@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-sccm-mecm-attack-references-site-takeover
 description: "SCCM 站点接管与横向移动攻击链｜# SCCM 站点接管与横向移动攻击链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-aes-cbc-bitflip-defend
 description: "密码学：AES-CBC 位翻转（防御）｜密码学：AES-CBC 位翻转（防御）｜密码学攻击·防御阶段｜AES-CBC 位翻转 — 防御"
 metadata:

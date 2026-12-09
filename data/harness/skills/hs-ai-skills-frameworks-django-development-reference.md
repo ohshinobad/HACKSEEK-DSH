@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-django-development-reference
 description: "Django Web框架参考文档｜# Django Web框架参考文档"
 metadata:

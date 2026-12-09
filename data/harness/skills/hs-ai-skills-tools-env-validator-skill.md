@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-env-validator-skill
 description: "环境验证器技能｜当验证环境变量时，检查配置，查找缺失变量，管理密钥。在部署前验证环境。"
 metadata:

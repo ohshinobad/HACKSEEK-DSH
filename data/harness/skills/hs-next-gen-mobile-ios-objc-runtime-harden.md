@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-objc-runtime-harden
 description: "iOS：Objective-C 运行时（加固）｜iOS：Objective-C 运行时（加固）｜移动安全·加固阶段｜Objective-C 运行时 — 加固阶段实操手册"
 metadata:

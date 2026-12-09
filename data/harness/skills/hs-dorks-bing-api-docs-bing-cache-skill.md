@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-cache-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 缓存视角｜# [BING] API 文档（可测未授权接口） —— Bing × 缓存视角"
 metadata:

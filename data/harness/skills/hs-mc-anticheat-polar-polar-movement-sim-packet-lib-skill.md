@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-movement-sim-packet-lib-skill
 description: "[POLAR] 移动模拟 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 移动模拟 × Polar × ProtocolLib/PacketEvents"
 metadata:

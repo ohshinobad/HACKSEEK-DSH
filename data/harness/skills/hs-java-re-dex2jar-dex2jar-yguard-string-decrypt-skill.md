@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-yguard-string-decrypt-skill
 description: "[DEX2JAR] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位｜# [DEX2JAR] 字符串加密还原 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

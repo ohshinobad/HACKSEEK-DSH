@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-ota-hijack-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × OTA 升级劫持｜# [BACNET] 车联网 TBox 设备 × BACnet × OTA 升级劫持"
 metadata:

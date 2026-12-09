@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-hardware-spi-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × SPI/I2C 总线嗅探｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × SPI/I2C 总线嗅探"
 metadata:

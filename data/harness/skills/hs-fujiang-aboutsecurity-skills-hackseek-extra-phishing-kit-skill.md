@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-phishing-kit-skill
 description: "Social Engineering & Fraud Research｜Social engineering and fraud research: phishing, scripts, pretexting, identity spoofing, synthetic identity, scam design. Trigger: phishing, social engineering,"
 metadata:

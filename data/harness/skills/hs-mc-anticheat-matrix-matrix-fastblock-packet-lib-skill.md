@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-packet-lib-skill
 description: "[MATRIX] 快速挖/放 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 快速挖/放 × Matrix × ProtocolLib/PacketEvents"
 metadata:

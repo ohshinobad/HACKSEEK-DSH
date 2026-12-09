@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-zigbee-recon
 description: "无线：Zigbee 评估（侦察）｜无线：Zigbee 评估（侦察）｜无线与网络·侦察阶段｜Zigbee 评估 — 侦察手册"
 metadata:

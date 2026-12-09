@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-ota-hijack-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 无人机 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

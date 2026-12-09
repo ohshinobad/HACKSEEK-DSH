@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-evasion-technique-integrate-references-integration-pa
 description: "免杀技术整合模式参考｜# 免杀技术整合模式参考"
 metadata:

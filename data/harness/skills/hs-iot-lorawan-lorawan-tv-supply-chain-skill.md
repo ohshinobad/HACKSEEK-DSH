@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-supply-chain-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 供应链固件后门｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 供应链固件后门"
 metadata:

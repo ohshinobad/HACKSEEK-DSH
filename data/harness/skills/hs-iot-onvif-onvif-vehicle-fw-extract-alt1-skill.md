@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-fw-extract-alt1-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 固件提取｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 固件提取"
 metadata:

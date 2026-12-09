@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-task-persistence-hunt
 description: "蓝队狩猎：计划任务持久化（狩猎）｜蓝队狩猎：计划任务持久化（狩猎）｜蓝队检测·威胁狩猎阶段｜计划任务持久化 — 威胁狩猎"
 metadata:

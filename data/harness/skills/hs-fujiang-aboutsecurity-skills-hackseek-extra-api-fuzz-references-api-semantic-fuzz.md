@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-api-fuzz-references-api-semantic-fuzz
 description: "API 端点语义分析与智能 Fuzz｜# API 端点语义分析与智能 Fuzz"
 metadata:

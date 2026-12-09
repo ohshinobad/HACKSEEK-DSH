@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-dasho-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原｜# [RECAF] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

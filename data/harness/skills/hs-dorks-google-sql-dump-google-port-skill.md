@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-port-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 端口组合｜# [GOOGLE] SQL 转储直读 —— Google × 端口组合"
 metadata:

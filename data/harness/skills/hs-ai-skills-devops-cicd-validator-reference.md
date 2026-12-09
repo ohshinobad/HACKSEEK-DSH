@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-cicd-validator-reference
 description: "CI/CD验证器参考文档｜# CI/CD验证器参考文档"
 metadata:

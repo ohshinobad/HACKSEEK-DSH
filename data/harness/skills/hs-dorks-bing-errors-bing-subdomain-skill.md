@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-subdomain-skill
 description: "[BING] 报错页信息泄露 —— Bing × 子域变体｜# [BING] 报错页信息泄露 —— Bing × 子域变体"
 metadata:

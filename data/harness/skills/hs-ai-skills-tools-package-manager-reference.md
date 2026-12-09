@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-package-manager-reference
 description: "包管理器参考文档｜# 包管理器参考文档"
 metadata:

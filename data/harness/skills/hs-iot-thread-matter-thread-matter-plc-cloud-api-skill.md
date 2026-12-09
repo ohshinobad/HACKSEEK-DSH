@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-cloud-api-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

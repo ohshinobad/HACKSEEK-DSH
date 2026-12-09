@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-dev-stage-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 开发环境｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 开发环境"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-scaffold-proxy-skill
 description: "[VULCAN] 自动搭路 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 自动搭路 × Vulcan × Velocity/BungeeCord"
 metadata:

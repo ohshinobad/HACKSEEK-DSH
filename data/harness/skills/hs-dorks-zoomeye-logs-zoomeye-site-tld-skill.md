@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 限定站点/域"
 metadata:

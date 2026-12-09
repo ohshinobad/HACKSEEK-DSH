@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-recursive-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 递归展开｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 递归展开"
 metadata:

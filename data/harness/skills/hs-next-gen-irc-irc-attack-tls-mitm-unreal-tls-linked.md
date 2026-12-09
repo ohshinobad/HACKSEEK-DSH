@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-tls-mitm-unreal-tls-linked
 description: "IRC 服务端利用：TLS 中间人（弱校验场景） · UnrealIRCd 6 / TLS / 多服务器链路｜IRC 服务端利用：TLS 中间人（弱校验场景） · UnrealIRCd 6 / TLS / 多服务器链路｜IRC攻防·利用阶段｜TLS 中间人（弱校验场景） —— UnrealIRCd 6 / TLS / 多服务器链路实测"
 metadata:

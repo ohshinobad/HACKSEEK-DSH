@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-bruteforce-alt1-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 医疗设备 设备 × Modbus TCP × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-cloud-api-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 云端 API 滥用"
 metadata:

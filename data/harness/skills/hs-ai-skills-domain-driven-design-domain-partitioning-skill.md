@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-domain-partitioning-skill
 description: "领域划分 (Domain Partitioning)｜领域拆分的方法论：如何识别业务能力边界、按职责把复杂领域切分成可治理的子域，是 DDD 战略设计的第一步（子域类型分类详见 domain-types）。"
 metadata:

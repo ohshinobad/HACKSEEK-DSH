@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-date-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 时间窗口｜# [BING] 日志泄露（含敏感行） —— Bing × 时间窗口"
 metadata:

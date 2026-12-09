@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-chip-debug-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 芯片级调试接口｜# [COAP] 传感器网关 设备 × CoAP × 芯片级调试接口"
 metadata:

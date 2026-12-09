@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-tv-cloud-api-skill
 description: "[RFID-NFC] 智能电视/盒子 设备 × RFID/NFC × 云端 API 滥用｜# [RFID-NFC] 智能电视/盒子 设备 × RFID/NFC × 云端 API 滥用"
 metadata:

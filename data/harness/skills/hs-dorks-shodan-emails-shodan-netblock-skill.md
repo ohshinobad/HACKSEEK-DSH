@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-netblock-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 网段聚焦｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 网段聚焦"
 metadata:

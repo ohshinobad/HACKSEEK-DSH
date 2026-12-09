@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-packet-level-java-agent-hook-skill
 description: "[HAWK] 数据包级操作 × Hawk × Java Agent Hook｜# [HAWK] 数据包级操作 × Hawk × Java Agent Hook"
 metadata:

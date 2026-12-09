@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-recursive-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 递归展开｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 递归展开"
 metadata:

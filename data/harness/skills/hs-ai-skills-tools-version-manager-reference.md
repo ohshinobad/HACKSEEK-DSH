@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-version-manager-reference
 description: "Version Manager 技术参考｜# Version Manager 技术参考"
 metadata:

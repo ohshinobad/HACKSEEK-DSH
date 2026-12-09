@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-captive-portal-harden
 description: "无线：门户认证绕过（加固）｜无线：门户认证绕过（加固）｜无线与网络·加固阶段｜门户认证绕过 — 加固手册"
 metadata:

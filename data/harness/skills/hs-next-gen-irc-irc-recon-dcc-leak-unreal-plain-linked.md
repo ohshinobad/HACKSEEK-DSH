@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-dcc-leak-unreal-plain-linked
 description: "IRC 协议与资产侦察：DCC 与真实 IP 泄露 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 协议与资产侦察：DCC 与真实 IP 泄露 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·侦察阶段｜DCC 与真实 IP 泄露 —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

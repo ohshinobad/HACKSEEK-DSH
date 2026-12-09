@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-emails-fofa-netblock-skill
 description: "[FOFA] 邮箱/账号列表（合规红线） —— FOFA × 网段聚焦｜# [FOFA] 邮箱/账号列表（合规红线） —— FOFA × 网段聚焦"
 metadata:

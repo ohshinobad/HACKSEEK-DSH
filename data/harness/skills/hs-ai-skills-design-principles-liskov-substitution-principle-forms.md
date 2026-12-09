@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-liskov-substitution-principle-forms
 description: "里氏替换原则 - 诊断与规划表｜# 里氏替换原则 - 诊断与规划表"
 metadata:

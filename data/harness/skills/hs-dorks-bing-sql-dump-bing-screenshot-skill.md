@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-screenshot-skill
 description: "[BING] SQL 转储直读 —— Bing × 截图筛选｜# [BING] SQL 转储直读 —— Bing × 截图筛选"
 metadata:

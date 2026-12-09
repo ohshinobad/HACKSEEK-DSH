@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-exclude-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 排除噪声｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 排除噪声"
 metadata:

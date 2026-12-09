@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-icon-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 图标指纹｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-proto-reverse-skill
 description: "[HART] 网络摄像头 设备 × HART × 协议逆向｜# [HART] 网络摄像头 设备 × HART × 协议逆向"
 metadata:

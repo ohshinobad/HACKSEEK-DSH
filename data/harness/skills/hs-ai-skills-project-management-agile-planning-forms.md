@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-project-management-agile-planning-forms
 description: "敏捷规划参数配置表单｜# 敏捷规划参数配置表单"
 metadata:

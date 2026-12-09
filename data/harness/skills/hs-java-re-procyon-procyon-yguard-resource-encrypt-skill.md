@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-yguard-resource-encrypt-skill
 description: "[PROCYON] 资源/配置加密还原 处理 YGUARD 混淆 —— 动态调试｜# [PROCYON] 资源/配置加密还原 处理 YGUARD 混淆 —— 动态调试"
 metadata:

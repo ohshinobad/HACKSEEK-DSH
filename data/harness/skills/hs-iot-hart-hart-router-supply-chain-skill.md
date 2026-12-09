@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-supply-chain-skill
 description: "[HART] 路由器 设备 × HART × 供应链固件后门｜# [HART] 路由器 设备 × HART × 供应链固件后门"
 metadata:

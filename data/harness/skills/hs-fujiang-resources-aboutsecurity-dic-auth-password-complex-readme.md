@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-dic-auth-password-complex-readme
 description: "快速生成所需要规则的字典｜# 快速生成所需要规则的字典"
 metadata:

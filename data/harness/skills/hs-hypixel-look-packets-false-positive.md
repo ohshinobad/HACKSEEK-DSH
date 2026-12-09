@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-look-packets-false-positive
 description: "朝向包：避免把网络抖动当成异常，含判定模型、对照实验与误报控制。"
 metadata:

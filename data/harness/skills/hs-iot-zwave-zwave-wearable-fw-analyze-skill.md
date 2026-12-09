@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-fw-analyze-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 固件分析｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 固件分析"
 metadata:

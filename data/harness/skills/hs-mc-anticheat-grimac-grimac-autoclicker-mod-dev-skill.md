@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-mod-dev-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] AutoClicker 随机化 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

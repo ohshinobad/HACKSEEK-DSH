@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-ota-hijack-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-web-panel-skill
 description: "[BACNET] 无人机 设备 × BACnet × Web 面板渗透｜# [BACNET] 无人机 设备 × BACnet × Web 面板渗透"
 metadata:

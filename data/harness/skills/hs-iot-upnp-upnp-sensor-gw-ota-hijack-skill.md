@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-ota-hijack-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

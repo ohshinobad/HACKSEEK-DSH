@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-country-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 限定国家/地区｜# [BING] 个人信息表格（合规红线） —— Bing × 限定国家/地区"
 metadata:

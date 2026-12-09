@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-smartlock-ble-attack-skill
 description: "[DNP3] 智能门锁 设备 × DNP3 × 蓝牙攻击｜# [DNP3] 智能门锁 设备 × DNP3 × 蓝牙攻击"
 metadata:

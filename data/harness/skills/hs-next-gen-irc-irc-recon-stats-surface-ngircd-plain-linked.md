@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-stats-surface-ngircd-plain-linked
 description: "IRC 协议与资产侦察：STATS 统计命令面 · ngircd / 明文 / 多服务器链路｜IRC 协议与资产侦察：STATS 统计命令面 · ngircd / 明文 / 多服务器链路｜IRC攻防·侦察阶段｜STATS 统计命令面 —— ngircd / 明文 / 多服务器链路实测"
 metadata:

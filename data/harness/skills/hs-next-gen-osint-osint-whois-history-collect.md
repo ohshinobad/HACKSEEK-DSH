@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-whois-history-collect
 description: "OSINT：WHOIS 历史变迁（收集）｜OSINT：WHOIS 历史变迁（收集）｜开源情报·收集阶段｜WHOIS 历史变迁 — 收集"
 metadata:

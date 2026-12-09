@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-wireless-sniff-skill
 description: "[BACNET] 路由器 设备 × BACnet × 无线嗅探｜# [BACNET] 路由器 设备 × BACnet × 无线嗅探"
 metadata:

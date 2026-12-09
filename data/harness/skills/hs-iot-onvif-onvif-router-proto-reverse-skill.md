@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-router-proto-reverse-skill
 description: "[ONVIF] 路由器 设备 × ONVIF (摄像头) × 协议逆向｜# [ONVIF] 路由器 设备 × ONVIF (摄像头) × 协议逆向"
 metadata:

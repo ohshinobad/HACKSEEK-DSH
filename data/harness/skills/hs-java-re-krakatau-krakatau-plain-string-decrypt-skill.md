@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-plain-string-decrypt-skill
 description: "[KRAKATAU] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位｜# [KRAKATAU] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位"
 metadata:

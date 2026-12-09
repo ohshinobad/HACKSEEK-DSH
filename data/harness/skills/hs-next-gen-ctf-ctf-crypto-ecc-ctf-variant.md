@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-ecc-ctf-variant
 description: "CTF·密码学：椭圆曲线题（变体）｜CTF·密码学：椭圆曲线题（变体）｜CTF实战·变体阶段｜椭圆曲线题 — 变体与进阶"
 metadata:

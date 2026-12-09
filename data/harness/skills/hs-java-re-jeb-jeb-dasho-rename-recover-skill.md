@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-dasho-rename-recover-skill
 description: "[JEB] 类名/方法名混淆还原 处理 DASHO 混淆 —— 网络协议还原｜# [JEB] 类名/方法名混淆还原 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

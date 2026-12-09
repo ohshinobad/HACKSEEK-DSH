@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-native-lib-re-harden
 description: "Android：Native 库逆向（加固）｜Android：Native 库逆向（加固）｜移动安全·加固阶段｜Native 库逆向 — 加固阶段实操手册"
 metadata:

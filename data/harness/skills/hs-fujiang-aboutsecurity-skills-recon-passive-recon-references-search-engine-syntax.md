@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-passive-recon-references-search-engine-syntax
 description: "网络空间测绘引擎查询语法｜# 网络空间测绘引擎查询语法"
 metadata:

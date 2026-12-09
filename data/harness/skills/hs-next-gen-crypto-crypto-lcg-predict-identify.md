@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-lcg-predict-identify
 description: "密码学：LCG 伪随机预测（识别）｜密码学：LCG 伪随机预测（识别）｜密码学攻击·识别阶段｜LCG 伪随机预测 — 识别"
 metadata:

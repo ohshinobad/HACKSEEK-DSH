@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-api-docs-fofa-or-chain-skill
 description: "[FOFA] API 文档（可测未授权接口） —— FOFA × 同义扩展｜# [FOFA] API 文档（可测未授权接口） —— FOFA × 同义扩展"
 metadata:

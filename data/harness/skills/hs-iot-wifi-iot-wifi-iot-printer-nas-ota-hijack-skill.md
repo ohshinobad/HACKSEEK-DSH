@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-printer-nas-ota-hijack-skill
 description: "[WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × OTA 升级劫持｜# [WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-router-default-cred-skill
 description: "[BLE] 路由器 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 路由器 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

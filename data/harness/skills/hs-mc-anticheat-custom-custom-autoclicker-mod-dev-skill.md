@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-autoclicker-mod-dev-skill
 description: "[CUSTOM] AutoClicker 随机化 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] AutoClicker 随机化 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

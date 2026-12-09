@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-ble-attack-skill
 description: "[COAP] 路由器 设备 × CoAP × 蓝牙攻击｜# [COAP] 路由器 设备 × CoAP × 蓝牙攻击"
 metadata:

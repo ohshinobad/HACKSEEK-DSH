@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-packet-level-source-audit-skill
 description: "[AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

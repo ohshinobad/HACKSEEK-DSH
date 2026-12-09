@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-client-script-ergo-plain-linked
 description: "IRC 协议与资产侦察：客户端脚本面 · Ergo (soju) / 明文 / 多服务器链路｜IRC 协议与资产侦察：客户端脚本面 · Ergo (soju) / 明文 / 多服务器链路｜IRC攻防·侦察阶段｜客户端脚本面 —— Ergo (soju) / 明文 / 多服务器链路实测"
 metadata:

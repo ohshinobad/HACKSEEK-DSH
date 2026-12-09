@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-ota-hijack-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × OTA 升级劫持｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × OTA 升级劫持"
 metadata:

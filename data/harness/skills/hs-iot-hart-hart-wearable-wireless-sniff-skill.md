@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-wireless-sniff-skill
 description: "[HART] 可穿戴设备 设备 × HART × 无线嗅探｜# [HART] 可穿戴设备 设备 × HART × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-swift-re-attack
 description: "iOS：Swift 二进制分析（利用）｜iOS：Swift 二进制分析（利用）｜移动安全·攻击阶段｜Swift 二进制分析 — 利用阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-config-perm-unreal-tls-single
 description: "IRC 服务加固：配置与私钥权限 · UnrealIRCd 6 / TLS / 单机｜IRC 服务加固：配置与私钥权限 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·加固阶段｜配置与私钥权限 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-printer-nas-chip-debug-skill
 description: "[NB-IOT] 打印机/NAS 设备 × NB-IoT × 芯片级调试接口｜# [NB-IOT] 打印机/NAS 设备 × NB-IoT × 芯片级调试接口"
 metadata:

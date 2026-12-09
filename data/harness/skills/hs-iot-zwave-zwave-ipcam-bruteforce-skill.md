@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-bruteforce-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × 服务爆破"
 metadata:

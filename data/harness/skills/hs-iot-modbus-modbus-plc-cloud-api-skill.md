@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-cloud-api-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

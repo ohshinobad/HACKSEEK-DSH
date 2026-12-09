@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-dev-stage-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 开发环境｜# [GOOGLE] 摄像头实时画面 —— Google × 开发环境"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-threat-intel-threat-hunting-evasion-references-edr-detection-
 description: "EDR 检测机制与规避逻辑分析｜# EDR 检测机制与规避逻辑分析"
 metadata:

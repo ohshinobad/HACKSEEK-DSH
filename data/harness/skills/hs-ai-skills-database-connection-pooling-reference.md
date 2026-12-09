@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-connection-pooling-reference
 description: "数据库连接池参考文档｜# 数据库连接池参考文档"
 metadata:

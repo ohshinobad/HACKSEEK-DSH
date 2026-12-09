@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-antikb-packet-lib-skill
 description: "[POLAR] 击退规避 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 击退规避 × Polar × ProtocolLib/PacketEvents"
 metadata:

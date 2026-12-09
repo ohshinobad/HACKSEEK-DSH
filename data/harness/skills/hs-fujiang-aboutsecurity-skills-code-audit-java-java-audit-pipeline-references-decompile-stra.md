@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-java-java-audit-pipeline-references-decompile-stra
 description: "CFR 反编译策略｜# CFR 反编译策略"
 metadata:

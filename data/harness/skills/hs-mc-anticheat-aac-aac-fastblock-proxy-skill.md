@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-fastblock-proxy-skill
 description: "[AAC] 快速挖/放 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 快速挖/放 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

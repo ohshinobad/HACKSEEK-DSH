@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-autoclicker-packet-lib-skill
 description: "[VANILLA] AutoClicker 随机化 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] AutoClicker 随机化 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

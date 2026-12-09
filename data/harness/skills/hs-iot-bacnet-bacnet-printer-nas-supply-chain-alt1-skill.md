@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-supply-chain-alt1-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × 供应链固件后门｜# [BACNET] 打印机/NAS 设备 × BACnet × 供应链固件后门"
 metadata:

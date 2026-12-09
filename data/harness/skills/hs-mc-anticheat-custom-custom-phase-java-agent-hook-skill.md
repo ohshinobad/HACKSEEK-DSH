@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-java-agent-hook-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × Java Agent Hook｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × Java Agent Hook"
 metadata:

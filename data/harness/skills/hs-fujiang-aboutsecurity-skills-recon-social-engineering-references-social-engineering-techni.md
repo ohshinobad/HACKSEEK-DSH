@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-social-engineering-references-social-engineering-techni
 description: "社工攻击技术参考｜# 社工攻击技术参考"
 metadata:

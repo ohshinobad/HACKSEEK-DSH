@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-allatori-resource-encrypt-skill
 description: "[CFR] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [CFR] 资源/配置加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

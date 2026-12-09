@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-backend-references-mobile-logic-bugs
 description: "移动后端业务逻辑漏洞详解｜# 移动后端业务逻辑漏洞详解"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-stack-trace-analyzer-forms
 description: "堆栈跟踪分析器参数配置表单｜# 堆栈跟踪分析器参数配置表单"
 metadata:

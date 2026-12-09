@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-c2-evasion-methodology-references-source-modify
 description: "Source Code Modification｜# Source Code Modification"
 metadata:

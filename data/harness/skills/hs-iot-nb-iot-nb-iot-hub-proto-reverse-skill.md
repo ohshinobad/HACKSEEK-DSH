@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-hub-proto-reverse-skill
 description: "[NB-IOT] 智能家居中枢 设备 × NB-IoT × 协议逆向｜# [NB-IOT] 智能家居中枢 设备 × NB-IoT × 协议逆向"
 metadata:

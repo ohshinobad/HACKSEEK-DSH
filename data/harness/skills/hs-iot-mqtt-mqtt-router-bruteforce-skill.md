@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-bruteforce-skill
 description: "[MQTT] 路由器 设备 × MQTT × 服务爆破｜# [MQTT] 路由器 设备 × MQTT × 服务爆破"
 metadata:

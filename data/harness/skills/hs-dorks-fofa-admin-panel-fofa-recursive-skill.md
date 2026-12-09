@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-recursive-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 递归展开｜# [FOFA] 管理后台入口 —— FOFA × 递归展开"
 metadata:

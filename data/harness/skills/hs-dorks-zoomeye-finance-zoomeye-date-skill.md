@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-finance-zoomeye-date-skill
 description: "[ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 时间窗口｜# [ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 时间窗口"
 metadata:

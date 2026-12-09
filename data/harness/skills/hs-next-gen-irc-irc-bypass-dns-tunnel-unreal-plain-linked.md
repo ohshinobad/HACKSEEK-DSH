@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-dns-tunnel-unreal-plain-linked
 description: "IRC 传输绕过：DNS 隧道承载 IRC · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 传输绕过：DNS 隧道承载 IRC · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·绕过阶段｜DNS 隧道承载 IRC —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

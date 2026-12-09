@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-native-jni-skill
 description: "[JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析｜# [JAVA-DEOBFUSCATOR] Native(JNI) 层配合分析 处理 STRINGER 混淆 —— 静态分析"
 metadata:

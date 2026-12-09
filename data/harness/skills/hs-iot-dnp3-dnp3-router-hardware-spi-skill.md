@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-router-hardware-spi-skill
 description: "[DNP3] 路由器 设备 × DNP3 × SPI/I2C 总线嗅探｜# [DNP3] 路由器 设备 × DNP3 × SPI/I2C 总线嗅探"
 metadata:

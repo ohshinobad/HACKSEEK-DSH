@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-killaura-proxy-skill
 description: "[WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

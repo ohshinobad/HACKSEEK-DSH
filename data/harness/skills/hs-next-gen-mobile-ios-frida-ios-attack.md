@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-frida-ios-attack
 description: "iOS：iOS Frida 动态分析（利用）｜iOS：iOS Frida 动态分析（利用）｜移动安全·攻击阶段｜iOS Frida 动态分析 — 利用阶段实操手册"
 metadata:

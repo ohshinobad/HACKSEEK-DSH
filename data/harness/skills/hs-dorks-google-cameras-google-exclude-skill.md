@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-exclude-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 排除噪声｜# [GOOGLE] 摄像头实时画面 —— Google × 排除噪声"
 metadata:

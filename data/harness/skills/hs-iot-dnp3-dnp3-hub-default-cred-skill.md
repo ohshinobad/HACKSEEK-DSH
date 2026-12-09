@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-hub-default-cred-skill
 description: "[DNP3] 智能家居中枢 设备 × DNP3 × 默认凭据｜# [DNP3] 智能家居中枢 设备 × DNP3 × 默认凭据"
 metadata:

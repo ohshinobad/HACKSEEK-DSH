@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-plc-cloud-api-skill
 description: "[COAP] 工控 PLC/SCADA 设备 × CoAP × 云端 API 滥用｜# [COAP] 工控 PLC/SCADA 设备 × CoAP × 云端 API 滥用"
 metadata:

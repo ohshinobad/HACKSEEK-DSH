@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-hub-proto-reverse-skill
 description: "[ZIGBEE] 智能家居中枢 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 智能家居中枢 设备 × Zigbee × 协议逆向"
 metadata:

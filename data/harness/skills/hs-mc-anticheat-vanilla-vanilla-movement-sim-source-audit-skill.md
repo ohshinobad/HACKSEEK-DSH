@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-movement-sim-source-audit-skill
 description: "[VANILLA] 移动模拟 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 移动模拟 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

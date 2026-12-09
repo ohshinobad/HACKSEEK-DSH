@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-recursive-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 递归展开｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 递归展开"
 metadata:

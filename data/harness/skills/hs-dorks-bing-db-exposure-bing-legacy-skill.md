@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-legacy-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 老旧系统｜# [BING] 数据库管理面/转储 —— Bing × 老旧系统"
 metadata:

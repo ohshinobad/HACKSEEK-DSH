@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-wireless-sniff-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 无线嗅探｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-yguard-native-jni-skill
 description: "[RECAF] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析｜# [RECAF] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析"
 metadata:

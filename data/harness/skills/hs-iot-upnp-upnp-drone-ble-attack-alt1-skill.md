@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-ble-attack-alt1-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 蓝牙攻击｜# [UPNP] 无人机 设备 × UPnP/SSDP × 蓝牙攻击"
 metadata:

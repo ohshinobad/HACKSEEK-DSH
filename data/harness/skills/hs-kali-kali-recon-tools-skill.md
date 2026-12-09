@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-kali-kali-recon-tools-skill
 description: "Kali 侦察工具集（nmap 深度 / masscan / 子域名 / OSINT）｜# Kali 侦察工具集（nmap 深度 / masscan / 子域名 / OSINT）"
 metadata:

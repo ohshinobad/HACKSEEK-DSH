@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-async-tasks-skill
 description: "异步任务与消息队列技能｜当设计异步任务系统时，分析消息队列策略，优化任务处理性能，解决异步通信问题。验证任务架构，设计消息模式，和最佳实践。"
 metadata:

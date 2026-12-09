@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-discovery-reference
 description: "服务发现参考文档｜# 服务发现参考文档"
 metadata:

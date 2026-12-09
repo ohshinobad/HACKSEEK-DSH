@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-default-credentials
 description: "各种默认口令｜# 各种默认口令"
 metadata:

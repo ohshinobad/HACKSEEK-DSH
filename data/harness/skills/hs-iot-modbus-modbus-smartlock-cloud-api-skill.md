@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-cloud-api-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 智能门锁 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

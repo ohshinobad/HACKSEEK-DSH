@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-tv-web-panel-skill
 description: "[WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × Web 面板渗透｜# [WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-wsl-escape-recon
 description: "沙箱与取证：WSL 宿主互通逃逸（侦察）｜沙箱与取证：WSL 宿主互通逃逸（侦察）｜沙箱与取证·侦察阶段｜WSL 宿主互通逃逸 — 侦察"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-port-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 端口组合｜# [GOOGLE] 摄像头实时画面 —— Google × 端口组合"
 metadata:

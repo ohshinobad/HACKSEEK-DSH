@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-bruteforce-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 服务爆破｜# [BACNET] 网络摄像头 设备 × BACnet × 服务爆破"
 metadata:

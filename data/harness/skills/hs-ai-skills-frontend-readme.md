@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-readme
 description: "Frontend｜# Frontend"
 metadata:

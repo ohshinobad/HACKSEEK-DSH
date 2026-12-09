@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-git-analysis-forms
 description: "Git分析器参数配置表单｜# Git分析器参数配置表单"
 metadata:

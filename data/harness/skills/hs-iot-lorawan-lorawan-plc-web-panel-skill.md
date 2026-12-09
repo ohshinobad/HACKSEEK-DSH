@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-plc-web-panel-skill
 description: "[LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × Web 面板渗透"
 metadata:

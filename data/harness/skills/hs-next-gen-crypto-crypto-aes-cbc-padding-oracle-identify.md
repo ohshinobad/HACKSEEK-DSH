@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-aes-cbc-padding-oracle-identify
 description: "密码学：CBC 填充预言机（识别）｜密码学：CBC 填充预言机（识别）｜密码学攻击·识别阶段｜CBC 填充预言机 — 识别"
 metadata:

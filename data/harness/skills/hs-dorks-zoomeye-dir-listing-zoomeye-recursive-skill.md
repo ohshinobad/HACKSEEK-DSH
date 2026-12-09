@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-recursive-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 递归展开｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 递归展开"
 metadata:

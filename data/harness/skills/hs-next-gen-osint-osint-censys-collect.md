@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-censys-collect
 description: "OSINT：Censys 证书与主机（收集）｜OSINT：Censys 证书与主机（收集）｜开源情报·收集阶段｜Censys 证书与主机 — 收集"
 metadata:

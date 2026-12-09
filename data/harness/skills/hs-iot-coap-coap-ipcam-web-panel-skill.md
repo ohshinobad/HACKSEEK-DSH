@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-web-panel-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × Web 面板渗透｜# [COAP] 网络摄像头 设备 × CoAP × Web 面板渗透"
 metadata:

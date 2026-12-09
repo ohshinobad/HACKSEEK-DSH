@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-client-script-solanum-plain-single
 description: "IRC 协议与资产侦察：客户端脚本面 · Solanum / 明文 / 单机｜IRC 协议与资产侦察：客户端脚本面 · Solanum / 明文 / 单机｜IRC攻防·侦察阶段｜客户端脚本面 —— Solanum / 明文 / 单机实测"
 metadata:

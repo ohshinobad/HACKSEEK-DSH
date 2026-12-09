@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-packet-level-mod-dev-skill
 description: "[NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

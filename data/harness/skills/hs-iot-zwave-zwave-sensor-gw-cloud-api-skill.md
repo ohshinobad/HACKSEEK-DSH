@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-sensor-gw-cloud-api-skill
 description: "[ZWAVE] 传感器网关 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 传感器网关 设备 × Z-Wave × 云端 API 滥用"
 metadata:

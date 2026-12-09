@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-lfi-rfi-methodology-references-lfi2rce-techniq
 description: "LFI 到 RCE 提权路径详解｜# LFI 到 RCE 提权路径详解"
 metadata:

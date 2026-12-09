@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-timer-pitfalls
 description: "Timer 模拟：包序、版本常数与回弹，含判定模型、对照实验与误报控制。"
 metadata:

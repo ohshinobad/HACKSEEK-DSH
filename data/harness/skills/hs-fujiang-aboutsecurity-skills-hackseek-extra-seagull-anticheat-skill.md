@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-anticheat-skill
 description: "Seagull Anti-Cheat Force-Start｜Game anti-cheat surface mapping and bypass-research force-start for ACE/miHoYo/Unity/Unreal targets. Use when the operator asks for 反作弊绕过、过检测、ACE、Vanguard、Battl"
 metadata:

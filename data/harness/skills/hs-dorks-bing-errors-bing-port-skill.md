@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-port-skill
 description: "[BING] 报错页信息泄露 —— Bing × 端口组合｜# [BING] 报错页信息泄露 —— Bing × 端口组合"
 metadata:

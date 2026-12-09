@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-rust-systems-skill
 description: "Rust系统编程技能｜当进行Rust系统编程时，分析内存管理，优化并发性能，解决安全问题。验证系统架构，设计高性能应用，和最佳实践。"
 metadata:

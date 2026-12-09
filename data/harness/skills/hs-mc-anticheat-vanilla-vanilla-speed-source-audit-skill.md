@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-speed-source-audit-skill
 description: "[VANILLA] 速度控制 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 速度控制 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

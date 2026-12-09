@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-smoke-full-restore-skill
 description: "[GHIDRA] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位｜# [GHIDRA] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

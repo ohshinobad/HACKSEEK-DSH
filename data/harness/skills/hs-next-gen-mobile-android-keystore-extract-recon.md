@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-keystore-extract-recon
 description: "Android：密钥与令牌提取（侦察）｜Android：密钥与令牌提取（侦察）｜移动安全·侦察阶段｜密钥与令牌提取 — 侦察阶段实操手册"
 metadata:

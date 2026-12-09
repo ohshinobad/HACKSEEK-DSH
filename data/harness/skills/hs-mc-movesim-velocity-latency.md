@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-velocity-latency
 description: "Velocity 击退：RTT/抖动与事务窗口，含判定模型、对照实验与误报控制。"
 metadata:

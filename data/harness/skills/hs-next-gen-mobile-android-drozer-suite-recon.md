@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-drozer-suite-recon
 description: "Android：Drozer 全套评估（侦察）｜Android：Drozer 全套评估（侦察）｜移动安全·侦察阶段｜Drozer 全套评估 — 侦察阶段实操手册"
 metadata:

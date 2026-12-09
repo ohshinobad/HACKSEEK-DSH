@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-hub-fw-extract-alt1-skill
 description: "[ZWAVE] 智能家居中枢 设备 × Z-Wave × 固件提取｜# [ZWAVE] 智能家居中枢 设备 × Z-Wave × 固件提取"
 metadata:

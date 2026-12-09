@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-reach-logging
 description: "交互距离：采样、回放与指标看板，含判定模型、对照实验与误报控制。"
 metadata:

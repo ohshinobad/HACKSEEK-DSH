@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-code-review-skill
 description: "代码审查与标准技能｜当进行代码审查时，分析代码质量，检查编码规范，发现潜在问题。验证代码架构，设计审查流程，和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-date-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 时间窗口｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 时间窗口"
 metadata:

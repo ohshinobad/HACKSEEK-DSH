@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-license-skill
 description: "[JD-GUI] License/授权校验定位 处理 BOZO 混淆 —— 静态分析｜# [JD-GUI] License/授权校验定位 处理 BOZO 混淆 —— 静态分析"
 metadata:

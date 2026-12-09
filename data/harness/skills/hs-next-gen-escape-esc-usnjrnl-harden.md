@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-usnjrnl-harden
 description: "沙箱与取证：USN 日志分析（加固）｜沙箱与取证：USN 日志分析（加固）｜沙箱与取证·加固/归档阶段｜USN 日志分析 — 加固或归档"
 metadata:

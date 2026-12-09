@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-ble-attack-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 蓝牙攻击｜# [MQTT] 打印机/NAS 设备 × MQTT × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-recursive-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 递归展开｜# [BING] API 文档（可测未授权接口） —— Bing × 递归展开"
 metadata:

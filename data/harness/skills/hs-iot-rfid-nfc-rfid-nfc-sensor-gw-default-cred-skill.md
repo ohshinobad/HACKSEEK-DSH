@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-sensor-gw-default-cred-skill
 description: "[RFID-NFC] 传感器网关 设备 × RFID/NFC × 默认凭据｜# [RFID-NFC] 传感器网关 设备 × RFID/NFC × 默认凭据"
 metadata:

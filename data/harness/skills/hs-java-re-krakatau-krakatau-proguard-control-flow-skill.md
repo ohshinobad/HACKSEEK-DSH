@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-proguard-control-flow-skill
 description: "[KRAKATAU] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原｜# [KRAKATAU] 控制流平坦化还原 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

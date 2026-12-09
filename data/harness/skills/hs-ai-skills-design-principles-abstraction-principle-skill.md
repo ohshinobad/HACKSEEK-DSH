@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-abstraction-principle-skill
 description: "抽象原则 (Abstraction Principle)｜提取事物的本质特征，忽略非本质细节，通过抽象层简化复杂系统的理解和使用。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-timer-packet-lib-skill
 description: "[VULCAN] 定时器/Tick 加速 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 定时器/Tick 加速 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

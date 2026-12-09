@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-sensor-gw-fw-extract-skill
 description: "[ZWAVE] 传感器网关 设备 × Z-Wave × 固件提取｜# [ZWAVE] 传感器网关 设备 × Z-Wave × 固件提取"
 metadata:

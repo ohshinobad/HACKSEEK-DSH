@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-plc-bruteforce-skill
 description: "[LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 工控 PLC/SCADA 设备 × LoRaWAN × 服务爆破"
 metadata:

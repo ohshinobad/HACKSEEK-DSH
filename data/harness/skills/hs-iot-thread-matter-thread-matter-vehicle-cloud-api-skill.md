@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-cloud-api-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

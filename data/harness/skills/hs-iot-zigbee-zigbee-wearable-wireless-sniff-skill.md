@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-wireless-sniff-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 无线嗅探"
 metadata:

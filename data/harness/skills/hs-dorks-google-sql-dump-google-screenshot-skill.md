@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-screenshot-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 截图筛选｜# [GOOGLE] SQL 转储直读 —— Google × 截图筛选"
 metadata:

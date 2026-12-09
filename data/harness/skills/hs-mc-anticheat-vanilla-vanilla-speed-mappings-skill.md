@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-speed-mappings-skill
 description: "[VANILLA] 速度控制 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 速度控制 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

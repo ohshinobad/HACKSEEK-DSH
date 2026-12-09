@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 同义扩展｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 同义扩展"
 metadata:

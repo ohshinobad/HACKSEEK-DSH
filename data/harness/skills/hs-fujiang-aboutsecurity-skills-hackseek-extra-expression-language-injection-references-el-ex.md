@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-expression-language-injection-references-el-ex
 description: "EL/SpEL/OGNL/MVEL 深度利用手册｜# EL/SpEL/OGNL/MVEL 深度利用手册"
 metadata:

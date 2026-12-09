@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-date-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 时间窗口｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 时间窗口"
 metadata:

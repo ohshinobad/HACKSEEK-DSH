@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-proto-reverse-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 协议逆向"
 metadata:

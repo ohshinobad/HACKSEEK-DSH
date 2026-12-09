@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-recursive-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 递归展开｜# [SHODAN] 管理后台入口 —— Shodan × 递归展开"
 metadata:

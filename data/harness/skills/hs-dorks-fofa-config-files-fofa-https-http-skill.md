@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-https-http-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 协议变体｜# [FOFA] 配置文件暴露 —— FOFA × 协议变体"
 metadata:

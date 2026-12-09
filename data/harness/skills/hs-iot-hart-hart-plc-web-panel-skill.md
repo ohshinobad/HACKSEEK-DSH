@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-web-panel-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × Web 面板渗透｜# [HART] 工控 PLC/SCADA 设备 × HART × Web 面板渗透"
 metadata:

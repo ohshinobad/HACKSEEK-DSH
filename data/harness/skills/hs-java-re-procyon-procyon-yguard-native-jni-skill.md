@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-yguard-native-jni-skill
 description: "[PROCYON] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析｜# [PROCYON] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析"
 metadata:

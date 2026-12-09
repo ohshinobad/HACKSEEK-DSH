@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-finance-zoomeye-legacy-skill
 description: "[ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 老旧系统｜# [ZOOMEYE] 财务文档（合规红线：仅授权目标） —— ZoomEye × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-mod-dev-skill
 description: "[VERUS] 快速挖/放 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 快速挖/放 × Verus × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-lang-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 语言本地化｜# [SHODAN] 云存储桶枚举 —— Shodan × 语言本地化"
 metadata:

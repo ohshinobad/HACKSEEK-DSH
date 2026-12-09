@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-04-实战例子-01-排序算法
 description: "例子 1：快速实现排序算法｜# 例子 1：快速实现排序算法"
 metadata:

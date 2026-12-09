@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-chip-debug-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 芯片级调试接口｜# [MQTT] 传感器网关 设备 × MQTT × 芯片级调试接口"
 metadata:

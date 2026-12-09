@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-packet-lib-skill
 description: "[MATRIX] 速度控制 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 速度控制 × Matrix × ProtocolLib/PacketEvents"
 metadata:

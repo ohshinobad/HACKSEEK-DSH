@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-antikb-packet-lib-skill
 description: "[MATRIX] 击退规避 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 击退规避 × Matrix × ProtocolLib/PacketEvents"
 metadata:

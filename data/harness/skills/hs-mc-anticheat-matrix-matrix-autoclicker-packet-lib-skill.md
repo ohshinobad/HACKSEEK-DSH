@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-packet-lib-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] AutoClicker 随机化 × Matrix × ProtocolLib/PacketEvents"
 metadata:

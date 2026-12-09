@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-open-closed-principle-reference
 description: "开闭原则 - 参考实现｜# 开闭原则 - 参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-domain-attack-references-ad-recon-setup
 description: "AD 初始侦察与环境配置｜# AD 初始侦察与环境配置"
 metadata:

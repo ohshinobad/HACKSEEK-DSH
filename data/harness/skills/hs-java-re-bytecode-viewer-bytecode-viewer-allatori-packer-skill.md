@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-packer-skill
 description: "[BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

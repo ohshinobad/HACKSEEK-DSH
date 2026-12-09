@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-strafe-false-positive
 description: "Strafe 移动：避免把网络抖动当成异常，含判定模型、对照实验与误报控制。"
 metadata:

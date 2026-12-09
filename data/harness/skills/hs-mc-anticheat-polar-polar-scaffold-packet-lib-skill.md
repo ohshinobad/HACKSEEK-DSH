@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-scaffold-packet-lib-skill
 description: "[POLAR] 自动搭路 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 自动搭路 × Polar × ProtocolLib/PacketEvents"
 metadata:

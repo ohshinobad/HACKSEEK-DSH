@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-typescript-forms
 description: "TypeScript最佳实践参数配置表单｜# TypeScript最佳实践参数配置表单"
 metadata:

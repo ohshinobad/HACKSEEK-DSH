@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-plain-license-skill
 description: "[DEX2JAR] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改｜# [DEX2JAR] License/授权校验定位 处理 PLAIN 混淆 —— Patch 修改"
 metadata:

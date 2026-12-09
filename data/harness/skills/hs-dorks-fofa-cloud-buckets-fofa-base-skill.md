@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cloud-buckets-fofa-base-skill
 description: "[FOFA] 云存储桶枚举 —— FOFA × 基础查询｜# [FOFA] 云存储桶枚举 —— FOFA × 基础查询"
 metadata:

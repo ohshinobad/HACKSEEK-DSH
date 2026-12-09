@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-subdomain-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 子域变体｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 子域变体"
 metadata:

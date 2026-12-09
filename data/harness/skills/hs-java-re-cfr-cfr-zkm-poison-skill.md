@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-zkm-poison-skill
 description: "[CFR] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [CFR] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

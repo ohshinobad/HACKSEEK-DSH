@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-supply-chain-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

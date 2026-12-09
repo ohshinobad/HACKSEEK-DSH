@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-lang-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 语言本地化｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 语言本地化"
 metadata:

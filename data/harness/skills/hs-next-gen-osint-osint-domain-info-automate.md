@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-domain-info-automate
 description: "OSINT：域名注册信息（自动化）｜OSINT：域名注册信息（自动化）｜开源情报·自动化阶段｜域名注册信息 — 自动化"
 metadata:

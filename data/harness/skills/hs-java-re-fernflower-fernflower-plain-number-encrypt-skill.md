@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-plain-number-encrypt-skill
 description: "[FERNFLOWER] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [FERNFLOWER] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

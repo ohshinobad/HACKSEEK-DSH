@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-proxy-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × Velocity/BungeeCord｜# [POLAR] KillAura 角度模拟 × Polar × Velocity/BungeeCord"
 metadata:

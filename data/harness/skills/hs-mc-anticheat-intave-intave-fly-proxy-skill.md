@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fly-proxy-skill
 description: "[INTAVE] 飞行/悬浮模拟 × Intave × Velocity/BungeeCord｜# [INTAVE] 飞行/悬浮模拟 × Intave × Velocity/BungeeCord"
 metadata:

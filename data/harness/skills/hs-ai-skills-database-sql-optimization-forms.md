@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-sql-optimization-forms
 description: "SQL优化参数配置表单｜# SQL优化参数配置表单"
 metadata:

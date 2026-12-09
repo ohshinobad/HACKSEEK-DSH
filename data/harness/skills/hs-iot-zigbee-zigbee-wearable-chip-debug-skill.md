@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-chip-debug-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × 芯片级调试接口"
 metadata:

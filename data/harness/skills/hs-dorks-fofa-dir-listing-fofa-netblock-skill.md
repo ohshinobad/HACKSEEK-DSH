@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-netblock-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 网段聚焦｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-printer-nas-fw-analyze-alt1-skill
 description: "[ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 固件分析｜# [ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 固件分析"
 metadata:

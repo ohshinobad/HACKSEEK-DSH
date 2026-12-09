@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-date-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 时间窗口｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-security-scanner-reference
 description: "安全扫描器参考文档｜# 安全扫描器参考文档"
 metadata:

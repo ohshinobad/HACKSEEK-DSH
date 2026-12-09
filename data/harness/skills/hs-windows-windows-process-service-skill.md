@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-process-service-skill
 description: "Windows 进程 / 服务 / 计划任务 管理速查｜# Windows 进程 / 服务 / 计划任务 管理速查"
 metadata:

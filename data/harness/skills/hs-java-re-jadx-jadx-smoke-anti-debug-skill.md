@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-smoke-anti-debug-skill
 description: "[JADX] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位｜# [JADX] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

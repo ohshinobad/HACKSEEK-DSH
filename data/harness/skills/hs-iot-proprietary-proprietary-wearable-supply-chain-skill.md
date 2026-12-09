@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-wearable-supply-chain-skill
 description: "[PROPRIETARY] 可穿戴设备 设备 × 私有协议 × 供应链固件后门｜# [PROPRIETARY] 可穿戴设备 设备 × 私有协议 × 供应链固件后门"
 metadata:

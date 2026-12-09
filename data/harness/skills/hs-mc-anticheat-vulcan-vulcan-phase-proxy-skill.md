@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-phase-proxy-skill
 description: "[VULCAN] 穿墙/幽灵 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 穿墙/幽灵 × Vulcan × Velocity/BungeeCord"
 metadata:

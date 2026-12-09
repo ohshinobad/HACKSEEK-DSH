@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-wayback-verify
 description: "OSINT：历史快照挖掘（验证）｜OSINT：历史快照挖掘（验证）｜开源情报·验证阶段｜历史快照挖掘 — 验证"
 metadata:

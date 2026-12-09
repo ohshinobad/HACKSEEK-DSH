@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-client-inject-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × 客户端注入｜# [GRIMAC] 平滑转向 × GrimAC × 客户端注入"
 metadata:

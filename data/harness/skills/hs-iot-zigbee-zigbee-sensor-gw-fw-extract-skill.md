@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-fw-extract-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 固件提取｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 固件提取"
 metadata:

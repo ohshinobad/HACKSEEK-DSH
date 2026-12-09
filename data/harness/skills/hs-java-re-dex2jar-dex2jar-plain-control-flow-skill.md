@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-plain-control-flow-skill
 description: "[DEX2JAR] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook｜# [DEX2JAR] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook"
 metadata:

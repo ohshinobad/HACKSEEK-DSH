@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-java-agent-hook-skill
 description: "[MATRIX] 快速挖/放 × Matrix × Java Agent Hook｜# [MATRIX] 快速挖/放 × Matrix × Java Agent Hook"
 metadata:

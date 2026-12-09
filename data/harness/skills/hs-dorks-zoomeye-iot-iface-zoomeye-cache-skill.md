@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-cache-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 缓存视角｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 缓存视角"
 metadata:

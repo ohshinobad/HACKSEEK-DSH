@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-medical-wireless-sniff-skill
 description: "[BLE] 医疗设备 设备 × BLE 蓝牙 × 无线嗅探｜# [BLE] 医疗设备 设备 × BLE 蓝牙 × 无线嗅探"
 metadata:

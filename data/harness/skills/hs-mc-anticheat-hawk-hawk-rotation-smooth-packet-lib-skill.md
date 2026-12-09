@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-packet-lib-skill
 description: "[HAWK] 平滑转向 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 平滑转向 × Hawk × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-screenshot-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 截图筛选｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 截图筛选"
 metadata:

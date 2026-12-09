@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ssti-methodology-references-other-engines-and-
 description: "其他模板引擎利用 + 过滤绕过｜# 其他模板引擎利用 + 过滤绕过"
 metadata:

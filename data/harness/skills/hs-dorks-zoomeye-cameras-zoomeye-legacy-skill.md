@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-legacy-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 老旧系统｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 老旧系统"
 metadata:

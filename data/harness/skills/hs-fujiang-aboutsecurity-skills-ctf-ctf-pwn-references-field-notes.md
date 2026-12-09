@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-field-notes
 description: "Pwn Field Notes｜# Pwn Field Notes"
 metadata:

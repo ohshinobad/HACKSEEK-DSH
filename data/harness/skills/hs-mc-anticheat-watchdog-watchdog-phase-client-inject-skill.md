@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-phase-client-inject-skill
 description: "[WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × 客户端注入"
 metadata:

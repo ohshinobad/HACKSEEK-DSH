@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-cache-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 缓存视角｜# [GOOGLE] IoT 设备接口 —— Google × 缓存视角"
 metadata:

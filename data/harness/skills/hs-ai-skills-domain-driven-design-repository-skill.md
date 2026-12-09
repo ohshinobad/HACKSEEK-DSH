@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-repository-skill
 description: "仓储 (Repository)｜为聚合提供持久化抽象，隐藏数据访问细节，让领域层不依赖具体的存储技术。"
 metadata:

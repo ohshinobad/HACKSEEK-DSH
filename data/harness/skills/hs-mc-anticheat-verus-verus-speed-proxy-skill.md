@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-proxy-skill
 description: "[VERUS] 速度控制 × Verus × Velocity/BungeeCord｜# [VERUS] 速度控制 × Verus × Velocity/BungeeCord"
 metadata:

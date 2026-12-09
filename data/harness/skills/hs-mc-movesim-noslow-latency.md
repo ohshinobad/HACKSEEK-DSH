@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-noslow-latency
 description: "NoSlow 减速：RTT/抖动与事务窗口，含判定模型、对照实验与误报控制。"
 metadata:

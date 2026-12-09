@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-drone-web-panel-skill
 description: "[DNP3] 无人机 设备 × DNP3 × Web 面板渗透｜# [DNP3] 无人机 设备 × DNP3 × Web 面板渗透"
 metadata:

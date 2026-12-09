@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-log-inject-solanum-tls-linked
 description: "IRC 服务端利用：日志注入与解析污染 · Solanum / TLS / 多服务器链路｜IRC 服务端利用：日志注入与解析污染 · Solanum / TLS / 多服务器链路｜IRC攻防·利用阶段｜日志注入与解析污染 —— Solanum / TLS / 多服务器链路实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-bruteforce-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × 服务爆破｜# [NB-IOT] 无人机 设备 × NB-IoT × 服务爆破"
 metadata:

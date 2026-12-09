@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-markdown-generator-reference
 description: "Markdown生成器参考文档｜# Markdown生成器参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-default-cred-skill
 description: "[HART] 网络摄像头 设备 × HART × 默认凭据｜# [HART] 网络摄像头 设备 × HART × 默认凭据"
 metadata:

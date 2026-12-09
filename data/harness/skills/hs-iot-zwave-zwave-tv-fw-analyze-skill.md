@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-tv-fw-analyze-skill
 description: "[ZWAVE] 智能电视/盒子 设备 × Z-Wave × 固件分析｜# [ZWAVE] 智能电视/盒子 设备 × Z-Wave × 固件分析"
 metadata:

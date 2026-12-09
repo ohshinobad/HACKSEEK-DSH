@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-filetype-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 文件类型组合｜# [GOOGLE] 网络设备管理面 —— Google × 文件类型组合"
 metadata:

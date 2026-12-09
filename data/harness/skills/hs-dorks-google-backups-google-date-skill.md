@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-date-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 时间窗口｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 时间窗口"
 metadata:

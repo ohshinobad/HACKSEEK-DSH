@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-source-audit-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × 反作弊源码审计｜# [HAWK] 定时器/Tick 加速 × Hawk × 反作弊源码审计"
 metadata:

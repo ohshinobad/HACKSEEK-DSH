@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-tls-sni-ergo-tls-linked
 description: "IRC 传输绕过：TLS SNI 伪装 · Ergo (soju) / TLS / 多服务器链路｜IRC 传输绕过：TLS SNI 伪装 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·绕过阶段｜TLS SNI 伪装 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-readme
 description: "Domain Driven Design｜# Domain Driven Design"
 metadata:

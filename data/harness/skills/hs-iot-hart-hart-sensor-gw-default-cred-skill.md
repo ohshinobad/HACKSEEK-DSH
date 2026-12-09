@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-default-cred-skill
 description: "[HART] 传感器网关 设备 × HART × 默认凭据｜# [HART] 传感器网关 设备 × HART × 默认凭据"
 metadata:

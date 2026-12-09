@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-state-pattern-skill
 description: "状态模式 (State Pattern)｜对象状态变化时改变行为。在需要根据状态改变行为时使用。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-filetype-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 文件类型组合｜# [SHODAN] 报错页信息泄露 —— Shodan × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-k8s-container-escape-references-escape-techniques
 description: "K8s 容器逃逸技术详解｜# K8s 容器逃逸技术详解"
 metadata:

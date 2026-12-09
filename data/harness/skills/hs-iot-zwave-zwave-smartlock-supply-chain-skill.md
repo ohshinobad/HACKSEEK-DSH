@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-smartlock-supply-chain-skill
 description: "[ZWAVE] 智能门锁 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 智能门锁 设备 × Z-Wave × 供应链固件后门"
 metadata:

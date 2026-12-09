@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-fw-analyze-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 固件分析｜# [COAP] 车联网 TBox 设备 × CoAP × 固件分析"
 metadata:

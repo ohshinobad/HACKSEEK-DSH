@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-jshrink-rename-recover-skill
 description: "[JD-GUI] 类名/方法名混淆还原 处理 JSHRINK 混淆 —— 网络协议还原｜# [JD-GUI] 类名/方法名混淆还原 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

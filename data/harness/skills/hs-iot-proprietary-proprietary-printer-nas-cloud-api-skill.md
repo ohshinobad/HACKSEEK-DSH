@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-cloud-api-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 云端 API 滥用"
 metadata:

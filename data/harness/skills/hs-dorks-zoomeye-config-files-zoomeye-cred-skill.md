@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-cred-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 凭据联动｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 凭据联动"
 metadata:

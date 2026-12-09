@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-antikb-mappings-skill
 description: "[CUSTOM] 击退规避 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 击退规避 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

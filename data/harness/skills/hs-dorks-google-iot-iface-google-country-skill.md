@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-country-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 限定国家/地区｜# [GOOGLE] IoT 设备接口 —— Google × 限定国家/地区"
 metadata:

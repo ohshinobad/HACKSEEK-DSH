@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-hub-web-panel-alt1-skill
 description: "[LORAWAN] 智能家居中枢 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 智能家居中枢 设备 × LoRaWAN × Web 面板渗透"
 metadata:

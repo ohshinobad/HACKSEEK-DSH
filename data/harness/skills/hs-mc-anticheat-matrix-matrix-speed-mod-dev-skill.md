@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-mod-dev-skill
 description: "[MATRIX] 速度控制 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 速度控制 × Matrix × Fabric/Forge Mod 开发"
 metadata:

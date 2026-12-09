@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-vehicle-cloud-api-skill
 description: "[WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用｜# [WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 云端 API 滥用"
 metadata:

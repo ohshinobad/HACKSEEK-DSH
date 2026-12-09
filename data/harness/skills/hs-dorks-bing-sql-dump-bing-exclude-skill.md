@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-exclude-skill
 description: "[BING] SQL 转储直读 —— Bing × 排除噪声｜# [BING] SQL 转储直读 —— Bing × 排除噪声"
 metadata:

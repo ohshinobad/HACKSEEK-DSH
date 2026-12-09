@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-killaura-packet-lib-skill
 description: "[CUSTOM] KillAura 角度模拟 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] KillAura 角度模拟 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

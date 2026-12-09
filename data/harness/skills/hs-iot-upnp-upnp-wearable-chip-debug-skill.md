@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-wearable-chip-debug-skill
 description: "[UPNP] 可穿戴设备 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 可穿戴设备 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

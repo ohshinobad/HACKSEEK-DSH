@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fly-mappings-skill
 description: "[VERUS] 飞行/悬浮模拟 × Verus × MCP/Yarn 映射｜# [VERUS] 飞行/悬浮模拟 × Verus × MCP/Yarn 映射"
 metadata:

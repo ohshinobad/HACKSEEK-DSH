@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-default-cred-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 默认凭据"
 metadata:

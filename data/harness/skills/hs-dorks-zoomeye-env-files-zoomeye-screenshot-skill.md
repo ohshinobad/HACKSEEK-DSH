@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-env-files-zoomeye-screenshot-skill
 description: "[ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 截图筛选｜# [ZOOMEYE] .env 配置泄露（数据库/密钥） —— ZoomEye × 截图筛选"
 metadata:

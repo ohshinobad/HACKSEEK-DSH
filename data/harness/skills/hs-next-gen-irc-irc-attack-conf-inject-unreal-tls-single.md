@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-conf-inject-unreal-tls-single
 description: "IRC 服务端利用：配置注入与重载 · UnrealIRCd 6 / TLS / 单机｜IRC 服务端利用：配置注入与重载 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·利用阶段｜配置注入与重载 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

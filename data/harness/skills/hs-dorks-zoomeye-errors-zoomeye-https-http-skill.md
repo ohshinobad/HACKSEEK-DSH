@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-https-http-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 协议变体｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 协议变体"
 metadata:

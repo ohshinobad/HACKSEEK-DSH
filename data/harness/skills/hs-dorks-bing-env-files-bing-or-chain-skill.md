@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-or-chain-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 同义扩展｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 同义扩展"
 metadata:

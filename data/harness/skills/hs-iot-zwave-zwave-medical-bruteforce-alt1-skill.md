@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-bruteforce-alt1-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 服务爆破"
 metadata:

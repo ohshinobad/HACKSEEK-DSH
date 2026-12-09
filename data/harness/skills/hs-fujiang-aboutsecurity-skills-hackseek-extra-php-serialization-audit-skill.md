@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-serialization-audit-skill
 description: "PHP 序列化与模板类漏洞源码审计｜|"
 metadata:

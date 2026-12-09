@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-chip-debug-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

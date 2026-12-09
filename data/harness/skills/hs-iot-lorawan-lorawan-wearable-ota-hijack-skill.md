@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-ota-hijack-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

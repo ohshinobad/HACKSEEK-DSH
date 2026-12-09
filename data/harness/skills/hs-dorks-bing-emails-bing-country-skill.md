@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-emails-bing-country-skill
 description: "[BING] 邮箱/账号列表（合规红线） —— Bing × 限定国家/地区｜# [BING] 邮箱/账号列表（合规红线） —— Bing × 限定国家/地区"
 metadata:

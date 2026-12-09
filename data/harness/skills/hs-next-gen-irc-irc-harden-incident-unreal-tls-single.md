@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-incident-unreal-tls-single
 description: "IRC 服务加固：应急响应流程 · UnrealIRCd 6 / TLS / 单机｜IRC 服务加固：应急响应流程 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·加固阶段｜应急响应流程 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

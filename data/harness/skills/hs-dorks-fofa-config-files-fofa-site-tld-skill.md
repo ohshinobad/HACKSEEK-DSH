@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-site-tld-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 限定站点/域｜# [FOFA] 配置文件暴露 —— FOFA × 限定站点/域"
 metadata:

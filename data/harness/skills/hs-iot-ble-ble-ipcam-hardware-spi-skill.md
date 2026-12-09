@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-hardware-spi-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × SPI/I2C 总线嗅探"
 metadata:

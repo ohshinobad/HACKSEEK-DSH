@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-strategic-design-skill
 description: "战略设计 (Strategic Design)｜DDD战略设计总览：从上帝视角规划系统，对领域进行分析、划分子域、确定限界上下文和上下文映射，回答'系统如何拆分'的顶层问题。"
 metadata:

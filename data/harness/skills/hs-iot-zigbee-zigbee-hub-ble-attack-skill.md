@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-hub-ble-attack-skill
 description: "[ZIGBEE] 智能家居中枢 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 智能家居中枢 设备 × Zigbee × 蓝牙攻击"
 metadata:

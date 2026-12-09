@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-jshrink-control-flow-skill
 description: "[FERNFLOWER] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 控制流平坦化还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

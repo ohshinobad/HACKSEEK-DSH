@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-mod-dev-skill
 description: "[MATRIX] 全面拟人化 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 全面拟人化 × Matrix × Fabric/Forge Mod 开发"
 metadata:

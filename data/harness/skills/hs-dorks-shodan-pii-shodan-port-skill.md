@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-port-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 端口组合｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 端口组合"
 metadata:

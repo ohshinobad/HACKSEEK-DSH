@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-movement-sim-mod-dev-skill
 description: "[HAWK] 移动模拟 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 移动模拟 × Hawk × Fabric/Forge Mod 开发"
 metadata:

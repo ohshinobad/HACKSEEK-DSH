@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-phase-source-audit-skill
 description: "[WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

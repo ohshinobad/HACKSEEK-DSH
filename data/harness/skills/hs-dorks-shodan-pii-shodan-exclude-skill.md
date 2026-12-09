@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-exclude-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 排除噪声｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 排除噪声"
 metadata:

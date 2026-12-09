@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-plain-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位｜# [RECAF] 字符串加密还原 处理 PLAIN 混淆 —— 密钥/算法定位"
 metadata:

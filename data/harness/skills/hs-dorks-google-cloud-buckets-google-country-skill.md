@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-country-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 限定国家/地区｜# [GOOGLE] 云存储桶枚举 —— Google × 限定国家/地区"
 metadata:

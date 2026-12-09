@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-plc-wireless-sniff-skill
 description: "[RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 无线嗅探｜# [RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 无线嗅探"
 metadata:

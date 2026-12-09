@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-movement-sim-proxy-skill
 description: "[GRIMAC] 移动模拟 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] 移动模拟 × GrimAC × Velocity/BungeeCord"
 metadata:

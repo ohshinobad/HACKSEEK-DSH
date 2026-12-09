@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-packet-level-client-inject-skill
 description: "[HAWK] 数据包级操作 × Hawk × 客户端注入｜# [HAWK] 数据包级操作 × Hawk × 客户端注入"
 metadata:

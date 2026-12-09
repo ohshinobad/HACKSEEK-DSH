@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-bcrypt-trunc-attack
 description: "密码学：bcrypt 截断与成本（攻击）｜密码学：bcrypt 截断与成本（攻击）｜密码学攻击·攻击阶段｜bcrypt 截断与成本 — 攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-edr-bypass-re-references-unhook-techniques
 description: "Unhook / 直接 / 间接 syscall 技术清单｜# Unhook / 直接 / 间接 syscall 技术清单"
 metadata:

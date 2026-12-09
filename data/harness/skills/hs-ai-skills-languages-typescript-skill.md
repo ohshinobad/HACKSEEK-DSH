@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-typescript-skill
 description: "TypeScript编程技能｜当使用TypeScript编程时，分析类型系统，优化代码结构，解决类型安全问题。验证类型设计，构建大型应用，和最佳实践。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-pcap-skill
 description: "[MATRIX] 快速挖/放 × Matrix × 抓包分析｜# [MATRIX] 快速挖/放 × Matrix × 抓包分析"
 metadata:

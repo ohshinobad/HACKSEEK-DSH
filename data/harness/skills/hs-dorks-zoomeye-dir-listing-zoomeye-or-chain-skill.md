@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 同义扩展｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 同义扩展"
 metadata:

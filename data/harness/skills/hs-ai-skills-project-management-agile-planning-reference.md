@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-project-management-agile-planning-reference
 description: "敏捷规划参考文档｜# 敏捷规划参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-number-encrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

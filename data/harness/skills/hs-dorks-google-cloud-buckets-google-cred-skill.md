@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-cred-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 凭据联动｜# [GOOGLE] 云存储桶枚举 —— Google × 凭据联动"
 metadata:

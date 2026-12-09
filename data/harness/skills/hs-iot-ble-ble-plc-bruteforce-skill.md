@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-bruteforce-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

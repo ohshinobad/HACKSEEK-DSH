@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-default-cred-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 默认凭据｜# [COAP] 网络摄像头 设备 × CoAP × 默认凭据"
 metadata:

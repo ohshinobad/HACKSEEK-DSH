@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-movement-sim-client-inject-skill
 description: "[WATCHDOG] 移动模拟 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 移动模拟 × Watchdog (Hypixel) × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-api-validator-forms
 description: "API验证器参数配置表单｜# API验证器参数配置表单"
 metadata:

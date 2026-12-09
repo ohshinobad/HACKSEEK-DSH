@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-phase-client-inject-skill
 description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × 客户端注入"
 metadata:

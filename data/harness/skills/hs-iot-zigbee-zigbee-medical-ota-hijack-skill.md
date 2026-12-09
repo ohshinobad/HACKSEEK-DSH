@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-ota-hijack-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × OTA 升级劫持｜# [ZIGBEE] 医疗设备 设备 × Zigbee × OTA 升级劫持"
 metadata:

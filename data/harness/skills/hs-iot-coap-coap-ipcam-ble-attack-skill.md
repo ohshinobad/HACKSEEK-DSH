@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-ble-attack-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 蓝牙攻击｜# [COAP] 网络摄像头 设备 × CoAP × 蓝牙攻击"
 metadata:

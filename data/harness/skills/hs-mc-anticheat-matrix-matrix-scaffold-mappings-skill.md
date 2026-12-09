@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-scaffold-mappings-skill
 description: "[MATRIX] 自动搭路 × Matrix × MCP/Yarn 映射｜# [MATRIX] 自动搭路 × Matrix × MCP/Yarn 映射"
 metadata:

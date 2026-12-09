@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-networking-policies-forms
 description: "Kubernetes网络策略参数配置表单｜# Kubernetes网络策略参数配置表单"
 metadata:

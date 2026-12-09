@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-proto-reverse-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 协议逆向｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 协议逆向"
 metadata:

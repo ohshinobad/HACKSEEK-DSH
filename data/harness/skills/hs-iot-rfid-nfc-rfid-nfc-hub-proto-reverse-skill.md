@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-hub-proto-reverse-skill
 description: "[RFID-NFC] 智能家居中枢 设备 × RFID/NFC × 协议逆向｜# [RFID-NFC] 智能家居中枢 设备 × RFID/NFC × 协议逆向"
 metadata:

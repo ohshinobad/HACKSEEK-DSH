@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-default-cred-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 默认凭据｜# [BACNET] 车联网 TBox 设备 × BACnet × 默认凭据"
 metadata:

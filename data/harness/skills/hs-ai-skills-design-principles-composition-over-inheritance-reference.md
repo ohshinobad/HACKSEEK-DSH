@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-composition-over-inheritance-reference
 description: "组合优于继承 - 参考实现｜# 组合优于继承 - 参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-quake-360-verify
 description: "OSINT：Quake 测绘（验证）｜OSINT：Quake 测绘（验证）｜开源情报·验证阶段｜Quake 测绘 — 验证"
 metadata:

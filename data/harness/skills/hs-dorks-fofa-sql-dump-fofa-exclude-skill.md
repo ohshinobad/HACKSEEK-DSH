@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-exclude-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 排除噪声｜# [FOFA] SQL 转储直读 —— FOFA × 排除噪声"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-plain-full-restore-skill
 description: "[CFR] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原｜# [CFR] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

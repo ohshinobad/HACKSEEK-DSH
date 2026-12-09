@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-recursive-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 递归展开｜# [BING] 个人信息表格（合规红线） —— Bing × 递归展开"
 metadata:

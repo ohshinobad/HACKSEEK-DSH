@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-04-waf-bypass-skill
 description: "WAF绕过技术｜# WAF绕过技术"
 metadata:

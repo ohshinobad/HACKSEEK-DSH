@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-plain-poison-skill
 description: "[BYTECODE-VIEWER] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

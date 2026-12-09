@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-netblock-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 网段聚焦｜# [SHODAN] 报错页信息泄露 —— Shodan × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-anti-debug-skill
 description: "[BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建｜# [BYTECODE-VIEWER] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-source-audit-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × 反作弊源码审计｜# [MATRIX] KillAura 角度模拟 × Matrix × 反作弊源码审计"
 metadata:

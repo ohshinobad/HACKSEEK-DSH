@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-stream-ciphers
 description: "CTF Crypto - Stream Cipher Attacks｜# CTF Crypto - Stream Cipher Attacks"
 metadata:

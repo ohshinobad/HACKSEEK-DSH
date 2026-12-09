@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-python-prototype-pollution-references-pydash-b
 description: "pydash 路径过滤绕过｜# pydash 路径过滤绕过"
 metadata:

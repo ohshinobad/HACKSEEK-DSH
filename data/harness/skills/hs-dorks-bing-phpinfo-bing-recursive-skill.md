@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-recursive-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 递归展开｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-title-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 标题聚焦｜# [GOOGLE] 配置文件暴露 —— Google × 标题聚焦"
 metadata:

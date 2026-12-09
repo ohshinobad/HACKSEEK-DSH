@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-lang-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 语言本地化｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 语言本地化"
 metadata:

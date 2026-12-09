@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-transaction-management-reference
 description: "数据库事务管理参考文档｜# 数据库事务管理参考文档"
 metadata:

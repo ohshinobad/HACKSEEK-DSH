@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-client-inject-skill
 description: "[MATRIX] 全面拟人化 × Matrix × 客户端注入｜# [MATRIX] 全面拟人化 × Matrix × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-scalability-principle-skill
 description: "可扩展性原则 (Scalability Principle)｜设计系统使其能够通过增加资源来应对负载增长，支持水平和垂直扩展。"
 metadata:

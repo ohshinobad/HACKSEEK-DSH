@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-source-audit-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × 反作弊源码审计｜# [VERUS] 穿墙/幽灵 × Verus × 反作弊源码审计"
 metadata:

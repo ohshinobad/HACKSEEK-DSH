@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-pyc-re
 description: "CTF·逆向：Python 字节码（解法）｜CTF·逆向：Python 字节码（解法）｜CTF实战·解题阶段｜Python 字节码 — 标准解法链"
 metadata:

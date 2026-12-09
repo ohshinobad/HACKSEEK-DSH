@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-web-panel-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × Web 面板渗透"
 metadata:

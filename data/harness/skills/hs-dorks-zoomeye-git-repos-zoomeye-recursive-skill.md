@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-git-repos-zoomeye-recursive-skill
 description: "[ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 递归展开｜# [ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 递归展开"
 metadata:

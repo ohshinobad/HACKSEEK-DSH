@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-proguard-string-decrypt-skill
 description: "[CFR] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [CFR] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-proto-reverse-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 协议逆向｜# [HART] 工控 PLC/SCADA 设备 × HART × 协议逆向"
 metadata:

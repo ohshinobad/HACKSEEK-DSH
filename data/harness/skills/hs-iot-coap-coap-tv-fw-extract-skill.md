@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-fw-extract-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 固件提取｜# [COAP] 智能电视/盒子 设备 × CoAP × 固件提取"
 metadata:

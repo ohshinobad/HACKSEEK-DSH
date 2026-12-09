@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-backup-recovery-skill
 description: "备份与恢复技能｜当处理数据备份时，设计备份策略，实现自动备份，验证数据完整性。管理存储空间，制定恢复计划，和灾难恢复。"
 metadata:

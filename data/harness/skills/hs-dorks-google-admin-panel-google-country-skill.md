@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-country-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 限定国家/地区｜# [GOOGLE] 管理后台入口 —— Google × 限定国家/地区"
 metadata:

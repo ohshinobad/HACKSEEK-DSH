@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fly-proxy-skill
 description: "[VERUS] 飞行/悬浮模拟 × Verus × Velocity/BungeeCord｜# [VERUS] 飞行/悬浮模拟 × Verus × Velocity/BungeeCord"
 metadata:

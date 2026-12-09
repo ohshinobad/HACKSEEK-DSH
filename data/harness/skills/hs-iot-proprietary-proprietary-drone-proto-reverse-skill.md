@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-drone-proto-reverse-skill
 description: "[PROPRIETARY] 无人机 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 无人机 设备 × 私有协议 × 协议逆向"
 metadata:

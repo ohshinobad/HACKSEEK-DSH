@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-persist-win-solanum-plain-single
 description: "IRC 命令通道对抗：Windows 持久化 · Solanum / 明文 / 单机｜IRC 命令通道对抗：Windows 持久化 · Solanum / 明文 / 单机｜IRC攻防·C2对抗阶段｜Windows 持久化 —— Solanum / 明文 / 单机实测"
 metadata:

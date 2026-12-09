@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-ota-hijack-skill
 description: "[BACNET] 路由器 设备 × BACnet × OTA 升级劫持｜# [BACNET] 路由器 设备 × BACnet × OTA 升级劫持"
 metadata:

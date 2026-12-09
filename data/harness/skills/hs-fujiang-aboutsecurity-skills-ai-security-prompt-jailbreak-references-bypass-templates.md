@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-prompt-jailbreak-references-bypass-templates
 description: "绕过案例与 Prompt 模板｜# 绕过案例与 Prompt 模板"
 metadata:

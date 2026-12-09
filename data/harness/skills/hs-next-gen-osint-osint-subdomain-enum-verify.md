@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-subdomain-enum-verify
 description: "OSINT：子域名枚举（验证）｜OSINT：子域名枚举（验证）｜开源情报·验证阶段｜子域名枚举 — 验证"
 metadata:

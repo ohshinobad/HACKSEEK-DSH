@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-pcap-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × 抓包分析｜# [INTAVE] 穿墙/幽灵 × Intave × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-bruteforce-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 服务爆破"
 metadata:

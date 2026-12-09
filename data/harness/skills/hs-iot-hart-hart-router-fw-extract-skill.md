@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-fw-extract-skill
 description: "[HART] 路由器 设备 × HART × 固件提取｜# [HART] 路由器 设备 × HART × 固件提取"
 metadata:

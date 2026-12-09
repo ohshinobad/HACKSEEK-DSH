@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-api-docs-shodan-filetype-skill
 description: "[SHODAN] API 文档（可测未授权接口） —— Shodan × 文件类型组合｜# [SHODAN] API 文档（可测未授权接口） —— Shodan × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-serialization-audit-references-serializat
 description: "Java 序列化类漏洞审计模式参考｜# Java 序列化类漏洞审计模式参考"
 metadata:

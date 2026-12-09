@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-humanization-pcap-skill
 description: "[POLAR] 全面拟人化 × Polar × 抓包分析｜# [POLAR] 全面拟人化 × Polar × 抓包分析"
 metadata:

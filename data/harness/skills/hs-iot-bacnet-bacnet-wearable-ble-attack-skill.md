@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-ble-attack-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 蓝牙攻击｜# [BACNET] 可穿戴设备 设备 × BACnet × 蓝牙攻击"
 metadata:

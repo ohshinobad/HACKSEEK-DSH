@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-date-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 时间窗口｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 时间窗口"
 metadata:

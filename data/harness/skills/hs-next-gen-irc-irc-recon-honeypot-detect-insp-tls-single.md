@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-honeypot-detect-insp-tls-single
 description: "IRC 协议与资产侦察：蜜罐与诱饵识别 · InspIRCd 3 / TLS / 单机｜IRC 协议与资产侦察：蜜罐与诱饵识别 · InspIRCd 3 / TLS / 单机｜IRC攻防·侦察阶段｜蜜罐与诱饵识别 —— InspIRCd 3 / TLS / 单机实测"
 metadata:

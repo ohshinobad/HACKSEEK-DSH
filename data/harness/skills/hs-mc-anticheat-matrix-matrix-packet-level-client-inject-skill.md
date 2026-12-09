@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-client-inject-skill
 description: "[MATRIX] 数据包级操作 × Matrix × 客户端注入｜# [MATRIX] 数据包级操作 × Matrix × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-packet-level-pcap-skill
 description: "[VULCAN] 数据包级操作 × Vulcan × 抓包分析｜# [VULCAN] 数据包级操作 × Vulcan × 抓包分析"
 metadata:

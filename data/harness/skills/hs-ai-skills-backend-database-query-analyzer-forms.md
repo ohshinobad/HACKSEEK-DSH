@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-database-query-analyzer-forms
 description: "数据库查询分析器参数配置表单｜# 数据库查询分析器参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-client-inject-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

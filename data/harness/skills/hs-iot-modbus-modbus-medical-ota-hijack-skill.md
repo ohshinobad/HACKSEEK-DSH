@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-ota-hijack-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × OTA 升级劫持｜# [MODBUS] 医疗设备 设备 × Modbus TCP × OTA 升级劫持"
 metadata:

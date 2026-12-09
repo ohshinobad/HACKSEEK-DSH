@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-apk-flag
 description: "CTF·逆向：APK 找 flag（解法）｜CTF·逆向：APK 找 flag（解法）｜CTF实战·解题阶段｜APK 找 flag — 标准解法链"
 metadata:

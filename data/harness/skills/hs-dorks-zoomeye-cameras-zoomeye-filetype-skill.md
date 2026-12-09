@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-filetype-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 文件类型组合"
 metadata:

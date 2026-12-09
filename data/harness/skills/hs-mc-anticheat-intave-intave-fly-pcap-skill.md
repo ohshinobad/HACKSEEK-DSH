@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fly-pcap-skill
 description: "[INTAVE] 飞行/悬浮模拟 × Intave × 抓包分析｜# [INTAVE] 飞行/悬浮模拟 × Intave × 抓包分析"
 metadata:

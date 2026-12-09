@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-cloud-api-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × 云端 API 滥用｜# [COAP] 打印机/NAS 设备 × CoAP × 云端 API 滥用"
 metadata:

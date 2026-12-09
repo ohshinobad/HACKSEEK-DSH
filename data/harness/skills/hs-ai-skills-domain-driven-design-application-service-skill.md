@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-application-service-skill
 description: "应用服务 (Application Service)｜应用层的服务，负责用例编排、事务管理和协调领域对象，不包含业务逻辑。"
 metadata:

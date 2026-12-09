@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-regex-tester-reference
 description: "Regex 测试器技术参考｜# Regex 测试器技术参考"
 metadata:

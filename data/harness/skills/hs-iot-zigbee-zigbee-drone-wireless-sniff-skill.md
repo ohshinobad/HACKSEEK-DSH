@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-wireless-sniff-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 无线嗅探｜# [ZIGBEE] 无人机 设备 × Zigbee × 无线嗅探"
 metadata:

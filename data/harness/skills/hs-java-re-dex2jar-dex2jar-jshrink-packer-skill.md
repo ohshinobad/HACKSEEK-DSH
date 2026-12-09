@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-jshrink-packer-skill
 description: "[DEX2JAR] 加壳/自解密 JAR 处理 处理 JSHRINK 混淆 —— 网络协议还原｜# [DEX2JAR] 加壳/自解密 JAR 处理 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

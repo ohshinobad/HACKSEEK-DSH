@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-proguard-rename-recover-skill
 description: "[PROCYON] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试｜# [PROCYON] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

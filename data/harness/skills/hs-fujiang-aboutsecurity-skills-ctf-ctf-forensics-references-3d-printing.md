@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-3d-printing
 description: "CTF Forensics - 3D Printing / CAD File Forensics｜# CTF Forensics - 3D Printing / CAD File Forensics"
 metadata:

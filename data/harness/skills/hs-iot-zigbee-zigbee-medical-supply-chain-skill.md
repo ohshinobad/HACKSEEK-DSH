@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-supply-chain-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 医疗设备 设备 × Zigbee × 供应链固件后门"
 metadata:

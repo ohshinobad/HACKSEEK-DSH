@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-web-panel-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-scaffold-client-inject-skill
 description: "[POLAR] 自动搭路 × Polar × 客户端注入｜# [POLAR] 自动搭路 × Polar × 客户端注入"
 metadata:

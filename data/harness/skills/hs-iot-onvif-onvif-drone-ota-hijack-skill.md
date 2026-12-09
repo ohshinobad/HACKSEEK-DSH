@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-ota-hijack-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × OTA 升级劫持｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × OTA 升级劫持"
 metadata:

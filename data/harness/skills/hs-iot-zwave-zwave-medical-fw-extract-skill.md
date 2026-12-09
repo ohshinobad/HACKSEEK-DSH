@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-fw-extract-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 固件提取｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 固件提取"
 metadata:

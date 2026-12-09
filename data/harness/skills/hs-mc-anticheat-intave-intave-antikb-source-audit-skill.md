@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-antikb-source-audit-skill
 description: "[INTAVE] 击退规避 × Intave × 反作弊源码审计｜# [INTAVE] 击退规避 × Intave × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-bruteforce-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

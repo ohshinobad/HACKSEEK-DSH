@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-reverse-references-unpacking-obfuscati
 description: "Unpacking and Obfuscation｜# Unpacking and Obfuscation"
 metadata:

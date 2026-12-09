@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-file-upload-skill
 description: "文件上传处理技能｜当处理文件上传功能时，分析上传策略，优化文件处理性能，解决文件安全问题。验证上传架构，设计文件管理，和最佳实践。"
 metadata:

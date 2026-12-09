@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-allatori-string-decrypt-skill
 description: "[KRAKATAU] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [KRAKATAU] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

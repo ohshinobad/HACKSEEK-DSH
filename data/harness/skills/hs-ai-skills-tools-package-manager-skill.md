@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-package-manager-skill
 description: "包管理器技能｜当管理软件包、处理依赖关系、版本控制、包发布或自动化包管理时，提供完整的包管理和依赖解决方案。"
 metadata:

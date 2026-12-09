@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-sensor-gw-proto-reverse-skill
 description: "[S7] 传感器网关 设备 × Siemens S7 × 协议逆向｜# [S7] 传感器网关 设备 × Siemens S7 × 协议逆向"
 metadata:

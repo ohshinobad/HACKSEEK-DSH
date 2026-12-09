@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-hub-ble-attack-skill
 description: "[PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 蓝牙攻击"
 metadata:

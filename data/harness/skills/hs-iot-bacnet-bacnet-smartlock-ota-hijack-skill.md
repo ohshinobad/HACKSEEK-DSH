@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-ota-hijack-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × OTA 升级劫持｜# [BACNET] 智能门锁 设备 × BACnet × OTA 升级劫持"
 metadata:

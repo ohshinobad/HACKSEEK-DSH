@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-chip-debug-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 芯片级调试接口｜# [BACNET] 智能门锁 设备 × BACnet × 芯片级调试接口"
 metadata:

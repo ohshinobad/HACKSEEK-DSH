@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-autoclicker-pcap-skill
 description: "[NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

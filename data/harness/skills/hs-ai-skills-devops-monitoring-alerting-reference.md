@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-monitoring-alerting-reference
 description: "监控告警参考文档｜# 监控告警参考文档"
 metadata:

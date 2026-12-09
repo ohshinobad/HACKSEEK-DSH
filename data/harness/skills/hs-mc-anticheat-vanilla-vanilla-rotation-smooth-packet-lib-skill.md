@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-packet-lib-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 平滑转向 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

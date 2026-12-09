@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-docker-compose-forms
 description: "Docker Compose配置器参数配置表单｜# Docker Compose配置器参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-string-decrypt-skill
 description: "[BYTECODE-VIEWER] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [BYTECODE-VIEWER] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

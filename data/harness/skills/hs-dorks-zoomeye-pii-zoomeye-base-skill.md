@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-pii-zoomeye-base-skill
 description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 基础查询｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 基础查询"
 metadata:

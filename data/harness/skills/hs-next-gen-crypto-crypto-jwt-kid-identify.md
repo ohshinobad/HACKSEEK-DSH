@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-jwt-kid-identify
 description: "密码学：JWT kid 注入（识别）｜密码学：JWT kid 注入（识别）｜密码学攻击·识别阶段｜JWT kid 注入 — 识别"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-terraform-tactics-references-attack-techniques
 description: "Terraform 攻击技术详解｜# Terraform 攻击技术详解"
 metadata:

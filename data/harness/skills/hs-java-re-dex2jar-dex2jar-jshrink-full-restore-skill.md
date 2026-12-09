@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-jshrink-full-restore-skill
 description: "[DEX2JAR] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [DEX2JAR] 完整源码工程重建 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

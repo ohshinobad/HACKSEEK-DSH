@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-yguard-control-flow-skill
 description: "[BYTECODE-VIEWER] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

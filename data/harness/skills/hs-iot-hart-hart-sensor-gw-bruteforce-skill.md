@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-bruteforce-skill
 description: "[HART] 传感器网关 设备 × HART × 服务爆破｜# [HART] 传感器网关 设备 × HART × 服务爆破"
 metadata:

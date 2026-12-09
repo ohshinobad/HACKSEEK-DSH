@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-otp-weak-variant
 description: "CTF·密码学：OTP 弱实现（变体）｜CTF·密码学：OTP 弱实现（变体）｜CTF实战·变体阶段｜OTP 弱实现 — 变体与进阶"
 metadata:

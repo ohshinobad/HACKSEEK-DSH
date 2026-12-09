@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-vehicle-cloud-api-skill
 description: "[LORAWAN] 车联网 TBox 设备 × LoRaWAN × 云端 API 滥用｜# [LORAWAN] 车联网 TBox 设备 × LoRaWAN × 云端 API 滥用"
 metadata:

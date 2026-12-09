@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-factory-pattern-skill
 description: "工厂模式 (Factory Pattern)｜使用工厂创建对象而不指定具体类。通过定义创建接口，让子类决定实例化哪个类，实现对象创建与使用的解耦。"
 metadata:

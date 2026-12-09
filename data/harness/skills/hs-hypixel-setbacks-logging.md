@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-setbacks-logging
 description: "Setback 处理：采样、回放与指标看板，含判定模型、对照实验与误报控制。"
 metadata:

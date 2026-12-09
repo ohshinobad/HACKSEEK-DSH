@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-bruteforce-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 服务爆破｜# [COAP] 可穿戴设备 设备 × CoAP × 服务爆破"
 metadata:

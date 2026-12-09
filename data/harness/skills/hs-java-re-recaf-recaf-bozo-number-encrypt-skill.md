@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-number-encrypt-skill
 description: "[RECAF] 数字常量混淆 处理 BOZO 混淆 —— 动态调试｜# [RECAF] 数字常量混淆 处理 BOZO 混淆 —— 动态调试"
 metadata:

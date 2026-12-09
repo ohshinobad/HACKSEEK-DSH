@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-phpinfo-shodan-dev-stage-skill
 description: "[SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 开发环境｜# [SHODAN] phpinfo（环境/路径/密钥泄露） —— Shodan × 开发环境"
 metadata:

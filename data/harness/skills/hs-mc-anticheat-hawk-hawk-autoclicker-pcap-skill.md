@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-pcap-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × 抓包分析｜# [HAWK] AutoClicker 随机化 × Hawk × 抓包分析"
 metadata:

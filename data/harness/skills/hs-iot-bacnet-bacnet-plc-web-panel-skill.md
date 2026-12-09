@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-web-panel-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × Web 面板渗透｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × Web 面板渗透"
 metadata:

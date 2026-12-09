@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-filetype-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 文件类型组合｜# [FOFA] 管理后台入口 —— FOFA × 文件类型组合"
 metadata:

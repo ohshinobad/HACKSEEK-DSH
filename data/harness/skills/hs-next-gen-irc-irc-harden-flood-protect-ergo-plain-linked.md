@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-flood-protect-ergo-plain-linked
 description: "IRC 服务加固：洪水与连接限制 · Ergo (soju) / 明文 / 多服务器链路｜IRC 服务加固：洪水与连接限制 · Ergo (soju) / 明文 / 多服务器链路｜IRC攻防·加固阶段｜洪水与连接限制 —— Ergo (soju) / 明文 / 多服务器链路实测"
 metadata:

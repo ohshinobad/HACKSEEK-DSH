@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-regex-tester-skill
 description: "正则表达式测试器技能｜当测试正则表达式、验证模式、调试正则表达式问题或优化正则表达式性能时，在生产环境使用前测试正则表达式。"
 metadata:

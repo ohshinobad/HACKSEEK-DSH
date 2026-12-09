@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-jailbreak-detect-bypass-attack
 description: "iOS：越狱检测绕过（利用）｜iOS：越狱检测绕过（利用）｜移动安全·攻击阶段｜越狱检测绕过 — 利用阶段实操手册"
 metadata:

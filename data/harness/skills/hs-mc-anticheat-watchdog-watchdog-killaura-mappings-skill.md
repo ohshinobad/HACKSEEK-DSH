@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-killaura-mappings-skill
 description: "[WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] KillAura 角度模拟 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

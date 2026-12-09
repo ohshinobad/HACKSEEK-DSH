@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-wireless-sniff-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × 无线嗅探｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × 无线嗅探"
 metadata:

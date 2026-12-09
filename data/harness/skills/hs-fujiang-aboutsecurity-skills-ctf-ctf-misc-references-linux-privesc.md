@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-linux-privesc
 description: "Linux Privilege Escalation and Service Exploitation｜# Linux Privilege Escalation and Service Exploitation"
 metadata:

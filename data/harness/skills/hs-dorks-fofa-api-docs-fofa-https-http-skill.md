@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-api-docs-fofa-https-http-skill
 description: "[FOFA] API 文档（可测未授权接口） —— FOFA × 协议变体｜# [FOFA] API 文档（可测未授权接口） —— FOFA × 协议变体"
 metadata:

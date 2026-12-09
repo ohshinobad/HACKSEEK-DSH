@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-humanization-pcap-skill
 description: "[NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] 全面拟人化 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

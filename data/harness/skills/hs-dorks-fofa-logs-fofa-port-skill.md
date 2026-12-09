@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-port-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 端口组合｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 端口组合"
 metadata:

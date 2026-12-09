@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-date-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 时间窗口｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 时间窗口"
 metadata:

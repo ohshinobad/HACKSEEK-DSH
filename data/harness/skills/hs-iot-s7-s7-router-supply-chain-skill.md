@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-router-supply-chain-skill
 description: "[S7] 路由器 设备 × Siemens S7 × 供应链固件后门｜# [S7] 路由器 设备 × Siemens S7 × 供应链固件后门"
 metadata:

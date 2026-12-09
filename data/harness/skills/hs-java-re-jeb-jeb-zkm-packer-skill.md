@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-zkm-packer-skill
 description: "[JEB] 加壳/自解密 JAR 处理 处理 ZKM 混淆 —— Java Agent Hook｜# [JEB] 加壳/自解密 JAR 处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

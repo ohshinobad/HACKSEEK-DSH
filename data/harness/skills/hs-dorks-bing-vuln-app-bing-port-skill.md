@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-vuln-app-bing-port-skill
 description: "[BING] 已知漏洞版本应用（对版本号打） —— Bing × 端口组合｜# [BING] 已知漏洞版本应用（对版本号打） —— Bing × 端口组合"
 metadata:

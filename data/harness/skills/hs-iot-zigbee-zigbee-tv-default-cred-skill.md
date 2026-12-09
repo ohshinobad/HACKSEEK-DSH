@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-default-cred-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-exclude-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 排除噪声｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 排除噪声"
 metadata:

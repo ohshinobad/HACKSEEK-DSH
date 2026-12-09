@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-hardware-spi-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

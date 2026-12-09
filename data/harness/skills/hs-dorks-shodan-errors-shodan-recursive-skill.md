@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-recursive-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 递归展开｜# [SHODAN] 报错页信息泄露 —— Shodan × 递归展开"
 metadata:

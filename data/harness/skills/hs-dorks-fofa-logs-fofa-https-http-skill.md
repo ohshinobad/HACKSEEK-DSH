@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-https-http-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 协议变体｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 协议变体"
 metadata:

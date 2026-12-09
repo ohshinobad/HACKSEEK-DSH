@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fastblock-pcap-skill
 description: "[VANILLA] 快速挖/放 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 快速挖/放 × Vanilla 服务端 × 抓包分析"
 metadata:

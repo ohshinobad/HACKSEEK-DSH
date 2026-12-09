@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-package-manager-forms
 description: "包管理器参数配置表单｜# 包管理器参数配置表单"
 metadata:

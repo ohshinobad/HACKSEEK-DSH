@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-humanization-packet-lib-skill
 description: "[GRIMAC] 全面拟人化 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 全面拟人化 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

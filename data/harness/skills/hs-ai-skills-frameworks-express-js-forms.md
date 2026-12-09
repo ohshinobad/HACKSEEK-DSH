@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-express-js-forms
 description: "Express.js服务参数配置表单｜# Express.js服务参数配置表单"
 metadata:

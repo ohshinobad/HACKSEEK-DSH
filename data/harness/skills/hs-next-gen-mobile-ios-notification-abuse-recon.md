@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-notification-abuse-recon
 description: "iOS：通知与隐私面（侦察）｜iOS：通知与隐私面（侦察）｜移动安全·侦察阶段｜通知与隐私面 — 侦察阶段实操手册"
 metadata:

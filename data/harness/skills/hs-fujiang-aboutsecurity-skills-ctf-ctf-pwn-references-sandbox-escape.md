@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-sandbox-escape
 description: "CTF Pwn - Sandbox Escape and Restricted Environments｜# CTF Pwn - Sandbox Escape and Restricted Environments"
 metadata:

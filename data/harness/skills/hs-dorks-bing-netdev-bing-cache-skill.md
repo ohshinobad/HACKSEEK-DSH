@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-cache-skill
 description: "[BING] 网络设备管理面 —— Bing × 缓存视角｜# [BING] 网络设备管理面 —— Bing × 缓存视角"
 metadata:

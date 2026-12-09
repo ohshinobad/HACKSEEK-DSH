@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-cves
 description: "CTF Web - CVEs & Browser Vulnerabilities｜# CTF Web - CVEs & Browser Vulnerabilities"
 metadata:

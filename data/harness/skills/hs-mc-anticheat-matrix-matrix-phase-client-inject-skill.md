@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-client-inject-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × 客户端注入｜# [MATRIX] 穿墙/幽灵 × Matrix × 客户端注入"
 metadata:

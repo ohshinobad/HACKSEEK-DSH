@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-bruteforce-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

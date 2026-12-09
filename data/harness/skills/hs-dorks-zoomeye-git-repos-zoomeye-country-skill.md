@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-git-repos-zoomeye-country-skill
 description: "[ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] Git 仓库暴露（可还原源码） —— ZoomEye × 限定国家/地区"
 metadata:

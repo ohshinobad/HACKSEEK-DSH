@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-reach-mappings-skill
 description: "[POLAR] 攻击距离建模 × Polar × MCP/Yarn 映射｜# [POLAR] 攻击距离建模 × Polar × MCP/Yarn 映射"
 metadata:

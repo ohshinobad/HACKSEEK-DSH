@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-timer-client-inject-skill
 description: "[NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

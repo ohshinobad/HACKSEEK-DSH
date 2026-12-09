@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-distributed-consistency-forms
 description: "表单和检查清单｜# 表单和检查清单"
 metadata:

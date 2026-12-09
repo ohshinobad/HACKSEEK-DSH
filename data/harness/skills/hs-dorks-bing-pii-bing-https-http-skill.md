@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-https-http-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 协议变体｜# [BING] 个人信息表格（合规红线） —— Bing × 协议变体"
 metadata:

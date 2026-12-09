@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-screenshot-skill
 description: "[BING] 管理后台入口 —— Bing × 截图筛选｜# [BING] 管理后台入口 —— Bing × 截图筛选"
 metadata:

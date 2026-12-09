@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-antikb-source-audit-skill
 description: "[CUSTOM] 击退规避 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 击退规避 × 自研反作弊 × 反作弊源码审计"
 metadata:

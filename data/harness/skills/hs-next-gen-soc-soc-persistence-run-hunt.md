@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-persistence-run-hunt
 description: "蓝队狩猎：Run 键持久化（狩猎）｜蓝队狩猎：Run 键持久化（狩猎）｜蓝队检测·威胁狩猎阶段｜Run 键持久化 — 威胁狩猎"
 metadata:

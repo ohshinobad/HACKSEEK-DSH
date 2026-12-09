@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-fw-analyze-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 固件分析｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 固件分析"
 metadata:

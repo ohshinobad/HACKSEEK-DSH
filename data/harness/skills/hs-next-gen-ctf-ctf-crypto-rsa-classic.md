@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-rsa-classic
 description: "CTF·密码学：RSA 基础题（解法）｜CTF·密码学：RSA 基础题（解法）｜CTF实战·解题阶段｜RSA 基础题 — 标准解法链"
 metadata:

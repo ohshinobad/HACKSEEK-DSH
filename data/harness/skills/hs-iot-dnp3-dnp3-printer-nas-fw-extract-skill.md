@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-printer-nas-fw-extract-skill
 description: "[DNP3] 打印机/NAS 设备 × DNP3 × 固件提取｜# [DNP3] 打印机/NAS 设备 × DNP3 × 固件提取"
 metadata:

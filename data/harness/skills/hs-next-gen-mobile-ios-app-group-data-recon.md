@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-app-group-data-recon
 description: "iOS：App Group 数据越界（侦察）｜iOS：App Group 数据越界（侦察）｜移动安全·侦察阶段｜App Group 数据越界 — 侦察阶段实操手册"
 metadata:

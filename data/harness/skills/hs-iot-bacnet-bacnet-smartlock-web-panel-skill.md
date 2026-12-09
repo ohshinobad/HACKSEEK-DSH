@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-web-panel-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × Web 面板渗透｜# [BACNET] 智能门锁 设备 × BACnet × Web 面板渗透"
 metadata:

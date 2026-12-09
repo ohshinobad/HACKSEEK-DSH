@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-chip-debug-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

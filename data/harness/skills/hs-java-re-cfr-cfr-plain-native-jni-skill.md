@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-plain-native-jni-skill
 description: "[CFR] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试｜# [CFR] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试"
 metadata:

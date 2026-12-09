@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-15-code-audit-skill
 description: "代码审计｜# 代码审计"
 metadata:

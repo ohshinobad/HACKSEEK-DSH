@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-pcap-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × 抓包分析｜# [VERUS] 穿墙/幽灵 × Verus × 抓包分析"
 metadata:

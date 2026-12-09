@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-screenshot-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 截图筛选｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 截图筛选"
 metadata:

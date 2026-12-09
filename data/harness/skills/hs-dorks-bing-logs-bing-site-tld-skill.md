@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-site-tld-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 限定站点/域｜# [BING] 日志泄露（含敏感行） —— Bing × 限定站点/域"
 metadata:

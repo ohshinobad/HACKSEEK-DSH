@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-sudo-lateral-check
 description: "Linux 提权：sudo 通配/别提权（检测）｜Linux 提权：sudo 通配/别提权（检测）｜特权提升·检测阶段｜sudo 通配/别提权 — 检测面"
 metadata:

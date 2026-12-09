@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-proto-reverse-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 协议逆向｜# [COAP] 车联网 TBox 设备 × CoAP × 协议逆向"
 metadata:

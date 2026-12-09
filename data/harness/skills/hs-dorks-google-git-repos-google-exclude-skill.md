@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-git-repos-google-exclude-skill
 description: "[GOOGLE] Git 仓库暴露（可还原源码） —— Google × 排除噪声｜# [GOOGLE] Git 仓库暴露（可还原源码） —— Google × 排除噪声"
 metadata:

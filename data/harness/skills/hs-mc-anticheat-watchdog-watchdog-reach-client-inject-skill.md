@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-reach-client-inject-skill
 description: "[WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × 客户端注入"
 metadata:

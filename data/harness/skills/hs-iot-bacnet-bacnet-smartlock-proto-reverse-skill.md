@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-proto-reverse-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 协议逆向｜# [BACNET] 智能门锁 设备 × BACnet × 协议逆向"
 metadata:

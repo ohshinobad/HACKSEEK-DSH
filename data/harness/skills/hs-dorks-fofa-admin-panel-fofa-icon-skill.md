@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-icon-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 图标指纹｜# [FOFA] 管理后台入口 —— FOFA × 图标指纹"
 metadata:

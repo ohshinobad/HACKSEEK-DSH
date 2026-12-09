@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-kernel-escape-recon
 description: "沙箱与取证：内核漏洞容器逃逸（侦察）｜沙箱与取证：内核漏洞容器逃逸（侦察）｜沙箱与取证·侦察阶段｜内核漏洞容器逃逸 — 侦察"
 metadata:

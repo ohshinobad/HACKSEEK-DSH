@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-screenshot-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 截图筛选｜# [SHODAN] 报错页信息泄露 —— Shodan × 截图筛选"
 metadata:

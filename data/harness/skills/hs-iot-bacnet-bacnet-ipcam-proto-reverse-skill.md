@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-proto-reverse-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 协议逆向｜# [BACNET] 网络摄像头 设备 × BACnet × 协议逆向"
 metadata:

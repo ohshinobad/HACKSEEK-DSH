@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-k8s-network-recon-references-network-attacks
 description: "K8s 集群网络攻击技术｜# K8s 集群网络攻击技术"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-state-pattern-forms
 description: "状态模式应用规划表单｜# 状态模式应用规划表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-country-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 限定国家/地区"
 metadata:

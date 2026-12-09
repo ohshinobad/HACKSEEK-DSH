@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-iterator-pattern-forms
 description: "Iterator Pattern - 诊断与规划表｜# Iterator Pattern - 诊断与规划表"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-dasho-number-encrypt-skill
 description: "[FERNFLOWER] 数字常量混淆 处理 DASHO 混淆 —— Patch 修改｜# [FERNFLOWER] 数字常量混淆 处理 DASHO 混淆 —— Patch 修改"
 metadata:

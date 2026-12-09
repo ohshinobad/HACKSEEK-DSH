@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-speed-packet-lib-skill
 description: "[VANILLA] 速度控制 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 速度控制 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

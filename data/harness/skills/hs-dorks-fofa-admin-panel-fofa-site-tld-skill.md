@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-site-tld-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 限定站点/域｜# [FOFA] 管理后台入口 —— FOFA × 限定站点/域"
 metadata:

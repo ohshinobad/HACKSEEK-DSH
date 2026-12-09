@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-cache-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 缓存视角｜# [GOOGLE] 摄像头实时画面 —— Google × 缓存视角"
 metadata:

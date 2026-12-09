@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 开发环境｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 开发环境"
 metadata:

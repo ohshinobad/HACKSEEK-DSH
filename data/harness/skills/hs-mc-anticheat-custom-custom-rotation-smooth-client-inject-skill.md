@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-rotation-smooth-client-inject-skill
 description: "[CUSTOM] 平滑转向 × 自研反作弊 × 客户端注入｜# [CUSTOM] 平滑转向 × 自研反作弊 × 客户端注入"
 metadata:

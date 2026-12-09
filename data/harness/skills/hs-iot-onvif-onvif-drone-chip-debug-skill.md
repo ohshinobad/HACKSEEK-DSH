@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-chip-debug-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × 芯片级调试接口｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × 芯片级调试接口"
 metadata:

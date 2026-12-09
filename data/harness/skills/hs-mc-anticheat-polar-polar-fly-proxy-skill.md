@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fly-proxy-skill
 description: "[POLAR] 飞行/悬浮模拟 × Polar × Velocity/BungeeCord｜# [POLAR] 飞行/悬浮模拟 × Polar × Velocity/BungeeCord"
 metadata:

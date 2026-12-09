@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-title-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 标题聚焦｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 标题聚焦"
 metadata:

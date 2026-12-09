@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-medical-hardware-spi-skill
 description: "[S7] 医疗设备 设备 × Siemens S7 × SPI/I2C 总线嗅探｜# [S7] 医疗设备 设备 × Siemens S7 × SPI/I2C 总线嗅探"
 metadata:

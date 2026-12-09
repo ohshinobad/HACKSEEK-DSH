@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-sensor-gw-chip-debug-skill
 description: "[ZIGBEE] 传感器网关 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 传感器网关 设备 × Zigbee × 芯片级调试接口"
 metadata:

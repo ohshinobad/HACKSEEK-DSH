@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-phase-testing
 description: "Phase 穿墙：基线、变体与回归，含判定模型、对照实验与误报控制。"
 metadata:

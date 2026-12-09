@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-cache-skill
 description: "[BING] 云存储桶枚举 —— Bing × 缓存视角｜# [BING] 云存储桶枚举 —— Bing × 缓存视角"
 metadata:

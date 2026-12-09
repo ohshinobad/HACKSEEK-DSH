@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-smoke-control-flow-skill
 description: "[RECAF] 控制流平坦化还原 处理 SMOKE 混淆 —— 网络协议还原｜# [RECAF] 控制流平坦化还原 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

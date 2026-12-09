@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-tv-bruteforce-skill
 description: "[BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 智能电视/盒子 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

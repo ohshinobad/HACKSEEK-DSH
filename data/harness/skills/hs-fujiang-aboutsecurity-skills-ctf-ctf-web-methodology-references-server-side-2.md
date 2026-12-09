@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-server-side-2
 description: "CTF Web - XXE, XML Injection, Command Injection, GraphQL｜# CTF Web - XXE, XML Injection, Command Injection, GraphQL"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-autoclicker-packet-lib-skill
 description: "[NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents｜# [NOCHEATPLUS] AutoClicker 随机化 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents"
 metadata:

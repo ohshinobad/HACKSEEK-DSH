@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-killaura-mod-dev-skill
 description: "[AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发｜# [AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发"
 metadata:

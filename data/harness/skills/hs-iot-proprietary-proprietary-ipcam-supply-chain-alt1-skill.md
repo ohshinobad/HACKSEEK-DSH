@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-ipcam-supply-chain-alt1-skill
 description: "[PROPRIETARY] 网络摄像头 设备 × 私有协议 × 供应链固件后门｜# [PROPRIETARY] 网络摄像头 设备 × 私有协议 × 供应链固件后门"
 metadata:

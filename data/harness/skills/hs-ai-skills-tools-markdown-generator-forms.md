@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-markdown-generator-forms
 description: "Markdown生成器参数配置表单｜# Markdown生成器参数配置表单"
 metadata:

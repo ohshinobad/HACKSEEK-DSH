@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-default-cred-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

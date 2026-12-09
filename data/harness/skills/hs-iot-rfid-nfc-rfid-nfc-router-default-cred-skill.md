@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-router-default-cred-skill
 description: "[RFID-NFC] 路由器 设备 × RFID/NFC × 默认凭据｜# [RFID-NFC] 路由器 设备 × RFID/NFC × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-pii-bing-site-tld-skill
 description: "[BING] 个人信息表格（合规红线） —— Bing × 限定站点/域｜# [BING] 个人信息表格（合规红线） —— Bing × 限定站点/域"
 metadata:

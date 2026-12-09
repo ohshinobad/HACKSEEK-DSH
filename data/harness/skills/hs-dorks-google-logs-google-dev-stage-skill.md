@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-dev-stage-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 开发环境｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 开发环境"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-segmentation-solanum-plain-single
 description: "IRC 服务加固：网络分段 · Solanum / 明文 / 单机｜IRC 服务加固：网络分段 · Solanum / 明文 / 单机｜IRC攻防·加固阶段｜网络分段 —— Solanum / 明文 / 单机实测"
 metadata:

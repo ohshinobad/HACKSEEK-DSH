@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-reverse-references-anti-detection-bypas
 description: "Root / 越狱 / 反调试 / SSL Pinning 绕过｜# Root / 越狱 / 反调试 / SSL Pinning 绕过"
 metadata:

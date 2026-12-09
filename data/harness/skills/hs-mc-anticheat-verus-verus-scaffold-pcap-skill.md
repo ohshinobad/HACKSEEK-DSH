@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-scaffold-pcap-skill
 description: "[VERUS] 自动搭路 × Verus × 抓包分析｜# [VERUS] 自动搭路 × Verus × 抓包分析"
 metadata:

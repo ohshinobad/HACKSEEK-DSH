@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-xss-methodology-references-csp-bypass-and-dom-
 description: "CSP 绕过与 DOM XSS 深入技术｜# CSP 绕过与 DOM XSS 深入技术"
 metadata:

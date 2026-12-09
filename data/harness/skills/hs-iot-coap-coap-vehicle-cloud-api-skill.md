@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-cloud-api-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 云端 API 滥用｜# [COAP] 车联网 TBox 设备 × CoAP × 云端 API 滥用"
 metadata:

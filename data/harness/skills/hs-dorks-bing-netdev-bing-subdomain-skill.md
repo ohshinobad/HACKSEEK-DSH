@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-subdomain-skill
 description: "[BING] 网络设备管理面 —— Bing × 子域变体｜# [BING] 网络设备管理面 —— Bing × 子域变体"
 metadata:

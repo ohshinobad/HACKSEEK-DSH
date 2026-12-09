@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-metadata-exif-verify
 description: "OSINT：文档元数据（验证）｜OSINT：文档元数据（验证）｜开源情报·验证阶段｜文档元数据 — 验证"
 metadata:

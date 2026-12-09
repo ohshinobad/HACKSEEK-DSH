@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-router-web-panel-skill
 description: "[BLE] 路由器 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 路由器 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

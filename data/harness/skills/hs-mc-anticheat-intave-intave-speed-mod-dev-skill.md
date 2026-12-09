@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-mod-dev-skill
 description: "[INTAVE] 速度控制 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 速度控制 × Intave × Fabric/Forge Mod 开发"
 metadata:

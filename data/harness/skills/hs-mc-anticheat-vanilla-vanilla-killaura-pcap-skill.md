@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-killaura-pcap-skill
 description: "[VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 抓包分析｜# [VANILLA] KillAura 角度模拟 × Vanilla 服务端 × 抓包分析"
 metadata:

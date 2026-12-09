@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-router-cloud-api-skill
 description: "[NB-IOT] 路由器 设备 × NB-IoT × 云端 API 滥用｜# [NB-IOT] 路由器 设备 × NB-IoT × 云端 API 滥用"
 metadata:

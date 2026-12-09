@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-env-validator-reference
 description: "环境变量验证器参考文档｜# 环境变量验证器参考文档"
 metadata:

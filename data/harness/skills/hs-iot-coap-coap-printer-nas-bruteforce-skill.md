@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-bruteforce-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × 服务爆破｜# [COAP] 打印机/NAS 设备 × CoAP × 服务爆破"
 metadata:

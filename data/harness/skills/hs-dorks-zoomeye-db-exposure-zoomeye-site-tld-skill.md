@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 限定站点/域"
 metadata:

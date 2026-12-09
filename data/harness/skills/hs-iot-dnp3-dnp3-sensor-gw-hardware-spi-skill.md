@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-sensor-gw-hardware-spi-skill
 description: "[DNP3] 传感器网关 设备 × DNP3 × SPI/I2C 总线嗅探｜# [DNP3] 传感器网关 设备 × DNP3 × SPI/I2C 总线嗅探"
 metadata:

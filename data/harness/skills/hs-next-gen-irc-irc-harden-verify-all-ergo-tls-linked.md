@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-verify-all-ergo-tls-linked
 description: "IRC 服务加固：加固后回归验证 · Ergo (soju) / TLS / 多服务器链路｜IRC 服务加固：加固后回归验证 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·加固阶段｜加固后回归验证 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

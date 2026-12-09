@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-router-firmware-harden
 description: "无线：路由器固件分析（加固）｜无线：路由器固件分析（加固）｜无线与网络·加固阶段｜路由器固件分析 — 加固手册"
 metadata:

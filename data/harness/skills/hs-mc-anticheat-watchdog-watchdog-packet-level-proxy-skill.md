@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-packet-level-proxy-skill
 description: "[WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

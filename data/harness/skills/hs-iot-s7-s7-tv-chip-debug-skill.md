@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-tv-chip-debug-skill
 description: "[S7] 智能电视/盒子 设备 × Siemens S7 × 芯片级调试接口｜# [S7] 智能电视/盒子 设备 × Siemens S7 × 芯片级调试接口"
 metadata:

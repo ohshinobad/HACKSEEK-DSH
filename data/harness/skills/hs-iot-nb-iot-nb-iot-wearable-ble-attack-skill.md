@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-wearable-ble-attack-skill
 description: "[NB-IOT] 可穿戴设备 设备 × NB-IoT × 蓝牙攻击｜# [NB-IOT] 可穿戴设备 设备 × NB-IoT × 蓝牙攻击"
 metadata:

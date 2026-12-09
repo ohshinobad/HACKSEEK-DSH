@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-hub-web-panel-alt1-skill
 description: "[BACNET] 智能家居中枢 设备 × BACnet × Web 面板渗透｜# [BACNET] 智能家居中枢 设备 × BACnet × Web 面板渗透"
 metadata:

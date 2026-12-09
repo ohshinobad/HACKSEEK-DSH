@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-jshrink-packer-skill
 description: "[JEB] 加壳/自解密 JAR 处理 处理 JSHRINK 混淆 —— 网络协议还原｜# [JEB] 加壳/自解密 JAR 处理 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

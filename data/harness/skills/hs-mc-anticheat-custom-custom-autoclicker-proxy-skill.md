@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-autoclicker-proxy-skill
 description: "[CUSTOM] AutoClicker 随机化 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] AutoClicker 随机化 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

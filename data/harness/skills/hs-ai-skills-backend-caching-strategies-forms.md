@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-caching-strategies-forms
 description: "缓存策略参数配置表单｜# 缓存策略参数配置表单"
 metadata:

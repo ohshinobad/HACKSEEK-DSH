@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-windows
 description: "CTF Forensics - Windows｜# CTF Forensics - Windows"
 metadata:

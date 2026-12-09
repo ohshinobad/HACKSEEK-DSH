@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-agent-oriented-programming-skill
 description: "面向代理编程 (Agent-Oriented Programming)｜以自主代理为基本单元的编程范式，代理具有感知、决策和行动能力，通过消息通信协作。"
 metadata:

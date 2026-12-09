@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-web-panel-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

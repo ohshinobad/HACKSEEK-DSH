@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-apk-decompile-recon
 description: "Android：APK 反编译与分析（侦察）｜Android：APK 反编译与分析（侦察）｜移动安全·侦察阶段｜APK 反编译与分析 — 侦察阶段实操手册"
 metadata:

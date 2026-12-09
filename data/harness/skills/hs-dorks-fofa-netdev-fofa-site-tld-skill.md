@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-site-tld-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 限定站点/域｜# [FOFA] 网络设备管理面 —— FOFA × 限定站点/域"
 metadata:

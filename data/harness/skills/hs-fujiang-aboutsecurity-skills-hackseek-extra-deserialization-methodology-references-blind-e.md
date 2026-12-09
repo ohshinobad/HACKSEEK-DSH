@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-deserialization-methodology-references-blind-e
 description: "盲反序列化利用（无回显 RCE 的数据外带）｜# 盲反序列化利用（无回显 RCE 的数据外带）"
 metadata:

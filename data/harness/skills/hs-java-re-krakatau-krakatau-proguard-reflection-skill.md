@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-proguard-reflection-skill
 description: "[KRAKATAU] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [KRAKATAU] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

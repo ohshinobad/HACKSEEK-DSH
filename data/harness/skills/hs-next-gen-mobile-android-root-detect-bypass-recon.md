@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-root-detect-bypass-recon
 description: "Android：Root 检测绕过（侦察）｜Android：Root 检测绕过（侦察）｜移动安全·侦察阶段｜Root 检测绕过 — 侦察阶段实操手册"
 metadata:

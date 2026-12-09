@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-prototype-pattern-skill
 description: "Prototype Pattern (原型模式)｜通过克隆现有实例来创建对象"
 metadata:

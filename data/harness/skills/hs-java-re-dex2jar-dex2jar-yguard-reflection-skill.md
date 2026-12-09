@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-yguard-reflection-skill
 description: "[DEX2JAR] 反射调用还原 处理 YGUARD 混淆 —— 静态分析｜# [DEX2JAR] 反射调用还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

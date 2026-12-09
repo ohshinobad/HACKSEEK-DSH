@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-lang-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 语言本地化｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 语言本地化"
 metadata:

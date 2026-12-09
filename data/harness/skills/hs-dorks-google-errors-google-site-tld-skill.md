@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-site-tld-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 限定站点/域｜# [GOOGLE] 报错页信息泄露 —— Google × 限定站点/域"
 metadata:

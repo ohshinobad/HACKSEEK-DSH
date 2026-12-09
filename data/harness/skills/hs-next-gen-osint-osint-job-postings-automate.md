@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-job-postings-automate
 description: "OSINT：招聘情报（自动化）｜OSINT：招聘情报（自动化）｜开源情报·自动化阶段｜招聘情报 — 自动化"
 metadata:

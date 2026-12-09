@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-proto-reverse-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × 协议逆向"
 metadata:

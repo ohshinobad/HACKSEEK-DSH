@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-antikb-proxy-skill
 description: "[VERUS] 击退规避 × Verus × Velocity/BungeeCord｜# [VERUS] 击退规避 × Verus × Velocity/BungeeCord"
 metadata:

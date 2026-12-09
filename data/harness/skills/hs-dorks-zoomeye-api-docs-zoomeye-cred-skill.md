@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-api-docs-zoomeye-cred-skill
 description: "[ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 凭据联动｜# [ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 凭据联动"
 metadata:

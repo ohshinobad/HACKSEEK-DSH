@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-proto-reverse-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × 协议逆向｜# [BACNET] 医疗设备 设备 × BACnet × 协议逆向"
 metadata:

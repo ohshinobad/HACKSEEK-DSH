@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-chip-debug-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 智能门锁 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-ai-identity-security-references-identity-attack-t
 description: "AI 身份安全 — 详细攻击技术与测试方法｜# AI 身份安全 — 详细攻击技术与测试方法"
 metadata:

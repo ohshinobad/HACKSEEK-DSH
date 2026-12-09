@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-testing-frontend-reference
 description: "前端测试技术参考｜# 前端测试技术参考"
 metadata:

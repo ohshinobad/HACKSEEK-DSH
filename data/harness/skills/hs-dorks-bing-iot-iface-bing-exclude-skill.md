@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-exclude-skill
 description: "[BING] IoT 设备接口 —— Bing × 排除噪声｜# [BING] IoT 设备接口 —— Bing × 排除噪声"
 metadata:

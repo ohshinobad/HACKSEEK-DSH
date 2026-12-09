@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-fastblock-pcap-skill
 description: "[AAC] 快速挖/放 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 快速挖/放 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

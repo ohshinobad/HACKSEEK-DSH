@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-mappings-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × MCP/Yarn 映射｜# [MATRIX] AutoClicker 随机化 × Matrix × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-lang-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 语言本地化｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 语言本地化"
 metadata:

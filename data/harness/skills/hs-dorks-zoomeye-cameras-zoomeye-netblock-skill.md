@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-netblock-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 网段聚焦｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 网段聚焦"
 metadata:

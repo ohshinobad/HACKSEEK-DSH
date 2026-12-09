@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-proto-reverse-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 协议逆向"
 metadata:

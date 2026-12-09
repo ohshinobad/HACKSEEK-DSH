@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-screenshot-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 截图筛选｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 截图筛选"
 metadata:

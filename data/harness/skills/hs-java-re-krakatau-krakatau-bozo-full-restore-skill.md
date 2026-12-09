@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-bozo-full-restore-skill
 description: "[KRAKATAU] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook｜# [KRAKATAU] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-responsive-design-skill
 description: "响应式设计技能｜当设计响应式网页时，分析设备适配需求，优化布局策略，解决跨设备兼容问题。验证响应式设计，优化用户体验，和最佳实践。"
 metadata:

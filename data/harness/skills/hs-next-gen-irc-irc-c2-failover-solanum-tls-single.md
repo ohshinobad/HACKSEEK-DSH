@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-failover-solanum-tls-single
 description: "IRC 命令通道对抗：多频道冗余与故障切换 · Solanum / TLS / 单机｜IRC 命令通道对抗：多频道冗余与故障切换 · Solanum / TLS / 单机｜IRC攻防·C2对抗阶段｜多频道冗余与故障切换 —— Solanum / TLS / 单机实测"
 metadata:

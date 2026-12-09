@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-dasho-number-encrypt-skill
 description: "[PROCYON] 数字常量混淆 处理 DASHO 混淆 —— Patch 修改｜# [PROCYON] 数字常量混淆 处理 DASHO 混淆 —— Patch 修改"
 metadata:

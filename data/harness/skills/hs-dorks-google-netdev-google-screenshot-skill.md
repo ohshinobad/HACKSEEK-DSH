@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-screenshot-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 截图筛选｜# [GOOGLE] 网络设备管理面 —— Google × 截图筛选"
 metadata:

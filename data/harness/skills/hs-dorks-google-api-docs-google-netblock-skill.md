@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-netblock-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 网段聚焦｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 网段聚焦"
 metadata:

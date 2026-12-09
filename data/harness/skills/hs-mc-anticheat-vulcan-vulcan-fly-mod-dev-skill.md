@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fly-mod-dev-skill
 description: "[VULCAN] 飞行/悬浮模拟 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 飞行/悬浮模拟 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

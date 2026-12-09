@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-forensics-disk
 description: "CTF·杂项：磁盘取证题（解法）｜CTF·杂项：磁盘取证题（解法）｜CTF实战·解题阶段｜磁盘取证题 — 标准解法链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-sensor-gw-supply-chain-skill
 description: "[NB-IOT] 传感器网关 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 传感器网关 设备 × NB-IoT × 供应链固件后门"
 metadata:

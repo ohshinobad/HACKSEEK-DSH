@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sql-injection-methodology-references-union-and
 description: "UNION 注入与报错注入深度指南｜# UNION 注入与报错注入深度指南"
 metadata:

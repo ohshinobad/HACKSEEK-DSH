@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-lang-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 语言本地化｜# [SHODAN] 报错页信息泄露 —— Shodan × 语言本地化"
 metadata:

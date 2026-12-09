@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-proto-reverse-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 协议逆向"
 metadata:

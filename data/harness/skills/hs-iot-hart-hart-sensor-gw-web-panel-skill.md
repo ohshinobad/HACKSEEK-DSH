@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-web-panel-skill
 description: "[HART] 传感器网关 设备 × HART × Web 面板渗透｜# [HART] 传感器网关 设备 × HART × Web 面板渗透"
 metadata:

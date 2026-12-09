@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-filetype-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 文件类型组合｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 文件类型组合"
 metadata:

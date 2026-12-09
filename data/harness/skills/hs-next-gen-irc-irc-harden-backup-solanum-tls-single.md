@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-backup-solanum-tls-single
 description: "IRC 服务加固：配置备份与恢复 · Solanum / TLS / 单机｜IRC 服务加固：配置备份与恢复 · Solanum / TLS / 单机｜IRC攻防·加固阶段｜配置备份与恢复 —— Solanum / TLS / 单机实测"
 metadata:

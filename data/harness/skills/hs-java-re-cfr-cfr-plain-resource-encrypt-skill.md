@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-plain-resource-encrypt-skill
 description: "[CFR] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建｜# [CFR] 资源/配置加密还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

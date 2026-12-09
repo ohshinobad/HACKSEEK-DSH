@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-clickgui-math
 description: "ClickGUI（界面框架）：向量、角度、GCD 与平滑曲线，含实现步骤、代码骨架与验证方法。"
 metadata:

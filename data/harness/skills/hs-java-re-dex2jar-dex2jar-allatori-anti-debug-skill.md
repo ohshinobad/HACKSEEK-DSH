@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-allatori-anti-debug-skill
 description: "[DEX2JAR] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook｜# [DEX2JAR] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

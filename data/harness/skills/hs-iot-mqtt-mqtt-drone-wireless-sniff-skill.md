@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-wireless-sniff-skill
 description: "[MQTT] 无人机 设备 × MQTT × 无线嗅探｜# [MQTT] 无人机 设备 × MQTT × 无线嗅探"
 metadata:

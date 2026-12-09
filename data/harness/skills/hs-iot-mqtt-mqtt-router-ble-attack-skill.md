@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-ble-attack-skill
 description: "[MQTT] 路由器 设备 × MQTT × 蓝牙攻击｜# [MQTT] 路由器 设备 × MQTT × 蓝牙攻击"
 metadata:

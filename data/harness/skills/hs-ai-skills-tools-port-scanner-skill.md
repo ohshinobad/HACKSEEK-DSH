@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-port-scanner-skill
 description: "端口扫描器技能｜当扫描网络端口、检测服务状态、进行安全审计、网络发现或漏洞评估时，提供全面的端口扫描和网络安全检测解决方案。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-killaura-client-inject-skill
 description: "[AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

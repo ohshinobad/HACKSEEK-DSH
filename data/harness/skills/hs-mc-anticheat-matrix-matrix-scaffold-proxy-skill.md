@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-scaffold-proxy-skill
 description: "[MATRIX] 自动搭路 × Matrix × Velocity/BungeeCord｜# [MATRIX] 自动搭路 × Matrix × Velocity/BungeeCord"
 metadata:

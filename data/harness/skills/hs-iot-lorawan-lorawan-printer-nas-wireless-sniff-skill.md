@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-wireless-sniff-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 无线嗅探｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 无线嗅探"
 metadata:

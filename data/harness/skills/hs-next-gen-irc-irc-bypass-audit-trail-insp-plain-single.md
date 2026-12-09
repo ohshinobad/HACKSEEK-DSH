@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-audit-trail-insp-plain-single
 description: "IRC 传输绕过：红队合规留痕 · InspIRCd 3 / 明文 / 单机｜IRC 传输绕过：红队合规留痕 · InspIRCd 3 / 明文 / 单机｜IRC攻防·绕过阶段｜红队合规留痕 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

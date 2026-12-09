@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-supply-chain-skill
 description: "[COAP] 传感器网关 设备 × CoAP × 供应链固件后门｜# [COAP] 传感器网关 设备 × CoAP × 供应链固件后门"
 metadata:

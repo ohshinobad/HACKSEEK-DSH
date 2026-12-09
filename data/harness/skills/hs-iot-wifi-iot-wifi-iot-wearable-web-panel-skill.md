@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-wearable-web-panel-skill
 description: "[WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × Web 面板渗透｜# [WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × Web 面板渗透"
 metadata:

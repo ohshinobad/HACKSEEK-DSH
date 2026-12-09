@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-web-panel-skill
 description: "[HART] 网络摄像头 设备 × HART × Web 面板渗透｜# [HART] 网络摄像头 设备 × HART × Web 面板渗透"
 metadata:

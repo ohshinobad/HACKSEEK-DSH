@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-yguard-anti-debug-skill
 description: "[CFR] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook｜# [CFR] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook"
 metadata:

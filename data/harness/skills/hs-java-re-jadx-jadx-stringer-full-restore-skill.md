@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-stringer-full-restore-skill
 description: "[JADX] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改｜# [JADX] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

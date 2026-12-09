@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-availability-principle-reference
 description: "可用性原则 - 参考实现｜# 可用性原则 - 参考实现"
 metadata:

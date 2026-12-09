@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-port-scanner-forms
 description: "端口扫描器参数配置表单｜# 端口扫描器参数配置表单"
 metadata:

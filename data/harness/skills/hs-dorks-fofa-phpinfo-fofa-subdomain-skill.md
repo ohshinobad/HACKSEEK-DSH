@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-phpinfo-fofa-subdomain-skill
 description: "[FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 子域变体｜# [FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-packet-level-java-agent-hook-skill
 description: "[NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

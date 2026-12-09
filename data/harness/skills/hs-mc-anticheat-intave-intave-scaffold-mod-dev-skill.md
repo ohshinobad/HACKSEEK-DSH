@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-scaffold-mod-dev-skill
 description: "[INTAVE] 自动搭路 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 自动搭路 × Intave × Fabric/Forge Mod 开发"
 metadata:

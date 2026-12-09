@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-medical-fw-analyze-skill
 description: "[NB-IOT] 医疗设备 设备 × NB-IoT × 固件分析｜# [NB-IOT] 医疗设备 设备 × NB-IoT × 固件分析"
 metadata:

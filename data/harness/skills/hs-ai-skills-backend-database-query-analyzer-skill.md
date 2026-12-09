@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-database-query-analyzer-skill
 description: "数据库查询分析器技能｜当分析数据库查询性能时，优化SQL查询，解决性能瓶颈，监控数据库负载。验证查询计划，优化索引设计，和最佳实践。"
 metadata:

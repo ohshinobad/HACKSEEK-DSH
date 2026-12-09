@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-title-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 标题聚焦｜# [FOFA] 网络设备管理面 —— FOFA × 标题聚焦"
 metadata:

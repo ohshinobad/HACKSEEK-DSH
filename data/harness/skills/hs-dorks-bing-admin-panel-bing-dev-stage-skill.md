@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-dev-stage-skill
 description: "[BING] 管理后台入口 —— Bing × 开发环境｜# [BING] 管理后台入口 —— Bing × 开发环境"
 metadata:

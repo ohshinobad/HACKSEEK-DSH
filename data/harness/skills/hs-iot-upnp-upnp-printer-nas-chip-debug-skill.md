@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-chip-debug-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-client-inject-skill
 description: "[VERUS] 数据包级操作 × Verus × 客户端注入｜# [VERUS] 数据包级操作 × Verus × 客户端注入"
 metadata:

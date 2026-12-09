@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-wearable-hardware-spi-skill
 description: "[PROPRIETARY] 可穿戴设备 设备 × 私有协议 × SPI/I2C 总线嗅探｜# [PROPRIETARY] 可穿戴设备 设备 × 私有协议 × SPI/I2C 总线嗅探"
 metadata:

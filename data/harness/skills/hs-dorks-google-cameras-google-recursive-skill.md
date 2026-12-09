@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-recursive-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 递归展开｜# [GOOGLE] 摄像头实时画面 —— Google × 递归展开"
 metadata:

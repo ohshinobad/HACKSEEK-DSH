@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-web-panel-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

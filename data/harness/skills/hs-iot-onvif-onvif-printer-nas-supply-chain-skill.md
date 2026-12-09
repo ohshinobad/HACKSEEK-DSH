@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-printer-nas-supply-chain-skill
 description: "[ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 供应链固件后门｜# [ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 供应链固件后门"
 metadata:

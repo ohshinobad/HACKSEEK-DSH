@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-exclude-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 排除噪声｜# [BING] 备份文件（整站/数据库） —— Bing × 排除噪声"
 metadata:

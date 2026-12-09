@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-cloud-api-skill
 description: "[HART] 路由器 设备 × HART × 云端 API 滥用｜# [HART] 路由器 设备 × HART × 云端 API 滥用"
 metadata:

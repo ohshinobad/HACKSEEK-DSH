@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-default-cred-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 默认凭据｜# [MQTT] 传感器网关 设备 × MQTT × 默认凭据"
 metadata:

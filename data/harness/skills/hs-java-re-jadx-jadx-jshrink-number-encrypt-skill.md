@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-jshrink-number-encrypt-skill
 description: "[JADX] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析｜# [JADX] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

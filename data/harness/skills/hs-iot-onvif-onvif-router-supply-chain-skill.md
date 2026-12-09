@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-router-supply-chain-skill
 description: "[ONVIF] 路由器 设备 × ONVIF (摄像头) × 供应链固件后门｜# [ONVIF] 路由器 设备 × ONVIF (摄像头) × 供应链固件后门"
 metadata:

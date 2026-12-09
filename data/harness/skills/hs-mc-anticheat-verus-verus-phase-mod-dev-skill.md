@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-mod-dev-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 穿墙/幽灵 × Verus × Fabric/Forge Mod 开发"
 metadata:

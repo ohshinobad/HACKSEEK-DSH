@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fly-source-audit-skill
 description: "[VULCAN] 飞行/悬浮模拟 × Vulcan × 反作弊源码审计｜# [VULCAN] 飞行/悬浮模拟 × Vulcan × 反作弊源码审计"
 metadata:

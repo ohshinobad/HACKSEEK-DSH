@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-recursive-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 递归展开｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 递归展开"
 metadata:

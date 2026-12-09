@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-cloud-api-skill
 description: "[BACNET] 路由器 设备 × BACnet × 云端 API 滥用｜# [BACNET] 路由器 设备 × BACnet × 云端 API 滥用"
 metadata:

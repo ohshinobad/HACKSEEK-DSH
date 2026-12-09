@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-base-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 基础查询｜# [GOOGLE] 管理后台入口 —— Google × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-traffic-shape-insp-tls-linked
 description: "IRC 传输绕过：流量整形伪装正常聊天 · InspIRCd 3 / TLS / 多服务器链路｜IRC 传输绕过：流量整形伪装正常聊天 · InspIRCd 3 / TLS / 多服务器链路｜IRC攻防·绕过阶段｜流量整形伪装正常聊天 —— InspIRCd 3 / TLS / 多服务器链路实测"
 metadata:

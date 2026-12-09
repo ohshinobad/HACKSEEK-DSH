@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-hub-fw-extract-skill
 description: "[MODBUS] 智能家居中枢 设备 × Modbus TCP × 固件提取｜# [MODBUS] 智能家居中枢 设备 × Modbus TCP × 固件提取"
 metadata:

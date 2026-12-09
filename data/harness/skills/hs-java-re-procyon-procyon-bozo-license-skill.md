@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-bozo-license-skill
 description: "[PROCYON] License/授权校验定位 处理 BOZO 混淆 —— 静态分析｜# [PROCYON] License/授权校验定位 处理 BOZO 混淆 —— 静态分析"
 metadata:

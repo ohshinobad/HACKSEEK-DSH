@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-autoclicker-java-agent-hook-skill
 description: "[CUSTOM] AutoClicker 随机化 × 自研反作弊 × Java Agent Hook｜# [CUSTOM] AutoClicker 随机化 × 自研反作弊 × Java Agent Hook"
 metadata:

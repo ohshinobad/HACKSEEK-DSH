@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-stego-advanced-2
 description: "CTF Forensics - Advanced Steganography (Part 2)｜# CTF Forensics - Advanced Steganography (Part 2)"
 metadata:

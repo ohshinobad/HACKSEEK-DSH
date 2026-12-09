@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-autoclicker-pcap-skill
 description: "[VANILLA] AutoClicker 随机化 × Vanilla 服务端 × 抓包分析｜# [VANILLA] AutoClicker 随机化 × Vanilla 服务端 × 抓包分析"
 metadata:

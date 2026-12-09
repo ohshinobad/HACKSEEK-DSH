@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-proto-reverse-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 协议逆向"
 metadata:

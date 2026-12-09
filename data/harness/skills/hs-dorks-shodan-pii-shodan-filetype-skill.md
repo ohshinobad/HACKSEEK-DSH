@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-filetype-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 文件类型组合｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 文件类型组合"
 metadata:

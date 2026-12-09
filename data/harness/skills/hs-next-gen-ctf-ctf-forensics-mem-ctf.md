@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-forensics-mem-ctf
 description: "CTF·取证：内存取证题（解法）｜CTF·取证：内存取证题（解法）｜CTF实战·解题阶段｜内存取证题 — 标准解法链"
 metadata:

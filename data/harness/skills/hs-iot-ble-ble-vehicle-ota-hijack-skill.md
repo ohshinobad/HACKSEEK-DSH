@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-ota-hijack-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

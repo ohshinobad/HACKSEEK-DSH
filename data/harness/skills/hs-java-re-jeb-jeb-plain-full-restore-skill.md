@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-full-restore-skill
 description: "[JEB] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原｜# [JEB] 完整源码工程重建 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

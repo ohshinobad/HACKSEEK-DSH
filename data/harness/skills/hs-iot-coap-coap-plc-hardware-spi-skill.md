@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-plc-hardware-spi-skill
 description: "[COAP] 工控 PLC/SCADA 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 工控 PLC/SCADA 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

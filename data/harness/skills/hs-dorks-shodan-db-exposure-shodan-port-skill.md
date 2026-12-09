@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-port-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 端口组合｜# [SHODAN] 数据库管理面/转储 —— Shodan × 端口组合"
 metadata:

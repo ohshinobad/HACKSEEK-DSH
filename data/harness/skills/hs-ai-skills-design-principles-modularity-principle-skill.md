@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-modularity-principle-skill
 description: "模块化原则 (Modularity Principle)｜将系统分解为独立、可替换的模块，每个模块高内聚低耦合，可独立开发、测试和部署。"
 metadata:

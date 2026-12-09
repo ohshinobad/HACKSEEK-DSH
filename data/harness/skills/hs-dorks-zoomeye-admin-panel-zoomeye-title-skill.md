@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-title-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 标题聚焦｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 标题聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-sudo-env-keep-check
 description: "Linux 提权：sudo 环境变量提权（检测）｜Linux 提权：sudo 环境变量提权（检测）｜特权提升·检测阶段｜sudo 环境变量提权 — 检测面"
 metadata:

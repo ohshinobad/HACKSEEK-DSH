@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-country-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-allatori-number-encrypt-skill
 description: "[JADX] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JADX] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

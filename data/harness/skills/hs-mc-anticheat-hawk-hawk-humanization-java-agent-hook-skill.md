@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-humanization-java-agent-hook-skill
 description: "[HAWK] 全面拟人化 × Hawk × Java Agent Hook｜# [HAWK] 全面拟人化 × Hawk × Java Agent Hook"
 metadata:

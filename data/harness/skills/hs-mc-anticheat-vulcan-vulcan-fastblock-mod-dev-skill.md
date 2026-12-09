@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fastblock-mod-dev-skill
 description: "[VULCAN] 快速挖/放 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 快速挖/放 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

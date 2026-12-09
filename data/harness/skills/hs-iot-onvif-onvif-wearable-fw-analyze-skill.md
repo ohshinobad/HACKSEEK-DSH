@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-wearable-fw-analyze-skill
 description: "[ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 固件分析｜# [ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × 固件分析"
 metadata:

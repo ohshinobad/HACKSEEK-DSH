@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-hardware-spi-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探"
 metadata:

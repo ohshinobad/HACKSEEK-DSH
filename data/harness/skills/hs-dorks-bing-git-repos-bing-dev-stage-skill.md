@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-dev-stage-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 开发环境｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 开发环境"
 metadata:

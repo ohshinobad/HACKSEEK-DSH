@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-smoke-packer-skill
 description: "[CFR] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook｜# [CFR] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

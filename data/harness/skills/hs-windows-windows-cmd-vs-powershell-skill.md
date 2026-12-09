@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-cmd-vs-powershell-skill
 description: "cmd.exe 与 PowerShell 的选择及 cmd 坑｜# cmd.exe 与 PowerShell 的选择及 cmd 坑"
 metadata:

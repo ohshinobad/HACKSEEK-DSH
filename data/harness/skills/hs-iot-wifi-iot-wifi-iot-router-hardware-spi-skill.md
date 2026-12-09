@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-router-hardware-spi-skill
 description: "[WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × SPI/I2C 总线嗅探｜# [WIFI-IOT] 路由器 设备 × Wi-Fi (IoT 专属) × SPI/I2C 总线嗅探"
 metadata:

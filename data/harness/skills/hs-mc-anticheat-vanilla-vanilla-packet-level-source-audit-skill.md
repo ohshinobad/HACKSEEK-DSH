@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-packet-level-source-audit-skill
 description: "[VANILLA] 数据包级操作 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 数据包级操作 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

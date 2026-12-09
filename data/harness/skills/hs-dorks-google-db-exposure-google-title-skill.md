@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-db-exposure-google-title-skill
 description: "[GOOGLE] 数据库管理面/转储 —— Google × 标题聚焦｜# [GOOGLE] 数据库管理面/转储 —— Google × 标题聚焦"
 metadata:

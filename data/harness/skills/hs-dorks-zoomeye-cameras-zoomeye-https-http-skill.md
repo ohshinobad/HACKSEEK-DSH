@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-https-http-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 协议变体｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 协议变体"
 metadata:

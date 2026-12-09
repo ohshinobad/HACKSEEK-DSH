@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-title-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 标题聚焦｜# [FOFA] SQL 转储直读 —— FOFA × 标题聚焦"
 metadata:

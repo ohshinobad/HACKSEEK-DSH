@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-fw-analyze-skill
 description: "[HART] 无人机 设备 × HART × 固件分析｜# [HART] 无人机 设备 × HART × 固件分析"
 metadata:

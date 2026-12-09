@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-python-prototype-pollution-references-quick-re
 description: "完整污染链速查清单｜# 完整污染链速查清单"
 metadata:

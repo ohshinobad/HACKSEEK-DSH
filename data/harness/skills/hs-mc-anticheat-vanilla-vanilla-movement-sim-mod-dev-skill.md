@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-movement-sim-mod-dev-skill
 description: "[VANILLA] 移动模拟 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 移动模拟 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

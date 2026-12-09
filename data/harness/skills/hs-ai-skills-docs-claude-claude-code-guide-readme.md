@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-readme
 description: "Claude Code 使用大全｜# Claude Code 使用大全"
 metadata:

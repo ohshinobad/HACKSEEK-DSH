@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-ble-attack-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 蓝牙攻击｜# [BACNET] 智能门锁 设备 × BACnet × 蓝牙攻击"
 metadata:

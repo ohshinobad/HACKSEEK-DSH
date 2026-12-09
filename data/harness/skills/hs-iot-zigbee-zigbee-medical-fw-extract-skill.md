@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-fw-extract-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × 固件提取｜# [ZIGBEE] 医疗设备 设备 × Zigbee × 固件提取"
 metadata:

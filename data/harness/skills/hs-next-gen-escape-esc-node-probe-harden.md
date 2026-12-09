@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-node-probe-harden
 description: "沙箱与取证：节点服务探测（加固）｜沙箱与取证：节点服务探测（加固）｜沙箱与取证·加固/归档阶段｜节点服务探测 — 加固或归档"
 metadata:

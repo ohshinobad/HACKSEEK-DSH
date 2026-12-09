@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-ble-attack-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

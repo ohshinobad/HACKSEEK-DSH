@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-ship-tracking-automate
 description: "OSINT：船舶追踪（自动化）｜OSINT：船舶追踪（自动化）｜开源情报·自动化阶段｜船舶追踪 — 自动化"
 metadata:

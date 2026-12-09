@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-sensor-gw-supply-chain-skill
 description: "[LORAWAN] 传感器网关 设备 × LoRaWAN × 供应链固件后门｜# [LORAWAN] 传感器网关 设备 × LoRaWAN × 供应链固件后门"
 metadata:

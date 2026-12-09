@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-wearable-fw-analyze-skill
 description: "[RFID-NFC] 可穿戴设备 设备 × RFID/NFC × 固件分析｜# [RFID-NFC] 可穿戴设备 设备 × RFID/NFC × 固件分析"
 metadata:

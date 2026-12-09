@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-fw-analyze-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 固件分析｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 固件分析"
 metadata:

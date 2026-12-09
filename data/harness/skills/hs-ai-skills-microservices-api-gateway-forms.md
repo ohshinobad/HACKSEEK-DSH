@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-gateway-forms
 description: "API网关参数配置表单｜# API网关参数配置表单"
 metadata:

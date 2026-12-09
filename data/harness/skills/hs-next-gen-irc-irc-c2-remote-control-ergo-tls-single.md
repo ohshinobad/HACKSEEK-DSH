@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-remote-control-ergo-tls-single
 description: "IRC 命令通道对抗：远控功能（文件/截屏/键盘） · Ergo (soju) / TLS / 单机｜IRC 命令通道对抗：远控功能（文件/截屏/键盘） · Ergo (soju) / TLS / 单机｜IRC攻防·C2对抗阶段｜远控功能（文件/截屏/键盘） —— Ergo (soju) / TLS / 单机实测"
 metadata:

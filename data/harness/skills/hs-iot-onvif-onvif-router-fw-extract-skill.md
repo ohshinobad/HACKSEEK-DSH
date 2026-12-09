@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-router-fw-extract-skill
 description: "[ONVIF] 路由器 设备 × ONVIF (摄像头) × 固件提取｜# [ONVIF] 路由器 设备 × ONVIF (摄像头) × 固件提取"
 metadata:

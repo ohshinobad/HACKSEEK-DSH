@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-heap-tcache
 description: "CTF·二进制：堆题 tcache（解法）｜CTF·二进制：堆题 tcache（解法）｜CTF实战·解题阶段｜堆题 tcache — 标准解法链"
 metadata:

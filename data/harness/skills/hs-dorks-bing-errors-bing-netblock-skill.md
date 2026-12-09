@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-netblock-skill
 description: "[BING] 报错页信息泄露 —— Bing × 网段聚焦｜# [BING] 报错页信息泄露 —— Bing × 网段聚焦"
 metadata:

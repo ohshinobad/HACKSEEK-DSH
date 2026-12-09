@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-architecture-analyzer-forms
 description: "架构分析器参数配置表单｜# 架构分析器参数配置表单"
 metadata:

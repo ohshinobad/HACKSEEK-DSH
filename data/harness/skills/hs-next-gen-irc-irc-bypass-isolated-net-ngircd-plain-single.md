@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-isolated-net-ngircd-plain-single
 description: "IRC 传输绕过：隔离网络穿越（仅 DNS/HTTP） · ngircd / 明文 / 单机｜IRC 传输绕过：隔离网络穿越（仅 DNS/HTTP） · ngircd / 明文 / 单机｜IRC攻防·绕过阶段｜隔离网络穿越（仅 DNS/HTTP） —— ngircd / 明文 / 单机实测"
 metadata:

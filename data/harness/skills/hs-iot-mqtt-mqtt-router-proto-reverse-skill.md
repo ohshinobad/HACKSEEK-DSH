@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-proto-reverse-skill
 description: "[MQTT] 路由器 设备 × MQTT × 协议逆向｜# [MQTT] 路由器 设备 × MQTT × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-legacy-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 老旧系统｜# [SHODAN] 配置文件暴露 —— Shodan × 老旧系统"
 metadata:

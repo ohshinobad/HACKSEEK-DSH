@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-ble-attack-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × 蓝牙攻击｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × 蓝牙攻击"
 metadata:

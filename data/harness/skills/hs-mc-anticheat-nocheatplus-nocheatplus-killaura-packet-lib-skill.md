@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-packet-lib-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents"
 metadata:

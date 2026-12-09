@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-allatori-anti-debug-skill
 description: "[RECAF] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook｜# [RECAF] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

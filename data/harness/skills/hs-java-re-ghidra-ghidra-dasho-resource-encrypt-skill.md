@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-resource-encrypt-skill
 description: "[GHIDRA] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建｜# [GHIDRA] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

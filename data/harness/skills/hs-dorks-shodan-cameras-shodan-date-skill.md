@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-date-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 时间窗口｜# [SHODAN] 摄像头实时画面 —— Shodan × 时间窗口"
 metadata:

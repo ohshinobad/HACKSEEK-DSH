@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-subdomain-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 子域变体｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-dasho-string-decrypt-skill
 description: "[JEB] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原｜# [JEB] 字符串加密还原 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

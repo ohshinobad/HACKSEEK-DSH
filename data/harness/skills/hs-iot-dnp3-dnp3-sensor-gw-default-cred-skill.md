@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-sensor-gw-default-cred-skill
 description: "[DNP3] 传感器网关 设备 × DNP3 × 默认凭据｜# [DNP3] 传感器网关 设备 × DNP3 × 默认凭据"
 metadata:

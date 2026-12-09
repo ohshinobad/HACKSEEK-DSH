@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-shellcode-bypass-variant
 description: "CTF·二进制：Shellcode 与过滤（变体）｜CTF·二进制：Shellcode 与过滤（变体）｜CTF实战·变体阶段｜Shellcode 与过滤 — 变体与进阶"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-auth-config-audit-references-auth-config-
 description: "Java 认证与配置安全 — 6 类漏洞详细模式｜Java 认证与配置安全审计 — 6 类漏洞详细模式参考，含危险代码、安全代码与 EVID 证据模板。"
 metadata:

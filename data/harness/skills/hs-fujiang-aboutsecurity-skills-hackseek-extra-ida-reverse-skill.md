@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-ida-reverse-skill
 description: "IDA Pro 逆向分析技能｜|"
 metadata:

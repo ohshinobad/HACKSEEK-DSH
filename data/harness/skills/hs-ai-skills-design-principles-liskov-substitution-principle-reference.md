@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-liskov-substitution-principle-reference
 description: "里氏替换原则 - 参考实现｜# 里氏替换原则 - 参考实现"
 metadata:

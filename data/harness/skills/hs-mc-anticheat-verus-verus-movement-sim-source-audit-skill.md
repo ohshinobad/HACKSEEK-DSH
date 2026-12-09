@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-source-audit-skill
 description: "[VERUS] 移动模拟 × Verus × 反作弊源码审计｜# [VERUS] 移动模拟 × Verus × 反作弊源码审计"
 metadata:

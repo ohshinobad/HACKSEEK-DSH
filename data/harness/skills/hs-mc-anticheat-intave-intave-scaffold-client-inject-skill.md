@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-scaffold-client-inject-skill
 description: "[INTAVE] 自动搭路 × Intave × 客户端注入｜# [INTAVE] 自动搭路 × Intave × 客户端注入"
 metadata:

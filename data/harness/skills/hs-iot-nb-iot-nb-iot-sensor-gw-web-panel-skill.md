@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-sensor-gw-web-panel-skill
 description: "[NB-IOT] 传感器网关 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 传感器网关 设备 × NB-IoT × Web 面板渗透"
 metadata:

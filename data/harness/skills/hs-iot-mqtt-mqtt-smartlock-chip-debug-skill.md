@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-chip-debug-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 芯片级调试接口｜# [MQTT] 智能门锁 设备 × MQTT × 芯片级调试接口"
 metadata:

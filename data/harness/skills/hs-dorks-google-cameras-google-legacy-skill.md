@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-legacy-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 老旧系统｜# [GOOGLE] 摄像头实时画面 —— Google × 老旧系统"
 metadata:

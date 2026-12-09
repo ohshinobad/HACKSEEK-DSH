@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-bozo-full-restore-skill
 description: "[DEX2JAR] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook｜# [DEX2JAR] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-rotation-smooth-java-agent-hook-skill
 description: "[NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

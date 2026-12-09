@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-proto-reverse-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 协议逆向"
 metadata:

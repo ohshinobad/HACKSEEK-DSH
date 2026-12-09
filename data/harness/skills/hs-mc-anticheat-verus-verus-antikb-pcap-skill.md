@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-antikb-pcap-skill
 description: "[VERUS] 击退规避 × Verus × 抓包分析｜# [VERUS] 击退规避 × Verus × 抓包分析"
 metadata:

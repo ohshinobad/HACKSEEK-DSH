@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-lang-skill
 description: "[BING] 配置文件暴露 —— Bing × 语言本地化｜# [BING] 配置文件暴露 —— Bing × 语言本地化"
 metadata:

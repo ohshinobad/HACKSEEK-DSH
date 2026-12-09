@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-chip-debug-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 芯片级调试接口｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 芯片级调试接口"
 metadata:

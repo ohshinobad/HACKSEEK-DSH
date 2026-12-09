@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-bruteforce-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 服务爆破｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-poison-skill
 description: "[JADX] 反编译器毒化处理 处理 PROGUARD 混淆 —— 网络协议还原｜# [JADX] 反编译器毒化处理 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

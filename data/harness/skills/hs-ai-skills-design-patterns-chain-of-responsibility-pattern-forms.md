@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-chain-of-responsibility-pattern-forms
 description: "Chain of Responsibility - 诊断、规划、实现表单｜# Chain of Responsibility - 诊断、规划、实现表单"
 metadata:

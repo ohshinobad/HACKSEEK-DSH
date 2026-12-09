@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-jshrink-native-jni-skill
 description: "[RECAF] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [RECAF] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

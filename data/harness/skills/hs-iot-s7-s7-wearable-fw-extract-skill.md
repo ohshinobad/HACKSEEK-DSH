@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-wearable-fw-extract-skill
 description: "[S7] 可穿戴设备 设备 × Siemens S7 × 固件提取｜# [S7] 可穿戴设备 设备 × Siemens S7 × 固件提取"
 metadata:

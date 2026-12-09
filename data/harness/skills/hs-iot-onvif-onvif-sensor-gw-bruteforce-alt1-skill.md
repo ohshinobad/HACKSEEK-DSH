@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-sensor-gw-bruteforce-alt1-skill
 description: "[ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 服务爆破｜# [ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 服务爆破"
 metadata:

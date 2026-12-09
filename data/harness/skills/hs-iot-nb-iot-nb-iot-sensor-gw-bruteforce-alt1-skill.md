@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-sensor-gw-bruteforce-alt1-skill
 description: "[NB-IOT] 传感器网关 设备 × NB-IoT × 服务爆破｜# [NB-IOT] 传感器网关 设备 × NB-IoT × 服务爆破"
 metadata:

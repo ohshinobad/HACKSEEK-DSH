@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-timer-source-audit-skill
 description: "[INTAVE] 定时器/Tick 加速 × Intave × 反作弊源码审计｜# [INTAVE] 定时器/Tick 加速 × Intave × 反作弊源码审计"
 metadata:

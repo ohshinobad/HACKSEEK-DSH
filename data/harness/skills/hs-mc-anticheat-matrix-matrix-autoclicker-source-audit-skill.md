@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-autoclicker-source-audit-skill
 description: "[MATRIX] AutoClicker 随机化 × Matrix × 反作弊源码审计｜# [MATRIX] AutoClicker 随机化 × Matrix × 反作弊源码审计"
 metadata:

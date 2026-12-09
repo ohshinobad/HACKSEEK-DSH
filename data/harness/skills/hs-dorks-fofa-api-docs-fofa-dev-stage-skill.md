@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-api-docs-fofa-dev-stage-skill
 description: "[FOFA] API 文档（可测未授权接口） —— FOFA × 开发环境｜# [FOFA] API 文档（可测未授权接口） —— FOFA × 开发环境"
 metadata:

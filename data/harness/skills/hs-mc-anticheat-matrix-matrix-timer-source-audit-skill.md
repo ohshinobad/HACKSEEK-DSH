@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-source-audit-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × 反作弊源码审计｜# [MATRIX] 定时器/Tick 加速 × Matrix × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-watermark-collect
 description: "OSINT：水印与溯源（收集）｜OSINT：水印与溯源（收集）｜开源情报·收集阶段｜水印与溯源 — 收集"
 metadata:

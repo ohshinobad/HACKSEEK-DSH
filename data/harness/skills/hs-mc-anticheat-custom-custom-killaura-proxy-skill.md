@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-killaura-proxy-skill
 description: "[CUSTOM] KillAura 角度模拟 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] KillAura 角度模拟 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

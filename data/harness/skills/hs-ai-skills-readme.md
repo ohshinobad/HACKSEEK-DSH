@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-readme
 description: "AI编程：Skills知识库大全｜# AI编程：Skills知识库大全"
 metadata:

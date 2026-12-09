@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-bruteforce-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 智能门锁 设备 × Modbus TCP × 服务爆破"
 metadata:

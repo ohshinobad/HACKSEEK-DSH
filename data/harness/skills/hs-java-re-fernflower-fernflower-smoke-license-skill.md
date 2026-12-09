@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-smoke-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 SMOKE 混淆 —— 静态分析｜# [FERNFLOWER] License/授权校验定位 处理 SMOKE 混淆 —— 静态分析"
 metadata:

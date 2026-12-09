@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-country-skill
 description: "[BING] SQL 转储直读 —— Bing × 限定国家/地区｜# [BING] SQL 转储直读 —— Bing × 限定国家/地区"
 metadata:

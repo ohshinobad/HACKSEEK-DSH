@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-api-docs-fofa-title-skill
 description: "[FOFA] API 文档（可测未授权接口） —— FOFA × 标题聚焦｜# [FOFA] API 文档（可测未授权接口） —— FOFA × 标题聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-mod-dev-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 快速挖/放 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

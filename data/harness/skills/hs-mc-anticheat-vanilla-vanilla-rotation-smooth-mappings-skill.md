@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-mappings-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 平滑转向 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

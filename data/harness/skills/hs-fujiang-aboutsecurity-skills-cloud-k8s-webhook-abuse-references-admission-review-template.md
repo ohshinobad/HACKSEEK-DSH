@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-k8s-webhook-abuse-references-admission-review-template
 description: "AdmissionReview 请求模板｜# AdmissionReview 请求模板"
 metadata:

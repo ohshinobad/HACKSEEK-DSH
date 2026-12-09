@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cloud-buckets-fofa-cred-skill
 description: "[FOFA] 云存储桶枚举 —— FOFA × 凭据联动｜# [FOFA] 云存储桶枚举 —— FOFA × 凭据联动"
 metadata:

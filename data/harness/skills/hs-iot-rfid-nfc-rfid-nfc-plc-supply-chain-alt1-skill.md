@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-plc-supply-chain-alt1-skill
 description: "[RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 供应链固件后门｜# [RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 供应链固件后门"
 metadata:

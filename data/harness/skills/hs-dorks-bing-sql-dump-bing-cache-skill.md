@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-cache-skill
 description: "[BING] SQL 转储直读 —— Bing × 缓存视角｜# [BING] SQL 转储直读 —— Bing × 缓存视角"
 metadata:

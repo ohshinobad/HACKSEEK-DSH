@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-react-components-forms
 description: "React组件配置表单｜# React组件配置表单"
 metadata:

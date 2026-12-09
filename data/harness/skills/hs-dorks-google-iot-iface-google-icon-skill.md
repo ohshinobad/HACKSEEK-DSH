@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-icon-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 图标指纹｜# [GOOGLE] IoT 设备接口 —— Google × 图标指纹"
 metadata:

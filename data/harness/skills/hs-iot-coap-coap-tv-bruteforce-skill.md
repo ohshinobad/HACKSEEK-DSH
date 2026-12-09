@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-bruteforce-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 服务爆破｜# [COAP] 智能电视/盒子 设备 × CoAP × 服务爆破"
 metadata:

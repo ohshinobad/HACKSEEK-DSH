@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-data-oriented-programming-skill
 description: "面向数据编程 (Data-Oriented Programming/Design)｜以数据布局和访问模式为核心的编程范式，优化缓存利用率和内存访问性能。"
 metadata:

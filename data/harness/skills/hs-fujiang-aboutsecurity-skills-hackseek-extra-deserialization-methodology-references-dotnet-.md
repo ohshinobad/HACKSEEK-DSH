@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-deserialization-methodology-references-dotnet-
 description: ".NET 反序列化利用参考｜# .NET 反序列化利用参考"
 metadata:

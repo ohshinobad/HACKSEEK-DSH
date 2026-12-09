@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-recursive-skill
 description: "[BING] SQL 转储直读 —— Bing × 递归展开｜# [BING] SQL 转储直读 —— Bing × 递归展开"
 metadata:

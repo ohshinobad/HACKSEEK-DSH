@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-icon-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 图标指纹"
 metadata:

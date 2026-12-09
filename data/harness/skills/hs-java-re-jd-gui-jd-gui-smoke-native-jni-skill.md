@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-native-jni-skill
 description: "[JD-GUI] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位｜# [JD-GUI] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-git-repos-shodan-country-skill
 description: "[SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 限定国家/地区｜# [SHODAN] Git 仓库暴露（可还原源码） —— Shodan × 限定国家/地区"
 metadata:

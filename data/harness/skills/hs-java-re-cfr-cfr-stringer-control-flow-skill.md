@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-stringer-control-flow-skill
 description: "[CFR] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [CFR] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

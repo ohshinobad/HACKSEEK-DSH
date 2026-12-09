@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-allatori-native-jni-skill
 description: "[JEB] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原｜# [JEB] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原"
 metadata:

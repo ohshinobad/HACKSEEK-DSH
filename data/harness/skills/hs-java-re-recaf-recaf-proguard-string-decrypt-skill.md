@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [RECAF] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

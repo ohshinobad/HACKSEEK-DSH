@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-exclude-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 排除噪声｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 排除噪声"
 metadata:

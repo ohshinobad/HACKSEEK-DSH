@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-plain-number-encrypt-skill
 description: "[RECAF] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [RECAF] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

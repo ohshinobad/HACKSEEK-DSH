@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cloud-buckets-fofa-date-skill
 description: "[FOFA] 云存储桶枚举 —— FOFA × 时间窗口｜# [FOFA] 云存储桶枚举 —— FOFA × 时间窗口"
 metadata:

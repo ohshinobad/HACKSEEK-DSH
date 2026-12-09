@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-source-audit-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-vuln-app-google-country-skill
 description: "[GOOGLE] 已知漏洞版本应用（对版本号打） —— Google × 限定国家/地区｜# [GOOGLE] 已知漏洞版本应用（对版本号打） —— Google × 限定国家/地区"
 metadata:

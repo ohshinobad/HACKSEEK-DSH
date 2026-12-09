@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-icon-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 图标指纹｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-proto-reverse-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 路由器 设备 × Modbus TCP × 协议逆向"
 metadata:

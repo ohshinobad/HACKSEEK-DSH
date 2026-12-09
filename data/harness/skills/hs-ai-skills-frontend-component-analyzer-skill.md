@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-component-analyzer-skill
 description: "组件分析器技能｜当审查React/Vue/Angular组件、规划组件架构、组件可重用性审计或性能优化时，分析前端组件设计。"
 metadata:

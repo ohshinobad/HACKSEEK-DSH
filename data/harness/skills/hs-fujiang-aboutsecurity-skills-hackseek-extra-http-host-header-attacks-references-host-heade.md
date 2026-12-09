@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-http-host-header-attacks-references-host-heade
 description: "HTTP 头部操纵高级技术｜# HTTP 头部操纵高级技术"
 metadata:

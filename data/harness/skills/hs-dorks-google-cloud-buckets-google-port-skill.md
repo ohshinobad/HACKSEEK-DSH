@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-port-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 端口组合｜# [GOOGLE] 云存储桶枚举 —— Google × 端口组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-kerberoast-detect-rule
 description: "蓝队检测：Kerberoasting 检测（规则）｜蓝队检测：Kerberoasting 检测（规则）｜蓝队检测·检测规则阶段｜Kerberoasting 检测 — 检测规则"
 metadata:

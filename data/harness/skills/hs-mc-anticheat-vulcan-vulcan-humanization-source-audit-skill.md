@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-source-audit-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × 反作弊源码审计｜# [VULCAN] 全面拟人化 × Vulcan × 反作弊源码审计"
 metadata:

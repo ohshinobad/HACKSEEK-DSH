@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-dotnet-reverse-references-obfuscators
 description: ".NET 混淆器脱混淆详解｜# .NET 混淆器脱混淆详解"
 metadata:

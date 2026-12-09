@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-base-skill
 description: "[BING] 云存储桶枚举 —— Bing × 基础查询｜# [BING] 云存储桶枚举 —— Bing × 基础查询"
 metadata:

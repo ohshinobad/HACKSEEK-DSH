@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-subdomain-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 子域变体｜# [GOOGLE] 管理后台入口 —— Google × 子域变体"
 metadata:

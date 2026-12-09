@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-hardware-spi-skill
 description: "[BACNET] 路由器 设备 × BACnet × SPI/I2C 总线嗅探｜# [BACNET] 路由器 设备 × BACnet × SPI/I2C 总线嗅探"
 metadata:

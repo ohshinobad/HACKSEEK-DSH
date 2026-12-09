@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-chip-debug-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 路由器 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

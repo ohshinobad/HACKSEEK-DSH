@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-date-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 时间窗口｜# [GOOGLE] 摄像头实时画面 —— Google × 时间窗口"
 metadata:

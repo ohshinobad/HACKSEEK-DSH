@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-cloud-api-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

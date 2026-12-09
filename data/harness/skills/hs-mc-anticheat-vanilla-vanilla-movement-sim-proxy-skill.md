@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-movement-sim-proxy-skill
 description: "[VANILLA] 移动模拟 × Vanilla 服务端 × Velocity/BungeeCord｜# [VANILLA] 移动模拟 × Vanilla 服务端 × Velocity/BungeeCord"
 metadata:

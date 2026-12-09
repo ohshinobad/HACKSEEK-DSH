@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-plain-number-encrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [JAVA-DEOBFUSCATOR] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-dasho-reflection-skill
 description: "[JD-GUI] 反射调用还原 处理 DASHO 混淆 —— 动态调试｜# [JD-GUI] 反射调用还原 处理 DASHO 混淆 —— 动态调试"
 metadata:

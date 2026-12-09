@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa2-psk-harden
 description: "无线：WPA2-PSK 密钥获取（加固）｜无线：WPA2-PSK 密钥获取（加固）｜无线与网络·加固阶段｜WPA2-PSK 密钥获取 — 加固手册"
 metadata:

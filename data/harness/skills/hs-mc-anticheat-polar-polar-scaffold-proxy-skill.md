@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-scaffold-proxy-skill
 description: "[POLAR] 自动搭路 × Polar × Velocity/BungeeCord｜# [POLAR] 自动搭路 × Polar × Velocity/BungeeCord"
 metadata:

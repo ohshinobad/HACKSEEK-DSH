@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-legacy-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 老旧系统｜# [GOOGLE] 报错页信息泄露 —— Google × 老旧系统"
 metadata:

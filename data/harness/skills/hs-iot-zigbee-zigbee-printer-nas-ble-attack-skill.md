@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-ble-attack-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 蓝牙攻击"
 metadata:

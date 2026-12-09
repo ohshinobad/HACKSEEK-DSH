@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-ota-hijack-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

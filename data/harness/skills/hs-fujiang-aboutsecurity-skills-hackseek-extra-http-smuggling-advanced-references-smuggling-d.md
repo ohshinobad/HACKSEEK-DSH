@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-http-smuggling-advanced-references-smuggling-d
 description: "HTTP 请求走私检测方法论｜# HTTP 请求走私检测方法论"
 metadata:

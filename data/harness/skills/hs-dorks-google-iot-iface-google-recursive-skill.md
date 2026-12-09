@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-recursive-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 递归展开｜# [GOOGLE] IoT 设备接口 —— Google × 递归展开"
 metadata:

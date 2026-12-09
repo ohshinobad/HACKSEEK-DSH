@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-python-advanced-reference
 description: "Python高级编程参考文档｜# Python高级编程参考文档"
 metadata:

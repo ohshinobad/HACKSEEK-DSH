@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-or-chain-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 同义扩展｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 同义扩展"
 metadata:

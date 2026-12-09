@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-smuggling-ctf
 description: "CTF·Web：请求走私（解法）｜CTF·Web：请求走私（解法）｜CTF实战·解题阶段｜请求走私 — 标准解法链"
 metadata:

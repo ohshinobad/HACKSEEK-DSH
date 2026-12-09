@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-source-audit-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × 反作弊源码审计｜# [VERUS] KillAura 角度模拟 × Verus × 反作弊源码审计"
 metadata:

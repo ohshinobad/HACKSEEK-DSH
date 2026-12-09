@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-jshrink-poison-skill
 description: "[JADX] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试｜# [JADX] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-port-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 端口组合｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 端口组合"
 metadata:

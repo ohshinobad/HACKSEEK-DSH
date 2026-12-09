@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-ipcam-ble-attack-skill
 description: "[ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

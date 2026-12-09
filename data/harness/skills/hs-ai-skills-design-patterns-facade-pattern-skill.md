@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-facade-pattern-skill
 description: "Facade Pattern (外观模式)｜为复杂的系统提供统一的、简化的接口"
 metadata:

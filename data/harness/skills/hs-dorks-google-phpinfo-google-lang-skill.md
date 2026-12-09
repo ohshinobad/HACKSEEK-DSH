@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-lang-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 语言本地化｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 语言本地化"
 metadata:

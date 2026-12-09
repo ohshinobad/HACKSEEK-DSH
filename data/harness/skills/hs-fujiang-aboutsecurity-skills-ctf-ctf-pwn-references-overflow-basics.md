@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-overflow-basics
 description: "CTF Pwn - Overflow Basics｜# CTF Pwn - Overflow Basics"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-router-default-cred-skill
 description: "[ONVIF] 路由器 设备 × ONVIF (摄像头) × 默认凭据｜# [ONVIF] 路由器 设备 × ONVIF (摄像头) × 默认凭据"
 metadata:

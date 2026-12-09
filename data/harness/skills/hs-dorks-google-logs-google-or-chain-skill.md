@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-or-chain-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 同义扩展｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 同义扩展"
 metadata:

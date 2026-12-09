@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-cache-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 缓存视角｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 缓存视角"
 metadata:

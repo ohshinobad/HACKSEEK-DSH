@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-ota-hijack-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × OTA 升级劫持｜# [ZIGBEE] 路由器 设备 × Zigbee × OTA 升级劫持"
 metadata:

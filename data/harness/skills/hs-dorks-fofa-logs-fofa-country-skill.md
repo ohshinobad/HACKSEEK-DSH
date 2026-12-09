@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-country-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 限定国家/地区｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 限定国家/地区"
 metadata:

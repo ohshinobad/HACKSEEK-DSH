@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-rotation-manager-architecture
 description: "RotationManager（旋转管理）：分层、事件流与模块边界，含实现步骤、代码骨架与验证方法。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-strategy-pattern-reference
 description: "策略模式 - 完整参考实现｜# 策略模式 - 完整参考实现"
 metadata:

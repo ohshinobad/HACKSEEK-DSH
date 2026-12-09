@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-plc-web-panel-skill
 description: "[NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × Web 面板渗透"
 metadata:

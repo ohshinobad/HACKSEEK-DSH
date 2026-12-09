@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-doc-glossary
 description: "行业名词｜# 行业名词"
 metadata:

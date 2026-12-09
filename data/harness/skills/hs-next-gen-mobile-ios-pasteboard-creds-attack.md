@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pasteboard-creds-attack
 description: "iOS：剪贴板敏感数据（利用）｜iOS：剪贴板敏感数据（利用）｜移动安全·攻击阶段｜剪贴板敏感数据 — 利用阶段实操手册"
 metadata:

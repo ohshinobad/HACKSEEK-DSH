@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-ble-attack-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-network-pcap-attack
 description: "沙箱与取证：PCAP 网络取证（行动）｜沙箱与取证：PCAP 网络取证（行动）｜沙箱与取证·逃逸/取证阶段｜PCAP 网络取证 — 逃逸或取证操作"
 metadata:

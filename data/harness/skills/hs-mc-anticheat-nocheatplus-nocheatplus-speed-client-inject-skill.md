@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-speed-client-inject-skill
 description: "[NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

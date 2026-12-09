@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-github-dorks-verify
 description: "OSINT：GitHub 代码泄露（验证）｜OSINT：GitHub 代码泄露（验证）｜开源情报·验证阶段｜GitHub 代码泄露 — 验证"
 metadata:

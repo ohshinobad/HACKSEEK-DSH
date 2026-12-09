@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-allatori-string-decrypt-skill
 description: "[PROCYON] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [PROCYON] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

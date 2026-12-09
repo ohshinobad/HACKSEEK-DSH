@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-project-guide
 description: "混合推荐系统 - 完整项目导航｜# 混合推荐系统 - 完整项目导航"
 metadata:

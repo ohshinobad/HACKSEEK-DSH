@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-smartlock-default-cred-skill
 description: "[THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 默认凭据"
 metadata:

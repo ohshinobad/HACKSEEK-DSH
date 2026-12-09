@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-stringer-poison-skill
 description: "[JD-GUI] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析｜# [JD-GUI] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析"
 metadata:

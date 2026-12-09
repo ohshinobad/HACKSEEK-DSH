@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-disk-advanced
 description: "CTF Forensics - Advanced Disk and Memory Techniques｜# CTF Forensics - Advanced Disk and Memory Techniques"
 metadata:

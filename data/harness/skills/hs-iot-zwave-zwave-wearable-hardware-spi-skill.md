@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-hardware-spi-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

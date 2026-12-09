@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-zkm-poison-skill
 description: "[KRAKATAU] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [KRAKATAU] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-vehicle-supply-chain-skill
 description: "[S7] 车联网 TBox 设备 × Siemens S7 × 供应链固件后门｜# [S7] 车联网 TBox 设备 × Siemens S7 × 供应链固件后门"
 metadata:

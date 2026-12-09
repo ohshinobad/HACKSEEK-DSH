@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-zkm-native-jni-skill
 description: "[DEX2JAR] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建｜# [DEX2JAR] Native(JNI) 层配合分析 处理 ZKM 混淆 —— 源码工程重建"
 metadata:

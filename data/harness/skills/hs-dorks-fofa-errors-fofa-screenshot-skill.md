@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-screenshot-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 截图筛选｜# [FOFA] 报错页信息泄露 —— FOFA × 截图筛选"
 metadata:

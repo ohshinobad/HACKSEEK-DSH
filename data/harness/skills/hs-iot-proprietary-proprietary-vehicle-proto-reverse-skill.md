@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-proto-reverse-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 协议逆向"
 metadata:

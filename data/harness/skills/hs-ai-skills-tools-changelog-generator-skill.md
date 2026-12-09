@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-changelog-generator-skill
 description: "变更日志生成器技能｜当生成变更日志时，创建发布说明，记录变更。从版本控制历史自动生成变更日志。"
 metadata:

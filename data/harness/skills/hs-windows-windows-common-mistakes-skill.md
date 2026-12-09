@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-windows-windows-common-mistakes-skill
 description: "AI 在 Windows 下的高频命令错误清单（写命令前自查）｜# AI 在 Windows 下的高频命令错误清单（写命令前自查）"
 metadata:

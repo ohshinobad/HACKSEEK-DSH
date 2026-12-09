@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-proto-reverse-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 协议逆向｜# [BACNET] 车联网 TBox 设备 × BACnet × 协议逆向"
 metadata:

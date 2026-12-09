@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-https-http-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 协议变体｜# [BING] API 文档（可测未授权接口） —— Bing × 协议变体"
 metadata:

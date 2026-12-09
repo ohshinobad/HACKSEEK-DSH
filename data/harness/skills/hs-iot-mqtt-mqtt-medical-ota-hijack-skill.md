@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-ota-hijack-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × OTA 升级劫持｜# [MQTT] 医疗设备 设备 × MQTT × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-allatori-license-skill
 description: "[KRAKATAU] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook｜# [KRAKATAU] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-proto-reverse-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × 协议逆向"
 metadata:

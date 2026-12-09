@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-emails-shodan-port-skill
 description: "[SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 端口组合｜# [SHODAN] 邮箱/账号列表（合规红线） —— Shodan × 端口组合"
 metadata:

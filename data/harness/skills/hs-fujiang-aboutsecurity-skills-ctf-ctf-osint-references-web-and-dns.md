@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-osint-references-web-and-dns
 description: "Web and DNS OSINT｜# Web and DNS OSINT"
 metadata:

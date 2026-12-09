@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-dpi-obfs-ergo-tls-linked
 description: "IRC 传输绕过：DPI 特征绕过 · Ergo (soju) / TLS / 多服务器链路｜IRC 传输绕过：DPI 特征绕过 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·绕过阶段｜DPI 特征绕过 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

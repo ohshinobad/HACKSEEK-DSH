@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-binary-re-attack
 description: "iOS：Mach-O 二进制分析（利用）｜iOS：Mach-O 二进制分析（利用）｜移动安全·攻击阶段｜Mach-O 二进制分析 — 利用阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-sensor-gw-chip-debug-skill
 description: "[RFID-NFC] 传感器网关 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 传感器网关 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-gateway-reference
 description: "API网关参考文档｜# API网关参考文档"
 metadata:

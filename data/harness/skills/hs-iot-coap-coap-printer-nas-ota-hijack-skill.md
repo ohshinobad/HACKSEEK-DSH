@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-ota-hijack-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × OTA 升级劫持｜# [COAP] 打印机/NAS 设备 × CoAP × OTA 升级劫持"
 metadata:

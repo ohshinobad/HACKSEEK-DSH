@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-stringer-string-decrypt-skill
 description: "[JEB] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试｜# [JEB] 字符串加密还原 处理 STRINGER 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-scaffold-client-inject-skill
 description: "[CUSTOM] 自动搭路 × 自研反作弊 × 客户端注入｜# [CUSTOM] 自动搭路 × 自研反作弊 × 客户端注入"
 metadata:

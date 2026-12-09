@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-bruteforce-skill
 description: "[HART] 医疗设备 设备 × HART × 服务爆破｜# [HART] 医疗设备 设备 × HART × 服务爆破"
 metadata:

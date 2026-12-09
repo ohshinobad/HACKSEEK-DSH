@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-cred-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 凭据联动｜# [SHODAN] 管理后台入口 —— Shodan × 凭据联动"
 metadata:

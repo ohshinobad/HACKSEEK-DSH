@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-client-inject-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × 客户端注入｜# [GRIMAC] 快速挖/放 × GrimAC × 客户端注入"
 metadata:

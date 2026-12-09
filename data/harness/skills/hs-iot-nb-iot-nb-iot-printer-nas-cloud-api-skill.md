@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-printer-nas-cloud-api-skill
 description: "[NB-IOT] 打印机/NAS 设备 × NB-IoT × 云端 API 滥用｜# [NB-IOT] 打印机/NAS 设备 × NB-IoT × 云端 API 滥用"
 metadata:

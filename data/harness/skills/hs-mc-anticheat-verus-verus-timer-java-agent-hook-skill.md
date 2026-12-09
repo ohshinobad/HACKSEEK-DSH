@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-timer-java-agent-hook-skill
 description: "[VERUS] 定时器/Tick 加速 × Verus × Java Agent Hook｜# [VERUS] 定时器/Tick 加速 × Verus × Java Agent Hook"
 metadata:

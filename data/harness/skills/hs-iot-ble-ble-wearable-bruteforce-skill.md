@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-wearable-bruteforce-skill
 description: "[BLE] 可穿戴设备 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 可穿戴设备 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

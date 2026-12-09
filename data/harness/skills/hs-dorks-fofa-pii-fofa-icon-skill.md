@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-icon-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 图标指纹｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 图标指纹"
 metadata:

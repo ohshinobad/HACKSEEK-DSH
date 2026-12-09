@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-chip-debug-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

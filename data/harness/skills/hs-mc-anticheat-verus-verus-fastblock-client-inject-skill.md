@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-client-inject-skill
 description: "[VERUS] 快速挖/放 × Verus × 客户端注入｜# [VERUS] 快速挖/放 × Verus × 客户端注入"
 metadata:

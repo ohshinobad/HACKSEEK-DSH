@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-stringer-full-restore-skill
 description: "[PROCYON] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改｜# [PROCYON] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-webirc-ident-solanum-tls-single
 description: "IRC 协议与资产侦察：WEBIRC 与 ident 伪造面 · Solanum / TLS / 单机｜IRC 协议与资产侦察：WEBIRC 与 ident 伪造面 · Solanum / TLS / 单机｜IRC攻防·侦察阶段｜WEBIRC 与 ident 伪造面 —— Solanum / TLS / 单机实测"
 metadata:

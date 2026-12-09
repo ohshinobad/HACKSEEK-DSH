@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-tls-enforce-unreal-plain-single
 description: "IRC 服务加固：强制 TLS 与强套件 · UnrealIRCd 6 / 明文 / 单机｜IRC 服务加固：强制 TLS 与强套件 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·加固阶段｜强制 TLS 与强套件 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

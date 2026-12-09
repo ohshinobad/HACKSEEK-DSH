@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-humanization-pcap-skill
 description: "[INTAVE] 全面拟人化 × Intave × 抓包分析｜# [INTAVE] 全面拟人化 × Intave × 抓包分析"
 metadata:

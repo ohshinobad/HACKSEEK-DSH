@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-pii-zoomeye-lang-skill
 description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 语言本地化｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 语言本地化"
 metadata:

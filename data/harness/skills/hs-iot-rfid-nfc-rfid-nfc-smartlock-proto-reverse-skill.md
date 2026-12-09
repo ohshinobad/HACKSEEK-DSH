@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-proto-reverse-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × 协议逆向｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × 协议逆向"
 metadata:

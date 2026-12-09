@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-printer-nas-ble-attack-skill
 description: "[DNP3] 打印机/NAS 设备 × DNP3 × 蓝牙攻击｜# [DNP3] 打印机/NAS 设备 × DNP3 × 蓝牙攻击"
 metadata:

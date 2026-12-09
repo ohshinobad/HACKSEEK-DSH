@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-screenshot-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 截图筛选｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 截图筛选"
 metadata:

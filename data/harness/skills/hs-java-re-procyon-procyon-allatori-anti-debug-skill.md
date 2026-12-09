@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-allatori-anti-debug-skill
 description: "[PROCYON] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook｜# [PROCYON] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

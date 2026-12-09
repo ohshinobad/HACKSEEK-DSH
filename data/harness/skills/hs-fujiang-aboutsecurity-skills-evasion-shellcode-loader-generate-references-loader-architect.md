@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-shellcode-loader-generate-references-loader-architect
 description: "Loader 架构参考｜# Loader 架构参考"
 metadata:

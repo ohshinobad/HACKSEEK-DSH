@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-sha1-collision-identify
 description: "密码学：SHA1 碰撞面（识别）｜密码学：SHA1 碰撞面（识别）｜密码学攻击·识别阶段｜SHA1 碰撞面 — 识别"
 metadata:

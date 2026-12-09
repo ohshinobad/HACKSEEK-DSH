@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-ble-attack-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 蓝牙攻击｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 蓝牙攻击"
 metadata:

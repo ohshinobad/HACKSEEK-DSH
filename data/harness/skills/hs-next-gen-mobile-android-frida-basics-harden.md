@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-frida-basics-harden
 description: "Android：Frida 动态 Hook（加固）｜Android：Frida 动态 Hook（加固）｜移动安全·加固阶段｜Frida 动态 Hook — 加固阶段实操手册"
 metadata:

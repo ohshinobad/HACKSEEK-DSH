@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-bruteforce-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 服务爆破｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 服务爆破"
 metadata:

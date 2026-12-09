@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-wireless-sniff-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 无线嗅探｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 无线嗅探"
 metadata:

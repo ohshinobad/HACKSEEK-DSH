@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-source-audit-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

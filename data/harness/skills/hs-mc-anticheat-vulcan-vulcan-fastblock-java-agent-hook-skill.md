@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fastblock-java-agent-hook-skill
 description: "[VULCAN] 快速挖/放 × Vulcan × Java Agent Hook｜# [VULCAN] 快速挖/放 × Vulcan × Java Agent Hook"
 metadata:

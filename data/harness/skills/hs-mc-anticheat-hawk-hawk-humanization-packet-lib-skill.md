@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-humanization-packet-lib-skill
 description: "[HAWK] 全面拟人化 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 全面拟人化 × Hawk × ProtocolLib/PacketEvents"
 metadata:

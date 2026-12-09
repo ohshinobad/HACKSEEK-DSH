@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-native-jni-skill
 description: "[JEB] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试｜# [JEB] Native(JNI) 层配合分析 处理 PLAIN 混淆 —— 动态调试"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-filetype-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 文件类型组合｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 文件类型组合"
 metadata:

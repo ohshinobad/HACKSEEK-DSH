@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-stringer-packer-skill
 description: "[JADX] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原｜# [JADX] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原"
 metadata:

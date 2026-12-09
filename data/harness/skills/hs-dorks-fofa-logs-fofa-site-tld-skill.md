@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-site-tld-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 限定站点/域｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 限定站点/域"
 metadata:

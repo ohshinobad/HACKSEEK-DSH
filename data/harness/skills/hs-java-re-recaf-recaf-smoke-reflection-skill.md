@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-smoke-reflection-skill
 description: "[RECAF] 反射调用还原 处理 SMOKE 混淆 —— 源码工程重建｜# [RECAF] 反射调用还原 处理 SMOKE 混淆 —— 源码工程重建"
 metadata:

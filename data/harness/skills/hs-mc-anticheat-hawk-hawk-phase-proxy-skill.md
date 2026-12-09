@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-phase-proxy-skill
 description: "[HAWK] 穿墙/幽灵 × Hawk × Velocity/BungeeCord｜# [HAWK] 穿墙/幽灵 × Hawk × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-ble-attack-skill
 description: "[HART] 无人机 设备 × HART × 蓝牙攻击｜# [HART] 无人机 设备 × HART × 蓝牙攻击"
 metadata:

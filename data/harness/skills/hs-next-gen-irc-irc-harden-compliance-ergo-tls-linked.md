@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-compliance-ergo-tls-linked
 description: "IRC 服务加固：合规与记录 · Ergo (soju) / TLS / 多服务器链路｜IRC 服务加固：合规与记录 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·加固阶段｜合规与记录 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

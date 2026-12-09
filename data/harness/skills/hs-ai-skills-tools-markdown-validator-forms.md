@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-markdown-validator-forms
 description: "Markdown验证器配置表单｜# Markdown验证器配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-api-fuzz-references-api-fuzz-payloads
 description: "API Fuzz Payload 模板｜# API Fuzz Payload 模板"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-autoclicker-mod-dev-skill
 description: "[VERUS] AutoClicker 随机化 × Verus × Fabric/Forge Mod 开发｜# [VERUS] AutoClicker 随机化 × Verus × Fabric/Forge Mod 开发"
 metadata:

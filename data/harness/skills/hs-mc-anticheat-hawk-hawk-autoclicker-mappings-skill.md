@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-mappings-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × MCP/Yarn 映射｜# [HAWK] AutoClicker 随机化 × Hawk × MCP/Yarn 映射"
 metadata:

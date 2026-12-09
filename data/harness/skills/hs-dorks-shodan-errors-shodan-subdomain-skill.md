@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-subdomain-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 子域变体｜# [SHODAN] 报错页信息泄露 —— Shodan × 子域变体"
 metadata:

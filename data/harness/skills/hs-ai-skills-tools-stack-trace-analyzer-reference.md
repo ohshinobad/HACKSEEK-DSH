@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-stack-trace-analyzer-reference
 description: "堆栈跟踪分析器参考文档｜# 堆栈跟踪分析器参考文档"
 metadata:

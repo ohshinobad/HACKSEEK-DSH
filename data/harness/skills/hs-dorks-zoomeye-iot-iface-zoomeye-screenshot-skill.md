@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-screenshot-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 截图筛选｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 截图筛选"
 metadata:

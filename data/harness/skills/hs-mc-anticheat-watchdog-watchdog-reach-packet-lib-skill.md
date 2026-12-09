@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-reach-packet-lib-skill
 description: "[WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

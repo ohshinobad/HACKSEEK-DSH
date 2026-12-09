@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-supply-chain-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 供应链固件后门｜# [MQTT] 网络摄像头 设备 × MQTT × 供应链固件后门"
 metadata:

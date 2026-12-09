@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-cache-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 缓存视角｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 缓存视角"
 metadata:

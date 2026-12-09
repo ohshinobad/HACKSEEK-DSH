@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-payload-xxe-xxe
 description: "XXE｜# XXE"
 metadata:

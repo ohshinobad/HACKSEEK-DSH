@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-fw-analyze-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 固件分析｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 固件分析"
 metadata:

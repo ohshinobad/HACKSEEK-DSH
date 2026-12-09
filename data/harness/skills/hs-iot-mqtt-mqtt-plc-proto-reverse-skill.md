@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-proto-reverse-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 协议逆向｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-wearable-cloud-api-skill
 description: "[NB-IOT] 可穿戴设备 设备 × NB-IoT × 云端 API 滥用｜# [NB-IOT] 可穿戴设备 设备 × NB-IoT × 云端 API 滥用"
 metadata:

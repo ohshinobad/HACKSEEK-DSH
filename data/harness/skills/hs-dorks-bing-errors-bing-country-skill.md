@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-country-skill
 description: "[BING] 报错页信息泄露 —— Bing × 限定国家/地区｜# [BING] 报错页信息泄露 —— Bing × 限定国家/地区"
 metadata:

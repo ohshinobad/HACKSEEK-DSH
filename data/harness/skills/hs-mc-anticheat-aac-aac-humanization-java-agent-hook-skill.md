@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-java-agent-hook-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Java Agent Hook｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Java Agent Hook"
 metadata:

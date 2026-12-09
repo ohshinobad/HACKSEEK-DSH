@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-packet-lib-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] AutoClicker 随机化 × Hawk × ProtocolLib/PacketEvents"
 metadata:

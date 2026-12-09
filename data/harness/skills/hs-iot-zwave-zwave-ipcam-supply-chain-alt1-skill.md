@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-supply-chain-alt1-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × 供应链固件后门"
 metadata:

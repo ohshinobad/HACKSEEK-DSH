@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-db-exposure-zoomeye-filetype-skill
 description: "[ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 数据库管理面/转储 —— ZoomEye × 文件类型组合"
 metadata:

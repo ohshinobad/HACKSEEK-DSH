@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-stringer-anti-debug-skill
 description: "[DEX2JAR] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试｜# [DEX2JAR] 反调试/反Hook 绕过 处理 STRINGER 混淆 —— 动态调试"
 metadata:

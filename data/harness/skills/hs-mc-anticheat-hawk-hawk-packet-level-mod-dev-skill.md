@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-packet-level-mod-dev-skill
 description: "[HAWK] 数据包级操作 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 数据包级操作 × Hawk × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-mcp-task-template
 description: "MCP 任务编排模板｜# MCP 任务编排模板"
 metadata:

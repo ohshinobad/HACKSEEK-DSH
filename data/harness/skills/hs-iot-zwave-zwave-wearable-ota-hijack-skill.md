@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-ota-hijack-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × OTA 升级劫持"
 metadata:

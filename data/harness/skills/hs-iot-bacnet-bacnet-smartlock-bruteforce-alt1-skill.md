@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-bruteforce-alt1-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 服务爆破｜# [BACNET] 智能门锁 设备 × BACnet × 服务爆破"
 metadata:

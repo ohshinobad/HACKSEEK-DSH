@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-chip-debug-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 芯片级调试接口｜# [MQTT] 车联网 TBox 设备 × MQTT × 芯片级调试接口"
 metadata:

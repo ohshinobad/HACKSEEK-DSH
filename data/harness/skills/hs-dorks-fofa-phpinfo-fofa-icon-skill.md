@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-phpinfo-fofa-icon-skill
 description: "[FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 图标指纹｜# [FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-recursive-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 递归展开｜# [FOFA] 网络设备管理面 —— FOFA × 递归展开"
 metadata:

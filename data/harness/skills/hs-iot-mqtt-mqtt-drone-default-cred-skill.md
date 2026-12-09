@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-default-cred-skill
 description: "[MQTT] 无人机 设备 × MQTT × 默认凭据｜# [MQTT] 无人机 设备 × MQTT × 默认凭据"
 metadata:

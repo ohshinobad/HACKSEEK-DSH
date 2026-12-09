@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-sql-optimizer-reference
 description: "SQL优化器参考文档｜# SQL优化器参考文档"
 metadata:

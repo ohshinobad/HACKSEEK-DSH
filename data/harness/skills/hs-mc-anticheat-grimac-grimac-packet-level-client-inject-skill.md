@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-client-inject-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × 客户端注入｜# [GRIMAC] 数据包级操作 × GrimAC × 客户端注入"
 metadata:

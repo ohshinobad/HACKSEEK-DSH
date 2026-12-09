@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-medical-web-panel-skill
 description: "[ONVIF] 医疗设备 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 医疗设备 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-title-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 标题聚焦｜# [SHODAN] 摄像头实时画面 —— Shodan × 标题聚焦"
 metadata:

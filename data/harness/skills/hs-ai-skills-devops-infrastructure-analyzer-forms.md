@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-infrastructure-analyzer-forms
 description: "基础设施分析器参数配置表单｜# 基础设施分析器参数配置表单"
 metadata:

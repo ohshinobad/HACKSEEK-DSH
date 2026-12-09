@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-infrastructure-as-code-skill
 description: "基础设施即代码技能｜当设计基础设施即代码时，管理云资源，自动化部署，版本控制基础设施。验证Terraform配置，优化CloudFormation模板，和最佳实践。"
 metadata:

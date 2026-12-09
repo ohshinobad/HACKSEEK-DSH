@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-subdomain-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 子域变体｜# [SHODAN] 管理后台入口 —— Shodan × 子域变体"
 metadata:

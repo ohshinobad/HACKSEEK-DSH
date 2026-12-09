@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-reach-source-audit-skill
 description: "[AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

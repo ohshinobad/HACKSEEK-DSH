@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-humanization-client-inject-skill
 description: "[GRIMAC] 全面拟人化 × GrimAC × 客户端注入｜# [GRIMAC] 全面拟人化 × GrimAC × 客户端注入"
 metadata:

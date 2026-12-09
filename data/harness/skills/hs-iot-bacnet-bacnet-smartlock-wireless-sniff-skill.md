@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-smartlock-wireless-sniff-skill
 description: "[BACNET] 智能门锁 设备 × BACnet × 无线嗅探｜# [BACNET] 智能门锁 设备 × BACnet × 无线嗅探"
 metadata:

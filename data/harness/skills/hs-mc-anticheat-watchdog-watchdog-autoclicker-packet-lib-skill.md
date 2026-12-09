@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-autoclicker-packet-lib-skill
 description: "[WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

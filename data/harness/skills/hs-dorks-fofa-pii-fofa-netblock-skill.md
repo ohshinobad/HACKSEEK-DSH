@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-netblock-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 网段聚焦｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 网段聚焦"
 metadata:

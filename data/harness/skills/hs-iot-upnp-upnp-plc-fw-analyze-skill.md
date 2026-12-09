@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-fw-analyze-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 固件分析｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 固件分析"
 metadata:

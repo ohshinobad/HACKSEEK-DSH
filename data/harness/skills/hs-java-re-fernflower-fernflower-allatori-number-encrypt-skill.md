@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-allatori-number-encrypt-skill
 description: "[FERNFLOWER] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook｜# [FERNFLOWER] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

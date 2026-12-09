@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-osint-opsec-verify
 description: "OSINT：OSINT 行动 OPSEC（验证）｜OSINT：OSINT 行动 OPSEC（验证）｜开源情报·验证阶段｜OSINT 行动 OPSEC — 验证"
 metadata:

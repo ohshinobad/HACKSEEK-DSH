@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-deser-php
 description: "CTF·Web：PHP 反序列化（解法）｜CTF·Web：PHP 反序列化（解法）｜CTF实战·解题阶段｜PHP 反序列化 — 标准解法链"
 metadata:

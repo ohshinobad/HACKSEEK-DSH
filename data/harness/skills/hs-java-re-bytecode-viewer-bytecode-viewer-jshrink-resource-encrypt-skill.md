@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-resource-encrypt-skill
 description: "[BYTECODE-VIEWER] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] 资源/配置加密还原 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

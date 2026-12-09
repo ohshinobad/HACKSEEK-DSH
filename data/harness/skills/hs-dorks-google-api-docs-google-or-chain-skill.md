@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-or-chain-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 同义扩展｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 同义扩展"
 metadata:

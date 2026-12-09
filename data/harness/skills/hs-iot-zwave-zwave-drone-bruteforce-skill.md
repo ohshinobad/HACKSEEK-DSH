@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-bruteforce-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 无人机 设备 × Z-Wave × 服务爆破"
 metadata:

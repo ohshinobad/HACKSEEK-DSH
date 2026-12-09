@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-or-chain-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 同义扩展｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 同义扩展"
 metadata:

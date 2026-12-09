@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-plc-supply-chain-skill
 description: "[BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 供应链固件后门｜# [BLE] 工控 PLC/SCADA 设备 × BLE 蓝牙 × 供应链固件后门"
 metadata:

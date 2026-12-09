@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-sasl-recon-unreal-plain-linked
 description: "IRC 协议与资产侦察：SASL 认证机制识别 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 协议与资产侦察：SASL 认证机制识别 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·侦察阶段｜SASL 认证机制识别 —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

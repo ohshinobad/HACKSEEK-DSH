@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-proto-reverse-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 医疗设备 设备 × Modbus TCP × 协议逆向"
 metadata:

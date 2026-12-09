@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-re-master-plan-skill
 description: "Java 逆向总纲（分析路线图）｜# Java 逆向总纲（分析路线图）"
 metadata:

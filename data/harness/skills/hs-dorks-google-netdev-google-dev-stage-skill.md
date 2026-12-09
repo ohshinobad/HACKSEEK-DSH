@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-dev-stage-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 开发环境｜# [GOOGLE] 网络设备管理面 —— Google × 开发环境"
 metadata:

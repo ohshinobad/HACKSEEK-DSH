@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-framework-audit-references-wordpress-patte
 description: "WordPress 安全审计模式｜# WordPress 安全审计模式"
 metadata:

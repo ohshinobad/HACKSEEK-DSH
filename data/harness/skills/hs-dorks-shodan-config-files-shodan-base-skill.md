@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-base-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 基础查询｜# [SHODAN] 配置文件暴露 —— Shodan × 基础查询"
 metadata:

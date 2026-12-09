@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-port-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 端口组合｜# [FOFA] 摄像头实时画面 —— FOFA × 端口组合"
 metadata:

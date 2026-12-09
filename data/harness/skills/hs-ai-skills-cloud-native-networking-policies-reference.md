@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-networking-policies-reference
 description: "Kubernetes网络策略参考文档｜# Kubernetes网络策略参考文档"
 metadata:

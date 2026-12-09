@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-date-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 时间窗口｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 时间窗口"
 metadata:

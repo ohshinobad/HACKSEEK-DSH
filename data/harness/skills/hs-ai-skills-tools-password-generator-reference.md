@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-password-generator-reference
 description: "密码生成器参考文档｜# 密码生成器参考文档"
 metadata:

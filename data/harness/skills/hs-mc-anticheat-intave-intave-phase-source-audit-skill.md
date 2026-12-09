@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-source-audit-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × 反作弊源码审计｜# [INTAVE] 穿墙/幽灵 × Intave × 反作弊源码审计"
 metadata:

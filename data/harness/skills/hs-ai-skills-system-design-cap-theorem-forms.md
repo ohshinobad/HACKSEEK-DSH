@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-cap-theorem-forms
 description: "CAP定理配置表单｜# CAP定理配置表单"
 metadata:

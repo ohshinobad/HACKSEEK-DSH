@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-sql-injection-methodology-references-blind-inj
 description: "盲注深度指南｜# 盲注深度指南"
 metadata:

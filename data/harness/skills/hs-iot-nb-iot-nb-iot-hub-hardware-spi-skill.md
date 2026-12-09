@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-hub-hardware-spi-skill
 description: "[NB-IOT] 智能家居中枢 设备 × NB-IoT × SPI/I2C 总线嗅探｜# [NB-IOT] 智能家居中枢 设备 × NB-IoT × SPI/I2C 总线嗅探"
 metadata:

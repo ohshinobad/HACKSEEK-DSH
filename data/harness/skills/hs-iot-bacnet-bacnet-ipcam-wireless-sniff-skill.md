@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-wireless-sniff-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 无线嗅探｜# [BACNET] 网络摄像头 设备 × BACnet × 无线嗅探"
 metadata:

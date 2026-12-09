@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-stringer-license-skill
 description: "[CFR] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析｜# [CFR] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析"
 metadata:

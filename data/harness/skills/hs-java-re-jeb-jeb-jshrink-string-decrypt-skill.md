@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-jshrink-string-decrypt-skill
 description: "[JEB] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [JEB] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

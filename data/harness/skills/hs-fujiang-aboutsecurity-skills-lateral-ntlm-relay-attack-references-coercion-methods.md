@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ntlm-relay-attack-references-coercion-methods
 description: "强制认证方法详解｜# 强制认证方法详解"
 metadata:

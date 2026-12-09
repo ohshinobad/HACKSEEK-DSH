@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-supply-chain-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 供应链固件后门｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 供应链固件后门"
 metadata:

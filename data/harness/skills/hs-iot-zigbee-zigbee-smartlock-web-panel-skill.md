@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-smartlock-web-panel-skill
 description: "[ZIGBEE] 智能门锁 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 智能门锁 设备 × Zigbee × Web 面板渗透"
 metadata:

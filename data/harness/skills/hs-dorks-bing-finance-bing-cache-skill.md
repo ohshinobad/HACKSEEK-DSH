@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-finance-bing-cache-skill
 description: "[BING] 财务文档（合规红线：仅授权目标） —— Bing × 缓存视角｜# [BING] 财务文档（合规红线：仅授权目标） —— Bing × 缓存视角"
 metadata:

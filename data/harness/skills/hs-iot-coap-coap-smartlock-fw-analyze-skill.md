@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-fw-analyze-skill
 description: "[COAP] 智能门锁 设备 × CoAP × 固件分析｜# [COAP] 智能门锁 设备 × CoAP × 固件分析"
 metadata:

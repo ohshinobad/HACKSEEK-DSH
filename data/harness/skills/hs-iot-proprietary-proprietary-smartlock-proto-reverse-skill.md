@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-smartlock-proto-reverse-skill
 description: "[PROPRIETARY] 智能门锁 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 智能门锁 设备 × 私有协议 × 协议逆向"
 metadata:

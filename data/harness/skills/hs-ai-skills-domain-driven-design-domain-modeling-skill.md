@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-domain-modeling-skill
 description: "领域建模 (Domain Modeling)｜DDD领域建模方法论总览：捕捉业务知识、形成统一语言、沉淀领域模型，通过事件风暴或四色建模等方法产出完整的架构交付物。"
 metadata:

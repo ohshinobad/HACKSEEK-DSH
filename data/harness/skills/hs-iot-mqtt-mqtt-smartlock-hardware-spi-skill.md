@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-hardware-spi-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × SPI/I2C 总线嗅探｜# [MQTT] 智能门锁 设备 × MQTT × SPI/I2C 总线嗅探"
 metadata:

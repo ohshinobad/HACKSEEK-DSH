@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-api-contract-validator-reference
 description: "API契约验证器参考文档｜# API契约验证器参考文档"
 metadata:

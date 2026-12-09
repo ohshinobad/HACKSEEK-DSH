@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-mappings-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

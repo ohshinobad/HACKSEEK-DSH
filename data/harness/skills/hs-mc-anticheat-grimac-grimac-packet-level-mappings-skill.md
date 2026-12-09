@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-mappings-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 数据包级操作 × GrimAC × MCP/Yarn 映射"
 metadata:

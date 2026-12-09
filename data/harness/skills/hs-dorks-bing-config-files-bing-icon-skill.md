@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-icon-skill
 description: "[BING] 配置文件暴露 —— Bing × 图标指纹｜# [BING] 配置文件暴露 —— Bing × 图标指纹"
 metadata:

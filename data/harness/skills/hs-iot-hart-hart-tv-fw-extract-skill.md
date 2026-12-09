@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-fw-extract-skill
 description: "[HART] 智能电视/盒子 设备 × HART × 固件提取｜# [HART] 智能电视/盒子 设备 × HART × 固件提取"
 metadata:

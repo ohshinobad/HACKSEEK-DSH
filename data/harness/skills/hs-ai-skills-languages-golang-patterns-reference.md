@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-golang-patterns-reference
 description: "Go语言设计模式参考文档｜# Go语言设计模式参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-default-cred-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 路由器 设备 × UPnP/SSDP × 默认凭据"
 metadata:

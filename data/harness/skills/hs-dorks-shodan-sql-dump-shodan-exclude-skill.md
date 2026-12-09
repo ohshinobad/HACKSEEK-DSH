@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-exclude-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 排除噪声｜# [SHODAN] SQL 转储直读 —— Shodan × 排除噪声"
 metadata:

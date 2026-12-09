@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-mod-dev-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

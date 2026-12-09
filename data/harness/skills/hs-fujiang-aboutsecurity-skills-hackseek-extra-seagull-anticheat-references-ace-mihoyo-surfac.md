@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-anticheat-references-ace-mihoyo-surfac
 description: "ACE / miHoYo-class Surface Map (Research)｜# ACE / miHoYo-class Surface Map (Research)"
 metadata:

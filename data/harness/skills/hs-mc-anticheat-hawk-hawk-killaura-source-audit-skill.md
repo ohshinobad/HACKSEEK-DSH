@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-killaura-source-audit-skill
 description: "[HAWK] KillAura 角度模拟 × Hawk × 反作弊源码审计｜# [HAWK] KillAura 角度模拟 × Hawk × 反作弊源码审计"
 metadata:

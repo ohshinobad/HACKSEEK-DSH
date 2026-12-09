@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-date-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 时间窗口｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 时间窗口"
 metadata:

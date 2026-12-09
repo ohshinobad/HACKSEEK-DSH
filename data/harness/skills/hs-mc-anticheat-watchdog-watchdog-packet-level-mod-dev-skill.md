@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-packet-level-mod-dev-skill
 description: "[WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

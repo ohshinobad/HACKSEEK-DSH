@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-default-cred-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 默认凭据"
 metadata:

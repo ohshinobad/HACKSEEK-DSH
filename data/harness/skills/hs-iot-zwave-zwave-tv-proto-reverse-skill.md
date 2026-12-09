@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-tv-proto-reverse-skill
 description: "[ZWAVE] 智能电视/盒子 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 智能电视/盒子 设备 × Z-Wave × 协议逆向"
 metadata:

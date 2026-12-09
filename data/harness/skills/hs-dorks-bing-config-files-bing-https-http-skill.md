@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-https-http-skill
 description: "[BING] 配置文件暴露 —— Bing × 协议变体｜# [BING] 配置文件暴露 —— Bing × 协议变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-wireless-sniff-skill
 description: "[BACNET] 无人机 设备 × BACnet × 无线嗅探｜# [BACNET] 无人机 设备 × BACnet × 无线嗅探"
 metadata:

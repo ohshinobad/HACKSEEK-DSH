@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-strategy-pattern-skill
 description: "策略模式 (Strategy Pattern)｜定义一族可互换的算法。在需要灵活选择算法时使用。"
 metadata:

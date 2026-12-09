@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-stringer-license-skill
 description: "[GHIDRA] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析｜# [GHIDRA] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析"
 metadata:

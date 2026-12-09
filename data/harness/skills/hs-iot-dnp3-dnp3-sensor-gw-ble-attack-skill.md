@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-sensor-gw-ble-attack-skill
 description: "[DNP3] 传感器网关 设备 × DNP3 × 蓝牙攻击｜# [DNP3] 传感器网关 设备 × DNP3 × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-zkm-number-encrypt-skill
 description: "[CFR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook｜# [CFR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

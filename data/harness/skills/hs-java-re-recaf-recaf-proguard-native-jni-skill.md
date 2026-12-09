@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-proguard-native-jni-skill
 description: "[RECAF] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [RECAF] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

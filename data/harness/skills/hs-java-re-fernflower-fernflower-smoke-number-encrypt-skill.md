@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-smoke-number-encrypt-skill
 description: "[FERNFLOWER] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试｜# [FERNFLOWER] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试"
 metadata:

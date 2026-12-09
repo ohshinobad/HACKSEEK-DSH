@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-smoke-anti-debug-skill
 description: "[FERNFLOWER] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 反调试/反Hook 绕过 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

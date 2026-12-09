@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-country-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 限定国家/地区"
 metadata:

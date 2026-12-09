@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-ota-hijack-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × OTA 升级劫持｜# [MQTT] 可穿戴设备 设备 × MQTT × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-screenshot-skill
 description: "[BING] 摄像头实时画面 —— Bing × 截图筛选｜# [BING] 摄像头实时画面 —— Bing × 截图筛选"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-base-skill
 description: "[BING] 管理后台入口 —— Bing × 基础查询｜# [BING] 管理后台入口 —— Bing × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-web-panel-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × Web 面板渗透｜# [MQTT] 可穿戴设备 设备 × MQTT × Web 面板渗透"
 metadata:

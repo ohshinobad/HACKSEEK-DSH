@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fly-mappings-skill
 description: "[GRIMAC] 飞行/悬浮模拟 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 飞行/悬浮模拟 × GrimAC × MCP/Yarn 映射"
 metadata:

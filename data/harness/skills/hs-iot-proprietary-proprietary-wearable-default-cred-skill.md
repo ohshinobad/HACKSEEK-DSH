@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-wearable-default-cred-skill
 description: "[PROPRIETARY] 可穿戴设备 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 可穿戴设备 设备 × 私有协议 × 默认凭据"
 metadata:

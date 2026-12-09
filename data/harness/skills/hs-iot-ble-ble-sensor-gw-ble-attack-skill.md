@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-sensor-gw-ble-attack-skill
 description: "[BLE] 传感器网关 设备 × BLE 蓝牙 × 蓝牙攻击｜# [BLE] 传感器网关 设备 × BLE 蓝牙 × 蓝牙攻击"
 metadata:

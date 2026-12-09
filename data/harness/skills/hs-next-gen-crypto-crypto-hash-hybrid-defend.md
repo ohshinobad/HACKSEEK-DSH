@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-hash-hybrid-defend
 description: "密码学：混合哈希注入面（防御）｜密码学：混合哈希注入面（防御）｜密码学攻击·防御阶段｜混合哈希注入面 — 防御"
 metadata:

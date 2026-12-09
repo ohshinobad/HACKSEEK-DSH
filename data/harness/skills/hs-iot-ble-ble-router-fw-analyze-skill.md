@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-router-fw-analyze-skill
 description: "[BLE] 路由器 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 路由器 设备 × BLE 蓝牙 × 固件分析"
 metadata:

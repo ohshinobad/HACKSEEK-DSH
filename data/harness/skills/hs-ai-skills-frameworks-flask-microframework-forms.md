@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-flask-microframework-forms
 description: "Flask轻量级应用参数配置表单｜# Flask轻量级应用参数配置表单"
 metadata:

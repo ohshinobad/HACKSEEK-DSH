@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-cloud-api-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 云端 API 滥用｜# [MQTT] 可穿戴设备 设备 × MQTT × 云端 API 滥用"
 metadata:

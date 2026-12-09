@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-license-security-references-reverse-au
 description: "Reverse Audit｜# Reverse Audit"
 metadata:

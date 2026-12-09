@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-proxy-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × Velocity/BungeeCord｜# [VULCAN] AutoClicker 随机化 × Vulcan × Velocity/BungeeCord"
 metadata:

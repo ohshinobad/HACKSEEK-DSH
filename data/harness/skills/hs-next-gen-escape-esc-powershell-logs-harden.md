@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-powershell-logs-harden
 description: "沙箱与取证：PowerShell 痕迹（加固）｜沙箱与取证：PowerShell 痕迹（加固）｜沙箱与取证·加固/归档阶段｜PowerShell 痕迹 — 加固或归档"
 metadata:

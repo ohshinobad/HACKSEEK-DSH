@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-bruteforce-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 服务爆破"
 metadata:

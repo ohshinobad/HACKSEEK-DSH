@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fastblock-source-audit-skill
 description: "[CUSTOM] 快速挖/放 × 自研反作弊 × 反作弊源码审计｜# [CUSTOM] 快速挖/放 × 自研反作弊 × 反作弊源码审计"
 metadata:

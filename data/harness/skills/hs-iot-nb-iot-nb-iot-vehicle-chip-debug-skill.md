@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-chip-debug-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × 芯片级调试接口｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × 芯片级调试接口"
 metadata:

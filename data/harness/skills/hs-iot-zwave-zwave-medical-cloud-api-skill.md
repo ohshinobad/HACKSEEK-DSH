@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-cloud-api-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 云端 API 滥用"
 metadata:

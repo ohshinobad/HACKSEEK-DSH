@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-stringer-number-encrypt-skill
 description: "[PROCYON] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改｜# [PROCYON] 数字常量混淆 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

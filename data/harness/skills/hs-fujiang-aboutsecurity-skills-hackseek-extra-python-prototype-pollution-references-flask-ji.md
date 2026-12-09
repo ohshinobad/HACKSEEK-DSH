@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-python-prototype-pollution-references-flask-ji
 description: "Flask/Jinja2 污染目标详解｜# Flask/Jinja2 污染目标详解"
 metadata:

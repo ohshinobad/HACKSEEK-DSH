@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-dependency-analyzer-reference
 description: "依赖分析器参考文档｜# 依赖分析器参考文档"
 metadata:

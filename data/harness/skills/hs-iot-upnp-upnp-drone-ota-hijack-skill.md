@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-ota-hijack-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 无人机 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

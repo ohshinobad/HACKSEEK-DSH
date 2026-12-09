@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-allatori-poison-skill
 description: "[RECAF] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位｜# [RECAF] 反编译器毒化处理 处理 ALLATORI 混淆 —— 密钥/算法定位"
 metadata:

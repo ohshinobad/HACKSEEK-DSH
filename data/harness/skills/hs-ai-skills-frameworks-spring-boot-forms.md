@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-spring-boot-forms
 description: "Spring Boot参数配置表单｜# Spring Boot参数配置表单"
 metadata:

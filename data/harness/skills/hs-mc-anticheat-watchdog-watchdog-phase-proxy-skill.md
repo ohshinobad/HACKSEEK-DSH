@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-phase-proxy-skill
 description: "[WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 穿墙/幽灵 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

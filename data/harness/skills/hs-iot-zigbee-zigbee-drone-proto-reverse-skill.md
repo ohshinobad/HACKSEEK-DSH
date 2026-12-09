@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-proto-reverse-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 无人机 设备 × Zigbee × 协议逆向"
 metadata:

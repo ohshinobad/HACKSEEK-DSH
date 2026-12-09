@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-git-repos-google-icon-skill
 description: "[GOOGLE] Git 仓库暴露（可还原源码） —— Google × 图标指纹｜# [GOOGLE] Git 仓库暴露（可还原源码） —— Google × 图标指纹"
 metadata:

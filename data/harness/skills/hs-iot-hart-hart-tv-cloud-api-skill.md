@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-cloud-api-skill
 description: "[HART] 智能电视/盒子 设备 × HART × 云端 API 滥用｜# [HART] 智能电视/盒子 设备 × HART × 云端 API 滥用"
 metadata:

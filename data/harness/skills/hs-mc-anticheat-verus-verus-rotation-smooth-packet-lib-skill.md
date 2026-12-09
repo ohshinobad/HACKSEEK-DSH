@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-rotation-smooth-packet-lib-skill
 description: "[VERUS] 平滑转向 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 平滑转向 × Verus × ProtocolLib/PacketEvents"
 metadata:

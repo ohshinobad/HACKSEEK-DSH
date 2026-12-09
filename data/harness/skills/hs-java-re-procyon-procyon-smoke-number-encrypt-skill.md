@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-smoke-number-encrypt-skill
 description: "[PROCYON] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试｜# [PROCYON] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试"
 metadata:

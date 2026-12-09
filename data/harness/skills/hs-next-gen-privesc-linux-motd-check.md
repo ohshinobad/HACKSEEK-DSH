@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-motd-check
 description: "Linux 提权：MOTD 与 profile.d（检测）｜Linux 提权：MOTD 与 profile.d（检测）｜特权提升·检测阶段｜MOTD 与 profile.d — 检测面"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-office-macro-payload-skill
 description: "Office 宏与初始载荷构造｜Office 初始载荷构造：VBA/XLM 宏、远程模板注入、DDE、HTA、LNK、ISO/IMG 与 OneNote 投放，含沙箱检测、延迟执行、MOTW 处理与上线判据。 当需要通过邮件附件获取首个执行点、或评估宏策略与 Protected View 的实际拦截效果时使用此 Skill。"
 metadata:

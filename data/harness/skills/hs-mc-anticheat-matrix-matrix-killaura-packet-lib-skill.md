@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-packet-lib-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] KillAura 角度模拟 × Matrix × ProtocolLib/PacketEvents"
 metadata:

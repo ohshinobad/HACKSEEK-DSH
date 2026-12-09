@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-scaffold-packet-lib-skill
 description: "[VANILLA] 自动搭路 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 自动搭路 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

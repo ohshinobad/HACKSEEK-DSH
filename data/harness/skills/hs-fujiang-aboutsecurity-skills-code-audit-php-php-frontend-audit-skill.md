@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-frontend-audit-skill
 description: "PHP 前端交互类漏洞源码审计｜PHP 源码前端交互类漏洞审计。当在 PHP 白盒审计中需要检测前端安全相关漏洞时触发。覆盖 5 类前端风险: XSS(反射/存储/DOM)、CSRF(Token 验证缺失)、开放重定向(header Location 可控)、CRLF 注入(HTTP 响应拆分)、会话与 Cookie 安全(固定/劫持/属性)。需要"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-antikb-packet-lib-skill
 description: "[VANILLA] 击退规避 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 击退规避 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

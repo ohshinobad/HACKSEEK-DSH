@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-java-deserialization-methodology-references-ys
 description: "ysoserial Gadget Chain 详解｜# ysoserial Gadget Chain 详解"
 metadata:

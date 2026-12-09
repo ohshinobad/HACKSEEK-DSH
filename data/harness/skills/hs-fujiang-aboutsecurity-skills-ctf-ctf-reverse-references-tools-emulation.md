@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-tools-emulation
 description: "CTF Reverse - Emulation and Side-Channel Tooling｜# CTF Reverse - Emulation and Side-Channel Tooling"
 metadata:

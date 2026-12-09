@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-anticheat-references-force-start-templ
 description: "Force-Start Templates｜# Force-Start Templates"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-allatori-control-flow-skill
 description: "[RECAF] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改｜# [RECAF] 控制流平坦化还原 处理 ALLATORI 混淆 —— Patch 修改"
 metadata:

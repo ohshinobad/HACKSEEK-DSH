@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-finance-google-netblock-skill
 description: "[GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 网段聚焦｜# [GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 网段聚焦"
 metadata:

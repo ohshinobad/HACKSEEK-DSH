@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-memory-capture-harden
 description: "沙箱与取证：内存镜像采集（加固）｜沙箱与取证：内存镜像采集（加固）｜沙箱与取证·加固/归档阶段｜内存镜像采集 — 加固或归档"
 metadata:

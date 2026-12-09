@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-smoke-full-restore-skill
 description: "[FERNFLOWER] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 完整源码工程重建 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

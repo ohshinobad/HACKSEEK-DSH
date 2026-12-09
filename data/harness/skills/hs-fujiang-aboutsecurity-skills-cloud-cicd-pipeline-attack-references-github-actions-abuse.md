@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-cicd-pipeline-attack-references-github-actions-abuse
 description: "GitHub Actions 专项攻击技术｜# GitHub Actions 专项攻击技术"
 metadata:

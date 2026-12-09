@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-yguard-native-jni-skill
 description: "[JD-GUI] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析｜# [JD-GUI] Native(JNI) 层配合分析 处理 YGUARD 混淆 —— 静态分析"
 metadata:

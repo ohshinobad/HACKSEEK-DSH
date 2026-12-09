@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-packet-level-proxy-skill
 description: "[NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

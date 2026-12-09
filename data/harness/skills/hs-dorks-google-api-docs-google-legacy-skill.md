@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-legacy-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 老旧系统｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 老旧系统"
 metadata:

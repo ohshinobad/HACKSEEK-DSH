@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-netblock-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 网段聚焦｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 网段聚焦"
 metadata:

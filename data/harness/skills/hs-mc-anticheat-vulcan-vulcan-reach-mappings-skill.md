@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-reach-mappings-skill
 description: "[VULCAN] 攻击距离建模 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 攻击距离建模 × Vulcan × MCP/Yarn 映射"
 metadata:

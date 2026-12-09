@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-scaffold-packet-lib-skill
 description: "[MATRIX] 自动搭路 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 自动搭路 × Matrix × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-medical-ota-hijack-skill
 description: "[DNP3] 医疗设备 设备 × DNP3 × OTA 升级劫持｜# [DNP3] 医疗设备 设备 × DNP3 × OTA 升级劫持"
 metadata:

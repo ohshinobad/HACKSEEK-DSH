@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-plc-fw-analyze-skill
 description: "[COAP] 工控 PLC/SCADA 设备 × CoAP × 固件分析｜# [COAP] 工控 PLC/SCADA 设备 × CoAP × 固件分析"
 metadata:

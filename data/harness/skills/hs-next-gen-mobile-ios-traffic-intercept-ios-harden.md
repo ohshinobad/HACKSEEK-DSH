@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-traffic-intercept-ios-harden
 description: "iOS：iOS 流量拦截（加固）｜iOS：iOS 流量拦截（加固）｜移动安全·加固阶段｜iOS 流量拦截 — 加固阶段实操手册"
 metadata:

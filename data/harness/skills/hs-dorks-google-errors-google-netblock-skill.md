@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-netblock-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 网段聚焦｜# [GOOGLE] 报错页信息泄露 —— Google × 网段聚焦"
 metadata:

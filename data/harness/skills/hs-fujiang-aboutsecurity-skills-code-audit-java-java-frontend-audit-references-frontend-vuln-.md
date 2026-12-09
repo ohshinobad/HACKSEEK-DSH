@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-java-java-frontend-audit-references-frontend-vuln-
 description: "Java 前端安全类漏洞审计模式参考｜# Java 前端安全类漏洞审计模式参考"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-ble-attack-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 医疗设备 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

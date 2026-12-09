@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-wireless-sniff-alt1-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 无线嗅探｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 无线嗅探"
 metadata:

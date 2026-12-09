@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-cred-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 凭据联动｜# [SHODAN] 数据库管理面/转储 —— Shodan × 凭据联动"
 metadata:

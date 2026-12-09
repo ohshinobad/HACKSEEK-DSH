@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-legacy-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 老旧系统｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 老旧系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-dns-records-automate
 description: "OSINT：DNS 记录全景（自动化）｜OSINT：DNS 记录全景（自动化）｜开源情报·自动化阶段｜DNS 记录全景 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-performance-profiler-skill
 description: "性能分析器技能｜当分析代码性能时，识别性能瓶颈，测量执行时间，优化慢查询。检测内存泄漏，分析资源使用，和性能优化策略。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-wireless-sniff-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 无线嗅探｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fastblock-source-audit-skill
 description: "[POLAR] 快速挖/放 × Polar × 反作弊源码审计｜# [POLAR] 快速挖/放 × Polar × 反作弊源码审计"
 metadata:

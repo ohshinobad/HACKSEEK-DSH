@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-task-persistence-rule
 description: "蓝队检测：计划任务持久化（规则）｜蓝队检测：计划任务持久化（规则）｜蓝队检测·检测规则阶段｜计划任务持久化 — 检测规则"
 metadata:

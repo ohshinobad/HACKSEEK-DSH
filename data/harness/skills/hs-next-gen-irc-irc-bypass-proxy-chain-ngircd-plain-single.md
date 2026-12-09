@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-proxy-chain-ngircd-plain-single
 description: "IRC 传输绕过：代理链 · ngircd / 明文 / 单机｜IRC 传输绕过：代理链 · ngircd / 明文 / 单机｜IRC攻防·绕过阶段｜代理链 —— ngircd / 明文 / 单机实测"
 metadata:

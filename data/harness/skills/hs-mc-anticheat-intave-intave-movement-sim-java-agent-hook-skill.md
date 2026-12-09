@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-movement-sim-java-agent-hook-skill
 description: "[INTAVE] 移动模拟 × Intave × Java Agent Hook｜# [INTAVE] 移动模拟 × Intave × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-steganography
 description: "CTF Forensics - Steganography｜# CTF Forensics - Steganography"
 metadata:

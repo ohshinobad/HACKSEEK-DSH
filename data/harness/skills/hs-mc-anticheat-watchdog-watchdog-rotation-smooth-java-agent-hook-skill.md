@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-java-agent-hook-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Java Agent Hook｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Java Agent Hook"
 metadata:

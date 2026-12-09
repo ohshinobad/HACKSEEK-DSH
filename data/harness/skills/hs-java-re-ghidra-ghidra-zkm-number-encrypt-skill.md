@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-zkm-number-encrypt-skill
 description: "[GHIDRA] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook｜# [GHIDRA] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

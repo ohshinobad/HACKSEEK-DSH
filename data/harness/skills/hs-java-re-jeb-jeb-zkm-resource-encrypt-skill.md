@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-zkm-resource-encrypt-skill
 description: "[JEB] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [JEB] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

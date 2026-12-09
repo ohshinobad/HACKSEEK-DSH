@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-smoke-poison-skill
 description: "[CFR] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原｜# [CFR] 反编译器毒化处理 处理 SMOKE 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-shared-memory-attack
 description: "沙箱与取证：共享内存滥用（行动）｜沙箱与取证：共享内存滥用（行动）｜沙箱与取证·逃逸/取证阶段｜共享内存滥用 — 逃逸或取证操作"
 metadata:

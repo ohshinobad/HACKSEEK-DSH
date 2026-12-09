@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-humanization-mappings-skill
 description: "[GRIMAC] 全面拟人化 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 全面拟人化 × GrimAC × MCP/Yarn 映射"
 metadata:

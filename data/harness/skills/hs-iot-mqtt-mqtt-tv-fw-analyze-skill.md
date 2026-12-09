@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-tv-fw-analyze-skill
 description: "[MQTT] 智能电视/盒子 设备 × MQTT × 固件分析｜# [MQTT] 智能电视/盒子 设备 × MQTT × 固件分析"
 metadata:

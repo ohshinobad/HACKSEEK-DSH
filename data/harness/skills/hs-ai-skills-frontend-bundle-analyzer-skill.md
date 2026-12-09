@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-bundle-analyzer-skill
 description: "包分析器技能｜当优化包大小、性能预算、依赖分析或代码分割规划时，分析JavaScript包并优化加载性能。"
 metadata:

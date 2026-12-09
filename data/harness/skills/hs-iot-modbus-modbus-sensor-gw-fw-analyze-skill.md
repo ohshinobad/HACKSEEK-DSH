@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-fw-analyze-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 固件分析｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 固件分析"
 metadata:

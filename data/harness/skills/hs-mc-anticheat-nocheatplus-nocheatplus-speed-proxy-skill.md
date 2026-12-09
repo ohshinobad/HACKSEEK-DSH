@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-speed-proxy-skill
 description: "[NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 速度控制 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-chip-debug-skill
 description: "[HART] 医疗设备 设备 × HART × 芯片级调试接口｜# [HART] 医疗设备 设备 × HART × 芯片级调试接口"
 metadata:

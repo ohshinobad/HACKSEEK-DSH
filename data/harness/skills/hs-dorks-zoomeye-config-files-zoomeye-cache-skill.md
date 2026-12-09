@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-cache-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 缓存视角｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 缓存视角"
 metadata:

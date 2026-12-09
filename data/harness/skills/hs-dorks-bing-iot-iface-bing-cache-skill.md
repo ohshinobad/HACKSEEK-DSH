@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-cache-skill
 description: "[BING] IoT 设备接口 —— Bing × 缓存视角｜# [BING] IoT 设备接口 —— Bing × 缓存视角"
 metadata:

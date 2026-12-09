@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-database-sharding-skill
 description: "数据库分片策略技能｜当设计数据库分片时，分析分片算法，优化查询性能，解决数据分布。验证分片架构，设计扩展策略，和最佳实践。"
 metadata:

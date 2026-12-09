@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-date-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 时间窗口｜# [SHODAN] 数据库管理面/转储 —— Shodan × 时间窗口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-mappings-skill
 description: "[MATRIX] 速度控制 × Matrix × MCP/Yarn 映射｜# [MATRIX] 速度控制 × Matrix × MCP/Yarn 映射"
 metadata:

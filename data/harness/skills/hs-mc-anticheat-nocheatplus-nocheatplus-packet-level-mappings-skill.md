@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-packet-level-mappings-skill
 description: "[NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 数据包级操作 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

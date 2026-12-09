@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-pcap-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × 抓包分析｜# [VERUS] KillAura 角度模拟 × Verus × 抓包分析"
 metadata:

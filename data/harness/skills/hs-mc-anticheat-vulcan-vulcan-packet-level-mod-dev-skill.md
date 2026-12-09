@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-packet-level-mod-dev-skill
 description: "[VULCAN] 数据包级操作 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 数据包级操作 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

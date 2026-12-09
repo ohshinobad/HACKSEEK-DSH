@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-filetype-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 文件类型组合｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 文件类型组合"
 metadata:

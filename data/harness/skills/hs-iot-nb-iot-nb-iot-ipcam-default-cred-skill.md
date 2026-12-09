@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-ipcam-default-cred-skill
 description: "[NB-IOT] 网络摄像头 设备 × NB-IoT × 默认凭据｜# [NB-IOT] 网络摄像头 设备 × NB-IoT × 默认凭据"
 metadata:

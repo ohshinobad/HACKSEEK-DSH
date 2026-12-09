@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-country-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 限定国家/地区｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 限定国家/地区"
 metadata:

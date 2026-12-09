@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-exclude-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 排除噪声｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 排除噪声"
 metadata:

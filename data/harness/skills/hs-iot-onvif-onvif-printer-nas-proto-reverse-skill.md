@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-printer-nas-proto-reverse-skill
 description: "[ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 协议逆向｜# [ONVIF] 打印机/NAS 设备 × ONVIF (摄像头) × 协议逆向"
 metadata:

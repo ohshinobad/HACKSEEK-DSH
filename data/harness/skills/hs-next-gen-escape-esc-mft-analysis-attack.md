@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-mft-analysis-attack
 description: "沙箱与取证：MFT 解析（行动）｜沙箱与取证：MFT 解析（行动）｜沙箱与取证·逃逸/取证阶段｜MFT 解析 — 逃逸或取证操作"
 metadata:

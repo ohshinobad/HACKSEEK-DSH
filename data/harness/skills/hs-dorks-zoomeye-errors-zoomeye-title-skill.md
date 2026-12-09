@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-title-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 标题聚焦｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 标题聚焦"
 metadata:

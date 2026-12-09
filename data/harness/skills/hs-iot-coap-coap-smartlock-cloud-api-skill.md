@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-cloud-api-skill
 description: "[COAP] 智能门锁 设备 × CoAP × 云端 API 滥用｜# [COAP] 智能门锁 设备 × CoAP × 云端 API 滥用"
 metadata:

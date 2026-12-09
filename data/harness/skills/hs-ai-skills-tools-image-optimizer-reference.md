@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-image-optimizer-reference
 description: "图像优化器参考文档｜# 图像优化器参考文档"
 metadata:

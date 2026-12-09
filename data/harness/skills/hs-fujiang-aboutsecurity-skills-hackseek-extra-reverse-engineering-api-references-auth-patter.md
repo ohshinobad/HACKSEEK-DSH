@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-api-references-auth-patter
 description: "Authentication Patterns Reference｜# Authentication Patterns Reference"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-django-development-forms
 description: "Django Web框架参数配置表单｜# Django Web框架参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-cgroup-release-agent-attack
 description: "沙箱与取证：cgroup 逃逸链（行动）｜沙箱与取证：cgroup 逃逸链（行动）｜沙箱与取证·逃逸/取证阶段｜cgroup 逃逸链 — 逃逸或取证操作"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-threat-intel-threat-hunting-evasion-references-detection-rule
 description: "Sigma/YARA 检测规则分析与绕过｜# Sigma/YARA 检测规则分析与绕过"
 metadata:

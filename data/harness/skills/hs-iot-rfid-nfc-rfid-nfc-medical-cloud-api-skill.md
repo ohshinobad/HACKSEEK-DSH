@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-medical-cloud-api-skill
 description: "[RFID-NFC] 医疗设备 设备 × RFID/NFC × 云端 API 滥用｜# [RFID-NFC] 医疗设备 设备 × RFID/NFC × 云端 API 滥用"
 metadata:

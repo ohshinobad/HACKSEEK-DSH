@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-timer-client-inject-skill
 description: "[WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × 客户端注入"
 metadata:

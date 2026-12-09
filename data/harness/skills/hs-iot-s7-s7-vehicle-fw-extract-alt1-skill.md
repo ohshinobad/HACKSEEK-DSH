@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-vehicle-fw-extract-alt1-skill
 description: "[S7] 车联网 TBox 设备 × Siemens S7 × 固件提取｜# [S7] 车联网 TBox 设备 × Siemens S7 × 固件提取"
 metadata:

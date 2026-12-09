@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-proto-reverse-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 协议逆向"
 metadata:

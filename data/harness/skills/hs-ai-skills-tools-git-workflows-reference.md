@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-git-workflows-reference
 description: "Git工作流配置器参考文档｜# Git工作流配置器参考文档"
 metadata:

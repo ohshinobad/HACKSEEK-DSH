@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-macro-payload-detect-rule
 description: "蓝队检测：宏载荷检测（规则）｜蓝队检测：宏载荷检测（规则）｜蓝队检测·检测规则阶段｜宏载荷检测 — 检测规则"
 metadata:

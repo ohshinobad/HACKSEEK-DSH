@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-flight-bypass
 description: "Flight 飞行：减少速度/位置突变的可见特征，含判定模型、对照实验与误报控制。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-aws-iam-privesc-references-compute-privesc
 description: "计算服务提权｜# 计算服务提权"
 metadata:

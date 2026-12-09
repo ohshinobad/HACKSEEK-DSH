@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-web-panel-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × Web 面板渗透｜# [MQTT] 车联网 TBox 设备 × MQTT × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-upload-getshell
 description: "CTF·Web：上传 getshell（解法）｜CTF·Web：上传 getshell（解法）｜CTF实战·解题阶段｜上传 getshell — 标准解法链"
 metadata:

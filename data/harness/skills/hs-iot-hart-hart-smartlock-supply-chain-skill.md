@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-smartlock-supply-chain-skill
 description: "[HART] 智能门锁 设备 × HART × 供应链固件后门｜# [HART] 智能门锁 设备 × HART × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-local-rebuild
 description: "本地复现｜# 本地复现"
 metadata:

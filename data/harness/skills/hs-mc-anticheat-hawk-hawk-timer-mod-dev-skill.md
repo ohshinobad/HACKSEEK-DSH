@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-mod-dev-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 定时器/Tick 加速 × Hawk × Fabric/Forge Mod 开发"
 metadata:

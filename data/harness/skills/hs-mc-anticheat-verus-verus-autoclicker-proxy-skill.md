@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-autoclicker-proxy-skill
 description: "[VERUS] AutoClicker 随机化 × Verus × Velocity/BungeeCord｜# [VERUS] AutoClicker 随机化 × Verus × Velocity/BungeeCord"
 metadata:

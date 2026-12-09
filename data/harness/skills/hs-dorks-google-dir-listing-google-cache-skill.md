@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-cache-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 缓存视角｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 缓存视角"
 metadata:

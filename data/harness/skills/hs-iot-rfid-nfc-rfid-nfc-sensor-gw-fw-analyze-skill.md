@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-sensor-gw-fw-analyze-skill
 description: "[RFID-NFC] 传感器网关 设备 × RFID/NFC × 固件分析｜# [RFID-NFC] 传感器网关 设备 × RFID/NFC × 固件分析"
 metadata:

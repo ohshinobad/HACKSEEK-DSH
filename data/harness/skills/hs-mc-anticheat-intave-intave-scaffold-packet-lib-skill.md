@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-scaffold-packet-lib-skill
 description: "[INTAVE] 自动搭路 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 自动搭路 × Intave × ProtocolLib/PacketEvents"
 metadata:

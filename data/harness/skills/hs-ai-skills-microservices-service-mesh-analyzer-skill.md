@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-mesh-analyzer-skill
 description: "服务网格分析器技能｜当分析服务网格时，检查微服务通信，优化流量管理，审查安全策略。验证服务网格配置，分析服务发现，和最佳实践。"
 metadata:

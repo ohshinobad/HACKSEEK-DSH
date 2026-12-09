@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-movement-sim-packet-lib-skill
 description: "[NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents｜# [NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × ProtocolLib/PacketEvents"
 metadata:

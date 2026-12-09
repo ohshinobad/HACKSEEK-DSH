@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-phase-mod-dev-skill
 description: "[POLAR] 穿墙/幽灵 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 穿墙/幽灵 × Polar × Fabric/Forge Mod 开发"
 metadata:

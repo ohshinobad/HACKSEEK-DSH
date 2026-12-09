@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-site-tld-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 限定站点/域｜# [BING] API 文档（可测未授权接口） —— Bing × 限定站点/域"
 metadata:

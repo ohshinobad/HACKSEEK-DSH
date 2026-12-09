@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-ota-hijack-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × OTA 升级劫持"
 metadata:

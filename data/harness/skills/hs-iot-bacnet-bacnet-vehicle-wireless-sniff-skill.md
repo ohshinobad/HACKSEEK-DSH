@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-wireless-sniff-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 无线嗅探｜# [BACNET] 车联网 TBox 设备 × BACnet × 无线嗅探"
 metadata:

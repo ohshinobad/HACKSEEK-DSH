@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-site-tld-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 限定站点/域｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 限定站点/域"
 metadata:

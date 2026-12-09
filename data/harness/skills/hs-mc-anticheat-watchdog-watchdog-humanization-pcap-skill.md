@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-humanization-pcap-skill
 description: "[WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × 抓包分析"
 metadata:

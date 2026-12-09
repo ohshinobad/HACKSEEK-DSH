@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-printer-nas-bruteforce-skill
 description: "[WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 服务爆破｜# [WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 服务爆破"
 metadata:

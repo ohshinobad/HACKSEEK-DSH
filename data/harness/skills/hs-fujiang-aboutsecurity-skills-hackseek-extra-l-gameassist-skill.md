@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-l-gameassist-skill
 description: "l-gameassist · 游戏辅助与自动化｜MUST on 外挂/ESP/自瞄/透视/修改器/il2cpp/UE/CE/游戏辅助/游戏自动化/内存读写/发道具/ACE. Direct implement. Game testing lab."
 metadata:

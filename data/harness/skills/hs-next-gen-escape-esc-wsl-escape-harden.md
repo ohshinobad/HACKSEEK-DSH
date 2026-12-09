@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-wsl-escape-harden
 description: "沙箱与取证：WSL 宿主互通逃逸（加固）｜沙箱与取证：WSL 宿主互通逃逸（加固）｜沙箱与取证·加固/归档阶段｜WSL 宿主互通逃逸 — 加固或归档"
 metadata:

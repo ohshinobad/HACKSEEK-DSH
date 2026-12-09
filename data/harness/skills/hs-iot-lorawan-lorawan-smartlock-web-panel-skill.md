@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-smartlock-web-panel-skill
 description: "[LORAWAN] 智能门锁 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 智能门锁 设备 × LoRaWAN × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-bozo-control-flow-skill
 description: "[JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原｜# [JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

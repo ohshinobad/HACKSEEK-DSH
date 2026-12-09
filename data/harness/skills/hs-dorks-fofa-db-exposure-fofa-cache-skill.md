@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-cache-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 缓存视角｜# [FOFA] 数据库管理面/转储 —— FOFA × 缓存视角"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-proto-reverse-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 协议逆向｜# [BACNET] 传感器网关 设备 × BACnet × 协议逆向"
 metadata:

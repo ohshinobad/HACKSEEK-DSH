@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-yguard-packer-skill
 description: "[JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 YGUARD 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 YGUARD 混淆 —— Java Agent Hook"
 metadata:

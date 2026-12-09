@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-dns-records-verify
 description: "OSINT：DNS 记录全景（验证）｜OSINT：DNS 记录全景（验证）｜开源情报·验证阶段｜DNS 记录全景 — 验证"
 metadata:

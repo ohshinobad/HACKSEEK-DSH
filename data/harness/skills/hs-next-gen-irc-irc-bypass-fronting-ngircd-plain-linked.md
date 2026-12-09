@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-fronting-ngircd-plain-linked
 description: "IRC 传输绕过：域名前置 · ngircd / 明文 / 多服务器链路｜IRC 传输绕过：域名前置 · ngircd / 明文 / 多服务器链路｜IRC攻防·绕过阶段｜域名前置 —— ngircd / 明文 / 多服务器链路实测"
 metadata:

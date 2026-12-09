@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-default-cred-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 默认凭据"
 metadata:

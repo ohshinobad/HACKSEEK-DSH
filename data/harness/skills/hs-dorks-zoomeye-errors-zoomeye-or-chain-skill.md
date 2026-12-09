@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 同义扩展｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 同义扩展"
 metadata:

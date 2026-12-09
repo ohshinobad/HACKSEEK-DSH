@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-lua-re
 description: "CTF·逆向：Lua 脚本逆向（解法）｜CTF·逆向：Lua 脚本逆向（解法）｜CTF实战·解题阶段｜Lua 脚本逆向 — 标准解法链"
 metadata:

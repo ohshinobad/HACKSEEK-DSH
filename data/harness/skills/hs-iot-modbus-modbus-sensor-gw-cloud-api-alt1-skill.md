@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-cloud-api-alt1-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

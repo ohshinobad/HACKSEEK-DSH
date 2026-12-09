@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-recursive-skill
 description: "[BING] 网络设备管理面 —— Bing × 递归展开｜# [BING] 网络设备管理面 —— Bing × 递归展开"
 metadata:

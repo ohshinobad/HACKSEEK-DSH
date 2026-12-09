@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fly-java-agent-hook-skill
 description: "[CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × Java Agent Hook｜# [CUSTOM] 飞行/悬浮模拟 × 自研反作弊 × Java Agent Hook"
 metadata:

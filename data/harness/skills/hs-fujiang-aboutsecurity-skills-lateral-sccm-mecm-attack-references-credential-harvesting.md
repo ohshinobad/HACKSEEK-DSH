@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-sccm-mecm-attack-references-credential-harvesting
 description: "SCCM 凭证获取详解｜# SCCM 凭证获取详解"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-cert-transparency-osint-verify
 description: "OSINT：证书透明子域（验证）｜OSINT：证书透明子域（验证）｜开源情报·验证阶段｜证书透明子域 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-multi-hop-unreal-plain-single
 description: "IRC 传输绕过：多跳中继 · UnrealIRCd 6 / 明文 / 单机｜IRC 传输绕过：多跳中继 · UnrealIRCd 6 / 明文 / 单机｜IRC攻防·绕过阶段｜多跳中继 —— UnrealIRCd 6 / 明文 / 单机实测"
 metadata:

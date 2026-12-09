@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-wireless-sniff-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × 无线嗅探｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-framework-audit-references-thinkphp-patter
 description: "ThinkPHP 安全审计模式｜# ThinkPHP 安全审计模式"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-printer-nas-fw-analyze-skill
 description: "[S7] 打印机/NAS 设备 × Siemens S7 × 固件分析｜# [S7] 打印机/NAS 设备 × Siemens S7 × 固件分析"
 metadata:

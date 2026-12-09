@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-autoclicker-java-agent-hook-skill
 description: "[VERUS] AutoClicker 随机化 × Verus × Java Agent Hook｜# [VERUS] AutoClicker 随机化 × Verus × Java Agent Hook"
 metadata:

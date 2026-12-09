@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-filetype-skill
 description: "[BING] 云存储桶枚举 —— Bing × 文件类型组合｜# [BING] 云存储桶枚举 —— Bing × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-cache-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 缓存视角｜# [GOOGLE] SQL 转储直读 —— Google × 缓存视角"
 metadata:

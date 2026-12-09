@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-or-chain-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 同义扩展｜# [SHODAN] 报错页信息泄露 —— Shodan × 同义扩展"
 metadata:

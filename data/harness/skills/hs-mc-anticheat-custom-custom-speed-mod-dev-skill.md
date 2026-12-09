@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-speed-mod-dev-skill
 description: "[CUSTOM] 速度控制 × 自研反作弊 × Fabric/Forge Mod 开发｜# [CUSTOM] 速度控制 × 自研反作弊 × Fabric/Forge Mod 开发"
 metadata:

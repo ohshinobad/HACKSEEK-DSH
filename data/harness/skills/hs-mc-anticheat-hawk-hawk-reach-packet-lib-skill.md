@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-reach-packet-lib-skill
 description: "[HAWK] 攻击距离建模 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 攻击距离建模 × Hawk × ProtocolLib/PacketEvents"
 metadata:

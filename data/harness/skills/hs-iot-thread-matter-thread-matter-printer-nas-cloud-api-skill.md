@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-cloud-api-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

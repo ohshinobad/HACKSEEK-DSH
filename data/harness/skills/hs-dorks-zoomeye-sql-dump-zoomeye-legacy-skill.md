@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-legacy-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 老旧系统｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 老旧系统"
 metadata:

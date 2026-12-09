@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-autoclicker-java-agent-hook-skill
 description: "[POLAR] AutoClicker 随机化 × Polar × Java Agent Hook｜# [POLAR] AutoClicker 随机化 × Polar × Java Agent Hook"
 metadata:

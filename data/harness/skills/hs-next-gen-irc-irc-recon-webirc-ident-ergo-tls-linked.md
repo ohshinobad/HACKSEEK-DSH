@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-webirc-ident-ergo-tls-linked
 description: "IRC 协议与资产侦察：WEBIRC 与 ident 伪造面 · Ergo (soju) / TLS / 多服务器链路｜IRC 协议与资产侦察：WEBIRC 与 ident 伪造面 · Ergo (soju) / TLS / 多服务器链路｜IRC攻防·侦察阶段｜WEBIRC 与 ident 伪造面 —— Ergo (soju) / TLS / 多服务器链路实测"
 metadata:

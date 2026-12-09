@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-antikb-mod-dev-skill
 description: "[VULCAN] 击退规避 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 击退规避 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

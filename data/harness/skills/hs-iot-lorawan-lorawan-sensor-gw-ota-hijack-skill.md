@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-sensor-gw-ota-hijack-skill
 description: "[LORAWAN] 传感器网关 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 传感器网关 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

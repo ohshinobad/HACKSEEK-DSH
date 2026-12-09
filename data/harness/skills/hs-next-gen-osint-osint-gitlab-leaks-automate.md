@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-gitlab-leaks-automate
 description: "OSINT：GitLab/自建仓库（自动化）｜OSINT：GitLab/自建仓库（自动化）｜开源情报·自动化阶段｜GitLab/自建仓库 — 自动化"
 metadata:

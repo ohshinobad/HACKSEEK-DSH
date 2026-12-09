@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-hub-ota-hijack-skill
 description: "[HART] 智能家居中枢 设备 × HART × OTA 升级劫持｜# [HART] 智能家居中枢 设备 × HART × OTA 升级劫持"
 metadata:

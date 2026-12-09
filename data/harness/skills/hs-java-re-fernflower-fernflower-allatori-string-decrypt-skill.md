@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-allatori-string-decrypt-skill
 description: "[FERNFLOWER] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook｜# [FERNFLOWER] 字符串加密还原 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

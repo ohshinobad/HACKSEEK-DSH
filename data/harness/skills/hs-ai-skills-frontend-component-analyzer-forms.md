@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-component-analyzer-forms
 description: "前端组件分析器参数配置表单｜# 前端组件分析器参数配置表单"
 metadata:

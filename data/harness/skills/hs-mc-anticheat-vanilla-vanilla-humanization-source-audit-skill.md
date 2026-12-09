@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-humanization-source-audit-skill
 description: "[VANILLA] 全面拟人化 × Vanilla 服务端 × 反作弊源码审计｜# [VANILLA] 全面拟人化 × Vanilla 服务端 × 反作弊源码审计"
 metadata:

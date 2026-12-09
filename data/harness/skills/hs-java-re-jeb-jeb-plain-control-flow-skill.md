@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-plain-control-flow-skill
 description: "[JEB] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook｜# [JEB] 控制流平坦化还原 处理 PLAIN 混淆 —— Java Agent Hook"
 metadata:

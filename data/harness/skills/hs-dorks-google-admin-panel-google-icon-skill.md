@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-icon-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 图标指纹｜# [GOOGLE] 管理后台入口 —— Google × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-sensor-gw-ble-attack-skill
 description: "[PROPRIETARY] 传感器网关 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 传感器网关 设备 × 私有协议 × 蓝牙攻击"
 metadata:

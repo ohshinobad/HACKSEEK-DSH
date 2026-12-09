@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-port-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 端口组合｜# [FOFA] 网络设备管理面 —— FOFA × 端口组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-drone-chip-debug-skill
 description: "[THREAD-MATTER] 无人机 设备 × Thread/Matter × 芯片级调试接口｜# [THREAD-MATTER] 无人机 设备 × Thread/Matter × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-movement-sim-java-agent-hook-skill
 description: "[POLAR] 移动模拟 × Polar × Java Agent Hook｜# [POLAR] 移动模拟 × Polar × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-java-agent-hook-skill
 description: "[MATRIX] 全面拟人化 × Matrix × Java Agent Hook｜# [MATRIX] 全面拟人化 × Matrix × Java Agent Hook"
 metadata:

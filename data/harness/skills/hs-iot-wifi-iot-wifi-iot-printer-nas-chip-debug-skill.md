@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-printer-nas-chip-debug-skill
 description: "[WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口｜# [WIFI-IOT] 打印机/NAS 设备 × Wi-Fi (IoT 专属) × 芯片级调试接口"
 metadata:

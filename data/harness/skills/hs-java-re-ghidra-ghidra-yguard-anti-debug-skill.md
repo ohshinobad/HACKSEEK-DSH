@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-anti-debug-skill
 description: "[GHIDRA] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook｜# [GHIDRA] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook"
 metadata:

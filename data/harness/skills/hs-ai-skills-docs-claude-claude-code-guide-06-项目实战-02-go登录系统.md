@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-06-项目实战-02-go登录系统
 description: "项目 2：Go 用户登录系统｜# 项目 2：Go 用户登录系统"
 metadata:

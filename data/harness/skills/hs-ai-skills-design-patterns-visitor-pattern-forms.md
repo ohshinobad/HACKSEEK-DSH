@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-visitor-pattern-forms
 description: "Visitor 模式 - 实施表单与诊断｜# Visitor 模式 - 实施表单与诊断"
 metadata:

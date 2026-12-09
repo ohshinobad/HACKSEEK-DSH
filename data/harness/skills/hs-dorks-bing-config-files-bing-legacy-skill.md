@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-legacy-skill
 description: "[BING] 配置文件暴露 —— Bing × 老旧系统｜# [BING] 配置文件暴露 —— Bing × 老旧系统"
 metadata:

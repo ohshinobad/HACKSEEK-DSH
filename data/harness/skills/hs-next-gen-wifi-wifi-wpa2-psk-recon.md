@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa2-psk-recon
 description: "无线：WPA2-PSK 密钥获取（侦察）｜无线：WPA2-PSK 密钥获取（侦察）｜无线与网络·侦察阶段｜WPA2-PSK 密钥获取 — 侦察手册"
 metadata:

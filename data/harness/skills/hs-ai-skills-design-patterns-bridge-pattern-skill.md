@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-bridge-pattern-skill
 description: "Bridge Pattern (桥接模式)｜将抽象与实现分离，使二者可独立变化"
 metadata:

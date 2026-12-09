@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-lang-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 语言本地化｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 语言本地化"
 metadata:

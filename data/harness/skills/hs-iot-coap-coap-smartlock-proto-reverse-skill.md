@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-proto-reverse-skill
 description: "[COAP] 智能门锁 设备 × CoAP × 协议逆向｜# [COAP] 智能门锁 设备 × CoAP × 协议逆向"
 metadata:

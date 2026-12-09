@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-proxy-pattern-reference
 description: "Proxy 模式完整参考实现｜# Proxy 模式完整参考实现"
 metadata:

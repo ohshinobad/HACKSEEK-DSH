@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-chip-debug-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 芯片级调试接口｜# [MQTT] 打印机/NAS 设备 × MQTT × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-hardware-spi-skill
 description: "[HART] 打印机/NAS 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 打印机/NAS 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

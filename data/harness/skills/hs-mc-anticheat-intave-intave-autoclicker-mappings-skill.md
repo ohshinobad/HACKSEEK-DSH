@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-mappings-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × MCP/Yarn 映射｜# [INTAVE] AutoClicker 随机化 × Intave × MCP/Yarn 映射"
 metadata:

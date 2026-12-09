@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-drone-chip-debug-skill
 description: "[ZIGBEE] 无人机 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 无人机 设备 × Zigbee × 芯片级调试接口"
 metadata:

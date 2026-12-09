@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-kotlin-skill
 description: "Kotlin编程技能｜当进行Kotlin开发、Android开发、性能优化或互操作性处理时，分析代码质量和最佳实践。"
 metadata:

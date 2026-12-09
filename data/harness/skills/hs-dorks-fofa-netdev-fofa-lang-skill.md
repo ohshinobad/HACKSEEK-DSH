@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-lang-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 语言本地化｜# [FOFA] 网络设备管理面 —— FOFA × 语言本地化"
 metadata:

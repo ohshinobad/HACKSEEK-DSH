@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-fw-analyze-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 固件分析｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 固件分析"
 metadata:

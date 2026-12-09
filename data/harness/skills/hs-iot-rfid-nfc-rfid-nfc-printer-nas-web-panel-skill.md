@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-printer-nas-web-panel-skill
 description: "[RFID-NFC] 打印机/NAS 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 打印机/NAS 设备 × RFID/NFC × Web 面板渗透"
 metadata:

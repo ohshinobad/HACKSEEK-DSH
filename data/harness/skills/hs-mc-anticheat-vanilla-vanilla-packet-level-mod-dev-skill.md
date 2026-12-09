@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-packet-level-mod-dev-skill
 description: "[VANILLA] 数据包级操作 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 数据包级操作 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

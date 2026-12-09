@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-concourse-tactics-references-attack-techniques
 description: "Concourse CI 攻击技术参考｜# Concourse CI 攻击技术参考"
 metadata:

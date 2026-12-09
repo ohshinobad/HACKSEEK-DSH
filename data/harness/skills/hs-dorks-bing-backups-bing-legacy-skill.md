@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-legacy-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 老旧系统｜# [BING] 备份文件（整站/数据库） —— Bing × 老旧系统"
 metadata:

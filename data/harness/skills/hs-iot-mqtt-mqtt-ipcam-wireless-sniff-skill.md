@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-wireless-sniff-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × 无线嗅探｜# [MQTT] 网络摄像头 设备 × MQTT × 无线嗅探"
 metadata:

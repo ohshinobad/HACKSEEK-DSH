@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-packet-level-java-agent-hook-skill
 description: "[AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × Java Agent Hook｜# [AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × Java Agent Hook"
 metadata:

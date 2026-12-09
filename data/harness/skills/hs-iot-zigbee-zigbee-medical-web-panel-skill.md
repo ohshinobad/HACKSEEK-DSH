@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-web-panel-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 医疗设备 设备 × Zigbee × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-testing-frontend-forms
 description: "前端测试表单和检查清单｜# 前端测试表单和检查清单"
 metadata:

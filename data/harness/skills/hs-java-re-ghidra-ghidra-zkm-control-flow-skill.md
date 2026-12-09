@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-zkm-control-flow-skill
 description: "[GHIDRA] 控制流平坦化还原 处理 ZKM 混淆 —— 网络协议还原｜# [GHIDRA] 控制流平坦化还原 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

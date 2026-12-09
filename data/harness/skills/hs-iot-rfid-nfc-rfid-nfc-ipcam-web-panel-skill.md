@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-ipcam-web-panel-skill
 description: "[RFID-NFC] 网络摄像头 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 网络摄像头 设备 × RFID/NFC × Web 面板渗透"
 metadata:

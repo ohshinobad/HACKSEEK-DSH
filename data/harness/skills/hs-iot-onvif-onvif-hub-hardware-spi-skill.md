@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-hub-hardware-spi-skill
 description: "[ONVIF] 智能家居中枢 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探｜# [ONVIF] 智能家居中枢 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探"
 metadata:

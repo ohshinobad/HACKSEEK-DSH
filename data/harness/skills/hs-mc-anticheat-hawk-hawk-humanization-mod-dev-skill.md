@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-humanization-mod-dev-skill
 description: "[HAWK] 全面拟人化 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 全面拟人化 × Hawk × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-site-tld-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 限定站点/域｜# [SHODAN] 摄像头实时画面 —— Shodan × 限定站点/域"
 metadata:

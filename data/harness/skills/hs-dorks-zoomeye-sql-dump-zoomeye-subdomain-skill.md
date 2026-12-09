@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-subdomain-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 子域变体｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 子域变体"
 metadata:

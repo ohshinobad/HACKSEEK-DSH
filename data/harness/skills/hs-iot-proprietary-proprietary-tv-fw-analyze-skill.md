@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-fw-analyze-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 固件分析｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 固件分析"
 metadata:

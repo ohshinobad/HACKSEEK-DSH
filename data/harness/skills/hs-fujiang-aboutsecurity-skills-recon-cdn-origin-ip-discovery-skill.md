@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-cdn-origin-ip-discovery-skill
 description: "CDN 源站 IP 发现｜CDN 源站 IP 发现：证书日志、历史 DNS、favicon hash、SPF/MX、JARM、旁站 C 段与 SSRF 回连，Host 绑定验证。 当响应头带 cf-ray/X-Cache、多地解析 IP 不同时使用此 Skill。"
 metadata:

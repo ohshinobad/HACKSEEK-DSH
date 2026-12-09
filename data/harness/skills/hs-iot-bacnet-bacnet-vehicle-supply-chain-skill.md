@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-supply-chain-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 供应链固件后门｜# [BACNET] 车联网 TBox 设备 × BACnet × 供应链固件后门"
 metadata:

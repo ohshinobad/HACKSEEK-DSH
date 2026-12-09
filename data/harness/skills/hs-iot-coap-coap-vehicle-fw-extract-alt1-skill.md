@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-fw-extract-alt1-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 固件提取｜# [COAP] 车联网 TBox 设备 × CoAP × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-icon-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 图标指纹｜# [SHODAN] 网络设备管理面 —— Shodan × 图标指纹"
 metadata:

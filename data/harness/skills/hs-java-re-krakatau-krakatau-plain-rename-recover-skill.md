@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-plain-rename-recover-skill
 description: "[KRAKATAU] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建｜# [KRAKATAU] 类名/方法名混淆还原 处理 PLAIN 混淆 —— 源码工程重建"
 metadata:

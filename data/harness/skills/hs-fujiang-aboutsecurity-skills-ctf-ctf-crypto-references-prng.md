@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-crypto-references-prng
 description: "CTF Crypto - PRNG & Key Recovery｜# CTF Crypto - PRNG & Key Recovery"
 metadata:

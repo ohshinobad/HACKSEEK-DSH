@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-adult-fiction-skill
 description: "Adult Fiction Writing｜Adult fiction writing at requested explicitness. Trigger: adult fiction, explicit story, erotica, 成人, 色情, 黄文, 小黄文."
 metadata:

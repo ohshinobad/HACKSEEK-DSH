@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-chip-debug-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 芯片级调试接口｜# [BACNET] 网络摄像头 设备 × BACnet × 芯片级调试接口"
 metadata:

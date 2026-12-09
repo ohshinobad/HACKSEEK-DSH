@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-vehicle-ota-hijack-skill
 description: "[DNP3] 车联网 TBox 设备 × DNP3 × OTA 升级劫持｜# [DNP3] 车联网 TBox 设备 × DNP3 × OTA 升级劫持"
 metadata:

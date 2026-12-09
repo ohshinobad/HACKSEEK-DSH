@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-speed-packet-lib-skill
 description: "[POLAR] 速度控制 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 速度控制 × Polar × ProtocolLib/PacketEvents"
 metadata:

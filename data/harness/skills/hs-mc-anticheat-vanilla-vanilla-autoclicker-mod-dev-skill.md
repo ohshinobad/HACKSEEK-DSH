@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-autoclicker-mod-dev-skill
 description: "[VANILLA] AutoClicker 随机化 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] AutoClicker 随机化 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-port-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 端口组合｜# [FOFA] 报错页信息泄露 —— FOFA × 端口组合"
 metadata:

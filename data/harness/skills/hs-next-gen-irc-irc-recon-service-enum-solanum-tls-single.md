@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-service-enum-solanum-tls-single
 description: "IRC 协议与资产侦察：服务账号（NickServ）枚举 · Solanum / TLS / 单机｜IRC 协议与资产侦察：服务账号（NickServ）枚举 · Solanum / TLS / 单机｜IRC攻防·侦察阶段｜服务账号（NickServ）枚举 —— Solanum / TLS / 单机实测"
 metadata:

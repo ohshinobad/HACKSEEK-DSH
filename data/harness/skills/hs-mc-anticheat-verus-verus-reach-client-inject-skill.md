@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-reach-client-inject-skill
 description: "[VERUS] 攻击距离建模 × Verus × 客户端注入｜# [VERUS] 攻击距离建模 × Verus × 客户端注入"
 metadata:

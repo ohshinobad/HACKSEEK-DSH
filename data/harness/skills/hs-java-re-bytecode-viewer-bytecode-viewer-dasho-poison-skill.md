@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-dasho-poison-skill
 description: "[BYTECODE-VIEWER] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建｜# [BYTECODE-VIEWER] 反编译器毒化处理 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

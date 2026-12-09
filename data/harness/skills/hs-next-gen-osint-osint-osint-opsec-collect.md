@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-osint-opsec-collect
 description: "OSINT：OSINT 行动 OPSEC（收集）｜OSINT：OSINT 行动 OPSEC（收集）｜开源情报·收集阶段｜OSINT 行动 OPSEC — 收集"
 metadata:

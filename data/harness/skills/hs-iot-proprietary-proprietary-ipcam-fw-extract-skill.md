@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-ipcam-fw-extract-skill
 description: "[PROPRIETARY] 网络摄像头 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 网络摄像头 设备 × 私有协议 × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-ble-attack-skill
 description: "[COAP] 无人机 设备 × CoAP × 蓝牙攻击｜# [COAP] 无人机 设备 × CoAP × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-transaction-management-forms
 description: "数据库事务管理参数配置表单｜# 数据库事务管理参数配置表单"
 metadata:

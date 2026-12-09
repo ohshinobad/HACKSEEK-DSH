@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-proto-reverse-skill
 description: "[BACNET] 路由器 设备 × BACnet × 协议逆向｜# [BACNET] 路由器 设备 × BACnet × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-bruteforce-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × 服务爆破｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × 服务爆破"
 metadata:

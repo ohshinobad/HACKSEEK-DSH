@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-phase-java-agent-hook-skill
 description: "[POLAR] 穿墙/幽灵 × Polar × Java Agent Hook｜# [POLAR] 穿墙/幽灵 × Polar × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-deserialization-methodology-references-pickle-
 description: "Pickle Payload 完整模板库｜# Pickle Payload 完整模板库"
 metadata:

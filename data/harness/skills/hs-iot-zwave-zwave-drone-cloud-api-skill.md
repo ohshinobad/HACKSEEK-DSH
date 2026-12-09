@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-cloud-api-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 云端 API 滥用｜# [ZWAVE] 无人机 设备 × Z-Wave × 云端 API 滥用"
 metadata:

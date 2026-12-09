@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-bruteforce-skill
 description: "[HART] 无人机 设备 × HART × 服务爆破｜# [HART] 无人机 设备 × HART × 服务爆破"
 metadata:

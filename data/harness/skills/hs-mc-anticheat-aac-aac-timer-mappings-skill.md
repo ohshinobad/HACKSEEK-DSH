@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-timer-mappings-skill
 description: "[AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
 metadata:

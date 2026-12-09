@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-subdomain-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 子域变体｜# [FOFA] 摄像头实时画面 —— FOFA × 子域变体"
 metadata:

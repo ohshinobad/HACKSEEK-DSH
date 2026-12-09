@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-python-analyzer-forms
 description: "Python代码分析器参数配置表单｜# Python代码分析器参数配置表单"
 metadata:

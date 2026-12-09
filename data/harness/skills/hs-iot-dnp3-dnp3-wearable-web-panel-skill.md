@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-wearable-web-panel-skill
 description: "[DNP3] 可穿戴设备 设备 × DNP3 × Web 面板渗透｜# [DNP3] 可穿戴设备 设备 × DNP3 × Web 面板渗透"
 metadata:

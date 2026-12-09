@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-killaura-packet-lib-skill
 description: "[VANILLA] KillAura 角度模拟 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] KillAura 角度模拟 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

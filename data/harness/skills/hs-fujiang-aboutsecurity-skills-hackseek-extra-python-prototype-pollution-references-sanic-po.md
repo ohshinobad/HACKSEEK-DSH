@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-python-prototype-pollution-references-sanic-po
 description: "Sanic 框架污染链｜# Sanic 框架污染链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-web-panel-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × Web 面板渗透｜# [MQTT] 网络摄像头 设备 × MQTT × Web 面板渗透"
 metadata:

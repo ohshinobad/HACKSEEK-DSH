@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-cache-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 缓存视角｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 缓存视角"
 metadata:

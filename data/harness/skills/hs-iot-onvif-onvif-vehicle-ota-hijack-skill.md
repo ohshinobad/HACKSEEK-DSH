@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-ota-hijack-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × OTA 升级劫持｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × OTA 升级劫持"
 metadata:

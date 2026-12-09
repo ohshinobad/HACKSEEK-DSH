@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-framework-audit-skill
 description: "PHP 框架特定安全审计｜PHP 框架特定安全审计。当在 PHP 白盒审计中已识别目标使用特定框架、需要检查框架特有安全机制和常见配置缺陷时触发。覆盖 6 大框架: Laravel(Mass Assignment/Blade XSS/CSRF 例外)、 ThinkPHP(RCE 历史漏洞/路由注入/缓存写入)、WordPress(插件漏洞/权限"
 metadata:

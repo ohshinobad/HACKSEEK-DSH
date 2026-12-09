@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-pcap-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × 抓包分析｜# [GRIMAC] 数据包级操作 × GrimAC × 抓包分析"
 metadata:

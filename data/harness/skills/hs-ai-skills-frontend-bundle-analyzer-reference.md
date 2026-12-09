@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-bundle-analyzer-reference
 description: "打包分析器技术参考｜# 打包分析器技术参考"
 metadata:

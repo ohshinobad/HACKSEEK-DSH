@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-anti-analysis
 description: "CTF Reverse - Anti-Analysis Techniques & Bypasses｜# CTF Reverse - Anti-Analysis Techniques & Bypasses"
 metadata:

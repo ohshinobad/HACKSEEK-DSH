@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-client-inject-skill
 description: "[INTAVE] 数据包级操作 × Intave × 客户端注入｜# [INTAVE] 数据包级操作 × Intave × 客户端注入"
 metadata:

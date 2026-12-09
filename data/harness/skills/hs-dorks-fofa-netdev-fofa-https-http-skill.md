@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-https-http-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 协议变体｜# [FOFA] 网络设备管理面 —— FOFA × 协议变体"
 metadata:

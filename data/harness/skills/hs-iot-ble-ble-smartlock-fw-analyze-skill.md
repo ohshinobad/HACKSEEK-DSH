@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-fw-analyze-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × 固件分析"
 metadata:

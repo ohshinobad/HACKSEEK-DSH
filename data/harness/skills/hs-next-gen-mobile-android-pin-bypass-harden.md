@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-pin-bypass-harden
 description: "Android：SSL Pinning 绕过（加固）｜Android：SSL Pinning 绕过（加固）｜移动安全·加固阶段｜SSL Pinning 绕过 — 加固阶段实操手册"
 metadata:

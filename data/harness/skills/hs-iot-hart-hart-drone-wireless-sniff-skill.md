@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-wireless-sniff-skill
 description: "[HART] 无人机 设备 × HART × 无线嗅探｜# [HART] 无人机 设备 × HART × 无线嗅探"
 metadata:

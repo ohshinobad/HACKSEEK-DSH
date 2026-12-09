@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-cred-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 凭据联动｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 凭据联动"
 metadata:

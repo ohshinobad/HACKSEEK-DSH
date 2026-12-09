@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-packet-lib-skill
 description: "[MATRIX] 平滑转向 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 平滑转向 × Matrix × ProtocolLib/PacketEvents"
 metadata:

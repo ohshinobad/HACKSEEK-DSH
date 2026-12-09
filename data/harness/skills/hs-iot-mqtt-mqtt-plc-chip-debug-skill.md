@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-chip-debug-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 芯片级调试接口｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 芯片级调试接口"
 metadata:

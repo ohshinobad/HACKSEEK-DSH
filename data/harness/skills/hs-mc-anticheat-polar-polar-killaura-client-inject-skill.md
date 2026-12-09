@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-killaura-client-inject-skill
 description: "[POLAR] KillAura 角度模拟 × Polar × 客户端注入｜# [POLAR] KillAura 角度模拟 × Polar × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-pass-the-hash-hunt
 description: "蓝队狩猎：哈希传递检测（狩猎）｜蓝队狩猎：哈希传递检测（狩猎）｜蓝队检测·威胁狩猎阶段｜哈希传递检测 — 威胁狩猎"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-client-inject-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × 客户端注入｜# [HAWK] AutoClicker 随机化 × Hawk × 客户端注入"
 metadata:

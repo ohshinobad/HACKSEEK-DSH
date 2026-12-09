@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-java-forms
 description: "Java编程 参数配置表单｜# Java编程 参数配置表单"
 metadata:

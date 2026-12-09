@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-adapter-pattern-forms
 description: "Adapter Pattern - 诊断与规划指南｜# Adapter Pattern - 诊断与规划指南"
 metadata:

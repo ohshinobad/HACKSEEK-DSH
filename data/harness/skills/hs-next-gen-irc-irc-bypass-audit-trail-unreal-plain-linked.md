@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-audit-trail-unreal-plain-linked
 description: "IRC 传输绕过：红队合规留痕 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 传输绕过：红队合规留痕 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·绕过阶段｜红队合规留痕 —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

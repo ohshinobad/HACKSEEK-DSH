@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-reach-mappings-skill
 description: "[WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 攻击距离建模 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

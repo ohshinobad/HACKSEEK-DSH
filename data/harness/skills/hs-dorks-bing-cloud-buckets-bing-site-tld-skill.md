@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-site-tld-skill
 description: "[BING] 云存储桶枚举 —— Bing × 限定站点/域｜# [BING] 云存储桶枚举 —— Bing × 限定站点/域"
 metadata:

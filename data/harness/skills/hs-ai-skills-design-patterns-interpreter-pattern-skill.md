@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-interpreter-pattern-skill
 description: "Interpreter Pattern (解释器模式)｜定义语言的文法表示，并定义一个解释器来处理该表示"
 metadata:

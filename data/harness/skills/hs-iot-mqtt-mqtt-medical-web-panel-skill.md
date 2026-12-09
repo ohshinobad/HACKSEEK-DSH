@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-web-panel-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × Web 面板渗透｜# [MQTT] 医疗设备 设备 × MQTT × Web 面板渗透"
 metadata:

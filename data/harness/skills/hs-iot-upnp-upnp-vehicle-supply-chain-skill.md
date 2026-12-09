@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-supply-chain-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

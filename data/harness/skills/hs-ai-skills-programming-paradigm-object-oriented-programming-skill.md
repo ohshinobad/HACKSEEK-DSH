@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-object-oriented-programming-skill
 description: "面向对象编程 (Object-Oriented Programming, OOP)｜通过封装、继承、多态三大特性组织代码，将复杂问题分解为相互协作的对象。"
 metadata:

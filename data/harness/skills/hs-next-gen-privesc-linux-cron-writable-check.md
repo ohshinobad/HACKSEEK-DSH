@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-cron-writable-check
 description: "Linux 提权：Cron 环境与 PATH 劫持（检测）｜Linux 提权：Cron 环境与 PATH 劫持（检测）｜特权提升·检测阶段｜Cron 环境与 PATH 劫持 — 检测面"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-scaffold-proxy-skill
 description: "[WATCHDOG] 自动搭路 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 自动搭路 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

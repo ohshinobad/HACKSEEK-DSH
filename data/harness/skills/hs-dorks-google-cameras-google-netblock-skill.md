@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-netblock-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 网段聚焦｜# [GOOGLE] 摄像头实时画面 —— Google × 网段聚焦"
 metadata:

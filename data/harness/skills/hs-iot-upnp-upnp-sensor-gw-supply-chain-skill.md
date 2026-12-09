@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-supply-chain-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

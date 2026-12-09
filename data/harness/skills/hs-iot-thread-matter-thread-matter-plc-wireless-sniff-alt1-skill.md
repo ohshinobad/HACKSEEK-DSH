@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-wireless-sniff-alt1-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 无线嗅探｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-license-skill
 description: "[GHIDRA] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位｜# [GHIDRA] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

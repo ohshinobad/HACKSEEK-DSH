@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-dns-tunnel-detect-harden
 description: "沙箱与取证：DNS 隧道取证（加固）｜沙箱与取证：DNS 隧道取证（加固）｜沙箱与取证·加固/归档阶段｜DNS 隧道取证 — 加固或归档"
 metadata:

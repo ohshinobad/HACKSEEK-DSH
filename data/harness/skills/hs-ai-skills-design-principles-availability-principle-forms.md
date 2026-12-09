@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-availability-principle-forms
 description: "可用性原则 - 诊断与规划表｜# 可用性原则 - 诊断与规划表"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-dasho-control-flow-skill
 description: "[JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 DASHO 混淆 —— Patch 修改"
 metadata:

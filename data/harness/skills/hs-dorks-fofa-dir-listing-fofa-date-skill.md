@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-date-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 时间窗口｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 时间窗口"
 metadata:

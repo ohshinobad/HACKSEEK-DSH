@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-people-search-automate
 description: "OSINT：人员信息聚合（自动化）｜OSINT：人员信息聚合（自动化）｜开源情报·自动化阶段｜人员信息聚合 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-bruteforce-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 医疗设备 设备 × Zigbee × 服务爆破"
 metadata:

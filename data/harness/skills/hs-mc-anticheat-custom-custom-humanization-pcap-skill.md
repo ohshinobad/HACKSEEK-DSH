@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-humanization-pcap-skill
 description: "[CUSTOM] 全面拟人化 × 自研反作弊 × 抓包分析｜# [CUSTOM] 全面拟人化 × 自研反作弊 × 抓包分析"
 metadata:

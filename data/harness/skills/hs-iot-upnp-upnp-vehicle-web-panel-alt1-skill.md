@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-vehicle-web-panel-alt1-skill
 description: "[UPNP] 车联网 TBox 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 车联网 TBox 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

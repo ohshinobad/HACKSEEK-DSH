@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-default-cred-skill
 description: "[HART] 路由器 设备 × HART × 默认凭据｜# [HART] 路由器 设备 × HART × 默认凭据"
 metadata:

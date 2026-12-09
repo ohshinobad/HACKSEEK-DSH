@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-plain-number-encrypt-skill
 description: "[DEX2JAR] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [DEX2JAR] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

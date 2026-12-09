@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-cloud-api-skill
 description: "[HART] 打印机/NAS 设备 × HART × 云端 API 滥用｜# [HART] 打印机/NAS 设备 × HART × 云端 API 滥用"
 metadata:

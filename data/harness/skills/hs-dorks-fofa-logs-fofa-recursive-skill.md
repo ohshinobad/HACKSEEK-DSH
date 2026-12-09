@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-recursive-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 递归展开｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 递归展开"
 metadata:

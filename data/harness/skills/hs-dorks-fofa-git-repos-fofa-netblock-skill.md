@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-git-repos-fofa-netblock-skill
 description: "[FOFA] Git 仓库暴露（可还原源码） —— FOFA × 网段聚焦｜# [FOFA] Git 仓库暴露（可还原源码） —— FOFA × 网段聚焦"
 metadata:

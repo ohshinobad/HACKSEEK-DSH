@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-markdown-validator-reference
 description: "Markdown Validator 技术参考｜# Markdown Validator 技术参考"
 metadata:

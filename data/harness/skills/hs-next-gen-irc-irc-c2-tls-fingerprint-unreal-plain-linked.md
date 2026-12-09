@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-tls-fingerprint-unreal-plain-linked
 description: "IRC 命令通道对抗：TLS 指纹伪装 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 命令通道对抗：TLS 指纹伪装 · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·C2对抗阶段｜TLS 指纹伪装 —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

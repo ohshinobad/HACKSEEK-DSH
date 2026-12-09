@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-rate-capacity-ergo-plain-single
 description: "IRC 协议与资产侦察：速率与容量评估 · Ergo (soju) / 明文 / 单机｜IRC 协议与资产侦察：速率与容量评估 · Ergo (soju) / 明文 / 单机｜IRC攻防·侦察阶段｜速率与容量评估 —— Ergo (soju) / 明文 / 单机实测"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-forensics-log-ctf-variant
 description: "CTF·取证：日志分析题（变体）｜CTF·取证：日志分析题（变体）｜CTF实战·变体阶段｜日志分析题 — 变体与进阶"
 metadata:

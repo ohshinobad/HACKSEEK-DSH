@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-cred-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 凭据联动｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 凭据联动"
 metadata:

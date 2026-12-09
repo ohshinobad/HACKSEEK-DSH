@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-fw-extract-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × 固件提取｜# [COAP] 网络摄像头 设备 × CoAP × 固件提取"
 metadata:

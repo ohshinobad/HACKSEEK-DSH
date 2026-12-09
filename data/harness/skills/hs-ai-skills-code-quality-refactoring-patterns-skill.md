@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-refactoring-patterns-skill
 description: "重构模式技能｜当重构代码时，分析代码结构，识别重构机会，应用重构模式。验证重构效果，设计重构策略，和最佳实践。"
 metadata:

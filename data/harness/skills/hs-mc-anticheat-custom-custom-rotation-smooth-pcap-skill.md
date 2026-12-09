@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-rotation-smooth-pcap-skill
 description: "[CUSTOM] 平滑转向 × 自研反作弊 × 抓包分析｜# [CUSTOM] 平滑转向 × 自研反作弊 × 抓包分析"
 metadata:

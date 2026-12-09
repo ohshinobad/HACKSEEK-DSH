@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-tv-fw-analyze-alt1-skill
 description: "[WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × 固件分析｜# [WIFI-IOT] 智能电视/盒子 设备 × Wi-Fi (IoT 专属) × 固件分析"
 metadata:

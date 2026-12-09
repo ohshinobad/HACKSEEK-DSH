@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-port-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 端口组合｜# [GOOGLE] 网络设备管理面 —— Google × 端口组合"
 metadata:

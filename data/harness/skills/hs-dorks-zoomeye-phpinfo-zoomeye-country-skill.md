@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-country-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cloud-buckets-bing-screenshot-skill
 description: "[BING] 云存储桶枚举 —— Bing × 截图筛选｜# [BING] 云存储桶枚举 —— Bing × 截图筛选"
 metadata:

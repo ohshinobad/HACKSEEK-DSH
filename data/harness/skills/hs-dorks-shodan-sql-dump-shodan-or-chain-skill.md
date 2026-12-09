@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-or-chain-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 同义扩展｜# [SHODAN] SQL 转储直读 —— Shodan × 同义扩展"
 metadata:

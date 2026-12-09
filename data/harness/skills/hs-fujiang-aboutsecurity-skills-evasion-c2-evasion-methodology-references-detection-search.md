@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-evasion-c2-evasion-methodology-references-detection-search
 description: "Detection Rule Search｜# Detection Rule Search"
 metadata:

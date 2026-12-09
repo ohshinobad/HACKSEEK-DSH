@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-allatori-native-jni-skill
 description: "[JADX] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原｜# [JADX] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原"
 metadata:

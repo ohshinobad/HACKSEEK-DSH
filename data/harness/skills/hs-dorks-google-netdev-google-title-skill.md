@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-title-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 标题聚焦｜# [GOOGLE] 网络设备管理面 —— Google × 标题聚焦"
 metadata:

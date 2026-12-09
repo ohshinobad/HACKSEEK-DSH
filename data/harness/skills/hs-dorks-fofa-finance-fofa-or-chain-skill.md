@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-finance-fofa-or-chain-skill
 description: "[FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 同义扩展｜# [FOFA] 财务文档（合规红线：仅授权目标） —— FOFA × 同义扩展"
 metadata:

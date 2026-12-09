@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-jshrink-poison-skill
 description: "[PROCYON] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试｜# [PROCYON] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

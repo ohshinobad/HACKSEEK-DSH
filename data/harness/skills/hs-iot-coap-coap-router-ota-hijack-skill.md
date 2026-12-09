@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-ota-hijack-skill
 description: "[COAP] 路由器 设备 × CoAP × OTA 升级劫持｜# [COAP] 路由器 设备 × CoAP × OTA 升级劫持"
 metadata:

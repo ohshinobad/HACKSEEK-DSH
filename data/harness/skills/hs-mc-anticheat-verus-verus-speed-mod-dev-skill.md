@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-mod-dev-skill
 description: "[VERUS] 速度控制 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 速度控制 × Verus × Fabric/Forge Mod 开发"
 metadata:

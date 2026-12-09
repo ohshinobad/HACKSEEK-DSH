@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-harbor-tactics-references-attack-techniques
 description: "Harbor 攻击技术参考｜# Harbor 攻击技术参考"
 metadata:

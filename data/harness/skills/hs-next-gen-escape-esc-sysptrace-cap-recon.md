@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sysptrace-cap-recon
 description: "沙箱与取证：CAP_SYS_PTRACE 滥用（侦察）｜沙箱与取证：CAP_SYS_PTRACE 滥用（侦察）｜沙箱与取证·侦察阶段｜CAP_SYS_PTRACE 滥用 — 侦察"
 metadata:

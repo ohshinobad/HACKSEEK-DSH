@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-platforms
 description: "CTF Reverse - Platform-Specific Reversing｜# CTF Reverse - Platform-Specific Reversing"
 metadata:

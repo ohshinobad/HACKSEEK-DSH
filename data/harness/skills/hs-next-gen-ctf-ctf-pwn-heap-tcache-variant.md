@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-heap-tcache-variant
 description: "CTF·二进制：堆题 tcache（变体）｜CTF·二进制：堆题 tcache（变体）｜CTF实战·变体阶段｜堆题 tcache — 变体与进阶"
 metadata:

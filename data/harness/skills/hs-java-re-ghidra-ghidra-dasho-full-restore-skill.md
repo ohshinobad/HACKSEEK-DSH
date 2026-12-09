@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-dasho-full-restore-skill
 description: "[GHIDRA] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原｜# [GHIDRA] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-security-network-security-reference
 description: "网络安全参考文档｜# 网络安全参考文档"
 metadata:

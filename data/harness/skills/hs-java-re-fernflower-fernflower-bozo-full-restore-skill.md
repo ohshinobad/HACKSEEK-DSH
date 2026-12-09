@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-full-restore-skill
 description: "[FERNFLOWER] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook｜# [FERNFLOWER] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-form-handling-reference
 description: "表单处理技术参考｜# 表单处理技术参考"
 metadata:

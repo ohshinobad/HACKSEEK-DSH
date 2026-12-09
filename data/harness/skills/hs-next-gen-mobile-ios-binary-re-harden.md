@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-binary-re-harden
 description: "iOS：Mach-O 二进制分析（加固）｜iOS：Mach-O 二进制分析（加固）｜移动安全·加固阶段｜Mach-O 二进制分析 — 加固阶段实操手册"
 metadata:

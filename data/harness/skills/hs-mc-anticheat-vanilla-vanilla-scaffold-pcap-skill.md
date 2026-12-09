@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-scaffold-pcap-skill
 description: "[VANILLA] 自动搭路 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 自动搭路 × Vanilla 服务端 × 抓包分析"
 metadata:

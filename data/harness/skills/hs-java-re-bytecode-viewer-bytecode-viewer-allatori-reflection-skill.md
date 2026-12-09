@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-reflection-skill
 description: "[BYTECODE-VIEWER] 反射调用还原 处理 ALLATORI 混淆 —— 静态分析｜# [BYTECODE-VIEWER] 反射调用还原 处理 ALLATORI 混淆 —— 静态分析"
 metadata:

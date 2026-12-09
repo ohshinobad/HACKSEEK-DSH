@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-antikb-proxy-skill
 description: "[HAWK] 击退规避 × Hawk × Velocity/BungeeCord｜# [HAWK] 击退规避 × Hawk × Velocity/BungeeCord"
 metadata:

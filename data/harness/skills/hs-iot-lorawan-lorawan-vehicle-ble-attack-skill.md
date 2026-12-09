@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-vehicle-ble-attack-skill
 description: "[LORAWAN] 车联网 TBox 设备 × LoRaWAN × 蓝牙攻击｜# [LORAWAN] 车联网 TBox 设备 × LoRaWAN × 蓝牙攻击"
 metadata:

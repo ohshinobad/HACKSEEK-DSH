@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-caching-strategies-reference
 description: "缓存策略参考文档｜# 缓存策略参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-security-references-anti-cheat-de
 description: "Anti-Cheat Design｜# Anti-Cheat Design"
 metadata:

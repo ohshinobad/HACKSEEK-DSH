@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-movement-sim-packet-lib-skill
 description: "[VULCAN] 移动模拟 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 移动模拟 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

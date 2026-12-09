@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-memory-volatility-recon
 description: "沙箱与取证：Volatility 内存分析（侦察）｜沙箱与取证：Volatility 内存分析（侦察）｜沙箱与取证·侦察阶段｜Volatility 内存分析 — 侦察"
 metadata:

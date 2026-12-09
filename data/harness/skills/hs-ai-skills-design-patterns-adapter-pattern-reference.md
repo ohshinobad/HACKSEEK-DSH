@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-adapter-pattern-reference
 description: "Adapter Pattern - 完整参考实现｜# Adapter Pattern - 完整参考实现"
 metadata:

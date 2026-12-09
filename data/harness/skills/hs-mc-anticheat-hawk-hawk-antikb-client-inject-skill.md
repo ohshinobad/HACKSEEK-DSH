@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-antikb-client-inject-skill
 description: "[HAWK] 击退规避 × Hawk × 客户端注入｜# [HAWK] 击退规避 × Hawk × 客户端注入"
 metadata:

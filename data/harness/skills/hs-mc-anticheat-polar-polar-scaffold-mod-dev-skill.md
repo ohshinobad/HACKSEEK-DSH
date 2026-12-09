@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-scaffold-mod-dev-skill
 description: "[POLAR] 自动搭路 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 自动搭路 × Polar × Fabric/Forge Mod 开发"
 metadata:

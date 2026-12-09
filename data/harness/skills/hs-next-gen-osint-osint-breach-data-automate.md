@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-breach-data-automate
 description: "OSINT：泄露数据库面（自动化）｜OSINT：泄露数据库面（自动化）｜开源情报·自动化阶段｜泄露数据库面 — 自动化"
 metadata:

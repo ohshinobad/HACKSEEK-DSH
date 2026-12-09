@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-jesus-false-positive
 description: "Jesus 水面：区分网络抖动与真实异常，含判定模型、对照实验与误报控制。"
 metadata:

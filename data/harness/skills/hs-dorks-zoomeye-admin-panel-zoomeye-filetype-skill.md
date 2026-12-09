@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-filetype-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 文件类型组合"
 metadata:

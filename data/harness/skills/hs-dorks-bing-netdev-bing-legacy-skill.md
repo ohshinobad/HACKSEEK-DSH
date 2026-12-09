@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-legacy-skill
 description: "[BING] 网络设备管理面 —— Bing × 老旧系统｜# [BING] 网络设备管理面 —— Bing × 老旧系统"
 metadata:

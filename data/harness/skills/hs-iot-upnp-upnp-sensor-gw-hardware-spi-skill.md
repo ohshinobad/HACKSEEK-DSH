@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-hardware-spi-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × SPI/I2C 总线嗅探｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × SPI/I2C 总线嗅探"
 metadata:

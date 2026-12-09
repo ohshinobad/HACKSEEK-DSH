@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-pbkdf2-low-iter-identify
 description: "密码学：PBKDF2 低迭代（识别）｜密码学：PBKDF2 低迭代（识别）｜密码学攻击·识别阶段｜PBKDF2 低迭代 — 识别"
 metadata:

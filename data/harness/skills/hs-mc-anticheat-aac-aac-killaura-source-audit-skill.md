@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-killaura-source-audit-skill
 description: "[AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] KillAura 角度模拟 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

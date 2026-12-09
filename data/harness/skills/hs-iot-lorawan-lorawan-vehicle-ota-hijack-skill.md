@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-vehicle-ota-hijack-skill
 description: "[LORAWAN] 车联网 TBox 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 车联网 TBox 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

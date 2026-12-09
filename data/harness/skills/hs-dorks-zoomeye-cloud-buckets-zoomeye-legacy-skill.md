@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-legacy-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 老旧系统｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 老旧系统"
 metadata:

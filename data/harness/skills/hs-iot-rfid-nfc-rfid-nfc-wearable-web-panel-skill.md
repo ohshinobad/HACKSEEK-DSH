@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-wearable-web-panel-skill
 description: "[RFID-NFC] 可穿戴设备 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 可穿戴设备 设备 × RFID/NFC × Web 面板渗透"
 metadata:

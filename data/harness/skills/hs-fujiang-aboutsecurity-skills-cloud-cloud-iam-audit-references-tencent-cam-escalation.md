@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-cloud-iam-audit-references-tencent-cam-escalation
 description: "腾讯云 CAM 提权路径详解｜# 腾讯云 CAM 提权路径详解"
 metadata:

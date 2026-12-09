@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-censys-automate
 description: "OSINT：Censys 证书与主机（自动化）｜OSINT：Censys 证书与主机（自动化）｜开源情报·自动化阶段｜Censys 证书与主机 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-chip-debug-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

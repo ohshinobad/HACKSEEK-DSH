@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-java-agent-hook-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × Java Agent Hook｜# [INTAVE] AutoClicker 随机化 × Intave × Java Agent Hook"
 metadata:

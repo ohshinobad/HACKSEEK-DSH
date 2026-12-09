@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-chip-debug-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × 芯片级调试接口｜# [BLE] 无人机 设备 × BLE 蓝牙 × 芯片级调试接口"
 metadata:

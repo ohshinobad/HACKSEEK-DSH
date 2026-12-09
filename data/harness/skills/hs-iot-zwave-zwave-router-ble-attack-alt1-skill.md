@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-ble-attack-alt1-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 路由器 设备 × Z-Wave × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-timer-packet-lib-skill
 description: "[CUSTOM] 定时器/Tick 加速 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 定时器/Tick 加速 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

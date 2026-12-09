@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-chip-debug-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 芯片级调试接口｜# [COAP] 医疗设备 设备 × CoAP × 芯片级调试接口"
 metadata:

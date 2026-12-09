@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-supply-chain-alt1-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 供应链固件后门｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 供应链固件后门"
 metadata:

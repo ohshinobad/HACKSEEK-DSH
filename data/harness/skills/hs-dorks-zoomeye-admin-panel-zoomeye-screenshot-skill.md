@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 截图筛选｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 截图筛选"
 metadata:

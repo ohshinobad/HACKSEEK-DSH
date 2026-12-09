@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-plc-fw-extract-skill
 description: "[HART] 工控 PLC/SCADA 设备 × HART × 固件提取｜# [HART] 工控 PLC/SCADA 设备 × HART × 固件提取"
 metadata:

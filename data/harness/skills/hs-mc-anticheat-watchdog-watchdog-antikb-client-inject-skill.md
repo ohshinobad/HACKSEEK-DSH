@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-antikb-client-inject-skill
 description: "[WATCHDOG] 击退规避 × Watchdog (Hypixel) × 客户端注入｜# [WATCHDOG] 击退规避 × Watchdog (Hypixel) × 客户端注入"
 metadata:

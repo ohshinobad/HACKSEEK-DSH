@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-autoclicker-client-inject-skill
 description: "[VULCAN] AutoClicker 随机化 × Vulcan × 客户端注入｜# [VULCAN] AutoClicker 随机化 × Vulcan × 客户端注入"
 metadata:

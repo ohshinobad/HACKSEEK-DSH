@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-xxe-injection-methodology-references-xxe-explo
 description: "XXE 深度利用指南｜# XXE 深度利用指南"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fastblock-source-audit-skill
 description: "[NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

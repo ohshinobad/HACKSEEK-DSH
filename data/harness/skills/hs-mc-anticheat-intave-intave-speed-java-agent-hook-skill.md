@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-speed-java-agent-hook-skill
 description: "[INTAVE] 速度控制 × Intave × Java Agent Hook｜# [INTAVE] 速度控制 × Intave × Java Agent Hook"
 metadata:

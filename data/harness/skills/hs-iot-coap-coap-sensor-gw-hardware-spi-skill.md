@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-sensor-gw-hardware-spi-skill
 description: "[COAP] 传感器网关 设备 × CoAP × SPI/I2C 总线嗅探｜# [COAP] 传感器网关 设备 × CoAP × SPI/I2C 总线嗅探"
 metadata:

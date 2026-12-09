@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-reach-packet-lib-skill
 description: "[AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] 攻击距离建模 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

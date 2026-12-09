@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-zkm-string-decrypt-skill
 description: "[JAVA-DEOBFUSCATOR] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 字符串加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-web-panel-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-jshrink-number-encrypt-skill
 description: "[JD-GUI] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析｜# [JD-GUI] 数字常量混淆 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-phase-pcap-skill
 description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × 抓包分析｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × 抓包分析"
 metadata:

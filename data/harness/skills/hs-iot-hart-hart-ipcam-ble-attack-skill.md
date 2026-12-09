@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-ble-attack-skill
 description: "[HART] 网络摄像头 设备 × HART × 蓝牙攻击｜# [HART] 网络摄像头 设备 × HART × 蓝牙攻击"
 metadata:

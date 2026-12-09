@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-scaffold-pcap-skill
 description: "[AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 自动搭路 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

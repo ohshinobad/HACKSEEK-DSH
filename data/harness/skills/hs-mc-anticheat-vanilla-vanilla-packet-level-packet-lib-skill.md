@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-packet-level-packet-lib-skill
 description: "[VANILLA] 数据包级操作 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 数据包级操作 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

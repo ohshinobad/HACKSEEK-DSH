@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-hub-ble-attack-alt1-skill
 description: "[NB-IOT] 智能家居中枢 设备 × NB-IoT × 蓝牙攻击｜# [NB-IOT] 智能家居中枢 设备 × NB-IoT × 蓝牙攻击"
 metadata:

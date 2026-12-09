@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-fw-extract-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 固件提取｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 固件提取"
 metadata:

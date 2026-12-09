@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-title-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 标题聚焦｜# [SHODAN] 报错页信息泄露 —— Shodan × 标题聚焦"
 metadata:

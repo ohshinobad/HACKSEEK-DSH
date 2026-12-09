@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-cache-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 缓存视角｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 缓存视角"
 metadata:

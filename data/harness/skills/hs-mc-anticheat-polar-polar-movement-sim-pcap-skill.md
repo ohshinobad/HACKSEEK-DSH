@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-movement-sim-pcap-skill
 description: "[POLAR] 移动模拟 × Polar × 抓包分析｜# [POLAR] 移动模拟 × Polar × 抓包分析"
 metadata:

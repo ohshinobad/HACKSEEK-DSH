@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-proto-reverse-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × 协议逆向｜# [BACNET] 打印机/NAS 设备 × BACnet × 协议逆向"
 metadata:

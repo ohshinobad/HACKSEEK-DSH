@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-humanization-proxy-skill
 description: "[WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

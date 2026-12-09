@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-supply-chain-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 供应链固件后门｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 供应链固件后门"
 metadata:

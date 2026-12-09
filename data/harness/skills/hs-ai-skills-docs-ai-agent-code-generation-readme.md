@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-ai-agent-code-generation-readme
 description: "AI Agent编程技巧大全｜教程导航｜# AI Agent编程技巧大全｜教程导航"
 metadata:

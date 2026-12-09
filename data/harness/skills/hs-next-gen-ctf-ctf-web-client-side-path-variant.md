@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-web-client-side-path-variant
 description: "CTF·Web：客户端路径穿越（变体）｜CTF·Web：客户端路径穿越（变体）｜CTF实战·变体阶段｜客户端路径穿越 — 变体与进阶"
 metadata:

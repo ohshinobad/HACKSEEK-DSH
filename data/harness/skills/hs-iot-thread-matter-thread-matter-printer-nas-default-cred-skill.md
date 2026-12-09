@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-default-cred-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × 默认凭据"
 metadata:

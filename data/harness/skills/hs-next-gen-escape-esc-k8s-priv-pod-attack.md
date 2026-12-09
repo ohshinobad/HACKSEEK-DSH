@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-k8s-priv-pod-attack
 description: "沙箱与取证：K8s 特权 Pod 逃逸（行动）｜沙箱与取证：K8s 特权 Pod 逃逸（行动）｜沙箱与取证·逃逸/取证阶段｜K8s 特权 Pod 逃逸 — 逃逸或取证操作"
 metadata:

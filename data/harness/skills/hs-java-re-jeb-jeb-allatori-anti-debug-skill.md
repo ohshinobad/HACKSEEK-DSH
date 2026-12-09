@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-allatori-anti-debug-skill
 description: "[JEB] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JEB] 反调试/反Hook 绕过 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

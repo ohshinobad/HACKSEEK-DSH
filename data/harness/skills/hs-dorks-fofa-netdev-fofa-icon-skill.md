@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-icon-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 图标指纹｜# [FOFA] 网络设备管理面 —— FOFA × 图标指纹"
 metadata:

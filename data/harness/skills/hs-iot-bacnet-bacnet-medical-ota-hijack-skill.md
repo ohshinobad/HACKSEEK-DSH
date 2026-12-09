@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-medical-ota-hijack-skill
 description: "[BACNET] 医疗设备 设备 × BACnet × OTA 升级劫持｜# [BACNET] 医疗设备 设备 × BACnet × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-supply-chain-audit-references-supply-chain-dee
 description: "供应链深度审计技术｜# 供应链深度审计技术"
 metadata:

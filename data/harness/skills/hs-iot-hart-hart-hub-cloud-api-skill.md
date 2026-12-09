@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-hub-cloud-api-skill
 description: "[HART] 智能家居中枢 设备 × HART × 云端 API 滥用｜# [HART] 智能家居中枢 设备 × HART × 云端 API 滥用"
 metadata:

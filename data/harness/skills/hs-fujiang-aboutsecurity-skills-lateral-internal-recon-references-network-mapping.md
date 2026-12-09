@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-internal-recon-references-network-mapping
 description: "内网扫描与基础设施定位｜# 内网扫描与基础设施定位"
 metadata:

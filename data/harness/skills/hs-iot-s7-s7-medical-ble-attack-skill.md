@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-medical-ble-attack-skill
 description: "[S7] 医疗设备 设备 × Siemens S7 × 蓝牙攻击｜# [S7] 医疗设备 设备 × Siemens S7 × 蓝牙攻击"
 metadata:

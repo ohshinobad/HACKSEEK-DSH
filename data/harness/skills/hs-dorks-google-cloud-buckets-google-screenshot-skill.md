@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-screenshot-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 截图筛选｜# [GOOGLE] 云存储桶枚举 —— Google × 截图筛选"
 metadata:

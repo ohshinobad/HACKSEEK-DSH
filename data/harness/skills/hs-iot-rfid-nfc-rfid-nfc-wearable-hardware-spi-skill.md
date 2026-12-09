@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-wearable-hardware-spi-skill
 description: "[RFID-NFC] 可穿戴设备 设备 × RFID/NFC × SPI/I2C 总线嗅探｜# [RFID-NFC] 可穿戴设备 设备 × RFID/NFC × SPI/I2C 总线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-web-panel-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × Web 面板渗透｜# [MQTT] 打印机/NAS 设备 × MQTT × Web 面板渗透"
 metadata:

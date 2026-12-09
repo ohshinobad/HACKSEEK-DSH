@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-rotation-smooth-pcap-skill
 description: "[NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-subdomain-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 子域变体｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-cache-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 缓存视角｜# [FOFA] 管理后台入口 —— FOFA × 缓存视角"
 metadata:

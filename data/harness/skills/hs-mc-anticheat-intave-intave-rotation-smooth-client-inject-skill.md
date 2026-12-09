@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-rotation-smooth-client-inject-skill
 description: "[INTAVE] 平滑转向 × Intave × 客户端注入｜# [INTAVE] 平滑转向 × Intave × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-filetype-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 文件类型组合"
 metadata:

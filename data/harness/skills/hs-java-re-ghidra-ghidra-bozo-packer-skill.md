@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-bozo-packer-skill
 description: "[GHIDRA] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [GHIDRA] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

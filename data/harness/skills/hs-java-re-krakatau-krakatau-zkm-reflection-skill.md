@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-zkm-reflection-skill
 description: "[KRAKATAU] 反射调用还原 处理 ZKM 混淆 —— 静态分析｜# [KRAKATAU] 反射调用还原 处理 ZKM 混淆 —— 静态分析"
 metadata:

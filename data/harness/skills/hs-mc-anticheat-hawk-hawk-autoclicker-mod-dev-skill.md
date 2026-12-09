@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-autoclicker-mod-dev-skill
 description: "[HAWK] AutoClicker 随机化 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] AutoClicker 随机化 × Hawk × Fabric/Forge Mod 开发"
 metadata:

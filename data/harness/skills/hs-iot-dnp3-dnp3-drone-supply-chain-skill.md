@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-drone-supply-chain-skill
 description: "[DNP3] 无人机 设备 × DNP3 × 供应链固件后门｜# [DNP3] 无人机 设备 × DNP3 × 供应链固件后门"
 metadata:

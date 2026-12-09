@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-sensor-gw-cloud-api-skill
 description: "[ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 云端 API 滥用｜# [ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 云端 API 滥用"
 metadata:

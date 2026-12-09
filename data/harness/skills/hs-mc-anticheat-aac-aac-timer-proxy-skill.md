@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-timer-proxy-skill
 description: "[AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

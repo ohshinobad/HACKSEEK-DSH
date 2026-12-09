@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-humanization-mod-dev-skill
 description: "[GRIMAC] 全面拟人化 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 全面拟人化 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

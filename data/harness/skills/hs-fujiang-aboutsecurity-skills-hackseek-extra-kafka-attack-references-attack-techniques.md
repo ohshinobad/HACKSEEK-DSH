@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-kafka-attack-references-attack-techniques
 description: "Kafka 攻击技术参考｜# Kafka 攻击技术参考"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-humanization-proxy-skill
 description: "[AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 全面拟人化 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

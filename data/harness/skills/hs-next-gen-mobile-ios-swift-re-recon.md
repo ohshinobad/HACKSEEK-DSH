@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-swift-re-recon
 description: "iOS：Swift 二进制分析（侦察）｜iOS：Swift 二进制分析（侦察）｜移动安全·侦察阶段｜Swift 二进制分析 — 侦察阶段实操手册"
 metadata:

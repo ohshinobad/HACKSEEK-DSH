@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-dhcp-attacks-attack
 description: "无线：DHCP 攻击面（攻击）｜无线：DHCP 攻击面（攻击）｜无线与网络·攻击阶段｜DHCP 攻击面 — 攻击手册"
 metadata:

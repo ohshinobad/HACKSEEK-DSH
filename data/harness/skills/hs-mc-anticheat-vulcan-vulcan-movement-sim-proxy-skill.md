@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-movement-sim-proxy-skill
 description: "[VULCAN] 移动模拟 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 移动模拟 × Vulcan × Velocity/BungeeCord"
 metadata:

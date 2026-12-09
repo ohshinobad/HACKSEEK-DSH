@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-plain-number-encrypt-skill
 description: "[JADX] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [JADX] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

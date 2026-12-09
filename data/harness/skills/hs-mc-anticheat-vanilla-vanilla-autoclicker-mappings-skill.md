@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-autoclicker-mappings-skill
 description: "[VANILLA] AutoClicker 随机化 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] AutoClicker 随机化 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

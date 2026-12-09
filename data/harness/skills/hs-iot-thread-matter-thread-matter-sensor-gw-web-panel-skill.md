@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-web-panel-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × Web 面板渗透｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × Web 面板渗透"
 metadata:

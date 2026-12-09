@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-printer-nas-cloud-api-skill
 description: "[S7] 打印机/NAS 设备 × Siemens S7 × 云端 API 滥用｜# [S7] 打印机/NAS 设备 × Siemens S7 × 云端 API 滥用"
 metadata:

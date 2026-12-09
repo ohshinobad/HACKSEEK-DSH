@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-zkm-poison-skill
 description: "[JADX] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [JADX] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

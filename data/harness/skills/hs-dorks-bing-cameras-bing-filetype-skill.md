@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-filetype-skill
 description: "[BING] 摄像头实时画面 —— Bing × 文件类型组合｜# [BING] 摄像头实时画面 —— Bing × 文件类型组合"
 metadata:

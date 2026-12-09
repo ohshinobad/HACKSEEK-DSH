@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-phase-mappings-skill
 description: "[VERUS] 穿墙/幽灵 × Verus × MCP/Yarn 映射｜# [VERUS] 穿墙/幽灵 × Verus × MCP/Yarn 映射"
 metadata:

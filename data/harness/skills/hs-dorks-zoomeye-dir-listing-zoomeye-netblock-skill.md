@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-netblock-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 网段聚焦｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 网段聚焦"
 metadata:

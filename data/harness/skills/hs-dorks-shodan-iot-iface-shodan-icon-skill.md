@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-icon-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 图标指纹｜# [SHODAN] IoT 设备接口 —— Shodan × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-packet-lib-skill
 description: "[HAWK] 自动搭路 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 自动搭路 × Hawk × ProtocolLib/PacketEvents"
 metadata:

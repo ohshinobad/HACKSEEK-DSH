@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-emails-zoomeye-country-skill
 description: "[ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 邮箱/账号列表（合规红线） —— ZoomEye × 限定国家/地区"
 metadata:

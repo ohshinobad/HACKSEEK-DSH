@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-fw-extract-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 固件提取｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 固件提取"
 metadata:

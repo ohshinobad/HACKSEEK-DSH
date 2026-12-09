@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-jshrink-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 JSHRINK 混淆 —— 网络协议还原｜# [FERNFLOWER] License/授权校验定位 处理 JSHRINK 混淆 —— 网络协议还原"
 metadata:

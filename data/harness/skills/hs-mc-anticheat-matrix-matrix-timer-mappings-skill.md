@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-mappings-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × MCP/Yarn 映射｜# [MATRIX] 定时器/Tick 加速 × Matrix × MCP/Yarn 映射"
 metadata:

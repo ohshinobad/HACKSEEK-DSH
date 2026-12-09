@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-bing-dorks-verify
 description: "OSINT：Bing/DuckDuckGo 检索（验证）｜OSINT：Bing/DuckDuckGo 检索（验证）｜开源情报·验证阶段｜Bing/DuckDuckGo 检索 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-yguard-poison-skill
 description: "[KRAKATAU] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原｜# [KRAKATAU] 反编译器毒化处理 处理 YGUARD 混淆 —— 网络协议还原"
 metadata:

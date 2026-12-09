@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-packet-lib-skill
 description: "[MATRIX] 数据包级操作 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 数据包级操作 × Matrix × ProtocolLib/PacketEvents"
 metadata:

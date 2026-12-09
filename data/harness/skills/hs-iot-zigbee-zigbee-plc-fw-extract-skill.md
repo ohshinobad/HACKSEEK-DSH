@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-fw-extract-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 固件提取｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 固件提取"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-redteam-references-ring3-ace-ctf
 description: "Ring3 ACE-style CTF Checklist｜# Ring3 ACE-style CTF Checklist"
 metadata:

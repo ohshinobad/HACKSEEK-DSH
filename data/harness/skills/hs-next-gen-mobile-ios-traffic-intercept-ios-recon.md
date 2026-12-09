@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-traffic-intercept-ios-recon
 description: "iOS：iOS 流量拦截（侦察）｜iOS：iOS 流量拦截（侦察）｜移动安全·侦察阶段｜iOS 流量拦截 — 侦察阶段实操手册"
 metadata:

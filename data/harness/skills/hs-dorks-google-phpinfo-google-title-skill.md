@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-phpinfo-google-title-skill
 description: "[GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 标题聚焦｜# [GOOGLE] phpinfo（环境/路径/密钥泄露） —— Google × 标题聚焦"
 metadata:

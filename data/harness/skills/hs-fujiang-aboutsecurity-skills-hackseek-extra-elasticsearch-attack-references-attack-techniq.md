@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-elasticsearch-attack-references-attack-techniq
 description: "Elasticsearch 攻击技术参考｜# Elasticsearch 攻击技术参考"
 metadata:

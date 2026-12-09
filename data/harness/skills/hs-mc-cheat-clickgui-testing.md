@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-clickgui-testing
 description: "ClickGUI（界面框架）：单机复现、日志与对比基线，含实现步骤、代码骨架与验证方法。"
 metadata:

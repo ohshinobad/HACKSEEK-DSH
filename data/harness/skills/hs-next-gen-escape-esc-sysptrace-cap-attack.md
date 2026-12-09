@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-sysptrace-cap-attack
 description: "沙箱与取证：CAP_SYS_PTRACE 滥用（行动）｜沙箱与取证：CAP_SYS_PTRACE 滥用（行动）｜沙箱与取证·逃逸/取证阶段｜CAP_SYS_PTRACE 滥用 — 逃逸或取证操作"
 metadata:

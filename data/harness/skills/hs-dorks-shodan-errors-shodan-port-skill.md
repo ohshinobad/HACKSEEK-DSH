@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-port-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 端口组合｜# [SHODAN] 报错页信息泄露 —— Shodan × 端口组合"
 metadata:

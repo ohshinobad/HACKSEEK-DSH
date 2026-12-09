@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-dev-stage-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 开发环境｜# [FOFA] 管理后台入口 —— FOFA × 开发环境"
 metadata:

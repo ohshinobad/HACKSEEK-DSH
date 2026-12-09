@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-vuln-app-bing-exclude-skill
 description: "[BING] 已知漏洞版本应用（对版本号打） —— Bing × 排除噪声｜# [BING] 已知漏洞版本应用（对版本号打） —— Bing × 排除噪声"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-recursive-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 递归展开｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 递归展开"
 metadata:

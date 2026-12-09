@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-supply-chain-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-java-agent-hook-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × Java Agent Hook｜# [HAWK] 定时器/Tick 加速 × Hawk × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-plc-ble-attack-skill
 description: "[S7] 工控 PLC/SCADA 设备 × Siemens S7 × 蓝牙攻击｜# [S7] 工控 PLC/SCADA 设备 × Siemens S7 × 蓝牙攻击"
 metadata:

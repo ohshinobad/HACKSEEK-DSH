@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-php-type-juggling-references-type-juggling-exp
 description: "Type Juggling 利用 Payload 与登录绕过技术｜# Type Juggling 利用 Payload 与登录绕过技术"
 metadata:

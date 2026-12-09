@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-chip-debug-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 芯片级调试接口｜# [COAP] 可穿戴设备 设备 × CoAP × 芯片级调试接口"
 metadata:

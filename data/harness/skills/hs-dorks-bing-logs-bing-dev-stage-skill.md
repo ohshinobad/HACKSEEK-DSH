@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-dev-stage-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 开发环境｜# [BING] 日志泄露（含敏感行） —— Bing × 开发环境"
 metadata:

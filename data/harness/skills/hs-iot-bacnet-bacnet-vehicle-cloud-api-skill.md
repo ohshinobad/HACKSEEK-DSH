@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-cloud-api-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 云端 API 滥用｜# [BACNET] 车联网 TBox 设备 × BACnet × 云端 API 滥用"
 metadata:

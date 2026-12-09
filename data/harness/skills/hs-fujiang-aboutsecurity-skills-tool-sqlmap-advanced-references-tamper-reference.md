@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-sqlmap-advanced-references-tamper-reference
 description: "tamper 脚本速查表｜# tamper 脚本速查表"
 metadata:

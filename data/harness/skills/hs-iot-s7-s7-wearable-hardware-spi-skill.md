@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-wearable-hardware-spi-skill
 description: "[S7] 可穿戴设备 设备 × Siemens S7 × SPI/I2C 总线嗅探｜# [S7] 可穿戴设备 设备 × Siemens S7 × SPI/I2C 总线嗅探"
 metadata:

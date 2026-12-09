@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-proxy-skill
 description: "[MATRIX] 平滑转向 × Matrix × Velocity/BungeeCord｜# [MATRIX] 平滑转向 × Matrix × Velocity/BungeeCord"
 metadata:

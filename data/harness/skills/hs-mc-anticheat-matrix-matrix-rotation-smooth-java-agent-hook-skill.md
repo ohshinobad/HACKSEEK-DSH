@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-rotation-smooth-java-agent-hook-skill
 description: "[MATRIX] 平滑转向 × Matrix × Java Agent Hook｜# [MATRIX] 平滑转向 × Matrix × Java Agent Hook"
 metadata:

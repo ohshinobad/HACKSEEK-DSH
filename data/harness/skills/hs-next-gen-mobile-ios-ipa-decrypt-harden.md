@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-ipa-decrypt-harden
 description: "iOS：IPA 解密与分析（加固）｜iOS：IPA 解密与分析（加固）｜移动安全·加固阶段｜IPA 解密与分析 — 加固阶段实操手册"
 metadata:

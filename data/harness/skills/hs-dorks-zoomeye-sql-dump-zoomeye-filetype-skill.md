@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-filetype-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 文件类型组合"
 metadata:

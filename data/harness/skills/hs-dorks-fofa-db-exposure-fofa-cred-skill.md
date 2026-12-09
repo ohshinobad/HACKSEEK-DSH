@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-cred-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 凭据联动｜# [FOFA] 数据库管理面/转储 —— FOFA × 凭据联动"
 metadata:

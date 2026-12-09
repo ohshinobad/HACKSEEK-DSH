@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-13-supply-chain-api-skill
 description: "供应链与API安全｜# 供应链与API安全"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-cache-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 缓存视角｜# [BING] 数据库管理面/转储 —— Bing × 缓存视角"
 metadata:

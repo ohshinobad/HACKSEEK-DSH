@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-drone-bruteforce-skill
 description: "[LORAWAN] 无人机 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 无人机 设备 × LoRaWAN × 服务爆破"
 metadata:

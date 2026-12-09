@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-reach-mod-dev-skill
 description: "[MATRIX] 攻击距离建模 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 攻击距离建模 × Matrix × Fabric/Forge Mod 开发"
 metadata:

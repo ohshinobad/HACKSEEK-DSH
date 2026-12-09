@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-title-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 标题聚焦｜# [GOOGLE] 报错页信息泄露 —— Google × 标题聚焦"
 metadata:

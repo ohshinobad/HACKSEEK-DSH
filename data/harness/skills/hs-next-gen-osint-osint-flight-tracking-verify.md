@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-flight-tracking-verify
 description: "OSINT：航班追踪（验证）｜OSINT：航班追踪（验证）｜开源情报·验证阶段｜航班追踪 — 验证"
 metadata:

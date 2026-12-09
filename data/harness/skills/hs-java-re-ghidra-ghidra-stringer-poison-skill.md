@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-stringer-poison-skill
 description: "[GHIDRA] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析｜# [GHIDRA] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析"
 metadata:

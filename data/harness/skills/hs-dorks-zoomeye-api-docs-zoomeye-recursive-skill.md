@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-api-docs-zoomeye-recursive-skill
 description: "[ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 递归展开｜# [ZOOMEYE] API 文档（可测未授权接口） —— ZoomEye × 递归展开"
 metadata:

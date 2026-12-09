@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-packet-lib-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-dasho-license-skill
 description: "[FERNFLOWER] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建｜# [FERNFLOWER] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

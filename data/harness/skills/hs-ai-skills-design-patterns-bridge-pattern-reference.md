@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-bridge-pattern-reference
 description: "Bridge Pattern - 完整参考实现｜# Bridge Pattern - 完整参考实现"
 metadata:

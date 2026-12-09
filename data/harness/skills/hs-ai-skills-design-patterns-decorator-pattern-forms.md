@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-decorator-pattern-forms
 description: "装饰器模式 - 应用诊断表单｜# 装饰器模式 - 应用诊断表单"
 metadata:

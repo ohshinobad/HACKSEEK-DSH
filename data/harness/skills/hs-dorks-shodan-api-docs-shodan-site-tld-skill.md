@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-api-docs-shodan-site-tld-skill
 description: "[SHODAN] API 文档（可测未授权接口） —— Shodan × 限定站点/域｜# [SHODAN] API 文档（可测未授权接口） —— Shodan × 限定站点/域"
 metadata:

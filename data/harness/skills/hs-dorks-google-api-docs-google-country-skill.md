@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-country-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 限定国家/地区｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 限定国家/地区"
 metadata:

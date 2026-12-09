@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-infrastructure-analyzer-reference
 description: "基础设施分析器参考文档｜# 基础设施分析器参考文档"
 metadata:

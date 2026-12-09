@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-java-reference
 description: "Java编程 技术参考文档｜# Java编程 技术参考文档"
 metadata:

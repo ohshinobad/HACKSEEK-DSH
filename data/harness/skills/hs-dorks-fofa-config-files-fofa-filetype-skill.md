@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-filetype-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 文件类型组合｜# [FOFA] 配置文件暴露 —— FOFA × 文件类型组合"
 metadata:

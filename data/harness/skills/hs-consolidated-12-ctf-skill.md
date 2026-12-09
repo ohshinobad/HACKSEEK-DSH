@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-12-ctf-skill
 description: "CTF技能｜# CTF技能"
 metadata:

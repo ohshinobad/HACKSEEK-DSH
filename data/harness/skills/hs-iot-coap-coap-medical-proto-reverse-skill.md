@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-proto-reverse-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 协议逆向｜# [COAP] 医疗设备 设备 × CoAP × 协议逆向"
 metadata:

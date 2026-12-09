@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-mature-content-references-mature-produ
 description: "Mature Product Patterns｜# Mature Product Patterns"
 metadata:

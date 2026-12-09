@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-rotation-smooth-client-inject-skill
 description: "[AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-ble-attack-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 蓝牙攻击"
 metadata:

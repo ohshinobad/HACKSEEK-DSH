@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-killaura-packet-lib-skill
 description: "[INTAVE] KillAura 角度模拟 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] KillAura 角度模拟 × Intave × ProtocolLib/PacketEvents"
 metadata:

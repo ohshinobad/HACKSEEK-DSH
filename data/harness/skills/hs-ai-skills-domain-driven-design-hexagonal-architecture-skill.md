@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-hexagonal-architecture-skill
 description: "六边形架构 (Hexagonal Architecture)｜通过端口和适配器将应用核心与外部技术隔离，使业务逻辑不依赖任何框架或基础设施。"
 metadata:

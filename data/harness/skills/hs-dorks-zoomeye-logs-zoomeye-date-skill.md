@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-date-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 时间窗口｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 时间窗口"
 metadata:

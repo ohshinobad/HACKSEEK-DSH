@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-subdomain-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 子域变体｜# [GOOGLE] 摄像头实时画面 —— Google × 子域变体"
 metadata:

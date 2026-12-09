@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-medical-ble-attack-skill
 description: "[ZIGBEE] 医疗设备 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 医疗设备 设备 × Zigbee × 蓝牙攻击"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-python-analyzer-reference
 description: "Python代码分析器参考文档｜# Python代码分析器参考文档"
 metadata:

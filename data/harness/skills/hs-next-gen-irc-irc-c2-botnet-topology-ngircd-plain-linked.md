@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-c2-botnet-topology-ngircd-plain-linked
 description: "IRC 命令通道对抗：僵尸网络拓扑管理 · ngircd / 明文 / 多服务器链路｜IRC 命令通道对抗：僵尸网络拓扑管理 · ngircd / 明文 / 多服务器链路｜IRC攻防·C2对抗阶段｜僵尸网络拓扑管理 —— ngircd / 明文 / 多服务器链路实测"
 metadata:

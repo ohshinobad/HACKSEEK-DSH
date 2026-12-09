@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-jshrink-string-decrypt-skill
 description: "[DEX2JAR] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建｜# [DEX2JAR] 字符串加密还原 处理 JSHRINK 混淆 —— 源码工程重建"
 metadata:

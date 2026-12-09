@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-cache-skill
 description: "[BING] 管理后台入口 —— Bing × 缓存视角｜# [BING] 管理后台入口 —— Bing × 缓存视角"
 metadata:

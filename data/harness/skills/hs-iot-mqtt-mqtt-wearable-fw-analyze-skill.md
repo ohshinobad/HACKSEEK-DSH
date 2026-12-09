@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-wearable-fw-analyze-skill
 description: "[MQTT] 可穿戴设备 设备 × MQTT × 固件分析｜# [MQTT] 可穿戴设备 设备 × MQTT × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-fastblock-pcap-skill
 description: "[CUSTOM] 快速挖/放 × 自研反作弊 × 抓包分析｜# [CUSTOM] 快速挖/放 × 自研反作弊 × 抓包分析"
 metadata:

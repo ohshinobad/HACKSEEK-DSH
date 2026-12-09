@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-cloud-api-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 云端 API 滥用｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 云端 API 滥用"
 metadata:

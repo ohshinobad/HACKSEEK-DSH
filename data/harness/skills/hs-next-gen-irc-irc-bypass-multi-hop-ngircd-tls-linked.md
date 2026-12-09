@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-multi-hop-ngircd-tls-linked
 description: "IRC 传输绕过：多跳中继 · ngircd / TLS / 多服务器链路｜IRC 传输绕过：多跳中继 · ngircd / TLS / 多服务器链路｜IRC攻防·绕过阶段｜多跳中继 —— ngircd / TLS / 多服务器链路实测"
 metadata:

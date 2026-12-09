@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-medical-chip-debug-skill
 description: "[RFID-NFC] 医疗设备 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 医疗设备 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

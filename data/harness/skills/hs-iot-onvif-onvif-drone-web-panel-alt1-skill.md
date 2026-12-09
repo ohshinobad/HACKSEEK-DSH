@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-web-panel-alt1-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

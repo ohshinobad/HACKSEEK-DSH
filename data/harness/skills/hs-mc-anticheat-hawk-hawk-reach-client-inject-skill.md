@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-reach-client-inject-skill
 description: "[HAWK] 攻击距离建模 × Hawk × 客户端注入｜# [HAWK] 攻击距离建模 × Hawk × 客户端注入"
 metadata:

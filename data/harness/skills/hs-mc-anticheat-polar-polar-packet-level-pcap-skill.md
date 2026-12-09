@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-pcap-skill
 description: "[POLAR] 数据包级操作 × Polar × 抓包分析｜# [POLAR] 数据包级操作 × Polar × 抓包分析"
 metadata:

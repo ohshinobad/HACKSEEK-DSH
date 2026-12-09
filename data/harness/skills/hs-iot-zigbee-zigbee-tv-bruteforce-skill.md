@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-tv-bruteforce-skill
 description: "[ZIGBEE] 智能电视/盒子 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 智能电视/盒子 设备 × Zigbee × 服务爆破"
 metadata:

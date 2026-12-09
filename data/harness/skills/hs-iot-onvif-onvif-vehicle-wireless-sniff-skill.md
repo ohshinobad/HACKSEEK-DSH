@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-wireless-sniff-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 无线嗅探｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-cloud-config-analyzer-reference
 description: "云配置分析器参考文档｜# 云配置分析器参考文档"
 metadata:

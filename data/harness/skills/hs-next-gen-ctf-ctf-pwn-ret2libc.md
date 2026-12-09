@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-ret2libc
 description: "CTF·二进制：栈溢出 ret2libc（解法）｜CTF·二进制：栈溢出 ret2libc（解法）｜CTF实战·解题阶段｜栈溢出 ret2libc — 标准解法链"
 metadata:

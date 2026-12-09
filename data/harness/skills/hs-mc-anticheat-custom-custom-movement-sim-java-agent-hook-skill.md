@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-movement-sim-java-agent-hook-skill
 description: "[CUSTOM] 移动模拟 × 自研反作弊 × Java Agent Hook｜# [CUSTOM] 移动模拟 × 自研反作弊 × Java Agent Hook"
 metadata:

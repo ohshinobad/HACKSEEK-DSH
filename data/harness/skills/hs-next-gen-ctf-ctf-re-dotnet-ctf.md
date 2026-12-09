@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-dotnet-ctf
 description: "CTF·逆向：.NET 逆向（解法）｜CTF·逆向：.NET 逆向（解法）｜CTF实战·解题阶段｜.NET 逆向 — 标准解法链"
 metadata:

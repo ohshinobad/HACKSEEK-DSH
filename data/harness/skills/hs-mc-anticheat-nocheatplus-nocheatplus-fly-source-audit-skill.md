@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fly-source-audit-skill
 description: "[NOCHEATPLUS] 飞行/悬浮模拟 × NoCheatPlus (NCP) × 反作弊源码审计｜# [NOCHEATPLUS] 飞行/悬浮模拟 × NoCheatPlus (NCP) × 反作弊源码审计"
 metadata:

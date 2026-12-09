@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-separation-of-concerns-forms
 description: "关注点分离 - 诊断与规划表｜# 关注点分离 - 诊断与规划表"
 metadata:

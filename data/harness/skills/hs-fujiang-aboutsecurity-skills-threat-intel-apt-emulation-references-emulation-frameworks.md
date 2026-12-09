@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-threat-intel-apt-emulation-references-emulation-frameworks
 description: "APT 模拟框架与操作规划｜# APT 模拟框架与操作规划"
 metadata:

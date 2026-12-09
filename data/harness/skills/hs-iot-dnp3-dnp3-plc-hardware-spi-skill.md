@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-plc-hardware-spi-skill
 description: "[DNP3] 工控 PLC/SCADA 设备 × DNP3 × SPI/I2C 总线嗅探｜# [DNP3] 工控 PLC/SCADA 设备 × DNP3 × SPI/I2C 总线嗅探"
 metadata:

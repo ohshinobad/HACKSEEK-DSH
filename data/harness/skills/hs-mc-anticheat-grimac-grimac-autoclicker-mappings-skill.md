@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-mappings-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] AutoClicker 随机化 × GrimAC × MCP/Yarn 映射"
 metadata:

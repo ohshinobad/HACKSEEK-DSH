@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-bundle-analyzer-forms
 description: "打包分析器配置表单｜# 打包分析器配置表单"
 metadata:

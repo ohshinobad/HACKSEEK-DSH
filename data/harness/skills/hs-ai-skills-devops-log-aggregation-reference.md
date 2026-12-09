@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-log-aggregation-reference
 description: "日志聚合参考文档｜# 日志聚合参考文档"
 metadata:

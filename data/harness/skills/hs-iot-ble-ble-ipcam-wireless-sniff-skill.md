@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-wireless-sniff-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 无线嗅探｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 无线嗅探"
 metadata:

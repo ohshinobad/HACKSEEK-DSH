@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-medical-proto-reverse-skill
 description: "[LORAWAN] 医疗设备 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 医疗设备 设备 × LoRaWAN × 协议逆向"
 metadata:

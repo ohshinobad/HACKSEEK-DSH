@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-supply-chain-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 供应链固件后门"
 metadata:

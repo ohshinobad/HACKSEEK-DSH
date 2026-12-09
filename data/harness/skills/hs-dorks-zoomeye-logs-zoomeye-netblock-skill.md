@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-netblock-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 网段聚焦｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 网段聚焦"
 metadata:

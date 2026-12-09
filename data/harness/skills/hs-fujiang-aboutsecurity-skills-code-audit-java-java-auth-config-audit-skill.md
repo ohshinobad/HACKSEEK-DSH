@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-java-java-auth-config-audit-skill
 description: "Java 认证与配置安全源码审计｜Java 源码认证与配置安全审计。当在 Java 白盒审计中需要检测认证绕过、权限缺陷或安全配置问题时触发。覆盖 6 类风险: 认证绕过(Spring Security/Shiro Filter 链 URI 解析差异)、越权(IDOR/水平越权/垂直越权)、JWT 安全(算法混淆/密钥泄露/Claims 验证)、加密配"
 metadata:

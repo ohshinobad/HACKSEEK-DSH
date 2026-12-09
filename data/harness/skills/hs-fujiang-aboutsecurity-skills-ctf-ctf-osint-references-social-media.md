@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-osint-references-social-media
 description: "Social Media OSINT｜# Social Media OSINT"
 metadata:

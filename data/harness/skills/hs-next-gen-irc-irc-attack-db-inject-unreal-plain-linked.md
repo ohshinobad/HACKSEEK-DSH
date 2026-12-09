@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-attack-db-inject-unreal-plain-linked
 description: "IRC 服务端利用：服务数据库注入（Anope/Atheme） · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC 服务端利用：服务数据库注入（Anope/Atheme） · UnrealIRCd 6 / 明文 / 多服务器链路｜IRC攻防·利用阶段｜服务数据库注入（Anope/Atheme） —— UnrealIRCd 6 / 明文 / 多服务器链路实测"
 metadata:

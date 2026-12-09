@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-fastblock-pcap-skill
 description: "[GRIMAC] 快速挖/放 × GrimAC × 抓包分析｜# [GRIMAC] 快速挖/放 × GrimAC × 抓包分析"
 metadata:

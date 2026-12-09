@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-graphql-api-skill
 description: "GraphQL API开发技能｜当开发GraphQL API时，分析查询策略，优化API性能，解决数据获取问题。验证GraphQL架构，设计查询模式，和最佳实践。"
 metadata:

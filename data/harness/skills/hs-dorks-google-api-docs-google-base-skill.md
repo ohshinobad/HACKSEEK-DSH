@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-base-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 基础查询｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 基础查询"
 metadata:

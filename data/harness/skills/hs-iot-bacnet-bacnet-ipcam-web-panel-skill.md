@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-web-panel-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × Web 面板渗透｜# [BACNET] 网络摄像头 设备 × BACnet × Web 面板渗透"
 metadata:

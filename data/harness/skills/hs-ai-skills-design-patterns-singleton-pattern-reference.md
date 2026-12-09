@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-singleton-pattern-reference
 description: "单例模式完整参考实现｜# 单例模式完整参考实现"
 metadata:

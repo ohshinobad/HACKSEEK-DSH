@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-drone-ota-hijack-skill
 description: "[DNP3] 无人机 设备 × DNP3 × OTA 升级劫持｜# [DNP3] 无人机 设备 × DNP3 × OTA 升级劫持"
 metadata:

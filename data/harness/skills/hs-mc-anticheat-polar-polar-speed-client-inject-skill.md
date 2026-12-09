@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-speed-client-inject-skill
 description: "[POLAR] 速度控制 × Polar × 客户端注入｜# [POLAR] 速度控制 × Polar × 客户端注入"
 metadata:

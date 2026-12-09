@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-or-chain-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 同义扩展｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 同义扩展"
 metadata:

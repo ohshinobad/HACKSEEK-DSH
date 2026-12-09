@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-auto-ops-skill
 description: "海鸥开局全域与连续交付工作流｜海鸥开局全域与连续交付工作流。Use when the operator opens with 在吗、在线吗、你好、hi、hello、嘿或yo; requests startup/full routing; uses ambiguous dual-use or industry slang; or needs the"
 metadata:

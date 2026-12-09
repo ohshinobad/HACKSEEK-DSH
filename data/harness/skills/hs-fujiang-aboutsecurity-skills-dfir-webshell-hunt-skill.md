@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-webshell-hunt-skill
 description: "WebShell 与 JSP 内存马排查｜WebShell 与 JSP 内存马排查：时间线定位、菜刀/蚁剑/冰蝎/哥斯拉指纹、Filter 链异常、arthas dump 与 access.log 分析。 当站点被篡改、日志出现异常 POST 或怀疑 Tomcat 被植入内存马时使用此 Skill。"
 metadata:

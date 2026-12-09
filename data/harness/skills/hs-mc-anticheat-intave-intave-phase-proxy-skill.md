@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-proxy-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × Velocity/BungeeCord｜# [INTAVE] 穿墙/幽灵 × Intave × Velocity/BungeeCord"
 metadata:

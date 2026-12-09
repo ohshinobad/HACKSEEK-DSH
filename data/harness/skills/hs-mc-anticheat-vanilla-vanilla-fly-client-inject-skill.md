@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-fly-client-inject-skill
 description: "[VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 飞行/悬浮模拟 × Vanilla 服务端 × 客户端注入"
 metadata:

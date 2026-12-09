@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-decorator-pattern-reference
 description: "装饰器模式 - 完整参考实现｜# 装饰器模式 - 完整参考实现"
 metadata:

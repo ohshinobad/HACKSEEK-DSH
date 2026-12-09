@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fastblock-packet-lib-skill
 description: "[VULCAN] 快速挖/放 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 快速挖/放 × Vulcan × ProtocolLib/PacketEvents"
 metadata:

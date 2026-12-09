@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-movesim-noslow-simulation
 description: "NoSlow 减速：用常数复现移动轨迹，含判定模型、对照实验与误报控制。"
 metadata:

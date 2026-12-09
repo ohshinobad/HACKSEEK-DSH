@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-elf-analysis
 description: "ELF 二进制深度分析参考｜# ELF 二进制深度分析参考"
 metadata:

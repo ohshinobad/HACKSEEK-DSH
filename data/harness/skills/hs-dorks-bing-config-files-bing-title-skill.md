@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-title-skill
 description: "[BING] 配置文件暴露 —— Bing × 标题聚焦｜# [BING] 配置文件暴露 —— Bing × 标题聚焦"
 metadata:

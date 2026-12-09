@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-procedural-programming-skill
 description: "过程式编程 (Procedural Programming)｜基于过程（函数）调用的编程范式，按照步骤顺序执行指令，是最直接的编程方式。"
 metadata:

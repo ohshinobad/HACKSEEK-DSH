@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-antikb-client-inject-skill
 description: "[VULCAN] 击退规避 × Vulcan × 客户端注入｜# [VULCAN] 击退规避 × Vulcan × 客户端注入"
 metadata:

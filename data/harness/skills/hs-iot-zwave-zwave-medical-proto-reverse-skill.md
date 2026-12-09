@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-proto-reverse-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × 协议逆向｜# [ZWAVE] 医疗设备 设备 × Z-Wave × 协议逆向"
 metadata:

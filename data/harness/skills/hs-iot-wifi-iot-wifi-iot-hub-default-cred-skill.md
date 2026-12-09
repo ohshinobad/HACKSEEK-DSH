@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-hub-default-cred-skill
 description: "[WIFI-IOT] 智能家居中枢 设备 × Wi-Fi (IoT 专属) × 默认凭据｜# [WIFI-IOT] 智能家居中枢 设备 × Wi-Fi (IoT 专属) × 默认凭据"
 metadata:

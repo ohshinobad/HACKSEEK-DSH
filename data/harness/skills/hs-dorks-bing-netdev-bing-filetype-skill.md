@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-filetype-skill
 description: "[BING] 网络设备管理面 —— Bing × 文件类型组合｜# [BING] 网络设备管理面 —— Bing × 文件类型组合"
 metadata:

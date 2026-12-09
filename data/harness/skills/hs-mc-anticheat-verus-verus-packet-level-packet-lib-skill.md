@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-packet-lib-skill
 description: "[VERUS] 数据包级操作 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 数据包级操作 × Verus × ProtocolLib/PacketEvents"
 metadata:

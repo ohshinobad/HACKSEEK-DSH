@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-proguard-anti-debug-skill
 description: "[CFR] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建｜# [CFR] 反调试/反Hook 绕过 处理 PROGUARD 混淆 —— 源码工程重建"
 metadata:

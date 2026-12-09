@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-subdomain-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 子域变体｜# [FOFA] 管理后台入口 —— FOFA × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-monitoring-and-testing
 description: "混合推荐系统 - 监控、告警和数据管道｜# 混合推荐系统 - 监控、告警和数据管道"
 metadata:

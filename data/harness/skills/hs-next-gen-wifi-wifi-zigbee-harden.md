@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-zigbee-harden
 description: "无线：Zigbee 评估（加固）｜无线：Zigbee 评估（加固）｜无线与网络·加固阶段｜Zigbee 评估 — 加固手册"
 metadata:

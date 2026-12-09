@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-reach-packet-lib-skill
 description: "[VERUS] 攻击距离建模 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 攻击距离建模 × Verus × ProtocolLib/PacketEvents"
 metadata:

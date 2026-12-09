@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-http-smuggling-advanced-references-h2-smugglin
 description: "HTTP/2 走私技术详解｜# HTTP/2 走私技术详解"
 metadata:

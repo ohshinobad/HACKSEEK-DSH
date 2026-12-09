@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-smartlock-cloud-api-skill
 description: "[UPNP] 智能门锁 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 智能门锁 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

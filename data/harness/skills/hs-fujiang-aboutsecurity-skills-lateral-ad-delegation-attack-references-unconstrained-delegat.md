@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-delegation-attack-references-unconstrained-delegat
 description: "非约束委派攻击详解｜# 非约束委派攻击详解"
 metadata:

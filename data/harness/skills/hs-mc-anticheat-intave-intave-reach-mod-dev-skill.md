@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-reach-mod-dev-skill
 description: "[INTAVE] 攻击距离建模 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 攻击距离建模 × Intave × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-default-cred-skill
 description: "[HART] 可穿戴设备 设备 × HART × 默认凭据｜# [HART] 可穿戴设备 设备 × HART × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-java-agent-hook-skill
 description: "[MATRIX] 移动模拟 × Matrix × Java Agent Hook｜# [MATRIX] 移动模拟 × Matrix × Java Agent Hook"
 metadata:

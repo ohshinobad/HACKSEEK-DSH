@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-site-tld-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 限定站点/域｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 限定站点/域"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-supply-chain-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

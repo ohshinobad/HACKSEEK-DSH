@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-hub-fw-extract-skill
 description: "[ZIGBEE] 智能家居中枢 设备 × Zigbee × 固件提取｜# [ZIGBEE] 智能家居中枢 设备 × Zigbee × 固件提取"
 metadata:

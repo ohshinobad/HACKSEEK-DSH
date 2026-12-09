@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-file-upload-reference
 description: "文件上传参考文档｜# 文件上传参考文档"
 metadata:

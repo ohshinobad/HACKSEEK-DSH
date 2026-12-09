@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-title-skill
 description: "[BING] 管理后台入口 —— Bing × 标题聚焦｜# [BING] 管理后台入口 —— Bing × 标题聚焦"
 metadata:

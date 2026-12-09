@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-timer-proxy-skill
 description: "[NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 定时器/Tick 加速 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-dev-stage-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 开发环境｜# [GOOGLE] 配置文件暴露 —— Google × 开发环境"
 metadata:

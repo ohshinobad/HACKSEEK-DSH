@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-java-agent-hook-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × Java Agent Hook｜# [INTAVE] 穿墙/幽灵 × Intave × Java Agent Hook"
 metadata:

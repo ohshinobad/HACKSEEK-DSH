@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-zkm-poison-skill
 description: "[FERNFLOWER] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [FERNFLOWER] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

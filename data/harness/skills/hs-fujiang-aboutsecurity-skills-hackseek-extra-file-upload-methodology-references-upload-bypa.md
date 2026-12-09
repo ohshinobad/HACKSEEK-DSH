@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-file-upload-methodology-references-upload-bypa
 description: "文件上传绕过技术详解｜# 文件上传绕过技术详解"
 metadata:

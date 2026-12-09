@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-site-tld-skill
 description: "[BING] 报错页信息泄露 —— Bing × 限定站点/域｜# [BING] 报错页信息泄露 —— Bing × 限定站点/域"
 metadata:

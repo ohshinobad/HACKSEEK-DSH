@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-fw-analyze-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 固件分析｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 固件分析"
 metadata:

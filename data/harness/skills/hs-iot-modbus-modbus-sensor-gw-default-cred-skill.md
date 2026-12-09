@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-default-cred-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 传感器网关 设备 × Modbus TCP × 默认凭据"
 metadata:

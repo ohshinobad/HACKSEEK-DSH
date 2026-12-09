@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-client-inject-skill
 description: "[HAWK] 快速挖/放 × Hawk × 客户端注入｜# [HAWK] 快速挖/放 × Hawk × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-hmac-timing-defend
 description: "密码学：HMAC 时序侧信道（防御）｜密码学：HMAC 时序侧信道（防御）｜密码学攻击·防御阶段｜HMAC 时序侧信道 — 防御"
 metadata:

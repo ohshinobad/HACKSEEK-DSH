@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-license-skill
 description: "[RECAF] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析｜# [RECAF] License/授权校验定位 处理 STRINGER 混淆 —— 静态分析"
 metadata:

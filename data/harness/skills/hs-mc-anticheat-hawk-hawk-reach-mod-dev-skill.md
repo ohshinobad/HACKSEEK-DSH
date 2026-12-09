@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-reach-mod-dev-skill
 description: "[HAWK] 攻击距离建模 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 攻击距离建模 × Hawk × Fabric/Forge Mod 开发"
 metadata:

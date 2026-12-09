@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-router-default-cred-skill
 description: "[MQTT] 路由器 设备 × MQTT × 默认凭据｜# [MQTT] 路由器 设备 × MQTT × 默认凭据"
 metadata:

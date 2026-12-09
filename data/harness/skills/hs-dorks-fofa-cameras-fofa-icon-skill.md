@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-icon-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 图标指纹｜# [FOFA] 摄像头实时画面 —— FOFA × 图标指纹"
 metadata:

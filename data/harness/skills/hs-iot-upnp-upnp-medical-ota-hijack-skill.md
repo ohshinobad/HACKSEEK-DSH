@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-ota-hijack-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

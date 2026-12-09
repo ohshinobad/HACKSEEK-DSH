@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-rsa-small-e-attack
 description: "密码学：RSA 小指数(e=3)攻击（攻击）｜密码学：RSA 小指数(e=3)攻击（攻击）｜密码学攻击·攻击阶段｜RSA 小指数(e=3)攻击 — 攻击"
 metadata:

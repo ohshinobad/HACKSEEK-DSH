@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-https-http-skill
 description: "[BING] 管理后台入口 —— Bing × 协议变体｜# [BING] 管理后台入口 —— Bing × 协议变体"
 metadata:

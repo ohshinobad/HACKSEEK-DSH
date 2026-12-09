@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-proto-reverse-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × 协议逆向｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × 协议逆向"
 metadata:

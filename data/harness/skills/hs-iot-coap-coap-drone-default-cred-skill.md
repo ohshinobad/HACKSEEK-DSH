@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-default-cred-skill
 description: "[COAP] 无人机 设备 × CoAP × 默认凭据｜# [COAP] 无人机 设备 × CoAP × 默认凭据"
 metadata:

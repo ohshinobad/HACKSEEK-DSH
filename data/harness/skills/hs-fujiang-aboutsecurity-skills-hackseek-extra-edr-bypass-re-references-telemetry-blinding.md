@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-edr-bypass-re-references-telemetry-blinding
 description: "遥测致盲：ETW / AMSI / 反取证｜# 遥测致盲：ETW / AMSI / 反取证"
 metadata:

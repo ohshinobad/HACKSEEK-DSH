@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-crypto-hash-ctf
 description: "CTF·密码学：哈希类题（解法）｜CTF·密码学：哈希类题（解法）｜CTF实战·解题阶段｜哈希类题 — 标准解法链"
 metadata:

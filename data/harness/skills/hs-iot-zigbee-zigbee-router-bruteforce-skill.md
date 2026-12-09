@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-router-bruteforce-skill
 description: "[ZIGBEE] 路由器 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 路由器 设备 × Zigbee × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-proto-reverse-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 协议逆向｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 协议逆向"
 metadata:

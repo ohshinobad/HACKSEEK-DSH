@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fastblock-packet-lib-skill
 description: "[POLAR] 快速挖/放 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 快速挖/放 × Polar × ProtocolLib/PacketEvents"
 metadata:

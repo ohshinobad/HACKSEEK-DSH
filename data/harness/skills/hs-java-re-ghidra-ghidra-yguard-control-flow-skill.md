@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-control-flow-skill
 description: "[GHIDRA] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [GHIDRA] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

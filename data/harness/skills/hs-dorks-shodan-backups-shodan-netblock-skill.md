@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-netblock-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 网段聚焦｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 网段聚焦"
 metadata:

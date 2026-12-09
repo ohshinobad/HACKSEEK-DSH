@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-cloud-api-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

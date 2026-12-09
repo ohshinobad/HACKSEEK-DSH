@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-sliver-c2-references-c2-protocols
 description: "C2 协议配置详解｜# C2 协议配置详解"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-database-connection-pooling-skill
 description: "数据库连接池管理技能｜当设计数据库连接池时，分析连接池策略，优化性能配置，解决连接泄漏。验证连接池架构，设计监控方案，和最佳实践。"
 metadata:

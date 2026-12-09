@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fly-java-agent-hook-skill
 description: "[VERUS] 飞行/悬浮模拟 × Verus × Java Agent Hook｜# [VERUS] 飞行/悬浮模拟 × Verus × Java Agent Hook"
 metadata:

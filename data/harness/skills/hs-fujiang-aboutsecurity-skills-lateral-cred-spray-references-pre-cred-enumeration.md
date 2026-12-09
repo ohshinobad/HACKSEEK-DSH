@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-cred-spray-references-pre-cred-enumeration
 description: "喷洒前置: 无凭据用户枚举与情报收集｜# 喷洒前置: 无凭据用户枚举与情报收集"
 metadata:

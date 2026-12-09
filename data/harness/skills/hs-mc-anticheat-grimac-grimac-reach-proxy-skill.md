@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-reach-proxy-skill
 description: "[GRIMAC] 攻击距离建模 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] 攻击距离建模 × GrimAC × Velocity/BungeeCord"
 metadata:

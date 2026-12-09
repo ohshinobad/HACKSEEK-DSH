@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-country-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 限定国家/地区｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 限定国家/地区"
 metadata:

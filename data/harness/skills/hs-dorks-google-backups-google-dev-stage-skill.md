@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-dev-stage-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 开发环境｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 开发环境"
 metadata:

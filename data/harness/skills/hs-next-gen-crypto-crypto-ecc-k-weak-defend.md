@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-ecc-k-weak-defend
 description: "密码学：ECC 弱曲线/重用（防御）｜密码学：ECC 弱曲线/重用（防御）｜密码学攻击·防御阶段｜ECC 弱曲线/重用 — 防御"
 metadata:

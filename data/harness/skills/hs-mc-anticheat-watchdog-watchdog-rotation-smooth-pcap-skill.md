@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-pcap-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × 抓包分析"
 metadata:

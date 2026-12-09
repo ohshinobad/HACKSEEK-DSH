@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-pcap-skill
 description: "[INTAVE] 数据包级操作 × Intave × 抓包分析｜# [INTAVE] 数据包级操作 × Intave × 抓包分析"
 metadata:

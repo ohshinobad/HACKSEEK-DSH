@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-smartlock-default-cred-skill
 description: "[COAP] 智能门锁 设备 × CoAP × 默认凭据｜# [COAP] 智能门锁 设备 × CoAP × 默认凭据"
 metadata:

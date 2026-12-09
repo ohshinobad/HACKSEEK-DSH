@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-vehicle-proto-reverse-skill
 description: "[ZIGBEE] 车联网 TBox 设备 × Zigbee × 协议逆向｜# [ZIGBEE] 车联网 TBox 设备 × Zigbee × 协议逆向"
 metadata:

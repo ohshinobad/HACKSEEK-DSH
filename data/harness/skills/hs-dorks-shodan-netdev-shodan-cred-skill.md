@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-cred-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 凭据联动｜# [SHODAN] 网络设备管理面 —— Shodan × 凭据联动"
 metadata:

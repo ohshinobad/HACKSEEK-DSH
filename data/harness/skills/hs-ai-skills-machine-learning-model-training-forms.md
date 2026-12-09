@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-machine-learning-model-training-forms
 description: "机器学习模型训练参数配置表单｜# 机器学习模型训练参数配置表单"
 metadata:

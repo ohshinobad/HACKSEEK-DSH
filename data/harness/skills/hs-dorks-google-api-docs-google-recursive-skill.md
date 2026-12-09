@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-api-docs-google-recursive-skill
 description: "[GOOGLE] API 文档（可测未授权接口） —— Google × 递归展开｜# [GOOGLE] API 文档（可测未授权接口） —— Google × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-insider-cloud-rule
 description: "蓝队检测：云内部威胁（规则）｜蓝队检测：云内部威胁（规则）｜蓝队检测·检测规则阶段｜云内部威胁 — 检测规则"
 metadata:

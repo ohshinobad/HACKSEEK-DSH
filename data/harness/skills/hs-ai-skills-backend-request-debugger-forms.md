@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-request-debugger-forms
 description: "请求调试器参数配置表单｜# 请求调试器参数配置表单"
 metadata:

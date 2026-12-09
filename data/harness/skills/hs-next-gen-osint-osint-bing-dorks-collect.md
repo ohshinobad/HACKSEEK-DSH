@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-bing-dorks-collect
 description: "OSINT：Bing/DuckDuckGo 检索（收集）｜OSINT：Bing/DuckDuckGo 检索（收集）｜开源情报·收集阶段｜Bing/DuckDuckGo 检索 — 收集"
 metadata:

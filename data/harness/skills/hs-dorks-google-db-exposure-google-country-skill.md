@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-db-exposure-google-country-skill
 description: "[GOOGLE] 数据库管理面/转储 —— Google × 限定国家/地区｜# [GOOGLE] 数据库管理面/转储 —— Google × 限定国家/地区"
 metadata:

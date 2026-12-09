@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-lang-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 语言本地化｜# [GOOGLE] 配置文件暴露 —— Google × 语言本地化"
 metadata:

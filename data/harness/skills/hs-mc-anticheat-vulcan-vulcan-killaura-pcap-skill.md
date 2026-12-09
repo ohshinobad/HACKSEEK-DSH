@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-killaura-pcap-skill
 description: "[VULCAN] KillAura 角度模拟 × Vulcan × 抓包分析｜# [VULCAN] KillAura 角度模拟 × Vulcan × 抓包分析"
 metadata:

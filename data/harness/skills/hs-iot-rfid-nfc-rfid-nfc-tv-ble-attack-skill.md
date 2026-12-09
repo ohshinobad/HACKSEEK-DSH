@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-tv-ble-attack-skill
 description: "[RFID-NFC] 智能电视/盒子 设备 × RFID/NFC × 蓝牙攻击｜# [RFID-NFC] 智能电视/盒子 设备 × RFID/NFC × 蓝牙攻击"
 metadata:

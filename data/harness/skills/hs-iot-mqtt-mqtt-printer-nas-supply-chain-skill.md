@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-supply-chain-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 供应链固件后门｜# [MQTT] 打印机/NAS 设备 × MQTT × 供应链固件后门"
 metadata:

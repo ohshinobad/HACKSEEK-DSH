@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 开发环境｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 开发环境"
 metadata:

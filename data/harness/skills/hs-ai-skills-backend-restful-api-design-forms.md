@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-restful-api-design-forms
 description: "RESTful API设计参数配置表单｜# RESTful API设计参数配置表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-cicd-pipeline-attack-references-platform-specific
 description: "CI/CD 平台专项攻击技术｜# CI/CD 平台专项攻击技术"
 metadata:

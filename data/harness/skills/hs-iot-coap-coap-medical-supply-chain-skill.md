@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-medical-supply-chain-skill
 description: "[COAP] 医疗设备 设备 × CoAP × 供应链固件后门｜# [COAP] 医疗设备 设备 × CoAP × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-prototype-pattern-forms
 description: "Prototype Pattern - 诊断与规划表｜# Prototype Pattern - 诊断与规划表"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-node-env-rebuild
 description: "Node 环境复现｜# Node 环境复现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-timer-mod-dev-skill
 description: "[VANILLA] 定时器/Tick 加速 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 定时器/Tick 加速 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

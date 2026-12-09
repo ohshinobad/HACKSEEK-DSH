@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-default-cred-skill
 description: "[BACNET] 无人机 设备 × BACnet × 默认凭据｜# [BACNET] 无人机 设备 × BACnet × 默认凭据"
 metadata:

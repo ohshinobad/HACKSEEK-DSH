@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-port-bypass-ngircd-tls-single
 description: "IRC 传输绕过：端口封锁绕过 · ngircd / TLS / 单机｜IRC 传输绕过：端口封锁绕过 · ngircd / TLS / 单机｜IRC攻防·绕过阶段｜端口封锁绕过 —— ngircd / TLS / 单机实测"
 metadata:

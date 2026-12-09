@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-fofa-automate
 description: "OSINT：FOFA 资产检索（自动化）｜OSINT：FOFA 资产检索（自动化）｜开源情报·自动化阶段｜FOFA 资产检索 — 自动化"
 metadata:

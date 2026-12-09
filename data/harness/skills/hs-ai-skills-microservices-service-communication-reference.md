@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-communication-reference
 description: "服务通信参考文档｜# 服务通信参考文档"
 metadata:

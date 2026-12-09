@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-or-chain-skill
 description: "[BING] 配置文件暴露 —— Bing × 同义扩展｜# [BING] 配置文件暴露 —— Bing × 同义扩展"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-fw-extract-skill
 description: "[HART] 医疗设备 设备 × HART × 固件提取｜# [HART] 医疗设备 设备 × HART × 固件提取"
 metadata:

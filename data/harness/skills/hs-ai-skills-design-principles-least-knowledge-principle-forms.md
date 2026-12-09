@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-least-knowledge-principle-forms
 description: "最少知识原则 - 诊断与规划表｜# 最少知识原则 - 诊断与规划表"
 metadata:

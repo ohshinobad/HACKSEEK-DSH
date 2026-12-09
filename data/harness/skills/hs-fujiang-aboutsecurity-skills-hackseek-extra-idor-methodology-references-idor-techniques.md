@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-idor-methodology-references-idor-techniques
 description: "IDOR 深度利用技术｜# IDOR 深度利用技术"
 metadata:

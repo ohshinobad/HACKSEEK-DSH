@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-rsa-hastad-identify
 description: "密码学：RSA Hastad 广播攻击（识别）｜密码学：RSA Hastad 广播攻击（识别）｜密码学攻击·识别阶段｜RSA Hastad 广播攻击 — 识别"
 metadata:

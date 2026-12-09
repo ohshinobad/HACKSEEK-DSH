@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-java-agent-hook-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × Java Agent Hook｜# [VULCAN] 全面拟人化 × Vulcan × Java Agent Hook"
 metadata:

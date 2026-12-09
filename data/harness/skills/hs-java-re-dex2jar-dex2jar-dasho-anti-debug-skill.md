@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-dasho-anti-debug-skill
 description: "[DEX2JAR] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建｜# [DEX2JAR] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

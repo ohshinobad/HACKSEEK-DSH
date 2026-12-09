@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-filetype-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 文件类型组合｜# [GOOGLE] 摄像头实时画面 —— Google × 文件类型组合"
 metadata:

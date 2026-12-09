@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-mft-analysis-harden
 description: "沙箱与取证：MFT 解析（加固）｜沙箱与取证：MFT 解析（加固）｜沙箱与取证·加固/归档阶段｜MFT 解析 — 加固或归档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 开发环境｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 开发环境"
 metadata:

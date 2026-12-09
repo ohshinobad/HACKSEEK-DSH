@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-country-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 限定国家/地区"
 metadata:

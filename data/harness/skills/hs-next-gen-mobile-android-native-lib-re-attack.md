@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-native-lib-re-attack
 description: "Android：Native 库逆向（利用）｜Android：Native 库逆向（利用）｜移动安全·攻击阶段｜Native 库逆向 — 利用阶段实操手册"
 metadata:

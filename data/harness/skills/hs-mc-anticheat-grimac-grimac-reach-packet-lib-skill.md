@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-reach-packet-lib-skill
 description: "[GRIMAC] 攻击距离建模 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 攻击距离建模 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

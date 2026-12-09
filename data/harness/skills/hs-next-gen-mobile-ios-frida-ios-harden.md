@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-frida-ios-harden
 description: "iOS：iOS Frida 动态分析（加固）｜iOS：iOS Frida 动态分析（加固）｜移动安全·加固阶段｜iOS Frida 动态分析 — 加固阶段实操手册"
 metadata:

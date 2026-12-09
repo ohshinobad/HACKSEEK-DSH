@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-medical-default-cred-skill
 description: "[MODBUS] 医疗设备 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 医疗设备 设备 × Modbus TCP × 默认凭据"
 metadata:

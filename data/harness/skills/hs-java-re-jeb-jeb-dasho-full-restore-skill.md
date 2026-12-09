@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-dasho-full-restore-skill
 description: "[JEB] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原｜# [JEB] 完整源码工程重建 处理 DASHO 混淆 —— 网络协议还原"
 metadata:

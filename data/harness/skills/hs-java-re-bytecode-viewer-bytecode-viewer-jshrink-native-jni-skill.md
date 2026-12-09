@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-jshrink-native-jni-skill
 description: "[BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

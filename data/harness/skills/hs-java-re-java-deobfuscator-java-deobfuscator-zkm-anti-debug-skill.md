@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-zkm-anti-debug-skill
 description: "[JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 ZKM 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 反调试/反Hook 绕过 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

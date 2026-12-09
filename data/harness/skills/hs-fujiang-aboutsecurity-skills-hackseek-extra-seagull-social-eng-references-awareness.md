@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-social-eng-references-awareness
 description: "Security Awareness Content｜# Security Awareness Content"
 metadata:

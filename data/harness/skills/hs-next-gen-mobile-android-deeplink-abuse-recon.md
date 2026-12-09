@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-deeplink-abuse-recon
 description: "Android：Deep Link 劫持（侦察）｜Android：Deep Link 劫持（侦察）｜移动安全·侦察阶段｜Deep Link 劫持 — 侦察阶段实操手册"
 metadata:

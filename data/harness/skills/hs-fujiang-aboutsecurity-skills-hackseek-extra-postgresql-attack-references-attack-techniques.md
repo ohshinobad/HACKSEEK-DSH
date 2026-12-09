@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-postgresql-attack-references-attack-techniques
 description: "PostgreSQL 攻击技术参考｜# PostgreSQL 攻击技术参考"
 metadata:

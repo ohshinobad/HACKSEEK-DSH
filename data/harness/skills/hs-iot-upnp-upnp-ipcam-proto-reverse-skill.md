@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-proto-reverse-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × 协议逆向"
 metadata:

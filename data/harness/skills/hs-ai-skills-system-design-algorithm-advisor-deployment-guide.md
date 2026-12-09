@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-deployment-guide
 description: "混合推荐系统 - 生产部署指南｜# 混合推荐系统 - 生产部署指南"
 metadata:

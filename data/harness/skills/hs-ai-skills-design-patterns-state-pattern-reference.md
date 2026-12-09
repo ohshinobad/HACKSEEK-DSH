@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-state-pattern-reference
 description: "状态模式完整参考实现｜# 状态模式完整参考实现"
 metadata:

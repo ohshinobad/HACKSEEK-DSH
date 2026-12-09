@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-client-inject-skill
 description: "[VULCAN] 速度控制 × Vulcan × 客户端注入｜# [VULCAN] 速度控制 × Vulcan × 客户端注入"
 metadata:

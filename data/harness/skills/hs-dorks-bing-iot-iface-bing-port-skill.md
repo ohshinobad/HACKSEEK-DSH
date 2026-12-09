@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-port-skill
 description: "[BING] IoT 设备接口 —— Bing × 端口组合｜# [BING] IoT 设备接口 —— Bing × 端口组合"
 metadata:

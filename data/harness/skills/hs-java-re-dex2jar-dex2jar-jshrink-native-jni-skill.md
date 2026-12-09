@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-jshrink-native-jni-skill
 description: "[DEX2JAR] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位｜# [DEX2JAR] Native(JNI) 层配合分析 处理 JSHRINK 混淆 —— 密钥/算法定位"
 metadata:

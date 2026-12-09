@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-app-group-data-harden
 description: "iOS：App Group 数据越界（加固）｜iOS：App Group 数据越界（加固）｜移动安全·加固阶段｜App Group 数据越界 — 加固阶段实操手册"
 metadata:

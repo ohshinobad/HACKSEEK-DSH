@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-recon-dns-rebinding-attack-skill
 description: "DNS 重绑定攻击（DNS Rebinding）｜DNS 重绑定：用短 TTL 与两次解析时间差让校验看到公网 IP、连接落到内网，打 Redis 与云元数据。 当 SSRF 只做一次解析校验、内网直连被域名黑名单拦截时使用此 Skill。"
 metadata:

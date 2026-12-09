@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-template-method-pattern-forms
 description: "Template Method - 诊断与规划表｜# Template Method - 诊断与规划表"
 metadata:

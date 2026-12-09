@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-bashjails
 description: "CTF Misc - Bash Jails & Restricted Shells｜# CTF Misc - Bash Jails & Restricted Shells"
 metadata:

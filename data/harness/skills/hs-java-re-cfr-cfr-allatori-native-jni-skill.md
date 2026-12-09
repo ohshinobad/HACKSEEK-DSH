@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-allatori-native-jni-skill
 description: "[CFR] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原｜# [CFR] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原"
 metadata:

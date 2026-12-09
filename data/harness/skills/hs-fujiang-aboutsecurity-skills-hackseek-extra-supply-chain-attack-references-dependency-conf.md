@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-supply-chain-attack-references-dependency-conf
 description: "Dependency Confusion 详细利用步骤｜# Dependency Confusion 详细利用步骤"
 metadata:

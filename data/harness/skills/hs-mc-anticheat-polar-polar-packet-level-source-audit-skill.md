@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-source-audit-skill
 description: "[POLAR] 数据包级操作 × Polar × 反作弊源码审计｜# [POLAR] 数据包级操作 × Polar × 反作弊源码审计"
 metadata:

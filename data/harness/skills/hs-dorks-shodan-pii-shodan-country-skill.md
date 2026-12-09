@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-pii-shodan-country-skill
 description: "[SHODAN] 个人信息表格（合规红线） —— Shodan × 限定国家/地区｜# [SHODAN] 个人信息表格（合规红线） —— Shodan × 限定国家/地区"
 metadata:

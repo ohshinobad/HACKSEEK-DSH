@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-template-method-pattern-skill
 description: "模板方法模式 (Template Method Pattern)｜在基类中定义算法骨架，由子类实现具体步骤。"
 metadata:

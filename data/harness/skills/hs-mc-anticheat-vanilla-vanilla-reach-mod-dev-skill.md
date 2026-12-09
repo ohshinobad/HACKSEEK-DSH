@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-reach-mod-dev-skill
 description: "[VANILLA] 攻击距离建模 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 攻击距离建模 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

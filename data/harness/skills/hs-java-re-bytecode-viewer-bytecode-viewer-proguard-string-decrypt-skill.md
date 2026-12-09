@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-string-decrypt-skill
 description: "[BYTECODE-VIEWER] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

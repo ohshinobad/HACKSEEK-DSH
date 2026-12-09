@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-medical-proto-reverse-skill
 description: "[WIFI-IOT] 医疗设备 设备 × Wi-Fi (IoT 专属) × 协议逆向｜# [WIFI-IOT] 医疗设备 设备 × Wi-Fi (IoT 专属) × 协议逆向"
 metadata:

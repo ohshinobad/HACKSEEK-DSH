@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-antikb-pcap-skill
 description: "[AAC] 击退规避 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 击退规避 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

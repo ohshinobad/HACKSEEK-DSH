@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-timer-packet-lib-skill
 description: "[WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

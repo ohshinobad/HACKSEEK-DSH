@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-filetype-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 文件类型组合"
 metadata:

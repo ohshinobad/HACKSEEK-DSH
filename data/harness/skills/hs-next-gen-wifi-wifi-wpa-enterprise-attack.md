@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa-enterprise-attack
 description: "无线：WPA 企业网(EAP)（攻击）｜无线：WPA 企业网(EAP)（攻击）｜无线与网络·攻击阶段｜WPA 企业网(EAP) — 攻击手册"
 metadata:

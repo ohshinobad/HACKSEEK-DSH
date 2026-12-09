@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-chip-debug-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 芯片级调试接口｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-hardware-spi-skill
 description: "[HART] 传感器网关 设备 × HART × SPI/I2C 总线嗅探｜# [HART] 传感器网关 设备 × HART × SPI/I2C 总线嗅探"
 metadata:

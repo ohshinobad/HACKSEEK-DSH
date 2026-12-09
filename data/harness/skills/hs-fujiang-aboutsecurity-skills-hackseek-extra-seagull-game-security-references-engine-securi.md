@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-game-security-references-engine-securi
 description: "Engine Security｜# Engine Security"
 metadata:

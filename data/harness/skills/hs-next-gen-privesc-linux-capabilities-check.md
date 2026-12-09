@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-capabilities-check
 description: "Linux 提权：Linux Capabilities 滥用（检测）｜Linux 提权：Linux Capabilities 滥用（检测）｜特权提升·检测阶段｜Linux Capabilities 滥用 — 检测面"
 metadata:

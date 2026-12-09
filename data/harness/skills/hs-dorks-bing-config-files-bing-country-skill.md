@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-config-files-bing-country-skill
 description: "[BING] 配置文件暴露 —— Bing × 限定国家/地区｜# [BING] 配置文件暴露 —— Bing × 限定国家/地区"
 metadata:

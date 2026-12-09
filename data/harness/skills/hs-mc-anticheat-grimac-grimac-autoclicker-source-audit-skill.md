@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-source-audit-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × 反作弊源码审计｜# [GRIMAC] AutoClicker 随机化 × GrimAC × 反作弊源码审计"
 metadata:

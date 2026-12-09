@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-netblock-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 网段聚焦｜# [SHODAN] 数据库管理面/转储 —— Shodan × 网段聚焦"
 metadata:

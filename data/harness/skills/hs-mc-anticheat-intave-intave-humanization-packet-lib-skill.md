@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-humanization-packet-lib-skill
 description: "[INTAVE] 全面拟人化 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 全面拟人化 × Intave × ProtocolLib/PacketEvents"
 metadata:

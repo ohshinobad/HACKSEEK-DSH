@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-subdomain-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 子域变体｜# [SHODAN] 网络设备管理面 —— Shodan × 子域变体"
 metadata:

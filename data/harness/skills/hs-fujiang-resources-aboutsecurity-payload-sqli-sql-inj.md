@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-resources-aboutsecurity-payload-sqli-sql-inj
 description: "SQL-Inj｜# SQL-Inj"
 metadata:

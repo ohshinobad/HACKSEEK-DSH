@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-hub-ble-attack-skill
 description: "[ZWAVE] 智能家居中枢 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 智能家居中枢 设备 × Z-Wave × 蓝牙攻击"
 metadata:

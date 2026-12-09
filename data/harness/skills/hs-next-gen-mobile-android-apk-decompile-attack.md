@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-apk-decompile-attack
 description: "Android：APK 反编译与分析（利用）｜Android：APK 反编译与分析（利用）｜移动安全·攻击阶段｜APK 反编译与分析 — 利用阶段实操手册"
 metadata:

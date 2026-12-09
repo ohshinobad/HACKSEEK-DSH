@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-hub-ota-hijack-skill
 description: "[ZWAVE] 智能家居中枢 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 智能家居中枢 设备 × Z-Wave × OTA 升级劫持"
 metadata:

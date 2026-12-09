@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-java-agent-hook-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × Java Agent Hook｜# [VANILLA] 平滑转向 × Vanilla 服务端 × Java Agent Hook"
 metadata:

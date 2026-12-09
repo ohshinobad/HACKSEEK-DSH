@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-backups-shodan-icon-skill
 description: "[SHODAN] 备份文件（整站/数据库） —— Shodan × 图标指纹｜# [SHODAN] 备份文件（整站/数据库） —— Shodan × 图标指纹"
 metadata:

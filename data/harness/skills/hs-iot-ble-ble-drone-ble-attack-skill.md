@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-ble-attack-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × 蓝牙攻击｜# [BLE] 无人机 设备 × BLE 蓝牙 × 蓝牙攻击"
 metadata:

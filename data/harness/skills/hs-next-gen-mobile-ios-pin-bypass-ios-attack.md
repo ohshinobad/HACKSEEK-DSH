@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pin-bypass-ios-attack
 description: "iOS：iOS 证书校验绕过（利用）｜iOS：iOS 证书校验绕过（利用）｜移动安全·攻击阶段｜iOS 证书校验绕过 — 利用阶段实操手册"
 metadata:

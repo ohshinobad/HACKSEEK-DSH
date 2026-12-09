@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: path-traversal-file-read
 description: "路径穿越与任意文件读取：编码变形矩阵、各语言栈归一化差异、Windows ADS 与 8.3 短名、Nginx alias、Apache 穿越。 当参数含 file/path/download 等文件名语义、或静态资源可穿越时使用此 Skill。"
 metadata:

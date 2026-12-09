@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-ota-hijack-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × OTA 升级劫持｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × OTA 升级劫持"
 metadata:

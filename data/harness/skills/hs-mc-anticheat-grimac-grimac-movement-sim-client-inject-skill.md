@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-movement-sim-client-inject-skill
 description: "[GRIMAC] 移动模拟 × GrimAC × 客户端注入｜# [GRIMAC] 移动模拟 × GrimAC × 客户端注入"
 metadata:

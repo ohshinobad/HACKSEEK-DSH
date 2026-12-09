@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-movement-sim-proxy-skill
 description: "[NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] 移动模拟 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

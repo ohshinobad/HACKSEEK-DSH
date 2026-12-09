@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-interpreter-pattern-forms
 description: "Interpreter - 诊断、规划、实现表单｜# Interpreter - 诊断、规划、实现表单"
 metadata:

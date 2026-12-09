@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-reach-client-inject-skill
 description: "[GRIMAC] 攻击距离建模 × GrimAC × 客户端注入｜# [GRIMAC] 攻击距离建模 × GrimAC × 客户端注入"
 metadata:

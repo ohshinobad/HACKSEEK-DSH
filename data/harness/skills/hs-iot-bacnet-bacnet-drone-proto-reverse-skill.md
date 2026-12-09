@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-proto-reverse-skill
 description: "[BACNET] 无人机 设备 × BACnet × 协议逆向｜# [BACNET] 无人机 设备 × BACnet × 协议逆向"
 metadata:

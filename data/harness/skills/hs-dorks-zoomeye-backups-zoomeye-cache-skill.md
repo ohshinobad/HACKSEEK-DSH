@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-cache-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 缓存视角｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 缓存视角"
 metadata:

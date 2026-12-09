@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-killaura-mod-dev-skill
 description: "[MATRIX] KillAura 角度模拟 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] KillAura 角度模拟 × Matrix × Fabric/Forge Mod 开发"
 metadata:

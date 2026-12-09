@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-sensor-gw-hardware-spi-skill
 description: "[ONVIF] 传感器网关 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探｜# [ONVIF] 传感器网关 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探"
 metadata:

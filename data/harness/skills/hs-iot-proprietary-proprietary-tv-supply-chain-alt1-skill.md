@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-tv-supply-chain-alt1-skill
 description: "[PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 供应链固件后门｜# [PROPRIETARY] 智能电视/盒子 设备 × 私有协议 × 供应链固件后门"
 metadata:

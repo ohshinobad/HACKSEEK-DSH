@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-log-safe-insp-plain-single
 description: "IRC 传输绕过：日志安全字段规避 · InspIRCd 3 / 明文 / 单机｜IRC 传输绕过：日志安全字段规避 · InspIRCd 3 / 明文 / 单机｜IRC攻防·绕过阶段｜日志安全字段规避 —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

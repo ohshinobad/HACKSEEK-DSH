@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-smoke-native-jni-skill
 description: "[KRAKATAU] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位｜# [KRAKATAU] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

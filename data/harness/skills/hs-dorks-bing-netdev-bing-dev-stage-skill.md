@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-dev-stage-skill
 description: "[BING] 网络设备管理面 —— Bing × 开发环境｜# [BING] 网络设备管理面 —— Bing × 开发环境"
 metadata:

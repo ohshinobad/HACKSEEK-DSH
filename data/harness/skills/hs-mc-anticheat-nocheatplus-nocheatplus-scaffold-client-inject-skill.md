@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-scaffold-client-inject-skill
 description: "[NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] 自动搭路 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

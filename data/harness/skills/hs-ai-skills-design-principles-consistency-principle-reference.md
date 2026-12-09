@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-consistency-principle-reference
 description: "一致性原则 - 参考实现｜# 一致性原则 - 参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-rotation-smooth-client-inject-skill
 description: "[VANILLA] 平滑转向 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 平滑转向 × Vanilla 服务端 × 客户端注入"
 metadata:

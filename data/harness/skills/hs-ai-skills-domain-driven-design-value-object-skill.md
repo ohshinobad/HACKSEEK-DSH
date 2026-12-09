@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-value-object-skill
 description: "值对象 (Value Object)｜没有身份标识，通过属性值判断相等的对象。不可变，通常代表领域中的度量或描述。"
 metadata:

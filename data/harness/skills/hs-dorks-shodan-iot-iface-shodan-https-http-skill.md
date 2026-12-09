@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-https-http-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 协议变体｜# [SHODAN] IoT 设备接口 —— Shodan × 协议变体"
 metadata:

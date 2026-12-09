@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-db-exposure-google-port-skill
 description: "[GOOGLE] 数据库管理面/转储 —— Google × 端口组合｜# [GOOGLE] 数据库管理面/转储 —— Google × 端口组合"
 metadata:

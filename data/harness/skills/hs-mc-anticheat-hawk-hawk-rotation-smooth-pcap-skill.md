@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-pcap-skill
 description: "[HAWK] 平滑转向 × Hawk × 抓包分析｜# [HAWK] 平滑转向 × Hawk × 抓包分析"
 metadata:

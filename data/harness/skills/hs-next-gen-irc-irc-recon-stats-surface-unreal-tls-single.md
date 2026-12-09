@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-recon-stats-surface-unreal-tls-single
 description: "IRC 协议与资产侦察：STATS 统计命令面 · UnrealIRCd 6 / TLS / 单机｜IRC 协议与资产侦察：STATS 统计命令面 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·侦察阶段｜STATS 统计命令面 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

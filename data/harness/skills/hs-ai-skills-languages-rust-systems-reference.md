@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-rust-systems-reference
 description: "Rust系统编程参考文档｜# Rust系统编程参考文档"
 metadata:

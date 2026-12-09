@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-backup-exfil-harden
 description: "Android：备份与私有数据导出（加固）｜Android：备份与私有数据导出（加固）｜移动安全·加固阶段｜备份与私有数据导出 — 加固阶段实操手册"
 metadata:

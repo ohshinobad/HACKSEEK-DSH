@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-read-model-optimization-skill
 description: "读模型优化 (Read Model Optimization)｜为查询场景专门设计的数据模型，通过反规范化、物化视图等技术优化读取性能。"
 metadata:

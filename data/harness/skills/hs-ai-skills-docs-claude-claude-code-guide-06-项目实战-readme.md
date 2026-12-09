@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-06-项目实战-readme
 description: "项目实战：完整系统开发指南｜# 项目实战：完整系统开发指南"
 metadata:

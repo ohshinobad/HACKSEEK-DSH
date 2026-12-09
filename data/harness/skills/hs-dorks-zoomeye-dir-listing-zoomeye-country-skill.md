@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-country-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-errors-google-cred-skill
 description: "[GOOGLE] 报错页信息泄露 —— Google × 凭据联动｜# [GOOGLE] 报错页信息泄露 —— Google × 凭据联动"
 metadata:

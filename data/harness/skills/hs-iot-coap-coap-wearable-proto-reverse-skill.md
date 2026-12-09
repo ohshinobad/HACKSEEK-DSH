@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-proto-reverse-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 协议逆向｜# [COAP] 可穿戴设备 设备 × CoAP × 协议逆向"
 metadata:

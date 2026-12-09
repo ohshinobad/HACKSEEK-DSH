@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-flyweight-pattern-skill
 description: "Flyweight Pattern (享元模式)｜使用共享来有效支持大量细粒度的对象"
 metadata:

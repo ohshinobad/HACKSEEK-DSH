@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-drone-default-cred-skill
 description: "[RFID-NFC] 无人机 设备 × RFID/NFC × 默认凭据｜# [RFID-NFC] 无人机 设备 × RFID/NFC × 默认凭据"
 metadata:

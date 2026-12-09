@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-pcap-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × 抓包分析｜# [GRIMAC] 自动搭路 × GrimAC × 抓包分析"
 metadata:

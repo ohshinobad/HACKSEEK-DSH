@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-antikb-pcap-skill
 description: "[MATRIX] 击退规避 × Matrix × 抓包分析｜# [MATRIX] 击退规避 × Matrix × 抓包分析"
 metadata:

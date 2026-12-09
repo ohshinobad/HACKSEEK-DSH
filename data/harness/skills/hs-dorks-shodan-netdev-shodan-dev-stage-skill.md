@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-dev-stage-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 开发环境｜# [SHODAN] 网络设备管理面 —— Shodan × 开发环境"
 metadata:

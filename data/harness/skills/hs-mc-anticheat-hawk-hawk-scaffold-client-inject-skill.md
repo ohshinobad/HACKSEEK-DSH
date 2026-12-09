@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-scaffold-client-inject-skill
 description: "[HAWK] 自动搭路 × Hawk × 客户端注入｜# [HAWK] 自动搭路 × Hawk × 客户端注入"
 metadata:

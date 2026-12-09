@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-phase-mod-dev-skill
 description: "[NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

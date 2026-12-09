@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-lang-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 语言本地化｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 语言本地化"
 metadata:

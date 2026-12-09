@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-dev-stage-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 开发环境｜# [BING] API 文档（可测未授权接口） —— Bing × 开发环境"
 metadata:

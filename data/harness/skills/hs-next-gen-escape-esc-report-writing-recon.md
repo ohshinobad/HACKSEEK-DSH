@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-report-writing-recon
 description: "沙箱与取证：取证报告（侦察）｜沙箱与取证：取证报告（侦察）｜沙箱与取证·侦察阶段｜取证报告 — 侦察"
 metadata:

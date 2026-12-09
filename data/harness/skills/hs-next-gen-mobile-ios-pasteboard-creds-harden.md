@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-pasteboard-creds-harden
 description: "iOS：剪贴板敏感数据（加固）｜iOS：剪贴板敏感数据（加固）｜移动安全·加固阶段｜剪贴板敏感数据 — 加固阶段实操手册"
 metadata:

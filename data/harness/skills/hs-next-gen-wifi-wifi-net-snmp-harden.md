@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-net-snmp-harden
 description: "无线：SNMP 服务滥用（加固）｜无线：SNMP 服务滥用（加固）｜无线与网络·加固阶段｜SNMP 服务滥用 — 加固手册"
 metadata:

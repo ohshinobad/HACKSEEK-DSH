@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-hardware-spi-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × SPI/I2C 总线嗅探｜# [BACNET] 网络摄像头 设备 × BACnet × SPI/I2C 总线嗅探"
 metadata:

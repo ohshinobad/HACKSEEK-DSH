@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-05-工作流方法
 description: "Claude Code 工作流方法：从简单到复杂｜# Claude Code 工作流方法：从简单到复杂"
 metadata:

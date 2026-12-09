@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-rotation-smooth-proxy-skill
 description: "[AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 平滑转向 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-jshrink-poison-skill
 description: "[KRAKATAU] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试｜# [KRAKATAU] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

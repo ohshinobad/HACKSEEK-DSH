@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-stringer-reflection-skill
 description: "[JADX] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建｜# [JADX] 反射调用还原 处理 STRINGER 混淆 —— 源码工程重建"
 metadata:

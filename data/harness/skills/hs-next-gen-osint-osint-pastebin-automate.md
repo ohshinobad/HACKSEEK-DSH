@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-pastebin-automate
 description: "OSINT：Paste 泄露面（自动化）｜OSINT：Paste 泄露面（自动化）｜开源情报·自动化阶段｜Paste 泄露面 — 自动化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-web-panel-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × Web 面板渗透"
 metadata:

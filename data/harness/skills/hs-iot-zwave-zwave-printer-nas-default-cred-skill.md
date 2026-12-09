@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-default-cred-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 默认凭据"
 metadata:

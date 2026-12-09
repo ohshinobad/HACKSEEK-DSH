@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-mappings-skill
 description: "[VERUS] 数据包级操作 × Verus × MCP/Yarn 映射｜# [VERUS] 数据包级操作 × Verus × MCP/Yarn 映射"
 metadata:

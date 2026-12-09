@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-fw-extract-skill
 description: "[HART] 车联网 TBox 设备 × HART × 固件提取｜# [HART] 车联网 TBox 设备 × HART × 固件提取"
 metadata:

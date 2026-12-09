@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-chip-debug-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × 芯片级调试接口｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × 芯片级调试接口"
 metadata:

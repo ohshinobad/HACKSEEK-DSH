@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-mappings-skill
 description: "[HAWK] 平滑转向 × Hawk × MCP/Yarn 映射｜# [HAWK] 平滑转向 × Hawk × MCP/Yarn 映射"
 metadata:

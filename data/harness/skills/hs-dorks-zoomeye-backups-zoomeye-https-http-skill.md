@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-https-http-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 协议变体｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 协议变体"
 metadata:

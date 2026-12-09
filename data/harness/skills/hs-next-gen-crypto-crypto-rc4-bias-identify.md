@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-rc4-bias-identify
 description: "密码学：RC4 偏差攻击（识别）｜密码学：RC4 偏差攻击（识别）｜密码学攻击·识别阶段｜RC4 偏差攻击 — 识别"
 metadata:

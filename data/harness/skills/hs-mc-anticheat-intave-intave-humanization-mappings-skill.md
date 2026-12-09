@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-humanization-mappings-skill
 description: "[INTAVE] 全面拟人化 × Intave × MCP/Yarn 映射｜# [INTAVE] 全面拟人化 × Intave × MCP/Yarn 映射"
 metadata:

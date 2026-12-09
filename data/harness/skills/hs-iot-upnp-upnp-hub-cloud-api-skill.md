@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-cloud-api-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × 云端 API 滥用｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-ble-attack-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 蓝牙攻击｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 蓝牙攻击"
 metadata:

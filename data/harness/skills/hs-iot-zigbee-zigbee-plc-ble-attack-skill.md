@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-plc-ble-attack-skill
 description: "[ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 工控 PLC/SCADA 设备 × Zigbee × 蓝牙攻击"
 metadata:

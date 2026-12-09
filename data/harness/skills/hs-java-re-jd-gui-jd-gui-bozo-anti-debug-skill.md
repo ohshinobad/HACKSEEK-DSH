@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-anti-debug-skill
 description: "[JD-GUI] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改｜# [JD-GUI] 反调试/反Hook 绕过 处理 BOZO 混淆 —— Patch 修改"
 metadata:

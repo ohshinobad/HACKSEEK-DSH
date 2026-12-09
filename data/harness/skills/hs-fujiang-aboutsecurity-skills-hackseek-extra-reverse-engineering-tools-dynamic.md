@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-tools-dynamic
 description: "CTF Reverse - Dynamic Analysis Tools｜# CTF Reverse - Dynamic Analysis Tools"
 metadata:

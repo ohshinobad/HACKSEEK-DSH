@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-server-side
 description: "CTF Web - Server-Side Injection Attacks｜# CTF Web - Server-Side Injection Attacks"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-smoke-reflection-skill
 description: "[JD-GUI] 反射调用还原 处理 SMOKE 混淆 —— 源码工程重建｜# [JD-GUI] 反射调用还原 处理 SMOKE 混淆 —— 源码工程重建"
 metadata:

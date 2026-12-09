@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-db-exposure-shodan-subdomain-skill
 description: "[SHODAN] 数据库管理面/转储 —— Shodan × 子域变体｜# [SHODAN] 数据库管理面/转储 —— Shodan × 子域变体"
 metadata:

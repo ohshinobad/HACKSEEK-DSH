@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-timer-packet-lib-skill
 description: "[VERUS] 定时器/Tick 加速 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 定时器/Tick 加速 × Verus × ProtocolLib/PacketEvents"
 metadata:

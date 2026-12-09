@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-exfil-dns-rule
 description: "蓝队检测：DNS 外传检测（规则）｜蓝队检测：DNS 外传检测（规则）｜蓝队检测·检测规则阶段｜DNS 外传检测 — 检测规则"
 metadata:

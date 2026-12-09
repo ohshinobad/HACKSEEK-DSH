@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-exclude-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 排除噪声｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 排除噪声"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-zkm-rename-recover-skill
 description: "[JADX] 类名/方法名混淆还原 处理 ZKM 混淆 —— 动态调试｜# [JADX] 类名/方法名混淆还原 处理 ZKM 混淆 —— 动态调试"
 metadata:

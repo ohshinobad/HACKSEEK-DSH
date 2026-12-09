@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-bruteforce-skill
 description: "[HART] 可穿戴设备 设备 × HART × 服务爆破｜# [HART] 可穿戴设备 设备 × HART × 服务爆破"
 metadata:

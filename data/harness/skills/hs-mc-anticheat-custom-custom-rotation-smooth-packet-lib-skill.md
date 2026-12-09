@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-rotation-smooth-packet-lib-skill
 description: "[CUSTOM] 平滑转向 × 自研反作弊 × ProtocolLib/PacketEvents｜# [CUSTOM] 平滑转向 × 自研反作弊 × ProtocolLib/PacketEvents"
 metadata:

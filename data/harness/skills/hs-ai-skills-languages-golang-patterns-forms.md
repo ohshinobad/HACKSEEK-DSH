@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-golang-patterns-forms
 description: "Go语言设计模式参数配置表单｜# Go语言设计模式参数配置表单"
 metadata:

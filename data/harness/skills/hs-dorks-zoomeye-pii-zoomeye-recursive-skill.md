@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-pii-zoomeye-recursive-skill
 description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 递归展开｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 递归展开"
 metadata:

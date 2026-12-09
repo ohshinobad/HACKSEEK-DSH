@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-amcache-recon
 description: "沙箱与取证：Amcache 与 Shimcache（侦察）｜沙箱与取证：Amcache 与 Shimcache（侦察）｜沙箱与取证·侦察阶段｜Amcache 与 Shimcache — 侦察"
 metadata:

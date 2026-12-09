@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-bruteforce-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 服务爆破"
 metadata:

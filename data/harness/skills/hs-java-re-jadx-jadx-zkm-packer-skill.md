@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-zkm-packer-skill
 description: "[JADX] 加壳/自解密 JAR 处理 处理 ZKM 混淆 —— Java Agent Hook｜# [JADX] 加壳/自解密 JAR 处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-bruteforce-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 服务爆破"
 metadata:

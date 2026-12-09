@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-vehicle-ble-attack-skill
 description: "[COAP] 车联网 TBox 设备 × CoAP × 蓝牙攻击｜# [COAP] 车联网 TBox 设备 × CoAP × 蓝牙攻击"
 metadata:

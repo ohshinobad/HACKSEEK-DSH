@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-sql-dump-fofa-base-skill
 description: "[FOFA] SQL 转储直读 —— FOFA × 基础查询｜# [FOFA] SQL 转储直读 —— FOFA × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-reach-java-agent-hook-skill
 description: "[POLAR] 攻击距离建模 × Polar × Java Agent Hook｜# [POLAR] 攻击距离建模 × Polar × Java Agent Hook"
 metadata:

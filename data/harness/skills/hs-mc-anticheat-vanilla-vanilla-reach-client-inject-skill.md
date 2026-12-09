@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-reach-client-inject-skill
 description: "[VANILLA] 攻击距离建模 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 攻击距离建模 × Vanilla 服务端 × 客户端注入"
 metadata:

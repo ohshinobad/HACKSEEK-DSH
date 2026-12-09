@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-port-skill
 description: "[BING] 管理后台入口 —— Bing × 端口组合｜# [BING] 管理后台入口 —— Bing × 端口组合"
 metadata:

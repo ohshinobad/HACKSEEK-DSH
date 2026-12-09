@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-web-panel-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × Web 面板渗透｜# [COAP] 智能电视/盒子 设备 × CoAP × Web 面板渗透"
 metadata:

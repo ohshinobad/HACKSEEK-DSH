@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-drone-default-cred-skill
 description: "[ZWAVE] 无人机 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 无人机 设备 × Z-Wave × 默认凭据"
 metadata:

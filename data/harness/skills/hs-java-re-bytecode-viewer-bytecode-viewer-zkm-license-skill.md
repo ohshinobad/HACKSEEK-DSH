@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-zkm-license-skill
 description: "[BYTECODE-VIEWER] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] License/授权校验定位 处理 ZKM 混淆 —— 网络协议还原"
 metadata:

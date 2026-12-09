@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-network-advanced
 description: "CTF Forensics - Network (Advanced)｜# CTF Forensics - Network (Advanced)"
 metadata:

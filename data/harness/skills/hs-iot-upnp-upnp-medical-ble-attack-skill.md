@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-ble-attack-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 蓝牙攻击｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 蓝牙攻击"
 metadata:

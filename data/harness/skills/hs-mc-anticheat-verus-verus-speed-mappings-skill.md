@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-mappings-skill
 description: "[VERUS] 速度控制 × Verus × MCP/Yarn 映射｜# [VERUS] 速度控制 × Verus × MCP/Yarn 映射"
 metadata:

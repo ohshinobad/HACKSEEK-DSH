@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-image-optimizer-skill
 description: "图片优化器技能｜当压缩图片、优化Web性能、转换图片格式、批量处理图片或调整图片尺寸时，提供全面的图片优化和处理解决方案。"
 metadata:

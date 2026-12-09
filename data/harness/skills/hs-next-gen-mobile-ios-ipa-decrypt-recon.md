@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-ipa-decrypt-recon
 description: "iOS：IPA 解密与分析（侦察）｜iOS：IPA 解密与分析（侦察）｜移动安全·侦察阶段｜IPA 解密与分析 — 侦察阶段实操手册"
 metadata:

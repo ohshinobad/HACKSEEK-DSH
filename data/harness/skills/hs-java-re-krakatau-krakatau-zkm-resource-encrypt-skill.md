@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-zkm-resource-encrypt-skill
 description: "[KRAKATAU] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook｜# [KRAKATAU] 资源/配置加密还原 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

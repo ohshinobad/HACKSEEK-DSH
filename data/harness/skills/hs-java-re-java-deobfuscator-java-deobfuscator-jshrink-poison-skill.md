@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-jshrink-poison-skill
 description: "[JAVA-DEOBFUSCATOR] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试｜# [JAVA-DEOBFUSCATOR] 反编译器毒化处理 处理 JSHRINK 混淆 —— 动态调试"
 metadata:

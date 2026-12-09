@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-packet-lib-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 穿墙/幽灵 × Matrix × ProtocolLib/PacketEvents"
 metadata:

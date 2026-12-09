@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-rf-sdr
 description: "CTF Misc - RF / SDR / IQ Signal Processing｜# CTF Misc - RF / SDR / IQ Signal Processing"
 metadata:

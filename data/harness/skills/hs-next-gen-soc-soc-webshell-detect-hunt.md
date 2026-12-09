@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-webshell-detect-hunt
 description: "蓝队狩猎：Webshell 检测（狩猎）｜蓝队狩猎：Webshell 检测（狩猎）｜蓝队检测·威胁狩猎阶段｜Webshell 检测 — 威胁狩猎"
 metadata:

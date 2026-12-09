@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-smoke-native-jni-skill
 description: "[CFR] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位｜# [CFR] Native(JNI) 层配合分析 处理 SMOKE 混淆 —— 密钥/算法定位"
 metadata:

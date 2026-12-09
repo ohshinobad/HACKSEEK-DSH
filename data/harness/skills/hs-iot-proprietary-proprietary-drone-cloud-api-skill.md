@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-drone-cloud-api-skill
 description: "[PROPRIETARY] 无人机 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 无人机 设备 × 私有协议 × 云端 API 滥用"
 metadata:

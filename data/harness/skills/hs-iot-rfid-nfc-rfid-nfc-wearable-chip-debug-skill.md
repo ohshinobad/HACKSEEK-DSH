@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-wearable-chip-debug-skill
 description: "[RFID-NFC] 可穿戴设备 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 可穿戴设备 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

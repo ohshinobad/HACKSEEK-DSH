@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-pii-zoomeye-country-skill
 description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 限定国家/地区"
 metadata:

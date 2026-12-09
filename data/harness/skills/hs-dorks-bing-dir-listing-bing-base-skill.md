@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-dir-listing-bing-base-skill
 description: "[BING] 目录列表（敏感文件入口） —— Bing × 基础查询｜# [BING] 目录列表（敏感文件入口） —— Bing × 基础查询"
 metadata:

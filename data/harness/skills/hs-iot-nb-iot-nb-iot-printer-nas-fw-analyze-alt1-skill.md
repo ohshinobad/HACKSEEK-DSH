@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-printer-nas-fw-analyze-alt1-skill
 description: "[NB-IOT] 打印机/NAS 设备 × NB-IoT × 固件分析｜# [NB-IOT] 打印机/NAS 设备 × NB-IoT × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-ble-attack-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × 蓝牙攻击｜# [COAP] 打印机/NAS 设备 × CoAP × 蓝牙攻击"
 metadata:

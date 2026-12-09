@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-least-priv-solanum-tls-linked
 description: "IRC 服务加固：最小权限运行 · Solanum / TLS / 多服务器链路｜IRC 服务加固：最小权限运行 · Solanum / TLS / 多服务器链路｜IRC攻防·加固阶段｜最小权限运行 —— Solanum / TLS / 多服务器链路实测"
 metadata:

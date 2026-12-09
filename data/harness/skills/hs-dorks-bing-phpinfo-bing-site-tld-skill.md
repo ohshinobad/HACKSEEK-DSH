@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-site-tld-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 限定站点/域｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 限定站点/域"
 metadata:

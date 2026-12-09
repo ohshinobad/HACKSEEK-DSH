@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-field-notes
 description: "CTF Web Field Notes｜# CTF Web Field Notes"
 metadata:

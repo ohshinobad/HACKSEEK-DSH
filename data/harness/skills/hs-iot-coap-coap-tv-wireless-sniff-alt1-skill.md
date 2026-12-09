@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-tv-wireless-sniff-alt1-skill
 description: "[COAP] 智能电视/盒子 设备 × CoAP × 无线嗅探｜# [COAP] 智能电视/盒子 设备 × CoAP × 无线嗅探"
 metadata:

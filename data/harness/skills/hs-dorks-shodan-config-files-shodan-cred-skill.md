@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-cred-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 凭据联动｜# [SHODAN] 配置文件暴露 —— Shodan × 凭据联动"
 metadata:

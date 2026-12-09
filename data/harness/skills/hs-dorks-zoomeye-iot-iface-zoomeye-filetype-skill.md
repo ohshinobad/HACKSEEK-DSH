@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-filetype-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 文件类型组合｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 文件类型组合"
 metadata:

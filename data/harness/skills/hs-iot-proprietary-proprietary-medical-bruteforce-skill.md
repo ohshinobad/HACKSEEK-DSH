@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-medical-bruteforce-skill
 description: "[PROPRIETARY] 医疗设备 设备 × 私有协议 × 服务爆破｜# [PROPRIETARY] 医疗设备 设备 × 私有协议 × 服务爆破"
 metadata:

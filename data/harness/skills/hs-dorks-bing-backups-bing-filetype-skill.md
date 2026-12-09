@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-backups-bing-filetype-skill
 description: "[BING] 备份文件（整站/数据库） —— Bing × 文件类型组合｜# [BING] 备份文件（整站/数据库） —— Bing × 文件类型组合"
 metadata:

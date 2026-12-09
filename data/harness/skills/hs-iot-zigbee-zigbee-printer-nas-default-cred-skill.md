@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-default-cred-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 默认凭据"
 metadata:

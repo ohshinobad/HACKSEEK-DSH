@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-antikb-proxy-skill
 description: "[CUSTOM] 击退规避 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] 击退规避 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

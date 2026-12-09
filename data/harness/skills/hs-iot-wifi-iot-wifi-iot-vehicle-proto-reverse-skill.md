@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-vehicle-proto-reverse-skill
 description: "[WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 协议逆向｜# [WIFI-IOT] 车联网 TBox 设备 × Wi-Fi (IoT 专属) × 协议逆向"
 metadata:

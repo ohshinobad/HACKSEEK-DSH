@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-autoclicker-packet-lib-skill
 description: "[AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents｜# [AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × ProtocolLib/PacketEvents"
 metadata:

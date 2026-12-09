@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-proguard-packer-skill
 description: "[PROCYON] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原｜# [PROCYON] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-finance-google-subdomain-skill
 description: "[GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 子域变体｜# [GOOGLE] 财务文档（合规红线：仅授权目标） —— Google × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-kubelet-readonly-recon
 description: "沙箱与取证：Kubelet 只读口（侦察）｜沙箱与取证：Kubelet 只读口（侦察）｜沙箱与取证·侦察阶段｜Kubelet 只读口 — 侦察"
 metadata:

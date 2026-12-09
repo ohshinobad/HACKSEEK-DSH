@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-subdomain-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 子域变体｜# [GOOGLE] IoT 设备接口 —— Google × 子域变体"
 metadata:

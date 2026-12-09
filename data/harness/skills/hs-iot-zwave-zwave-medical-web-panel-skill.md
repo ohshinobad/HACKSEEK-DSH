@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-web-panel-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 医疗设备 设备 × Z-Wave × Web 面板渗透"
 metadata:

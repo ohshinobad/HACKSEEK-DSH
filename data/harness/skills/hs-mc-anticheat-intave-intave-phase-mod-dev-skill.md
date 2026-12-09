@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-phase-mod-dev-skill
 description: "[INTAVE] 穿墙/幽灵 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 穿墙/幽灵 × Intave × Fabric/Forge Mod 开发"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-client-inject-skill
 description: "[MATRIX] 速度控制 × Matrix × 客户端注入｜# [MATRIX] 速度控制 × Matrix × 客户端注入"
 metadata:

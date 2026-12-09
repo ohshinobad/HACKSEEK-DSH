@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-plc-default-cred-skill
 description: "[ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 工控 PLC/SCADA 设备 × Z-Wave × 默认凭据"
 metadata:

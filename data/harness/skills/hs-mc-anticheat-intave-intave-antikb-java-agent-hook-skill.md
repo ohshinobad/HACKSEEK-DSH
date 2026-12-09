@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-antikb-java-agent-hook-skill
 description: "[INTAVE] 击退规避 × Intave × Java Agent Hook｜# [INTAVE] 击退规避 × Intave × Java Agent Hook"
 metadata:

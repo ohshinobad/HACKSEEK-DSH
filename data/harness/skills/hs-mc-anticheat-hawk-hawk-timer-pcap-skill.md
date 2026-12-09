@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-pcap-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × 抓包分析｜# [HAWK] 定时器/Tick 加速 × Hawk × 抓包分析"
 metadata:

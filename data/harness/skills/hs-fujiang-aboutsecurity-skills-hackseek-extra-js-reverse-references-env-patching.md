@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-env-patching
 description: "补环境规则｜# 补环境规则"
 metadata:

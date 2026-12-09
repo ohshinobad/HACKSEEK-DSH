@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-ota-hijack-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × OTA 升级劫持｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × OTA 升级劫持"
 metadata:

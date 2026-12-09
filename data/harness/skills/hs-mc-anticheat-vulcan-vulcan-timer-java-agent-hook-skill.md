@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-timer-java-agent-hook-skill
 description: "[VULCAN] 定时器/Tick 加速 × Vulcan × Java Agent Hook｜# [VULCAN] 定时器/Tick 加速 × Vulcan × Java Agent Hook"
 metadata:

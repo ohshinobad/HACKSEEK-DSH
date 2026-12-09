@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-serverless-functions-skill
 description: "无服务器函数技能｜当开发无服务器函数时，分析函数架构设计，优化冷启动性能，解决函数扩展问题。验证事件处理，设计微服务架构，和最佳实践。"
 metadata:

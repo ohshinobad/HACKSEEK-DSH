@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-prefetch-recon
 description: "沙箱与取证：Prefetch 执行轨迹（侦察）｜沙箱与取证：Prefetch 执行轨迹（侦察）｜沙箱与取证·侦察阶段｜Prefetch 执行轨迹 — 侦察"
 metadata:

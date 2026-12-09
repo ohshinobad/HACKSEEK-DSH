@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-file-analyzer-reference
 description: "文件分析器参考文档｜# 文件分析器参考文档"
 metadata:

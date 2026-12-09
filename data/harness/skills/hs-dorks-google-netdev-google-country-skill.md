@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-country-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 限定国家/地区｜# [GOOGLE] 网络设备管理面 —— Google × 限定国家/地区"
 metadata:

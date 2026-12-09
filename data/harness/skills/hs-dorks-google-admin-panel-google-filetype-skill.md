@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-filetype-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 文件类型组合｜# [GOOGLE] 管理后台入口 —— Google × 文件类型组合"
 metadata:

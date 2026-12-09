@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-yguard-number-encrypt-skill
 description: "[FERNFLOWER] 数字常量混淆 处理 YGUARD 混淆 —— 密钥/算法定位｜# [FERNFLOWER] 数字常量混淆 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

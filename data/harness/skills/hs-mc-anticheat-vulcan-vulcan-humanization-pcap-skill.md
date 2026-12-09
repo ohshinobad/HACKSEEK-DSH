@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-humanization-pcap-skill
 description: "[VULCAN] 全面拟人化 × Vulcan × 抓包分析｜# [VULCAN] 全面拟人化 × Vulcan × 抓包分析"
 metadata:

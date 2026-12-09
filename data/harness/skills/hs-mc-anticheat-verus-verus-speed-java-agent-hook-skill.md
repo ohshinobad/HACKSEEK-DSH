@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-speed-java-agent-hook-skill
 description: "[VERUS] 速度控制 × Verus × Java Agent Hook｜# [VERUS] 速度控制 × Verus × Java Agent Hook"
 metadata:

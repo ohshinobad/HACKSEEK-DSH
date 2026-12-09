@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-mappings-skill
 description: "[VULCAN] 平滑转向 × Vulcan × MCP/Yarn 映射｜# [VULCAN] 平滑转向 × Vulcan × MCP/Yarn 映射"
 metadata:

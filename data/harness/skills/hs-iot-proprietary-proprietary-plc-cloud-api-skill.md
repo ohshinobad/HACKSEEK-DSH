@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-plc-cloud-api-skill
 description: "[PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 工控 PLC/SCADA 设备 × 私有协议 × 云端 API 滥用"
 metadata:

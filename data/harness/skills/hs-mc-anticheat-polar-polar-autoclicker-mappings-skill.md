@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-autoclicker-mappings-skill
 description: "[POLAR] AutoClicker 随机化 × Polar × MCP/Yarn 映射｜# [POLAR] AutoClicker 随机化 × Polar × MCP/Yarn 映射"
 metadata:

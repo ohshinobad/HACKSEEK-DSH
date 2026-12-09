@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fastblock-client-inject-skill
 description: "[INTAVE] 快速挖/放 × Intave × 客户端注入｜# [INTAVE] 快速挖/放 × Intave × 客户端注入"
 metadata:

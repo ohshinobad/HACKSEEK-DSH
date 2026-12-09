@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-packet-level-proxy-skill
 description: "[AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord｜# [AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × Velocity/BungeeCord"
 metadata:

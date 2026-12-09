@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-icon-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 图标指纹｜# [FOFA] IoT 设备接口 —— FOFA × 图标指纹"
 metadata:

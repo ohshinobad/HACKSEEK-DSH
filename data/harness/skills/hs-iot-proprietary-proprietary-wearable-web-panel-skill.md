@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-wearable-web-panel-skill
 description: "[PROPRIETARY] 可穿戴设备 设备 × 私有协议 × Web 面板渗透｜# [PROPRIETARY] 可穿戴设备 设备 × 私有协议 × Web 面板渗透"
 metadata:

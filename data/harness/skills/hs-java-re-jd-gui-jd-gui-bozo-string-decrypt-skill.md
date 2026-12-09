@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-bozo-string-decrypt-skill
 description: "[JD-GUI] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改｜# [JD-GUI] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改"
 metadata:

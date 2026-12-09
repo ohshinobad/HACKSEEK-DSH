@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-wearable-web-panel-skill
 description: "[ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × Web 面板渗透｜# [ONVIF] 可穿戴设备 设备 × ONVIF (摄像头) × Web 面板渗透"
 metadata:

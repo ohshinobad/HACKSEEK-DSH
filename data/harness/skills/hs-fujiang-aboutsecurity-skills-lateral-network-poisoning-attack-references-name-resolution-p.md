@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-network-poisoning-attack-references-name-resolution-p
 description: "名称解析投毒技术详解｜# 名称解析投毒技术详解"
 metadata:

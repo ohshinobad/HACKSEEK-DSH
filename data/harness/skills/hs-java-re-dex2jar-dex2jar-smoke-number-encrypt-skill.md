@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-smoke-number-encrypt-skill
 description: "[DEX2JAR] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试｜# [DEX2JAR] 数字常量混淆 处理 SMOKE 混淆 —— 动态调试"
 metadata:

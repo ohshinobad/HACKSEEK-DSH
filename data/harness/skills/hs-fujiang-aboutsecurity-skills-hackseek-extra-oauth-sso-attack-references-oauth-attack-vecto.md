@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-oauth-sso-attack-references-oauth-attack-vecto
 description: "OAuth/SSO 攻击向量详解｜# OAuth/SSO 攻击向量详解"
 metadata:

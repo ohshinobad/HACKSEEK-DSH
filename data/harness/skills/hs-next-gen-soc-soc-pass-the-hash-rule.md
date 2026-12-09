@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-pass-the-hash-rule
 description: "蓝队检测：哈希传递检测（规则）｜蓝队检测：哈希传递检测（规则）｜蓝队检测·检测规则阶段｜哈希传递检测 — 检测规则"
 metadata:

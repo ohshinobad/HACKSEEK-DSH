@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-packet-level-packet-lib-skill
 description: "[HAWK] 数据包级操作 × Hawk × ProtocolLib/PacketEvents｜# [HAWK] 数据包级操作 × Hawk × ProtocolLib/PacketEvents"
 metadata:

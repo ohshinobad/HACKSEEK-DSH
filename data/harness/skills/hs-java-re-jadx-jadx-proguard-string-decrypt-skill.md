@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-proguard-string-decrypt-skill
 description: "[JADX] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [JADX] 字符串加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

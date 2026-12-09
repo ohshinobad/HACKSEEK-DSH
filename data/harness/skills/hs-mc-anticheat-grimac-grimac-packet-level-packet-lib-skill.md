@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-packet-lib-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 数据包级操作 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

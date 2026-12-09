@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-exclude-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 排除噪声｜# [SHODAN] 网络设备管理面 —— Shodan × 排除噪声"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-interface-segregation-principle-forms
 description: "接口隔离原则 - 诊断与规划表｜# 接口隔离原则 - 诊断与规划表"
 metadata:

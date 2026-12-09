@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-env-validator-forms
 description: "环境变量验证器参数配置表单｜# 环境变量验证器参数配置表单"
 metadata:

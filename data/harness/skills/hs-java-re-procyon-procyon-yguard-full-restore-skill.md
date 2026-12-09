@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-yguard-full-restore-skill
 description: "[PROCYON] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析｜# [PROCYON] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析"
 metadata:

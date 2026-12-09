@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-chip-debug-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-recursive-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 递归展开｜# [SHODAN] 云存储桶枚举 —— Shodan × 递归展开"
 metadata:

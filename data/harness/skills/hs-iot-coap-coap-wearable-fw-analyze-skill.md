@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-wearable-fw-analyze-skill
 description: "[COAP] 可穿戴设备 设备 × CoAP × 固件分析｜# [COAP] 可穿戴设备 设备 × CoAP × 固件分析"
 metadata:

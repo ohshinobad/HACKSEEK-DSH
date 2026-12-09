@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-filetype-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 文件类型组合｜# [FOFA] 数据库管理面/转储 —— FOFA × 文件类型组合"
 metadata:

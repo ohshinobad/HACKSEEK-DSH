@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-api-docs-bing-exclude-skill
 description: "[BING] API 文档（可测未授权接口） —— Bing × 排除噪声｜# [BING] API 文档（可测未授权接口） —— Bing × 排除噪声"
 metadata:

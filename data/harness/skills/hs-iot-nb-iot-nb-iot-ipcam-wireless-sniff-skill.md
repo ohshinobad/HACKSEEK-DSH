@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-ipcam-wireless-sniff-skill
 description: "[NB-IOT] 网络摄像头 设备 × NB-IoT × 无线嗅探｜# [NB-IOT] 网络摄像头 设备 × NB-IoT × 无线嗅探"
 metadata:

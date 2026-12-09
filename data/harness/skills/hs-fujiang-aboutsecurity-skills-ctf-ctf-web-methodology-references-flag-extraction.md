@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-flag-extraction
 description: "Flag 提取方法论｜# Flag 提取方法论"
 metadata:

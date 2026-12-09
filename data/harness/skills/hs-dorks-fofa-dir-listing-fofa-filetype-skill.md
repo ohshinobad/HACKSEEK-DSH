@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-dir-listing-fofa-filetype-skill
 description: "[FOFA] 目录列表（敏感文件入口） —— FOFA × 文件类型组合｜# [FOFA] 目录列表（敏感文件入口） —— FOFA × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-frida-basics-attack
 description: "Android：Frida 动态 Hook（利用）｜Android：Frida 动态 Hook（利用）｜移动安全·攻击阶段｜Frida 动态 Hook — 利用阶段实操手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-vehicle-ble-attack-skill
 description: "[S7] 车联网 TBox 设备 × Siemens S7 × 蓝牙攻击｜# [S7] 车联网 TBox 设备 × Siemens S7 × 蓝牙攻击"
 metadata:

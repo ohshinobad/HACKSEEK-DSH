@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-web-panel-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × Web 面板渗透｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × Web 面板渗透"
 metadata:

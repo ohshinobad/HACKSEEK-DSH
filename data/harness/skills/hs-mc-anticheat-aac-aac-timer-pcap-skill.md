@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-timer-pcap-skill
 description: "[AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × 抓包分析｜# [AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × 抓包分析"
 metadata:

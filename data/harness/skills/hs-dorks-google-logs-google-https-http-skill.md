@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-logs-google-https-http-skill
 description: "[GOOGLE] 日志泄露（含敏感行） —— Google × 协议变体｜# [GOOGLE] 日志泄露（含敏感行） —— Google × 协议变体"
 metadata:

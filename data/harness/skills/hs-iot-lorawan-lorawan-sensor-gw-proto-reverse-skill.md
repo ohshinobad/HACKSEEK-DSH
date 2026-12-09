@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-sensor-gw-proto-reverse-skill
 description: "[LORAWAN] 传感器网关 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 传感器网关 设备 × LoRaWAN × 协议逆向"
 metadata:

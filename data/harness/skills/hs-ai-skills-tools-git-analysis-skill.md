@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-git-analysis-skill
 description: "Git分析器技能｜当分析Git仓库、检查提交历史、理解项目演进或查找问题时，分析Git历史和提交。"
 metadata:

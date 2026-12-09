@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-wireless-sniff-skill
 description: "[HART] 传感器网关 设备 × HART × 无线嗅探｜# [HART] 传感器网关 设备 × HART × 无线嗅探"
 metadata:

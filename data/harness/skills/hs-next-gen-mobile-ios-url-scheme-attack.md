@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-url-scheme-attack
 description: "iOS：URL Scheme 劫持（利用）｜iOS：URL Scheme 劫持（利用）｜移动安全·攻击阶段｜URL Scheme 劫持 — 利用阶段实操手册"
 metadata:

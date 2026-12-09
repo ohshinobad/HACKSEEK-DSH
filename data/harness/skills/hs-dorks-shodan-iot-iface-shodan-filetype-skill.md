@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-filetype-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 文件类型组合｜# [SHODAN] IoT 设备接口 —— Shodan × 文件类型组合"
 metadata:

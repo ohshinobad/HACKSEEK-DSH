@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-medical-fw-analyze-skill
 description: "[LORAWAN] 医疗设备 设备 × LoRaWAN × 固件分析｜# [LORAWAN] 医疗设备 设备 × LoRaWAN × 固件分析"
 metadata:

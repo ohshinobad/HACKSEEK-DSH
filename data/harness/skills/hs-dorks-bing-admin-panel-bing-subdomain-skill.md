@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-subdomain-skill
 description: "[BING] 管理后台入口 —— Bing × 子域变体｜# [BING] 管理后台入口 —— Bing × 子域变体"
 metadata:

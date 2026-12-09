@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-legacy-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 老旧系统｜# [GOOGLE] 管理后台入口 —— Google × 老旧系统"
 metadata:

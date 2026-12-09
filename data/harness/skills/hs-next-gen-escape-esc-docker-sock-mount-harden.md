@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-docker-sock-mount-harden
 description: "沙箱与取证：Socket 挂载逃逸（加固）｜沙箱与取证：Socket 挂载逃逸（加固）｜沙箱与取证·加固/归档阶段｜Socket 挂载逃逸 — 加固或归档"
 metadata:

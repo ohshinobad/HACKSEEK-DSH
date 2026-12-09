@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-general-skill-library-ops-skill
 description: "技能库维护（元技能）｜技能库维护元技能：249 个 skill 的分类分布、frontmatter 与命名规范、新增五步流程、pwsh 批量校验脚本、去重与 references 拆分。当需要新增/修改/校验 SKILL.md、判断分类或排查 skill 未命中时使用此 Skill。"
 metadata:

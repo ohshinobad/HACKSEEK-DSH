@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-rop-and-shellcode
 description: "CTF Pwn - ROP Chains and Shellcode｜# CTF Pwn - ROP Chains and Shellcode"
 metadata:

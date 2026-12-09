@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-icon-skill
 description: "[BING] 摄像头实时画面 —— Bing × 图标指纹｜# [BING] 摄像头实时画面 —— Bing × 图标指纹"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-phase-client-inject-skill
 description: "[NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × 客户端注入｜# [NOCHEATPLUS] 穿墙/幽灵 × NoCheatPlus (NCP) × 客户端注入"
 metadata:

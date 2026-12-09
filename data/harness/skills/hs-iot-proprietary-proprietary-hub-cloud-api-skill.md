@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-hub-cloud-api-skill
 description: "[PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 智能家居中枢 设备 × 私有协议 × 云端 API 滥用"
 metadata:

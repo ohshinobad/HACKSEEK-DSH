@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-proxy-skill
 description: "[HAWK] 平滑转向 × Hawk × Velocity/BungeeCord｜# [HAWK] 平滑转向 × Hawk × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-wearable-fw-extract-skill
 description: "[BLE] 可穿戴设备 设备 × BLE 蓝牙 × 固件提取｜# [BLE] 可穿戴设备 设备 × BLE 蓝牙 × 固件提取"
 metadata:

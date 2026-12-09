@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-web-panel-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × Web 面板渗透｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × Web 面板渗透"
 metadata:

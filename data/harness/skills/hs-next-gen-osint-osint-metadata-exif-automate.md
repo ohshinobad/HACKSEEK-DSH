@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-metadata-exif-automate
 description: "OSINT：文档元数据（自动化）｜OSINT：文档元数据（自动化）｜开源情报·自动化阶段｜文档元数据 — 自动化"
 metadata:

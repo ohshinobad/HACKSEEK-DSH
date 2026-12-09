@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-lang-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 语言本地化｜# [SHODAN] 网络设备管理面 —— Shodan × 语言本地化"
 metadata:

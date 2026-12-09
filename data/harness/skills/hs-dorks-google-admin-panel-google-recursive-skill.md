@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-admin-panel-google-recursive-skill
 description: "[GOOGLE] 管理后台入口 —— Google × 递归展开｜# [GOOGLE] 管理后台入口 —— Google × 递归展开"
 metadata:

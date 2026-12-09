@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-vehicle-supply-chain-skill
 description: "[ZWAVE] 车联网 TBox 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 车联网 TBox 设备 × Z-Wave × 供应链固件后门"
 metadata:

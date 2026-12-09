@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-full-restore-skill
 description: "[JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 STRINGER 混淆 —— Patch 修改"
 metadata:

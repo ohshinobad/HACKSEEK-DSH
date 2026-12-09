@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-smartlock-hardware-spi-skill
 description: "[ZWAVE] 智能门锁 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 智能门锁 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

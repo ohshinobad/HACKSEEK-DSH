@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-kubernetes-basics-forms
 description: "Kubernetes基础参数配置表单｜# Kubernetes基础参数配置表单"
 metadata:

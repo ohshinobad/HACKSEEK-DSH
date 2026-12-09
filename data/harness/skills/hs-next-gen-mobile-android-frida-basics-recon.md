@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-frida-basics-recon
 description: "Android：Frida 动态 Hook（侦察）｜Android：Frida 动态 Hook（侦察）｜移动安全·侦察阶段｜Frida 动态 Hook — 侦察阶段实操手册"
 metadata:

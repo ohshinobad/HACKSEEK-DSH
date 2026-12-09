@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-fw-analyze-alt1-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 固件分析｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-swift-forms
 description: "Swift / SwiftUI 规范与项目校验配置表单｜# Swift / SwiftUI 规范与项目校验配置表单"
 metadata:

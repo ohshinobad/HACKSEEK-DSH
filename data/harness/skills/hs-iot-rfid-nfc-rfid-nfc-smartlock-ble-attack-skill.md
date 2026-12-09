@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-ble-attack-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × 蓝牙攻击｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × 蓝牙攻击"
 metadata:

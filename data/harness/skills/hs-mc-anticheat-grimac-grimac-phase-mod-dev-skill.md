@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-phase-mod-dev-skill
 description: "[GRIMAC] 穿墙/幽灵 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 穿墙/幽灵 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

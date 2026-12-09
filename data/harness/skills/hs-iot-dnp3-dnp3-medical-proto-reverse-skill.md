@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-medical-proto-reverse-skill
 description: "[DNP3] 医疗设备 设备 × DNP3 × 协议逆向｜# [DNP3] 医疗设备 设备 × DNP3 × 协议逆向"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-ipcam-proto-reverse-skill
 description: "[S7] 网络摄像头 设备 × Siemens S7 × 协议逆向｜# [S7] 网络摄像头 设备 × Siemens S7 × 协议逆向"
 metadata:

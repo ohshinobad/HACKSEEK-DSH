@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-wireless-sniff-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × 无线嗅探｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × 无线嗅探"
 metadata:

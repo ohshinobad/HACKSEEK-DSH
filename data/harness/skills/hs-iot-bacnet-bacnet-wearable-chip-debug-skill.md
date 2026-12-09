@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-chip-debug-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 芯片级调试接口｜# [BACNET] 可穿戴设备 设备 × BACnet × 芯片级调试接口"
 metadata:

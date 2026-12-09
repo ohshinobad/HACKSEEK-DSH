@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-humanization-mappings-skill
 description: "[VERUS] 全面拟人化 × Verus × MCP/Yarn 映射｜# [VERUS] 全面拟人化 × Verus × MCP/Yarn 映射"
 metadata:

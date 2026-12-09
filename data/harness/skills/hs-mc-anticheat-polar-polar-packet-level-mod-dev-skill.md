@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-packet-level-mod-dev-skill
 description: "[POLAR] 数据包级操作 × Polar × Fabric/Forge Mod 开发｜# [POLAR] 数据包级操作 × Polar × Fabric/Forge Mod 开发"
 metadata:

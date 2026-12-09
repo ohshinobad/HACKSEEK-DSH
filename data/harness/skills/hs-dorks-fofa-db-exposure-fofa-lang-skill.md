@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-lang-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 语言本地化｜# [FOFA] 数据库管理面/转储 —— FOFA × 语言本地化"
 metadata:

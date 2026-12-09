@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-aggregate-root-design-skill
 description: "聚合根设计 (Aggregate Root Design)｜聚合的入口点，外部只能通过聚合根访问聚合内部对象，保证数据一致性和业务不变量。"
 metadata:

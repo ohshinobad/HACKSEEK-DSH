@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-apk-reverse-references-android-advanced
 description: "Android 高级逆向参考｜# Android 高级逆向参考"
 metadata:

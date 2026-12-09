@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-pwn-references-rop-advanced
 description: "CTF Pwn - Advanced ROP Techniques｜# CTF Pwn - Advanced ROP Techniques"
 metadata:

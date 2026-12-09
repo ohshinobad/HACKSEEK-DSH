@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-cache-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 缓存视角｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 缓存视角"
 metadata:

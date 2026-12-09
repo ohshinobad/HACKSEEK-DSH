@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-movement-sim-mappings-skill
 description: "[WATCHDOG] 移动模拟 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 移动模拟 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

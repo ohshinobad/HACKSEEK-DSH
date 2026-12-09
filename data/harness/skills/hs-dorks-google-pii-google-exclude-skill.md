@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-exclude-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 排除噪声｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 排除噪声"
 metadata:

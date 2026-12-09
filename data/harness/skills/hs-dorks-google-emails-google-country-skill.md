@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-emails-google-country-skill
 description: "[GOOGLE] 邮箱/账号列表（合规红线） —— Google × 限定国家/地区｜# [GOOGLE] 邮箱/账号列表（合规红线） —— Google × 限定国家/地区"
 metadata:

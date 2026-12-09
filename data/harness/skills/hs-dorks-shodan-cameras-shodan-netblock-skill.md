@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-netblock-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 网段聚焦｜# [SHODAN] 摄像头实时画面 —— Shodan × 网段聚焦"
 metadata:

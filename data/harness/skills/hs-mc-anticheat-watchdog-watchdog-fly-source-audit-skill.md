@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-fly-source-audit-skill
 description: "[WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × 反作弊源码审计｜# [WATCHDOG] 飞行/悬浮模拟 × Watchdog (Hypixel) × 反作弊源码审计"
 metadata:

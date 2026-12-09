@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-env-files-shodan-https-http-skill
 description: "[SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 协议变体｜# [SHODAN] .env 配置泄露（数据库/密钥） —— Shodan × 协议变体"
 metadata:

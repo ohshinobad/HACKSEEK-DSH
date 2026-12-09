@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-dir-listing-google-country-skill
 description: "[GOOGLE] 目录列表（敏感文件入口） —— Google × 限定国家/地区｜# [GOOGLE] 目录列表（敏感文件入口） —— Google × 限定国家/地区"
 metadata:

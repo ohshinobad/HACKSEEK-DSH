@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-movement-sim-source-audit-skill
 description: "[AAC] 移动模拟 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 移动模拟 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

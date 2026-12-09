@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-encodings
 description: "CTF Misc - Encodings & Media｜# CTF Misc - Encodings & Media"
 metadata:

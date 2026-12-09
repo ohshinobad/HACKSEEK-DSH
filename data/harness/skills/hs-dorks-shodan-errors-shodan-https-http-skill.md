@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-https-http-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 协议变体｜# [SHODAN] 报错页信息泄露 —— Shodan × 协议变体"
 metadata:

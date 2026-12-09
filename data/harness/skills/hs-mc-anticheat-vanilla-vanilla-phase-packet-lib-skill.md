@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-phase-packet-lib-skill
 description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × ProtocolLib/PacketEvents"
 metadata:

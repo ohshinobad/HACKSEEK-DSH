@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-documentation-generator-reference
 description: "文档生成参考文档｜# 文档生成参考文档"
 metadata:

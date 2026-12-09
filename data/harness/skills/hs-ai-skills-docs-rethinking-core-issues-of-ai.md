@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-rethinking-core-issues-of-ai
 description: "AI的三个核心问题—工具、认知与产业的再思考｜# AI的三个核心问题—工具、认知与产业的再思考"
 metadata:

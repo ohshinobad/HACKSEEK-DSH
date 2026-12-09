@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-multi-layer-network-references-tunnel-tools
 description: "隧道工具配置详解｜# 隧道工具配置详解"
 metadata:

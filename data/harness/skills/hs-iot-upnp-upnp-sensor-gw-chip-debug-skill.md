@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-chip-debug-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 芯片级调试接口｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 芯片级调试接口"
 metadata:

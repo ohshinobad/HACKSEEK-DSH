@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-backups-zoomeye-legacy-skill
 description: "[ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 老旧系统｜# [ZOOMEYE] 备份文件（整站/数据库） —— ZoomEye × 老旧系统"
 metadata:

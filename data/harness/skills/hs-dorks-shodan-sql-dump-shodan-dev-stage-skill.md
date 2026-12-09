@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-dev-stage-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 开发环境｜# [SHODAN] SQL 转储直读 —— Shodan × 开发环境"
 metadata:

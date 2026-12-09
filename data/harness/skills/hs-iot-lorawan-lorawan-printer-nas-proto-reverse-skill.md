@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-printer-nas-proto-reverse-skill
 description: "[LORAWAN] 打印机/NAS 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 打印机/NAS 设备 × LoRaWAN × 协议逆向"
 metadata:

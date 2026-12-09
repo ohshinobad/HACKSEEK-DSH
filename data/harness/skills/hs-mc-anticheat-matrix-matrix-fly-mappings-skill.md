@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fly-mappings-skill
 description: "[MATRIX] 飞行/悬浮模拟 × Matrix × MCP/Yarn 映射｜# [MATRIX] 飞行/悬浮模拟 × Matrix × MCP/Yarn 映射"
 metadata:

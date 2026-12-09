@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-wireless-sniff-skill
 description: "[COAP] 无人机 设备 × CoAP × 无线嗅探｜# [COAP] 无人机 设备 × CoAP × 无线嗅探"
 metadata:

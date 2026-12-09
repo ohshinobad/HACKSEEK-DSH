@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fastblock-mappings-skill
 description: "[VERUS] 快速挖/放 × Verus × MCP/Yarn 映射｜# [VERUS] 快速挖/放 × Verus × MCP/Yarn 映射"
 metadata:

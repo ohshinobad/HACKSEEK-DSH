@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-netblock-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 网段聚焦｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 网段聚焦"
 metadata:

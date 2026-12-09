@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-reach-source-audit-skill
 description: "[VERUS] 攻击距离建模 × Verus × 反作弊源码审计｜# [VERUS] 攻击距离建模 × Verus × 反作弊源码审计"
 metadata:

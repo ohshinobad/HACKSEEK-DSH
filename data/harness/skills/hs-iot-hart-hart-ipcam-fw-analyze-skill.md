@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-fw-analyze-skill
 description: "[HART] 网络摄像头 设备 × HART × 固件分析｜# [HART] 网络摄像头 设备 × HART × 固件分析"
 metadata:

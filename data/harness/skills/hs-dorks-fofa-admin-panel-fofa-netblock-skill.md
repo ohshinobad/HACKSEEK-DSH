@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-netblock-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 网段聚焦｜# [FOFA] 管理后台入口 —— FOFA × 网段聚焦"
 metadata:

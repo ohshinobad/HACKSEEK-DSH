@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-proguard-resource-encrypt-skill
 description: "[GHIDRA] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试｜# [GHIDRA] 资源/配置加密还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

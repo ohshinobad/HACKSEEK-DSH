@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-medical-fw-analyze-skill
 description: "[RFID-NFC] 医疗设备 设备 × RFID/NFC × 固件分析｜# [RFID-NFC] 医疗设备 设备 × RFID/NFC × 固件分析"
 metadata:

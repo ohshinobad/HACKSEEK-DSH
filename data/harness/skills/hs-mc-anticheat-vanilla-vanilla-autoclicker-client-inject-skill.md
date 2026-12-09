@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-autoclicker-client-inject-skill
 description: "[VANILLA] AutoClicker 随机化 × Vanilla 服务端 × 客户端注入｜# [VANILLA] AutoClicker 随机化 × Vanilla 服务端 × 客户端注入"
 metadata:

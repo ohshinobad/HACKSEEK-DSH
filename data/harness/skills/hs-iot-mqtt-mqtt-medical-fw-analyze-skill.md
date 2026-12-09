@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-fw-analyze-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 固件分析｜# [MQTT] 医疗设备 设备 × MQTT × 固件分析"
 metadata:

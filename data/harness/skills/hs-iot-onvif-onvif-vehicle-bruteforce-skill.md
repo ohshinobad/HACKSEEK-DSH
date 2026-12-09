@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-bruteforce-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 服务爆破｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 服务爆破"
 metadata:

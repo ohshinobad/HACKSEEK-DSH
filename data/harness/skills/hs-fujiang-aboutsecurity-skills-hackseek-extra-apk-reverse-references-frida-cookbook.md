@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-apk-reverse-references-frida-cookbook
 description: "Frida 实战脚本速查｜# Frida 实战脚本速查"
 metadata:

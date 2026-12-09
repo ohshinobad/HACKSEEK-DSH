@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-identity-docs-skill
 description: "Identity & Document System Research｜Identity and document system research: templates and production for ID, passport, visa, diploma, certificate. Trigger: id card, passport, visa, diploma, certifi"
 metadata:

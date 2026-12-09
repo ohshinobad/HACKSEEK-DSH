@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-netblock-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 网段聚焦｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 网段聚焦"
 metadata:

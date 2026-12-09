@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-language-features-skill
 description: "语言特性对比 (Language Features Comparison)｜对比主流编程语言对各种范式特性的支持程度，帮助技术选型和跨语言学习。"
 metadata:

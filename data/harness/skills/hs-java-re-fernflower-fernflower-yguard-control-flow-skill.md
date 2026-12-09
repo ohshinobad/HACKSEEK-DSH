@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-yguard-control-flow-skill
 description: "[FERNFLOWER] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [FERNFLOWER] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

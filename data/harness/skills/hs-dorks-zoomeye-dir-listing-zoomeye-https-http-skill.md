@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-dir-listing-zoomeye-https-http-skill
 description: "[ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 协议变体｜# [ZOOMEYE] 目录列表（敏感文件入口） —— ZoomEye × 协议变体"
 metadata:

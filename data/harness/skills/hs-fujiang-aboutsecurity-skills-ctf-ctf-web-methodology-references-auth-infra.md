@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-web-methodology-references-auth-infra
 description: "CTF Web - OAuth, SAML & Infrastructure Auth Attacks｜# CTF Web - OAuth, SAML & Infrastructure Auth Attacks"
 metadata:

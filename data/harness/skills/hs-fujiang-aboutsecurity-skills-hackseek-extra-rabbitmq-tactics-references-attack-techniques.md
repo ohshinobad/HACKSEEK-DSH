@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-rabbitmq-tactics-references-attack-techniques
 description: "RabbitMQ 攻击技术参考｜# RabbitMQ 攻击技术参考"
 metadata:

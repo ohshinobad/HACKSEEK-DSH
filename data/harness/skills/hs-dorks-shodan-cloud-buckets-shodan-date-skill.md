@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cloud-buckets-shodan-date-skill
 description: "[SHODAN] 云存储桶枚举 —— Shodan × 时间窗口｜# [SHODAN] 云存储桶枚举 —— Shodan × 时间窗口"
 metadata:

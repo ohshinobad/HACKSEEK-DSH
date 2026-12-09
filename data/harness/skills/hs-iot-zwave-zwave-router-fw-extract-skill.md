@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-fw-extract-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × 固件提取｜# [ZWAVE] 路由器 设备 × Z-Wave × 固件提取"
 metadata:

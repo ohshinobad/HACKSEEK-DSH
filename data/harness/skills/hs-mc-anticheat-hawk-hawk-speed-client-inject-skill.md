@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-speed-client-inject-skill
 description: "[HAWK] 速度控制 × Hawk × 客户端注入｜# [HAWK] 速度控制 × Hawk × 客户端注入"
 metadata:

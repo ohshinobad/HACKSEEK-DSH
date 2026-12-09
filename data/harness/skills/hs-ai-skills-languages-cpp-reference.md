@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-cpp-reference
 description: "C++编程 技术参考文档｜# C++编程 技术参考文档"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-netdev-fofa-subdomain-skill
 description: "[FOFA] 网络设备管理面 —— FOFA × 子域变体｜# [FOFA] 网络设备管理面 —— FOFA × 子域变体"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-csu-gadget
 description: "CTF·二进制：__libc_csu_init 通用链（解法）｜CTF·二进制：__libc_csu_init 通用链（解法）｜CTF实战·解题阶段｜__libc_csu_init 通用链 — 标准解法链"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-legacy-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 老旧系统｜# [SHODAN] 报错页信息泄露 —— Shodan × 老旧系统"
 metadata:

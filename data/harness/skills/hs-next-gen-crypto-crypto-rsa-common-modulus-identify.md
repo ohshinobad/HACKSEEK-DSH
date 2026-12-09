@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-rsa-common-modulus-identify
 description: "密码学：RSA 共模攻击（识别）｜密码学：RSA 共模攻击（识别）｜密码学攻击·识别阶段｜RSA 共模攻击 — 识别"
 metadata:

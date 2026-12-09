@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-circuit-breaker-skill
 description: "熔断器模式技能｜当实现熔断器模式时，分析故障隔离，优化系统稳定性，解决级联故障问题。验证熔断策略，设计容错机制，和最佳实践。"
 metadata:

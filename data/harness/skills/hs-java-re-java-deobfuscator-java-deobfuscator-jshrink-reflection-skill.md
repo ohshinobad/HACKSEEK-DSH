@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-jshrink-reflection-skill
 description: "[JAVA-DEOBFUSCATOR] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析｜# [JAVA-DEOBFUSCATOR] 反射调用还原 处理 JSHRINK 混淆 —— 静态分析"
 metadata:

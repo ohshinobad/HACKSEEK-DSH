@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-plc-proto-reverse-skill
 description: "[UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 工控 PLC/SCADA 设备 × UPnP/SSDP × 协议逆向"
 metadata:

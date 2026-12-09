@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-composition-over-inheritance-forms
 description: "组合优于继承 - 诊断与规划表｜# 组合优于继承 - 诊断与规划表"
 metadata:

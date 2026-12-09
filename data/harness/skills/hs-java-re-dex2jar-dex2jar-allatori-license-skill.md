@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-allatori-license-skill
 description: "[DEX2JAR] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook｜# [DEX2JAR] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

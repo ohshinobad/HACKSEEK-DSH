@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-web-panel-skill
 description: "[MQTT] 无人机 设备 × MQTT × Web 面板渗透｜# [MQTT] 无人机 设备 × MQTT × Web 面板渗透"
 metadata:

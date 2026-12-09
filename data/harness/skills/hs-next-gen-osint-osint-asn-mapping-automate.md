@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-asn-mapping-automate
 description: "OSINT：ASN 与网段测绘（自动化）｜OSINT：ASN 与网段测绘（自动化）｜开源情报·自动化阶段｜ASN 与网段测绘 — 自动化"
 metadata:

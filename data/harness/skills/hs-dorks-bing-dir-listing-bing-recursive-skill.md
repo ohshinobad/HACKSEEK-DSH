@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-dir-listing-bing-recursive-skill
 description: "[BING] 目录列表（敏感文件入口） —— Bing × 递归展开｜# [BING] 目录列表（敏感文件入口） —— Bing × 递归展开"
 metadata:

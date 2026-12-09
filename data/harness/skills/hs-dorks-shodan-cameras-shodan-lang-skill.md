@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-cameras-shodan-lang-skill
 description: "[SHODAN] 摄像头实时画面 —— Shodan × 语言本地化｜# [SHODAN] 摄像头实时画面 —— Shodan × 语言本地化"
 metadata:

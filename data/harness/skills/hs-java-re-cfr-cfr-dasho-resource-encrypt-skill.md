@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-dasho-resource-encrypt-skill
 description: "[CFR] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建｜# [CFR] 资源/配置加密还原 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

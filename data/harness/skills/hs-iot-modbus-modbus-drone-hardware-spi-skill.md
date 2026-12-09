@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-hardware-spi-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × SPI/I2C 总线嗅探｜# [MODBUS] 无人机 设备 × Modbus TCP × SPI/I2C 总线嗅探"
 metadata:

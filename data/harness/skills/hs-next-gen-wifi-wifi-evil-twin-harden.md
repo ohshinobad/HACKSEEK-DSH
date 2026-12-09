@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-evil-twin-harden
 description: "无线： Evil Twin 双胞胎 AP（加固）｜无线： Evil Twin 双胞胎 AP（加固）｜无线与网络·加固阶段｜ Evil Twin 双胞胎 AP — 加固手册"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-mod-dev-skill
 description: "[MATRIX] 数据包级操作 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 数据包级操作 × Matrix × Fabric/Forge Mod 开发"
 metadata:

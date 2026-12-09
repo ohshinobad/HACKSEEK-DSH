@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-proxy-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] AutoClicker 随机化 × GrimAC × Velocity/BungeeCord"
 metadata:

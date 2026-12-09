@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-mesh-analyzer-reference
 description: "服务网格分析器参考文档｜# 服务网格分析器参考文档"
 metadata:

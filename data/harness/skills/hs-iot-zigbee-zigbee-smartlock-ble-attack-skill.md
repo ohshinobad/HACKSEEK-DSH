@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-smartlock-ble-attack-skill
 description: "[ZIGBEE] 智能门锁 设备 × Zigbee × 蓝牙攻击｜# [ZIGBEE] 智能门锁 设备 × Zigbee × 蓝牙攻击"
 metadata:

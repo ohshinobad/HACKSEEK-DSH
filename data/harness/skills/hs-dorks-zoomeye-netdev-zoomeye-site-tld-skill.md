@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 限定站点/域"
 metadata:

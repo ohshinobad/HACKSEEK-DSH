@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-drone-cloud-api-skill
 description: "[BACNET] 无人机 设备 × BACnet × 云端 API 滥用｜# [BACNET] 无人机 设备 × BACnet × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-netdev-shodan-https-http-skill
 description: "[SHODAN] 网络设备管理面 —— Shodan × 协议变体｜# [SHODAN] 网络设备管理面 —— Shodan × 协议变体"
 metadata:

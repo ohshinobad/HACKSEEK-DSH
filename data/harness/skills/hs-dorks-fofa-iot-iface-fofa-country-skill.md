@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-country-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 限定国家/地区｜# [FOFA] IoT 设备接口 —— FOFA × 限定国家/地区"
 metadata:

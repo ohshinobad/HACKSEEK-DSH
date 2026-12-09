@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-mod-dev-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 平滑转向 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

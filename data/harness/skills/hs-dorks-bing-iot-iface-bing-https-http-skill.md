@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-https-http-skill
 description: "[BING] IoT 设备接口 —— Bing × 协议变体｜# [BING] IoT 设备接口 —— Bing × 协议变体"
 metadata:

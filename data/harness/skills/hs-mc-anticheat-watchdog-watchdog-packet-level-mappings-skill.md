@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-packet-level-mappings-skill
 description: "[WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 数据包级操作 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

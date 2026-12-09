@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-killaura-pcap-skill
 description: "[GRIMAC] KillAura 角度模拟 × GrimAC × 抓包分析｜# [GRIMAC] KillAura 角度模拟 × GrimAC × 抓包分析"
 metadata:

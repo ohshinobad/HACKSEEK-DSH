@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-printer-nas-default-cred-skill
 description: "[UPNP] 打印机/NAS 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 打印机/NAS 设备 × UPnP/SSDP × 默认凭据"
 metadata:

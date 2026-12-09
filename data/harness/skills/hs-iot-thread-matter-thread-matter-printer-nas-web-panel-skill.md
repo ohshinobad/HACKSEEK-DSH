@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-web-panel-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × Web 面板渗透｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × Web 面板渗透"
 metadata:

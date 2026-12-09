@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-yguard-control-flow-skill
 description: "[JEB] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析｜# [JEB] 控制流平坦化还原 处理 YGUARD 混淆 —— 静态分析"
 metadata:

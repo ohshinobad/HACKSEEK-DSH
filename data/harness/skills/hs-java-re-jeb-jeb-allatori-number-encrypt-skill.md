@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-allatori-number-encrypt-skill
 description: "[JEB] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JEB] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

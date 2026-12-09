@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-fw-extract-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 固件提取｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 固件提取"
 metadata:

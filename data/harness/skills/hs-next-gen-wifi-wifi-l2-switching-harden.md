@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-l2-switching-harden
 description: "无线：二层交换攻击（加固）｜无线：二层交换攻击（加固）｜无线与网络·加固阶段｜二层交换攻击 — 加固手册"
 metadata:

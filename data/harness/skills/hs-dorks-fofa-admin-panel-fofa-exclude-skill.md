@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-admin-panel-fofa-exclude-skill
 description: "[FOFA] 管理后台入口 —— FOFA × 排除噪声｜# [FOFA] 管理后台入口 —— FOFA × 排除噪声"
 metadata:

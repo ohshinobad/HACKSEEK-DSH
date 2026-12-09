@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-full-restore-skill
 description: "[BYTECODE-VIEWER] 完整源码工程重建 处理 ALLATORI 混淆 —— Java Agent Hook｜# [BYTECODE-VIEWER] 完整源码工程重建 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

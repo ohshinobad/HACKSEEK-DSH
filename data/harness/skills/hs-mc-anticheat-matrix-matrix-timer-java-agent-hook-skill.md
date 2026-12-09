@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-java-agent-hook-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × Java Agent Hook｜# [MATRIX] 定时器/Tick 加速 × Matrix × Java Agent Hook"
 metadata:

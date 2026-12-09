@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-router-bruteforce-skill
 description: "[UPNP] 路由器 设备 × UPnP/SSDP × 服务爆破｜# [UPNP] 路由器 设备 × UPnP/SSDP × 服务爆破"
 metadata:

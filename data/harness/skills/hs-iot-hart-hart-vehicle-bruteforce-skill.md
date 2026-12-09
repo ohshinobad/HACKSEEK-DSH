@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-vehicle-bruteforce-skill
 description: "[HART] 车联网 TBox 设备 × HART × 服务爆破｜# [HART] 车联网 TBox 设备 × HART × 服务爆破"
 metadata:

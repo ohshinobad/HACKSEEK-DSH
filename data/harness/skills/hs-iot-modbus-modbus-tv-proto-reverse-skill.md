@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-tv-proto-reverse-skill
 description: "[MODBUS] 智能电视/盒子 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 智能电视/盒子 设备 × Modbus TCP × 协议逆向"
 metadata:

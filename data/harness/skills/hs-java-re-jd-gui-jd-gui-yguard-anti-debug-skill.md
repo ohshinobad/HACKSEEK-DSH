@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-yguard-anti-debug-skill
 description: "[JD-GUI] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook｜# [JD-GUI] 反调试/反Hook 绕过 处理 YGUARD 混淆 —— Java Agent Hook"
 metadata:

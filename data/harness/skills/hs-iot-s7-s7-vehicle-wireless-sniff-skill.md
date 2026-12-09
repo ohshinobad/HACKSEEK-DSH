@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-vehicle-wireless-sniff-skill
 description: "[S7] 车联网 TBox 设备 × Siemens S7 × 无线嗅探｜# [S7] 车联网 TBox 设备 × Siemens S7 × 无线嗅探"
 metadata:

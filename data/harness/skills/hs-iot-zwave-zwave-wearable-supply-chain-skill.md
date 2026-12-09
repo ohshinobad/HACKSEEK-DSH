@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-wearable-supply-chain-skill
 description: "[ZWAVE] 可穿戴设备 设备 × Z-Wave × 供应链固件后门｜# [ZWAVE] 可穿戴设备 设备 × Z-Wave × 供应链固件后门"
 metadata:

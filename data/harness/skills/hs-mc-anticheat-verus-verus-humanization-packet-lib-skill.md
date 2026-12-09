@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-humanization-packet-lib-skill
 description: "[VERUS] 全面拟人化 × Verus × ProtocolLib/PacketEvents｜# [VERUS] 全面拟人化 × Verus × ProtocolLib/PacketEvents"
 metadata:

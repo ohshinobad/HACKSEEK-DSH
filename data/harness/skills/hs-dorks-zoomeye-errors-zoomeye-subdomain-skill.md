@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-errors-zoomeye-subdomain-skill
 description: "[ZOOMEYE] 报错页信息泄露 —— ZoomEye × 子域变体｜# [ZOOMEYE] 报错页信息泄露 —— ZoomEye × 子域变体"
 metadata:

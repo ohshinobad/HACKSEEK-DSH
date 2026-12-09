@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-zkm-poison-skill
 description: "[GHIDRA] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [GHIDRA] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

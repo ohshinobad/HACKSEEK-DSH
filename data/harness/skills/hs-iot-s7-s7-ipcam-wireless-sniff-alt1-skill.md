@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-ipcam-wireless-sniff-alt1-skill
 description: "[S7] 网络摄像头 设备 × Siemens S7 × 无线嗅探｜# [S7] 网络摄像头 设备 × Siemens S7 × 无线嗅探"
 metadata:

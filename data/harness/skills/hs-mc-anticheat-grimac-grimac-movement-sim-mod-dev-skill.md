@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-movement-sim-mod-dev-skill
 description: "[GRIMAC] 移动模拟 × GrimAC × Fabric/Forge Mod 开发｜# [GRIMAC] 移动模拟 × GrimAC × Fabric/Forge Mod 开发"
 metadata:

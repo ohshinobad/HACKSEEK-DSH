@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-antikb-mod-dev-skill
 description: "[VERUS] 击退规避 × Verus × Fabric/Forge Mod 开发｜# [VERUS] 击退规避 × Verus × Fabric/Forge Mod 开发"
 metadata:

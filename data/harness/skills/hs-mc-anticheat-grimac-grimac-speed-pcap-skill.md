@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-speed-pcap-skill
 description: "[GRIMAC] 速度控制 × GrimAC × 抓包分析｜# [GRIMAC] 速度控制 × GrimAC × 抓包分析"
 metadata:

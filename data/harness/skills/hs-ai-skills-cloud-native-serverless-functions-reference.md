@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-serverless-functions-reference
 description: "无服务器函数参考文档｜# 无服务器函数参考文档"
 metadata:

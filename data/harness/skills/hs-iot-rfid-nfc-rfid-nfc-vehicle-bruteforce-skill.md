@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-bruteforce-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 服务爆破｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 服务爆破"
 metadata:

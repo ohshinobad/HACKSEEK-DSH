@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-hybrid-recommendation-system
 description: "混合推荐系统完整实现方案｜# 混合推荐系统完整实现方案"
 metadata:

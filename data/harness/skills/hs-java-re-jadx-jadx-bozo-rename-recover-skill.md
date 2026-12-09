@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-bozo-rename-recover-skill
 description: "[JADX] 类名/方法名混淆还原 处理 BOZO 混淆 —— 网络协议还原｜# [JADX] 类名/方法名混淆还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

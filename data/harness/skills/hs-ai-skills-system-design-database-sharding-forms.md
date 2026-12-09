@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-database-sharding-forms
 description: "数据库分片设计表单和检查清单｜# 数据库分片设计表单和检查清单"
 metadata:

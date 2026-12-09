@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-disk-forensics-evasion-references-linux-disk-forensics
 description: "Linux 磁盘取证与反取证｜# Linux 磁盘取证与反取证"
 metadata:

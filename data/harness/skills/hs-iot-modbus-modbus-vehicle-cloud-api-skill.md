@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-cloud-api-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-stringer-poison-skill
 description: "[FERNFLOWER] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析｜# [FERNFLOWER] 反编译器毒化处理 处理 STRINGER 混淆 —— 静态分析"
 metadata:

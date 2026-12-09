@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-humanization-mod-dev-skill
 description: "[WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

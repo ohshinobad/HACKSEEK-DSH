@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-default-cred-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 默认凭据｜# [MQTT] 车联网 TBox 设备 × MQTT × 默认凭据"
 metadata:

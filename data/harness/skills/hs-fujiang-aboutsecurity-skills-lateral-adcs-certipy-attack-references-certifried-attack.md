@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-adcs-certipy-attack-references-certifried-attack
 description: "CVE-2022-26923 Certifried 机器账户证书欺骗｜# CVE-2022-26923 Certifried 机器账户证书欺骗"
 metadata:

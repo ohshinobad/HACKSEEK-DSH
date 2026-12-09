@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-deserialization-methodology-references-php-des
 description: "PHP 反序列化详解｜# PHP 反序列化详解"
 metadata:

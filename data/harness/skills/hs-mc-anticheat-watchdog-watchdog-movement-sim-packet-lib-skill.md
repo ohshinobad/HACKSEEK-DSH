@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-movement-sim-packet-lib-skill
 description: "[WATCHDOG] 移动模拟 × Watchdog (Hypixel) × ProtocolLib/PacketEvents｜# [WATCHDOG] 移动模拟 × Watchdog (Hypixel) × ProtocolLib/PacketEvents"
 metadata:

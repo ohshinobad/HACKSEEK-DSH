@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-icon-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 图标指纹｜# [FOFA] 报错页信息泄露 —— FOFA × 图标指纹"
 metadata:

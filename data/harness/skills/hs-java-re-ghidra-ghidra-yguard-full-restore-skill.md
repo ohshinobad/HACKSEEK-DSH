@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-yguard-full-restore-skill
 description: "[GHIDRA] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析｜# [GHIDRA] 完整源码工程重建 处理 YGUARD 混淆 —— 静态分析"
 metadata:

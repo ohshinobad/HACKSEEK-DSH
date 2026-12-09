@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-ota-hijack-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × OTA 升级劫持｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × OTA 升级劫持"
 metadata:

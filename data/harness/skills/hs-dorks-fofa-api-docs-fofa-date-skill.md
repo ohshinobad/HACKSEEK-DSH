@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-api-docs-fofa-date-skill
 description: "[FOFA] API 文档（可测未授权接口） —— FOFA × 时间窗口｜# [FOFA] API 文档（可测未授权接口） —— FOFA × 时间窗口"
 metadata:

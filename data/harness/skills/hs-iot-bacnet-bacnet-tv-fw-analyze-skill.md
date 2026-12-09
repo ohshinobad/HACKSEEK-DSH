@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-fw-analyze-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × 固件分析｜# [BACNET] 智能电视/盒子 设备 × BACnet × 固件分析"
 metadata:

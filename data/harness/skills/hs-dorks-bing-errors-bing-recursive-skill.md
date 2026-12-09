@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-recursive-skill
 description: "[BING] 报错页信息泄露 —— Bing × 递归展开｜# [BING] 报错页信息泄露 —— Bing × 递归展开"
 metadata:

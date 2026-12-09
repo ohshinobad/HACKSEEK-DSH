@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-dev-stage-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 开发环境｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 开发环境"
 metadata:

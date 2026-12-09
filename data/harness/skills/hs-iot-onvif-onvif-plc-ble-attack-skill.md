@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-ble-attack-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

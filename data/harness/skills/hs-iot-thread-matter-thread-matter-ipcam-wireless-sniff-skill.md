@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-wireless-sniff-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 无线嗅探｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-reference
 description: "算法顾问参考文档｜# 算法顾问参考文档"
 metadata:

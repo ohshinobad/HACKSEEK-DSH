@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-vehicle-default-cred-skill
 description: "[LORAWAN] 车联网 TBox 设备 × LoRaWAN × 默认凭据｜# [LORAWAN] 车联网 TBox 设备 × LoRaWAN × 默认凭据"
 metadata:

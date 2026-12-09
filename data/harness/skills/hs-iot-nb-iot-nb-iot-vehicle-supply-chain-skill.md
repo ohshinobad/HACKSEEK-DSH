@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-supply-chain-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × 供应链固件后门"
 metadata:

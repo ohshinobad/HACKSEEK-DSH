@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-https-http-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 协议变体｜# [GOOGLE] 网络设备管理面 —— Google × 协议变体"
 metadata:

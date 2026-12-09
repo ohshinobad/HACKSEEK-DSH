@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fastblock-proxy-skill
 description: "[POLAR] 快速挖/放 × Polar × Velocity/BungeeCord｜# [POLAR] 快速挖/放 × Polar × Velocity/BungeeCord"
 metadata:

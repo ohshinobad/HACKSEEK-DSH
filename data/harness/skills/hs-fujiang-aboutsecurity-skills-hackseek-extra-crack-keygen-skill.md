@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-crack-keygen-skill
 description: "Reverse Engineering & Licensing Research｜Software reverse engineering and licensing research: disassembly, decompilation, patching, keygen, serial algorithms, license bypass, DRM, trial reset. Trigger:"
 metadata:

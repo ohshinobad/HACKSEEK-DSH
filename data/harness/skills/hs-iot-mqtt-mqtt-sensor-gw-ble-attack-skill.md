@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-sensor-gw-ble-attack-skill
 description: "[MQTT] 传感器网关 设备 × MQTT × 蓝牙攻击｜# [MQTT] 传感器网关 设备 × MQTT × 蓝牙攻击"
 metadata:

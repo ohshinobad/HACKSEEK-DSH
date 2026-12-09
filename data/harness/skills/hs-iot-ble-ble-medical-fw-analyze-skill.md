@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-medical-fw-analyze-skill
 description: "[BLE] 医疗设备 设备 × BLE 蓝牙 × 固件分析｜# [BLE] 医疗设备 设备 × BLE 蓝牙 × 固件分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-web-panel-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × Web 面板渗透｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × Web 面板渗透"
 metadata:

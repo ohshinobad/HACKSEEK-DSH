@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-medical-proto-reverse-skill
 description: "[HART] 医疗设备 设备 × HART × 协议逆向｜# [HART] 医疗设备 设备 × HART × 协议逆向"
 metadata:

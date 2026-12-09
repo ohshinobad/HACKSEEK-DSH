@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-drone-web-panel-alt1-skill
 description: "[COAP] 无人机 设备 × CoAP × Web 面板渗透｜# [COAP] 无人机 设备 × CoAP × Web 面板渗透"
 metadata:

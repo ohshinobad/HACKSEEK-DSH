@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-testing-strategies-reference
 description: "测试策略参考文档｜# 测试策略参考文档"
 metadata:

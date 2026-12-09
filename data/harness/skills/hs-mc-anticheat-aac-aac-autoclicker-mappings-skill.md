@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-autoclicker-mappings-skill
 description: "[AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] AutoClicker 随机化 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
 metadata:

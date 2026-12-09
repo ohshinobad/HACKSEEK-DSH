@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-chip-debug-skill
 description: "[HART] 打印机/NAS 设备 × HART × 芯片级调试接口｜# [HART] 打印机/NAS 设备 × HART × 芯片级调试接口"
 metadata:

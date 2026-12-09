@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-netblock-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 网段聚焦｜# [GOOGLE] SQL 转储直读 —— Google × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-ground-spoof-bypass
 description: "Ground 状态：降低异常特征而不是硬绕，含判定模型、对照实验与误报控制。"
 metadata:

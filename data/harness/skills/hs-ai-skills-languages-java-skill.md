@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-java-skill
 description: "Java编程技能｜当进行Java开发、性能优化、并发编程或设计模式应用时，分析代码质量和最佳实践。"
 metadata:

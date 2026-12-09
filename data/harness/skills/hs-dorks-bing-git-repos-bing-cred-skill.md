@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-cred-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 凭据联动｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 凭据联动"
 metadata:

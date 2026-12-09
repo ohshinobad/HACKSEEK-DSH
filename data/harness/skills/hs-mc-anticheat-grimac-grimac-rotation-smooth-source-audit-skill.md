@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-source-audit-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × 反作弊源码审计｜# [GRIMAC] 平滑转向 × GrimAC × 反作弊源码审计"
 metadata:

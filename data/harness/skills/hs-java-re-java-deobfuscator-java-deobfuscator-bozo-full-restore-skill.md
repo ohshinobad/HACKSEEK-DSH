@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-bozo-full-restore-skill
 description: "[JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 完整源码工程重建 处理 BOZO 混淆 —— Java Agent Hook"
 metadata:

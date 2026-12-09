@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-filetype-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 文件类型组合｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 文件类型组合"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-fastblock-pcap-skill
 description: "[HAWK] 快速挖/放 × Hawk × 抓包分析｜# [HAWK] 快速挖/放 × Hawk × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-poison-skill
 description: "[BYTECODE-VIEWER] 反编译器毒化处理 处理 BOZO 混淆 —— 密钥/算法定位｜# [BYTECODE-VIEWER] 反编译器毒化处理 处理 BOZO 混淆 —— 密钥/算法定位"
 metadata:

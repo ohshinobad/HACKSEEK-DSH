@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-fw-extract-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 固件提取｜# [MQTT] 智能门锁 设备 × MQTT × 固件提取"
 metadata:

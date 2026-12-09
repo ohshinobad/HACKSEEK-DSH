@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-printer-nas-default-cred-skill
 description: "[MQTT] 打印机/NAS 设备 × MQTT × 默认凭据｜# [MQTT] 打印机/NAS 设备 × MQTT × 默认凭据"
 metadata:

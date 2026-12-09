@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-object-oriented-programming-reference
 description: "面向对象编程 - 参考实现｜# 面向对象编程 - 参考实现"
 metadata:

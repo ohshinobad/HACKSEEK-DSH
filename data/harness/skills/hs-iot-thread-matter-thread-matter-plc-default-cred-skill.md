@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-default-cred-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 默认凭据｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 默认凭据"
 metadata:

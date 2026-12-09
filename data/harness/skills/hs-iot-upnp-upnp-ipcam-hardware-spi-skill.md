@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-ipcam-hardware-spi-skill
 description: "[UPNP] 网络摄像头 设备 × UPnP/SSDP × SPI/I2C 总线嗅探｜# [UPNP] 网络摄像头 设备 × UPnP/SSDP × SPI/I2C 总线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-speed-mod-dev-skill
 description: "[VANILLA] 速度控制 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 速度控制 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

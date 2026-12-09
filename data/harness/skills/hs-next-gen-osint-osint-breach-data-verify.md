@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-breach-data-verify
 description: "OSINT：泄露数据库面（验证）｜OSINT：泄露数据库面（验证）｜开源情报·验证阶段｜泄露数据库面 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-ble-attack-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

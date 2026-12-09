@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-bruteforce-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × 服务爆破｜# [BACNET] 智能电视/盒子 设备 × BACnet × 服务爆破"
 metadata:

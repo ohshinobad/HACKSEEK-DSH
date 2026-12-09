@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-reverse-engineering-api-references-har-analysi
 description: "HAR File Analysis Reference｜# HAR File Analysis Reference"
 metadata:

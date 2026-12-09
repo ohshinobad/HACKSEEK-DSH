@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-api-documentation-forms
 description: "API文档生成器参数配置表单｜# API文档生成器参数配置表单"
 metadata:

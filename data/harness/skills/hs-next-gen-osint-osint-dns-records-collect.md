@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-dns-records-collect
 description: "OSINT：DNS 记录全景（收集）｜OSINT：DNS 记录全景（收集）｜开源情报·收集阶段｜DNS 记录全景 — 收集"
 metadata:

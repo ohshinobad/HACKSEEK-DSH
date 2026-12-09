@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-vuln-app-shodan-port-skill
 description: "[SHODAN] 已知漏洞版本应用（对版本号打） —— Shodan × 端口组合｜# [SHODAN] 已知漏洞版本应用（对版本号打） —— Shodan × 端口组合"
 metadata:

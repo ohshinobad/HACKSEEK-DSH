@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-humanization-client-inject-skill
 description: "[VANILLA] 全面拟人化 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 全面拟人化 × Vanilla 服务端 × 客户端注入"
 metadata:

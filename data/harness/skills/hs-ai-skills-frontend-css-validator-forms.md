@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-css-validator-forms
 description: "CSS验证器配置表单｜# CSS验证器配置表单"
 metadata:

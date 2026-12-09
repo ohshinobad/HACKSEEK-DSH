@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-country-skill
 description: "[BING] 网络设备管理面 —— Bing × 限定国家/地区｜# [BING] 网络设备管理面 —— Bing × 限定国家/地区"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-ipcam-wireless-sniff-alt1-skill
 description: "[ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 无线嗅探｜# [ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 无线嗅探"
 metadata:

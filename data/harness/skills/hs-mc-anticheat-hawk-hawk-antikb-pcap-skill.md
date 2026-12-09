@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-antikb-pcap-skill
 description: "[HAWK] 击退规避 × Hawk × 抓包分析｜# [HAWK] 击退规避 × Hawk × 抓包分析"
 metadata:

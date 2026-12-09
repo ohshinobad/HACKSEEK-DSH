@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-drone-web-panel-skill
 description: "[LORAWAN] 无人机 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 无人机 设备 × LoRaWAN × Web 面板渗透"
 metadata:

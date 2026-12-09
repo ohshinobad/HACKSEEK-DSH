@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-drone-bruteforce-skill
 description: "[MQTT] 无人机 设备 × MQTT × 服务爆破｜# [MQTT] 无人机 设备 × MQTT × 服务爆破"
 metadata:

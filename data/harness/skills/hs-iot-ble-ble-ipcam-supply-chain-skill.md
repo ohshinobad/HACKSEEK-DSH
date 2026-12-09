@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-ipcam-supply-chain-skill
 description: "[BLE] 网络摄像头 设备 × BLE 蓝牙 × 供应链固件后门｜# [BLE] 网络摄像头 设备 × BLE 蓝牙 × 供应链固件后门"
 metadata:

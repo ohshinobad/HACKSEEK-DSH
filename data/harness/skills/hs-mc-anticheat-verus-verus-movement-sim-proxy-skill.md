@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-proxy-skill
 description: "[VERUS] 移动模拟 × Verus × Velocity/BungeeCord｜# [VERUS] 移动模拟 × Verus × Velocity/BungeeCord"
 metadata:

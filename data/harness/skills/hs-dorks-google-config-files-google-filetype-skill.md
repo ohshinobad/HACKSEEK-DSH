@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-filetype-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 文件类型组合｜# [GOOGLE] 配置文件暴露 —— Google × 文件类型组合"
 metadata:

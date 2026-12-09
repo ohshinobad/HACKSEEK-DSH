@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-speed-mod-dev-skill
 description: "[VULCAN] 速度控制 × Vulcan × Fabric/Forge Mod 开发｜# [VULCAN] 速度控制 × Vulcan × Fabric/Forge Mod 开发"
 metadata:

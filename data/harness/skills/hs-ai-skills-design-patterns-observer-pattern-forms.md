@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-observer-pattern-forms
 description: "观察者模式应用规划表单｜# 观察者模式应用规划表单"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-privesc-linux-sgid-dirs-check
 description: "Linux 提权：SGID 与可写组目录（检测）｜Linux 提权：SGID 与可写组目录（检测）｜特权提升·检测阶段｜SGID 与可写组目录 — 检测面"
 metadata:

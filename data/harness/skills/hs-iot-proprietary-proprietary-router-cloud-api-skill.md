@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-cloud-api-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 云端 API 滥用｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 云端 API 滥用"
 metadata:

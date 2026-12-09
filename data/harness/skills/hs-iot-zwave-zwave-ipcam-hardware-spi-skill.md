@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-hardware-spi-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

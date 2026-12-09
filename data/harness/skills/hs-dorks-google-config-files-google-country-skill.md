@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-config-files-google-country-skill
 description: "[GOOGLE] 配置文件暴露 —— Google × 限定国家/地区｜# [GOOGLE] 配置文件暴露 —— Google × 限定国家/地区"
 metadata:

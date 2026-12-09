@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-fastblock-proxy-skill
 description: "[VULCAN] 快速挖/放 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 快速挖/放 × Vulcan × Velocity/BungeeCord"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-chip-debug-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 芯片级调试接口｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 芯片级调试接口"
 metadata:

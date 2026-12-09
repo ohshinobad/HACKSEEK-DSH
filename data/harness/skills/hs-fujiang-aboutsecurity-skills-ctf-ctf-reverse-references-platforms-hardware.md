@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-reverse-references-platforms-hardware
 description: "CTF Reverse - Hardware and Advanced Architecture Reversing｜# CTF Reverse - Hardware and Advanced Architecture Reversing"
 metadata:

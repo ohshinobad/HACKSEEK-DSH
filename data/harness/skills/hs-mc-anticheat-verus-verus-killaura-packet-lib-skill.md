@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-killaura-packet-lib-skill
 description: "[VERUS] KillAura 角度模拟 × Verus × ProtocolLib/PacketEvents｜# [VERUS] KillAura 角度模拟 × Verus × ProtocolLib/PacketEvents"
 metadata:

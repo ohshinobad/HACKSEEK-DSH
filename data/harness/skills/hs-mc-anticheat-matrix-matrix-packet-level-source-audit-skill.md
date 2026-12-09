@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-packet-level-source-audit-skill
 description: "[MATRIX] 数据包级操作 × Matrix × 反作弊源码审计｜# [MATRIX] 数据包级操作 × Matrix × 反作弊源码审计"
 metadata:

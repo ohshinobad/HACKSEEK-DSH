@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-lateral-movement-references-credential-extraction
 description: "凭据提取技术详解｜# 凭据提取技术详解"
 metadata:

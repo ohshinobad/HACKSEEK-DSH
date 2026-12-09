@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-port-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 端口组合｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 端口组合"
 metadata:

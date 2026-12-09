@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-source-audit-skill
 description: "[VULCAN] 平滑转向 × Vulcan × 反作弊源码审计｜# [VULCAN] 平滑转向 × Vulcan × 反作弊源码审计"
 metadata:

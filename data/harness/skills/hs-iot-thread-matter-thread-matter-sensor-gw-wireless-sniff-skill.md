@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-wireless-sniff-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 无线嗅探｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 无线嗅探"
 metadata:

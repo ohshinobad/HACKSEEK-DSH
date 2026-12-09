@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-pwn-fmt-string-variant
 description: "CTF·二进制：格式化字符串（变体）｜CTF·二进制：格式化字符串（变体）｜CTF实战·变体阶段｜格式化字符串 — 变体与进阶"
 metadata:

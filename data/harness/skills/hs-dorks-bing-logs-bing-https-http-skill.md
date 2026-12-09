@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-https-http-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 协议变体｜# [BING] 日志泄露（含敏感行） —— Bing × 协议变体"
 metadata:

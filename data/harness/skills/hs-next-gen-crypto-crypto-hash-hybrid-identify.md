@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-hash-hybrid-identify
 description: "密码学：混合哈希注入面（识别）｜密码学：混合哈希注入面（识别）｜密码学攻击·识别阶段｜混合哈希注入面 — 识别"
 metadata:

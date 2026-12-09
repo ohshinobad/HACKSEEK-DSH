@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-oauth-abuse-detect-hunt
 description: "蓝队狩猎：OAuth 滥用检测（狩猎）｜蓝队狩猎：OAuth 滥用检测（狩猎）｜蓝队检测·威胁狩猎阶段｜OAuth 滥用检测 — 威胁狩猎"
 metadata:

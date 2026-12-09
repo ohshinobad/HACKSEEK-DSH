@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-plc-supply-chain-skill
 description: "[MQTT] 工控 PLC/SCADA 设备 × MQTT × 供应链固件后门｜# [MQTT] 工控 PLC/SCADA 设备 × MQTT × 供应链固件后门"
 metadata:

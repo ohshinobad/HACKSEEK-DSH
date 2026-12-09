@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-ipcam-supply-chain-skill
 description: "[HART] 网络摄像头 设备 × HART × 供应链固件后门｜# [HART] 网络摄像头 设备 × HART × 供应链固件后门"
 metadata:

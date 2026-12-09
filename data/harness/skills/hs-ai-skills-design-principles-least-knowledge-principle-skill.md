@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-least-knowledge-principle-skill
 description: "最少知识原则 (Law of Demeter / Least Knowledge Principle)｜一个对象应该对其他对象有尽可能少的了解，只与直接朋友通信，不与陌生人说话。又称迪米特法则。"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-subdomain-skill
 description: "[BING] IoT 设备接口 —— Bing × 子域变体｜# [BING] IoT 设备接口 —— Bing × 子域变体"
 metadata:

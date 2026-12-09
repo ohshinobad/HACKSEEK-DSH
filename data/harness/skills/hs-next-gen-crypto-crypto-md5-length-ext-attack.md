@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-md5-length-ext-attack
 description: "密码学：MD5/SHA1 长度扩展（攻击）｜密码学：MD5/SHA1 长度扩展（攻击）｜密码学攻击·攻击阶段｜MD5/SHA1 长度扩展 — 攻击"
 metadata:

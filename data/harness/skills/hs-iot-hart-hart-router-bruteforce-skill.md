@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-router-bruteforce-skill
 description: "[HART] 路由器 设备 × HART × 服务爆破｜# [HART] 路由器 设备 × HART × 服务爆破"
 metadata:

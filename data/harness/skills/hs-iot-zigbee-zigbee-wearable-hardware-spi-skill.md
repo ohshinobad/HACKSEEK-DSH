@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-wearable-hardware-spi-skill
 description: "[ZIGBEE] 可穿戴设备 设备 × Zigbee × SPI/I2C 总线嗅探｜# [ZIGBEE] 可穿戴设备 设备 × Zigbee × SPI/I2C 总线嗅探"
 metadata:

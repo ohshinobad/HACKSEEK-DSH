@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-finance-shodan-netblock-skill
 description: "[SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 网段聚焦｜# [SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-amcache-harden
 description: "沙箱与取证：Amcache 与 Shimcache（加固）｜沙箱与取证：Amcache 与 Shimcache（加固）｜沙箱与取证·加固/归档阶段｜Amcache 与 Shimcache — 加固或归档"
 metadata:

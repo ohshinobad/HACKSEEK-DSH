@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-tv-bruteforce-skill
 description: "[LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 智能电视/盒子 设备 × LoRaWAN × 服务爆破"
 metadata:

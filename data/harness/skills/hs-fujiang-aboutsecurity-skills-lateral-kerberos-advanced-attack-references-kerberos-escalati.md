@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-kerberos-advanced-attack-references-kerberos-escalati
 description: "Kerberos 高级提权技术完整命令参考｜# Kerberos 高级提权技术完整命令参考"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-class-dump-attack
 description: "iOS：OC 类与接口导出（利用）｜iOS：OC 类与接口导出（利用）｜移动安全·攻击阶段｜OC 类与接口导出 — 利用阶段实操手册"
 metadata:

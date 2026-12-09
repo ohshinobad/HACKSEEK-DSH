@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-wearable-web-panel-skill
 description: "[LORAWAN] 可穿戴设备 设备 × LoRaWAN × Web 面板渗透｜# [LORAWAN] 可穿戴设备 设备 × LoRaWAN × Web 面板渗透"
 metadata:

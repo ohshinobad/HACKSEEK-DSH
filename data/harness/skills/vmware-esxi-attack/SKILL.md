@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: vmware-esxi-attack
 description: "VMware vSphere 虚拟化平台攻击方法论。当目标环境发现 443（vCenter/ESXi）、902（ESXi host agent）、5988/5989（CIM/SLP）、vSphere Web Client、ESXi 主机或 vCenter SSO 登录页时使用。覆盖版本指纹、已知 CVE（vCenter RCE、ESXi OpenSLP/AD 认证绕过）、SSO 与默认凭据、拿 vCenter 后的全域接管、虚拟机磁盘与快照取证、ESXi 命令行逃逸面"
 metadata:

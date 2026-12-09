@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-movement-sim-proxy-skill
 description: "[MATRIX] 移动模拟 × Matrix × Velocity/BungeeCord｜# [MATRIX] 移动模拟 × Matrix × Velocity/BungeeCord"
 metadata:

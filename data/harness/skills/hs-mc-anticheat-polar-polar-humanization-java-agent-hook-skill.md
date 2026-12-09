@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-humanization-java-agent-hook-skill
 description: "[POLAR] 全面拟人化 × Polar × Java Agent Hook｜# [POLAR] 全面拟人化 × Polar × Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-performance-optimization-reference
 description: "前端性能优化技术参考｜# 前端性能优化技术参考"
 metadata:

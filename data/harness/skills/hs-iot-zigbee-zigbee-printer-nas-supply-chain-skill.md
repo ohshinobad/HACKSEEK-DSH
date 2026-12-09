@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-supply-chain-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 供应链固件后门｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-devops-log-aggregation-forms
 description: "日志聚合参数配置表单｜# 日志聚合参数配置表单"
 metadata:

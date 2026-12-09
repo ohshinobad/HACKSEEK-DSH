@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-cache-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 缓存视角｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 缓存视角"
 metadata:

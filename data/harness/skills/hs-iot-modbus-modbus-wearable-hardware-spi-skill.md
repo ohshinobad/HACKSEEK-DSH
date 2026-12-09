@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-hardware-spi-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × SPI/I2C 总线嗅探｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × SPI/I2C 总线嗅探"
 metadata:

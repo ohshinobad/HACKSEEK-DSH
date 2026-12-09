@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-proto-reverse-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 协议逆向"
 metadata:

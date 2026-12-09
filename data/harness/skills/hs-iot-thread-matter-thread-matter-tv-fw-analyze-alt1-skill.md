@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-tv-fw-analyze-alt1-skill
 description: "[THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 智能电视/盒子 设备 × Thread/Matter × 固件分析"
 metadata:

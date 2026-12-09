@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-backend-async-tasks-reference
 description: "异步任务参考文档｜# 异步任务参考文档"
 metadata:

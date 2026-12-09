@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-proto-reverse-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × 协议逆向｜# [BLE] 无人机 设备 × BLE 蓝牙 × 协议逆向"
 metadata:

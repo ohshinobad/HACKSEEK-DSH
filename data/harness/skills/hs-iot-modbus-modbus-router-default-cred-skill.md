@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-router-default-cred-skill
 description: "[MODBUS] 路由器 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 路由器 设备 × Modbus TCP × 默认凭据"
 metadata:

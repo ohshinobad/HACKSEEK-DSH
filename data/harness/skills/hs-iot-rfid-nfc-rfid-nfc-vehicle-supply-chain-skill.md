@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-supply-chain-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 供应链固件后门｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 供应链固件后门"
 metadata:

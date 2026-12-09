@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-k8s-container-escape-references-cluster-attacks
 description: "K8s 集群层面攻击｜# K8s 集群层面攻击"
 metadata:

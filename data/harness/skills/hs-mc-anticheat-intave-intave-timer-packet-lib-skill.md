@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-timer-packet-lib-skill
 description: "[INTAVE] 定时器/Tick 加速 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 定时器/Tick 加速 × Intave × ProtocolLib/PacketEvents"
 metadata:

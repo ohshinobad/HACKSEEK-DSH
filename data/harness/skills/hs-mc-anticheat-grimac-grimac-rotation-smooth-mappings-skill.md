@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-rotation-smooth-mappings-skill
 description: "[GRIMAC] 平滑转向 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 平滑转向 × GrimAC × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-keystore-extract-attack
 description: "Android：密钥与令牌提取（利用）｜Android：密钥与令牌提取（利用）｜移动安全·攻击阶段｜密钥与令牌提取 — 利用阶段实操手册"
 metadata:

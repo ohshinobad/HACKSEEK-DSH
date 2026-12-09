@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-country-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 限定国家/地区｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 限定国家/地区"
 metadata:

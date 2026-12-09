@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-smartlock-bruteforce-skill
 description: "[ZWAVE] 智能门锁 设备 × Z-Wave × 服务爆破｜# [ZWAVE] 智能门锁 设备 × Z-Wave × 服务爆破"
 metadata:

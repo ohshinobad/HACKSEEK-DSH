@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-privilege-escalation-web-references-web-prives
 description: "Web 权限提升详细技术｜# Web 权限提升详细技术"
 metadata:

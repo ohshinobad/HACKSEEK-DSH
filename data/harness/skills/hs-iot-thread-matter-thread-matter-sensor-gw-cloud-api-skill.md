@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-sensor-gw-cloud-api-skill
 description: "[THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 云端 API 滥用｜# [THREAD-MATTER] 传感器网关 设备 × Thread/Matter × 云端 API 滥用"
 metadata:

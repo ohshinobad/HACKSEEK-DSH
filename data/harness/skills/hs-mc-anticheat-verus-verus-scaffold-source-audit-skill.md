@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-scaffold-source-audit-skill
 description: "[VERUS] 自动搭路 × Verus × 反作弊源码审计｜# [VERUS] 自动搭路 × Verus × 反作弊源码审计"
 metadata:

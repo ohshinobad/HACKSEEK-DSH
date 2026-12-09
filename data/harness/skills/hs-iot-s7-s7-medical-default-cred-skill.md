@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-medical-default-cred-skill
 description: "[S7] 医疗设备 设备 × Siemens S7 × 默认凭据｜# [S7] 医疗设备 设备 × Siemens S7 × 默认凭据"
 metadata:

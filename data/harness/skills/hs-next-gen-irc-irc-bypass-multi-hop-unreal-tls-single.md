@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-multi-hop-unreal-tls-single
 description: "IRC 传输绕过：多跳中继 · UnrealIRCd 6 / TLS / 单机｜IRC 传输绕过：多跳中继 · UnrealIRCd 6 / TLS / 单机｜IRC攻防·绕过阶段｜多跳中继 —— UnrealIRCd 6 / TLS / 单机实测"
 metadata:

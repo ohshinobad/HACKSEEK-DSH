@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-phase-proxy-skill
 description: "[CUSTOM] 穿墙/幽灵 × 自研反作弊 × Velocity/BungeeCord｜# [CUSTOM] 穿墙/幽灵 × 自研反作弊 × Velocity/BungeeCord"
 metadata:

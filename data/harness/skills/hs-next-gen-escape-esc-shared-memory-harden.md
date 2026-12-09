@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-shared-memory-harden
 description: "沙箱与取证：共享内存滥用（加固）｜沙箱与取证：共享内存滥用（加固）｜沙箱与取证·加固/归档阶段｜共享内存滥用 — 加固或归档"
 metadata:

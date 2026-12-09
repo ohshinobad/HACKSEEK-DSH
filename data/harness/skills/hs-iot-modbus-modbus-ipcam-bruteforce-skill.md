@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-ipcam-bruteforce-skill
 description: "[MODBUS] 网络摄像头 设备 × Modbus TCP × 服务爆破｜# [MODBUS] 网络摄像头 设备 × Modbus TCP × 服务爆破"
 metadata:

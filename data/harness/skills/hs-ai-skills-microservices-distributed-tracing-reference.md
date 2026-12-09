@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-distributed-tracing-reference
 description: "分布式链路追踪参考文档｜# 分布式链路追踪参考文档"
 metadata:

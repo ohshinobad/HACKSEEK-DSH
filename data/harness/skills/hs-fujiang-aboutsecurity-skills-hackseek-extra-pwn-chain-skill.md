@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-pwn-chain-skill
 description: "从漏洞点到 Working Exploit (Pwn Chain)｜|"
 metadata:

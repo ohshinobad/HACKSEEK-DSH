@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-filetype-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 文件类型组合｜# [SHODAN] 管理后台入口 —— Shodan × 文件类型组合"
 metadata:

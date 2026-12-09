@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-hub-fw-extract-skill
 description: "[DNP3] 智能家居中枢 设备 × DNP3 × 固件提取｜# [DNP3] 智能家居中枢 设备 × DNP3 × 固件提取"
 metadata:

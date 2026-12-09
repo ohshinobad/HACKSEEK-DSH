@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-single-responsibility-principle-forms
 description: "单一职责原则 - 诊断与规划表｜# 单一职责原则 - 诊断与规划表"
 metadata:

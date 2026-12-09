@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-antikb-mappings-skill
 description: "[HAWK] 击退规避 × Hawk × MCP/Yarn 映射｜# [HAWK] 击退规避 × Hawk × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-domain-driven-design-aggregate-forms
 description: "聚合 - 诊断与规划表｜# 聚合 - 诊断与规划表"
 metadata:

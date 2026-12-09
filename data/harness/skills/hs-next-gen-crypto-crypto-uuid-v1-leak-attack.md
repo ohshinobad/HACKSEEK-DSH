@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-uuid-v1-leak-attack
 description: "密码学：UUIDv1 信息泄露（攻击）｜密码学：UUIDv1 信息泄露（攻击）｜密码学攻击·攻击阶段｜UUIDv1 信息泄露 — 攻击"
 metadata:

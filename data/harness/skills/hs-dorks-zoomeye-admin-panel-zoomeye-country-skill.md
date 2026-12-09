@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-country-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 限定国家/地区｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 限定国家/地区"
 metadata:

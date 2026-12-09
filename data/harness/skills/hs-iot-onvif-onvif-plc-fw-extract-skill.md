@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-fw-extract-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 固件提取｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 固件提取"
 metadata:

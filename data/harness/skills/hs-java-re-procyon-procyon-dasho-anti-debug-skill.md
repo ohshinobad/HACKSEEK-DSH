@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-dasho-anti-debug-skill
 description: "[PROCYON] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建｜# [PROCYON] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

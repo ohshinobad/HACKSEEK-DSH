@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-java-agent-hook-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × Java Agent Hook｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × Java Agent Hook"
 metadata:

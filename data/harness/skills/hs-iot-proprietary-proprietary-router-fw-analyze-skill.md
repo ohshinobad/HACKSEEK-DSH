@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-fw-analyze-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 固件分析｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 固件分析"
 metadata:

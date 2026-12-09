@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-02-vuln-discovery-skill
 description: "漏洞发现与扫描｜# 漏洞发现与扫描"
 metadata:

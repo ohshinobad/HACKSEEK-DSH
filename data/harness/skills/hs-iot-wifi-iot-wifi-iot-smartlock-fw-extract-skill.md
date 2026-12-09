@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-smartlock-fw-extract-skill
 description: "[WIFI-IOT] 智能门锁 设备 × Wi-Fi (IoT 专属) × 固件提取｜# [WIFI-IOT] 智能门锁 设备 × Wi-Fi (IoT 专属) × 固件提取"
 metadata:

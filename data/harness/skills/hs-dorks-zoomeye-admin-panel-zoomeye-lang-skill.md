@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-lang-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 语言本地化｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 语言本地化"
 metadata:

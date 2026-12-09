@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-humanization-mod-dev-skill
 description: "[VANILLA] 全面拟人化 × Vanilla 服务端 × Fabric/Forge Mod 开发｜# [VANILLA] 全面拟人化 × Vanilla 服务端 × Fabric/Forge Mod 开发"
 metadata:

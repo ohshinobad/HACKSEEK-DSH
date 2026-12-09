@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 开发环境｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 开发环境"
 metadata:

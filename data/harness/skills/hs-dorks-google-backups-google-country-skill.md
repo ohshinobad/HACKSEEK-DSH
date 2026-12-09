@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-backups-google-country-skill
 description: "[GOOGLE] 备份文件（整站/数据库） —— Google × 限定国家/地区｜# [GOOGLE] 备份文件（整站/数据库） —— Google × 限定国家/地区"
 metadata:

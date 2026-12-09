@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-l2-switching-recon
 description: "无线：二层交换攻击（侦察）｜无线：二层交换攻击（侦察）｜无线与网络·侦察阶段｜二层交换攻击 — 侦察手册"
 metadata:

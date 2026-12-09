@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-javascript-analyzer-forms
 description: "JavaScript Analyzer 配置表单｜# JavaScript Analyzer 配置表单"
 metadata:

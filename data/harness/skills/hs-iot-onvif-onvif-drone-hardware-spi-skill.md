@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-drone-hardware-spi-skill
 description: "[ONVIF] 无人机 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探｜# [ONVIF] 无人机 设备 × ONVIF (摄像头) × SPI/I2C 总线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-timer-packet-lib-skill
 description: "[POLAR] 定时器/Tick 加速 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 定时器/Tick 加速 × Polar × ProtocolLib/PacketEvents"
 metadata:

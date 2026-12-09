@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-microservices-service-discovery-skill
 description: "服务治理与发现技能｜当实现服务发现时，分析注册机制，优化负载均衡，解决服务治理问题。验证服务架构，设计动态发现，和最佳实践。"
 metadata:

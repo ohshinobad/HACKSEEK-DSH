@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-proto-reverse-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 协议逆向｜# [MQTT] 车联网 TBox 设备 × MQTT × 协议逆向"
 metadata:

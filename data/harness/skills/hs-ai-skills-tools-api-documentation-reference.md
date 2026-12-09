@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-api-documentation-reference
 description: "API文档生成器参考文档｜# API文档生成器参考文档"
 metadata:

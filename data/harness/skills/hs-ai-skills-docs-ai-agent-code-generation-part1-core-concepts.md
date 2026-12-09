@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-ai-agent-code-generation-part1-core-concepts
 description: "AI Agent编程技巧大全｜第一篇：核心概念与方案设计｜# AI Agent编程技巧大全｜第一篇：核心概念与方案设计"
 metadata:

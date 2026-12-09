@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-country-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 限定国家/地区｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 限定国家/地区"
 metadata:

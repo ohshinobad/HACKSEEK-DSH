@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-timer-mappings-skill
 description: "[WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 定时器/Tick 加速 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-rotation-smooth-java-agent-hook-skill
 description: "[HAWK] 平滑转向 × Hawk × Java Agent Hook｜# [HAWK] 平滑转向 × Hawk × Java Agent Hook"
 metadata:

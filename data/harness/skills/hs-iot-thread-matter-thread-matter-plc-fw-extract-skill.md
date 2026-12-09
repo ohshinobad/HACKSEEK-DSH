@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-plc-fw-extract-skill
 description: "[THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 固件提取｜# [THREAD-MATTER] 工控 PLC/SCADA 设备 × Thread/Matter × 固件提取"
 metadata:

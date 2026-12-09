@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-movement-sim-client-inject-skill
 description: "[INTAVE] 移动模拟 × Intave × 客户端注入｜# [INTAVE] 移动模拟 × Intave × 客户端注入"
 metadata:

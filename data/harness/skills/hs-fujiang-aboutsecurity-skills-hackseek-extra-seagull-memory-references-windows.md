@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-memory-references-windows
 description: "Windows Memory Workflow｜# Windows Memory Workflow"
 metadata:

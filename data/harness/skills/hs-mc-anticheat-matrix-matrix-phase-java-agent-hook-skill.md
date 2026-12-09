@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-phase-java-agent-hook-skill
 description: "[MATRIX] 穿墙/幽灵 × Matrix × Java Agent Hook｜# [MATRIX] 穿墙/幽灵 × Matrix × Java Agent Hook"
 metadata:

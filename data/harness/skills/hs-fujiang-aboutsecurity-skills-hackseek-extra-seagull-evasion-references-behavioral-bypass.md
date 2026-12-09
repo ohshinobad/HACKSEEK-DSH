@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-evasion-references-behavioral-bypass
 description: "Syscall, Unhooking, and Behavioral Bypass｜# Syscall, Unhooking, and Behavioral Bypass"
 metadata:

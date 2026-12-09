@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-env-files-bing-screenshot-skill
 description: "[BING] .env 配置泄露（数据库/密钥） —— Bing × 截图筛选｜# [BING] .env 配置泄露（数据库/密钥） —— Bing × 截图筛选"
 metadata:

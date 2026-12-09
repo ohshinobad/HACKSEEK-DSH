@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-autoclicker-java-agent-hook-skill
 description: "[GRIMAC] AutoClicker 随机化 × GrimAC × Java Agent Hook｜# [GRIMAC] AutoClicker 随机化 × GrimAC × Java Agent Hook"
 metadata:

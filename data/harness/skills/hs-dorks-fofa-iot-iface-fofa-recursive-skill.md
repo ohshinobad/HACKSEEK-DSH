@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-recursive-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 递归展开｜# [FOFA] IoT 设备接口 —— FOFA × 递归展开"
 metadata:

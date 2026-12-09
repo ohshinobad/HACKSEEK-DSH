@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-exclude-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 排除噪声｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 排除噪声"
 metadata:

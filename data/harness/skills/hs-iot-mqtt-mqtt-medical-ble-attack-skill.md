@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-ble-attack-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 蓝牙攻击｜# [MQTT] 医疗设备 设备 × MQTT × 蓝牙攻击"
 metadata:

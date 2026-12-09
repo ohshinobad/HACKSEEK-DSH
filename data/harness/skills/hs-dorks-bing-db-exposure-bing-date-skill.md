@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-db-exposure-bing-date-skill
 description: "[BING] 数据库管理面/转储 —— Bing × 时间窗口｜# [BING] 数据库管理面/转储 —— Bing × 时间窗口"
 metadata:

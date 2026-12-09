@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-plain-poison-skill
 description: "[PROCYON] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原｜# [PROCYON] 反编译器毒化处理 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

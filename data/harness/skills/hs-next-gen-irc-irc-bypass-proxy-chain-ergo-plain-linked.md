@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-proxy-chain-ergo-plain-linked
 description: "IRC 传输绕过：代理链 · Ergo (soju) / 明文 / 多服务器链路｜IRC 传输绕过：代理链 · Ergo (soju) / 明文 / 多服务器链路｜IRC攻防·绕过阶段｜代理链 —— Ergo (soju) / 明文 / 多服务器链路实测"
 metadata:

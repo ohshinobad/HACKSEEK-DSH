@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-vehicle-proto-reverse-skill
 description: "[THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 协议逆向｜# [THREAD-MATTER] 车联网 TBox 设备 × Thread/Matter × 协议逆向"
 metadata:

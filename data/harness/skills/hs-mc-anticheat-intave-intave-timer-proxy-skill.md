@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-timer-proxy-skill
 description: "[INTAVE] 定时器/Tick 加速 × Intave × Velocity/BungeeCord｜# [INTAVE] 定时器/Tick 加速 × Intave × Velocity/BungeeCord"
 metadata:

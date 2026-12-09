@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-backups-fofa-icon-skill
 description: "[FOFA] 备份文件（整站/数据库） —— FOFA × 图标指纹｜# [FOFA] 备份文件（整站/数据库） —— FOFA × 图标指纹"
 metadata:

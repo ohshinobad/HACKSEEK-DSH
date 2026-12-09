@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-smartlock-default-cred-skill
 description: "[MODBUS] 智能门锁 设备 × Modbus TCP × 默认凭据｜# [MODBUS] 智能门锁 设备 × Modbus TCP × 默认凭据"
 metadata:

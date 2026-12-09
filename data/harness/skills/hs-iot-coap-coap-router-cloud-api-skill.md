@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-router-cloud-api-skill
 description: "[COAP] 路由器 设备 × CoAP × 云端 API 滥用｜# [COAP] 路由器 设备 × CoAP × 云端 API 滥用"
 metadata:

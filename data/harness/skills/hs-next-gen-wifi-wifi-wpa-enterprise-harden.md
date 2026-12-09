@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-wpa-enterprise-harden
 description: "无线：WPA 企业网(EAP)（加固）｜无线：WPA 企业网(EAP)（加固）｜无线与网络·加固阶段｜WPA 企业网(EAP) — 加固手册"
 metadata:

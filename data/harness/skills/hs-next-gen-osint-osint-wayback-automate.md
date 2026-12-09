@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-wayback-automate
 description: "OSINT：历史快照挖掘（自动化）｜OSINT：历史快照挖掘（自动化）｜开源情报·自动化阶段｜历史快照挖掘 — 自动化"
 metadata:

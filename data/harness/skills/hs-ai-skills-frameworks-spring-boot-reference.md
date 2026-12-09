@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frameworks-spring-boot-reference
 description: "Spring Boot参考文档｜# Spring Boot参考文档"
 metadata:

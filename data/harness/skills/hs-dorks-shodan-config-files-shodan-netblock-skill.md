@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-netblock-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 网段聚焦｜# [SHODAN] 配置文件暴露 —— Shodan × 网段聚焦"
 metadata:

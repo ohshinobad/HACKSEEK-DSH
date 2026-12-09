@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-recursive-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 递归展开｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 递归展开"
 metadata:

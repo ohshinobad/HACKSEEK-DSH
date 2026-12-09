@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-speed-java-agent-hook-skill
 description: "[POLAR] 速度控制 × Polar × Java Agent Hook｜# [POLAR] 速度控制 × Polar × Java Agent Hook"
 metadata:

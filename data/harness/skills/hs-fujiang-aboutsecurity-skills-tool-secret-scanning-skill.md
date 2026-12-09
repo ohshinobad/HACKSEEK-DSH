@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-secret-scanning-skill
 description: "密钥泄露扫描｜密钥泄露扫描：git 历史/JS bundle/CI 日志/公开桶/镜像层的泄露面枚举、gitleaks 与 trufflehog 用法、正则速查、在线验证与误报过滤。当拿到源码仓库、前端站点或对象存储，需要找可用 AK/SK、Token、连接串时使用此 Skill。"
 metadata:

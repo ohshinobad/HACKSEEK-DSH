@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-dpi-obfs-solanum-tls-single
 description: "IRC 传输绕过：DPI 特征绕过 · Solanum / TLS / 单机｜IRC 传输绕过：DPI 特征绕过 · Solanum / TLS / 单机｜IRC攻防·绕过阶段｜DPI 特征绕过 —— Solanum / TLS / 单机实测"
 metadata:

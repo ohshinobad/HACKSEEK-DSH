@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-vuln-app-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 已知漏洞版本应用（对版本号打） —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 已知漏洞版本应用（对版本号打） —— ZoomEye × 限定站点/域"
 metadata:

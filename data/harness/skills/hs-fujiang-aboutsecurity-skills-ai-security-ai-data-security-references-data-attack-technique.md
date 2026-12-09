@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-ai-data-security-references-data-attack-technique
 description: "AI 数据安全攻击技术详解｜# AI 数据安全攻击技术详解"
 metadata:

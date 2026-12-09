@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-autoclicker-proxy-skill
 description: "[WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × Velocity/BungeeCord"
 metadata:

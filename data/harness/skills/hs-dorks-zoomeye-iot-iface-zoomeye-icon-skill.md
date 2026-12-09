@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-icon-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 图标指纹｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 图标指纹"
 metadata:

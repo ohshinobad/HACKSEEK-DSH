@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-allatori-number-encrypt-skill
 description: "[RECAF] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook｜# [RECAF] 数字常量混淆 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

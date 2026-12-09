@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-drone-web-panel-skill
 description: "[BLE] 无人机 设备 × BLE 蓝牙 × Web 面板渗透｜# [BLE] 无人机 设备 × BLE 蓝牙 × Web 面板渗透"
 metadata:

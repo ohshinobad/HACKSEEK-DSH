@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-frontend-performance-optimization-forms
 description: "前端性能优化表单和检查清单｜# 前端性能优化表单和检查清单"
 metadata:

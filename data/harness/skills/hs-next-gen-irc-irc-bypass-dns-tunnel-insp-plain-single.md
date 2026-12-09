@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-bypass-dns-tunnel-insp-plain-single
 description: "IRC 传输绕过：DNS 隧道承载 IRC · InspIRCd 3 / 明文 / 单机｜IRC 传输绕过：DNS 隧道承载 IRC · InspIRCd 3 / 明文 / 单机｜IRC攻防·绕过阶段｜DNS 隧道承载 IRC —— InspIRCd 3 / 明文 / 单机实测"
 metadata:

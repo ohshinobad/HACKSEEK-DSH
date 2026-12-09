@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-phase-mappings-skill
 description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × MCP/Yarn 映射｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × MCP/Yarn 映射"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-ghidra-ghidra-stringer-packer-skill
 description: "[GHIDRA] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原｜# [GHIDRA] 加壳/自解密 JAR 处理 处理 STRINGER 混淆 —— 网络协议还原"
 metadata:

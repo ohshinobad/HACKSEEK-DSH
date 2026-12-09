@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-sql-dump-bing-filetype-skill
 description: "[BING] SQL 转储直读 —— Bing × 文件类型组合｜# [BING] SQL 转储直读 —— Bing × 文件类型组合"
 metadata:

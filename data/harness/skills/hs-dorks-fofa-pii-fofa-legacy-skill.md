@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-pii-fofa-legacy-skill
 description: "[FOFA] 个人信息表格（合规红线） —— FOFA × 老旧系统｜# [FOFA] 个人信息表格（合规红线） —— FOFA × 老旧系统"
 metadata:

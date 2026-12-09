@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-printer-nas-bruteforce-skill
 description: "[BLE] 打印机/NAS 设备 × BLE 蓝牙 × 服务爆破｜# [BLE] 打印机/NAS 设备 × BLE 蓝牙 × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-packet-level-mappings-skill
 description: "[CUSTOM] 数据包级操作 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 数据包级操作 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

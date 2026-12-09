@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-date-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 时间窗口｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 时间窗口"
 metadata:

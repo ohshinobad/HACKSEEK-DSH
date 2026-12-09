@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-smartlock-wireless-sniff-skill
 description: "[THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 无线嗅探｜# [THREAD-MATTER] 智能门锁 设备 × Thread/Matter × 无线嗅探"
 metadata:

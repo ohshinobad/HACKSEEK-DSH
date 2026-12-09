@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-movement-sim-mod-dev-skill
 description: "[INTAVE] 移动模拟 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] 移动模拟 × Intave × Fabric/Forge Mod 开发"
 metadata:

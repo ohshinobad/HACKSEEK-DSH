@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-ble-attack-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 蓝牙攻击｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 蓝牙攻击"
 metadata:

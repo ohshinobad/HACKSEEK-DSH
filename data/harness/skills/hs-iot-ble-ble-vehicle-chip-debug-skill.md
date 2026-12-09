@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-chip-debug-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 芯片级调试接口｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 芯片级调试接口"
 metadata:

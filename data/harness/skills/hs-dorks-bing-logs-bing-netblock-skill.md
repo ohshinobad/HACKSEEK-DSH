@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-netblock-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 网段聚焦｜# [BING] 日志泄露（含敏感行） —— Bing × 网段聚焦"
 metadata:

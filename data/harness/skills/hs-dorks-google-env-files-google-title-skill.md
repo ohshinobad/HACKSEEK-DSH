@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-title-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 标题聚焦｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 标题聚焦"
 metadata:

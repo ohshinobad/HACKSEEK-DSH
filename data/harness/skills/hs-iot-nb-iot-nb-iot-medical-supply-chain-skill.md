@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-medical-supply-chain-skill
 description: "[NB-IOT] 医疗设备 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 医疗设备 设备 × NB-IoT × 供应链固件后门"
 metadata:

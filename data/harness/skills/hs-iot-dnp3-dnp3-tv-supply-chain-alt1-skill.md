@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-tv-supply-chain-alt1-skill
 description: "[DNP3] 智能电视/盒子 设备 × DNP3 × 供应链固件后门｜# [DNP3] 智能电视/盒子 设备 × DNP3 × 供应链固件后门"
 metadata:

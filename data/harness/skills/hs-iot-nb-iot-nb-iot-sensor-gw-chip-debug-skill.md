@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-sensor-gw-chip-debug-skill
 description: "[NB-IOT] 传感器网关 设备 × NB-IoT × 芯片级调试接口｜# [NB-IOT] 传感器网关 设备 × NB-IoT × 芯片级调试接口"
 metadata:

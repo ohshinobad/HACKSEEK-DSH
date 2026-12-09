@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-dockerfile-analyzer-skill
 description: "Dockerfile分析器技能｜当分析Dockerfile时，检查最佳实践，优化Docker配置，验证安全性。分析Dockerfile以优化和安全。"
 metadata:

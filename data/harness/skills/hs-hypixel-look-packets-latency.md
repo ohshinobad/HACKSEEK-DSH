@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-look-packets-latency
 description: "朝向包：RTT、抖动与补偿窗口，含判定模型、对照实验与误报控制。"
 metadata:

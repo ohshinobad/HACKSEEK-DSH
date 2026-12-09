@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-vehicle-cloud-api-skill
 description: "[ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 云端 API 滥用｜# [ONVIF] 车联网 TBox 设备 × ONVIF (摄像头) × 云端 API 滥用"
 metadata:

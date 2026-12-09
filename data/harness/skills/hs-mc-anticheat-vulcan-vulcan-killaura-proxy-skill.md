@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-killaura-proxy-skill
 description: "[VULCAN] KillAura 角度模拟 × Vulcan × Velocity/BungeeCord｜# [VULCAN] KillAura 角度模拟 × Vulcan × Velocity/BungeeCord"
 metadata:

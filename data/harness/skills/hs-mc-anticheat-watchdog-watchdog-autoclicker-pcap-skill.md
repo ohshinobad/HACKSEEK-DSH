@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-autoclicker-pcap-skill
 description: "[WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × 抓包分析｜# [WATCHDOG] AutoClicker 随机化 × Watchdog (Hypixel) × 抓包分析"
 metadata:

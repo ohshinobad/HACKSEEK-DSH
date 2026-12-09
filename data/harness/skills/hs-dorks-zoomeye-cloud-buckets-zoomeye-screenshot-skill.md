@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 截图筛选｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 截图筛选"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-dependency-inversion-principle-reference
 description: "依赖倒置原则 - 参考实现｜# 依赖倒置原则 - 参考实现"
 metadata:

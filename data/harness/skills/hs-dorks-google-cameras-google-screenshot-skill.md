@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cameras-google-screenshot-skill
 description: "[GOOGLE] 摄像头实时画面 —— Google × 截图筛选｜# [GOOGLE] 摄像头实时画面 —— Google × 截图筛选"
 metadata:

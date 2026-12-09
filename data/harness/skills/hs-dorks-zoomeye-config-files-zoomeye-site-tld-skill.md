@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-site-tld-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 限定站点/域｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 限定站点/域"
 metadata:

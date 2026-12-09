@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-printer-nas-bruteforce-skill
 description: "[ZIGBEE] 打印机/NAS 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 打印机/NAS 设备 × Zigbee × 服务爆破"
 metadata:

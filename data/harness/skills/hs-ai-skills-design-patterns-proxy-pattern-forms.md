@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-proxy-pattern-forms
 description: "Proxy 模式应用规划表单｜# Proxy 模式应用规划表单"
 metadata:

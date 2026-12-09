@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-env-files-google-screenshot-skill
 description: "[GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 截图筛选｜# [GOOGLE] .env 配置泄露（数据库/密钥） —— Google × 截图筛选"
 metadata:

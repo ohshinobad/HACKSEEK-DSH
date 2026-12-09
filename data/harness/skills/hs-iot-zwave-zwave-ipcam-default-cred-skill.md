@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-ipcam-default-cred-skill
 description: "[ZWAVE] 网络摄像头 设备 × Z-Wave × 默认凭据｜# [ZWAVE] 网络摄像头 设备 × Z-Wave × 默认凭据"
 metadata:

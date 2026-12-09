@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-kernel-escape-harden
 description: "沙箱与取证：内核漏洞容器逃逸（加固）｜沙箱与取证：内核漏洞容器逃逸（加固）｜沙箱与取证·加固/归档阶段｜内核漏洞容器逃逸 — 加固或归档"
 metadata:

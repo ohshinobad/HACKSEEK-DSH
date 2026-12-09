@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-exclude-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 排除噪声｜# [BING] 日志泄露（含敏感行） —— Bing × 排除噪声"
 metadata:

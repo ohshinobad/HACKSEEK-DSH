@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-data-engineering-data-pipeline-skill
 description: "数据流水线技能｜# 数据流水线技能"
 metadata:

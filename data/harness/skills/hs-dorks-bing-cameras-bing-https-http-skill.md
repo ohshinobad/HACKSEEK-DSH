@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-https-http-skill
 description: "[BING] 摄像头实时画面 —— Bing × 协议变体｜# [BING] 摄像头实时画面 —— Bing × 协议变体"
 metadata:

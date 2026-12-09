@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-plain-number-encrypt-skill
 description: "[PROCYON] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原｜# [PROCYON] 数字常量混淆 处理 PLAIN 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-sensor-gw-ble-attack-skill
 description: "[UPNP] 传感器网关 设备 × UPnP/SSDP × 蓝牙攻击｜# [UPNP] 传感器网关 设备 × UPnP/SSDP × 蓝牙攻击"
 metadata:

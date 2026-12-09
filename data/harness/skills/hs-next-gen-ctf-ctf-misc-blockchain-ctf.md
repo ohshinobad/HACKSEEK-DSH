@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-misc-blockchain-ctf
 description: "CTF·杂项：区块链题（解法）｜CTF·杂项：区块链题（解法）｜CTF实战·解题阶段｜区块链题 — 标准解法链"
 metadata:

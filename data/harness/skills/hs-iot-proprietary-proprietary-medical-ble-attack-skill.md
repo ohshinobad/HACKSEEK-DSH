@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-medical-ble-attack-skill
 description: "[PROPRIETARY] 医疗设备 设备 × 私有协议 × 蓝牙攻击｜# [PROPRIETARY] 医疗设备 设备 × 私有协议 × 蓝牙攻击"
 metadata:

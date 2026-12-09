@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-country-skill
 description: "[BING] IoT 设备接口 —— Bing × 限定国家/地区｜# [BING] IoT 设备接口 —— Bing × 限定国家/地区"
 metadata:

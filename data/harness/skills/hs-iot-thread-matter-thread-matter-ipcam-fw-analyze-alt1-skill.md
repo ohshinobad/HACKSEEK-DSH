@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-ipcam-fw-analyze-alt1-skill
 description: "[THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 固件分析｜# [THREAD-MATTER] 网络摄像头 设备 × Thread/Matter × 固件分析"
 metadata:

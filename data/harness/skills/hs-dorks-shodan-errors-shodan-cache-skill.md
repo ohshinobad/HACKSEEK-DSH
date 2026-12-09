@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-cache-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 缓存视角｜# [SHODAN] 报错页信息泄露 —— Shodan × 缓存视角"
 metadata:

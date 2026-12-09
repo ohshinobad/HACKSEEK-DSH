@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jd-gui-jd-gui-zkm-poison-skill
 description: "[JD-GUI] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook｜# [JD-GUI] 反编译器毒化处理 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

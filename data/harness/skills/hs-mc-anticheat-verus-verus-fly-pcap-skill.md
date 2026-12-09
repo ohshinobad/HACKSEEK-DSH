@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-fly-pcap-skill
 description: "[VERUS] 飞行/悬浮模拟 × Verus × 抓包分析｜# [VERUS] 飞行/悬浮模拟 × Verus × 抓包分析"
 metadata:

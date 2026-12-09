@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-lateral-ad-delegation-attack-references-constrained-delegatio
 description: "约束委派攻击详解｜# 约束委派攻击详解"
 metadata:

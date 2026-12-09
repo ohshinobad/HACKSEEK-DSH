@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-functional-programming-reference
 description: "函数式编程 - 参考实现｜# 函数式编程 - 参考实现"
 metadata:

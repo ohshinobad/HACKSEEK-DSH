@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-mappings-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × MCP/Yarn 映射｜# [GRIMAC] 自动搭路 × GrimAC × MCP/Yarn 映射"
 metadata:

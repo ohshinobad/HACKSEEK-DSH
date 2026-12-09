@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-argocd-tactics-skill
 description: "ArgoCD 漏洞利用技能｜|"
 metadata:

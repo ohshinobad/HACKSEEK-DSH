@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-timer-pcap-skill
 description: "[VULCAN] 定时器/Tick 加速 × Vulcan × 抓包分析｜# [VULCAN] 定时器/Tick 加速 × Vulcan × 抓包分析"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-consolidated-06-web-security-skill
 description: "Web安全专项｜# Web安全专项"
 metadata:

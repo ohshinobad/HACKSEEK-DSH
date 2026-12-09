@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-json-validator-forms
 description: "JSON验证器配置表单｜# JSON验证器配置表单"
 metadata:

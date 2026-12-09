@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-hub-fw-extract-skill
 description: "[LORAWAN] 智能家居中枢 设备 × LoRaWAN × 固件提取｜# [LORAWAN] 智能家居中枢 设备 × LoRaWAN × 固件提取"
 metadata:

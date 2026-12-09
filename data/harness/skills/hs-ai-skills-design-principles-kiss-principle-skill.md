@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-kiss-principle-skill
 description: "KISS 原则 (Keep It Simple, Stupid)｜Keep It Simple, Stupid - 保持简单，避免不必要的复杂性。简单的设计更易理解、维护和扩展。"
 metadata:

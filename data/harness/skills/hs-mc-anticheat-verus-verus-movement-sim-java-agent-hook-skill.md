@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-movement-sim-java-agent-hook-skill
 description: "[VERUS] 移动模拟 × Verus × Java Agent Hook｜# [VERUS] 移动模拟 × Verus × Java Agent Hook"
 metadata:

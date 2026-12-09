@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-attack-chain-references-attack-playbooks
 description: "攻击链 Playbook 速查｜# 攻击链 Playbook 速查"
 metadata:

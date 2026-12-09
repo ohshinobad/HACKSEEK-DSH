@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-timer-mod-dev-skill
 description: "[MATRIX] 定时器/Tick 加速 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 定时器/Tick 加速 × Matrix × Fabric/Forge Mod 开发"
 metadata:

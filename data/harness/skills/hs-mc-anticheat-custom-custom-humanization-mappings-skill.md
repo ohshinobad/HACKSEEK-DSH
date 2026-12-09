@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-humanization-mappings-skill
 description: "[CUSTOM] 全面拟人化 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 全面拟人化 × 自研反作弊 × MCP/Yarn 映射"
 metadata:

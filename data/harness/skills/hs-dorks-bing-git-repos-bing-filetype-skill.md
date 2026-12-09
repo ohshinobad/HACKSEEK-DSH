@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-filetype-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 文件类型组合｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 文件类型组合"
 metadata:

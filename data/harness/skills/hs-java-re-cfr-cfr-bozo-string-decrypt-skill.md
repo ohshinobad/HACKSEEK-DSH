@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-cfr-cfr-bozo-string-decrypt-skill
 description: "[CFR] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改｜# [CFR] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改"
 metadata:

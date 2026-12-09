@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-net-snmp-recon
 description: "无线：SNMP 服务滥用（侦察）｜无线：SNMP 服务滥用（侦察）｜无线与网络·侦察阶段｜SNMP 服务滥用 — 侦察手册"
 metadata:

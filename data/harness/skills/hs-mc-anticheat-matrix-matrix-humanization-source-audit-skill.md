@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-humanization-source-audit-skill
 description: "[MATRIX] 全面拟人化 × Matrix × 反作弊源码审计｜# [MATRIX] 全面拟人化 × Matrix × 反作弊源码审计"
 metadata:

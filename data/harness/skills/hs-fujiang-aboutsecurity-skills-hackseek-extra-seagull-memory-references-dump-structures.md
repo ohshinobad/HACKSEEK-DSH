@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-memory-references-dump-structures
 description: "Dumps, Structures, and Pointer Chains｜# Dumps, Structures, and Pointer Chains"
 metadata:

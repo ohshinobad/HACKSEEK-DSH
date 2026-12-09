@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-plc-wireless-sniff-skill
 description: "[NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × 无线嗅探｜# [NB-IOT] 工控 PLC/SCADA 设备 × NB-IoT × 无线嗅探"
 metadata:

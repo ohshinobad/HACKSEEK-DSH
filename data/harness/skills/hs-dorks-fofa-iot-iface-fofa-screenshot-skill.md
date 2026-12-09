@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-screenshot-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 截图筛选｜# [FOFA] IoT 设备接口 —— FOFA × 截图筛选"
 metadata:

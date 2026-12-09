@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-ai-ml-references-model-attacks
 description: "CTF AI/ML - Model Attacks｜# CTF AI/ML - Model Attacks"
 metadata:

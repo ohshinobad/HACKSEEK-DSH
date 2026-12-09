@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-medical-default-cred-skill
 description: "[BLE] 医疗设备 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 医疗设备 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

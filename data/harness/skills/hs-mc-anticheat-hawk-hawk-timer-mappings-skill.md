@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-timer-mappings-skill
 description: "[HAWK] 定时器/Tick 加速 × Hawk × MCP/Yarn 映射｜# [HAWK] 定时器/Tick 加速 × Hawk × MCP/Yarn 映射"
 metadata:

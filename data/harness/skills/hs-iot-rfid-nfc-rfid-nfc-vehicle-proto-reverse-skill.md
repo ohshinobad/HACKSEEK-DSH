@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-proto-reverse-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 协议逆向｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 协议逆向"
 metadata:

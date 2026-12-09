@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-fastblock-mappings-skill
 description: "[INTAVE] 快速挖/放 × Intave × MCP/Yarn 映射｜# [INTAVE] 快速挖/放 × Intave × MCP/Yarn 映射"
 metadata:

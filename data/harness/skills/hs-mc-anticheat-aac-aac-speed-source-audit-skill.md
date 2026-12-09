@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-speed-source-audit-skill
 description: "[AAC] 速度控制 × AAC (Advanced Anti-Cheat) × 反作弊源码审计｜# [AAC] 速度控制 × AAC (Advanced Anti-Cheat) × 反作弊源码审计"
 metadata:

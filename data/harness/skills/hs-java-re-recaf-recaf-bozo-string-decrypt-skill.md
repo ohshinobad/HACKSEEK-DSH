@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-bozo-string-decrypt-skill
 description: "[RECAF] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改｜# [RECAF] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改"
 metadata:

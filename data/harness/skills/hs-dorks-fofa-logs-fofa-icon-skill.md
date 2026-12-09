@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-icon-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 图标指纹｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 图标指纹"
 metadata:

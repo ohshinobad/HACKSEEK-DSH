@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-proto-reverse-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 协议逆向｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 协议逆向"
 metadata:

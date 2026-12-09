@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-printer-nas-default-cred-skill
 description: "[S7] 打印机/NAS 设备 × Siemens S7 × 默认凭据｜# [S7] 打印机/NAS 设备 × Siemens S7 × 默认凭据"
 metadata:

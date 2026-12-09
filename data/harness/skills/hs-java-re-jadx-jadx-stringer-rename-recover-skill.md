@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-stringer-rename-recover-skill
 description: "[JADX] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [JADX] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-stringer-control-flow-skill
 description: "[JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [JAVA-DEOBFUSCATOR] 控制流平坦化还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

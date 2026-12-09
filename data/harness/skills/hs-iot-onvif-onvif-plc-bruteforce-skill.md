@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-plc-bruteforce-skill
 description: "[ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 服务爆破｜# [ONVIF] 工控 PLC/SCADA 设备 × ONVIF (摄像头) × 服务爆破"
 metadata:

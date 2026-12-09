@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-misc-references-dns
 description: "CTF Misc - DNS Exploitation Techniques｜# CTF Misc - DNS Exploitation Techniques"
 metadata:

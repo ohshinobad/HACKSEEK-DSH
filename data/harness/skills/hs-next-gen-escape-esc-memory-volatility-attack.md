@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-memory-volatility-attack
 description: "沙箱与取证：Volatility 内存分析（行动）｜沙箱与取证：Volatility 内存分析（行动）｜沙箱与取证·逃逸/取证阶段｜Volatility 内存分析 — 逃逸或取证操作"
 metadata:

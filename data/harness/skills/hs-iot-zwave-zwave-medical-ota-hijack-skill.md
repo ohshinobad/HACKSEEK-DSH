@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-ota-hijack-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 医疗设备 设备 × Z-Wave × OTA 升级劫持"
 metadata:

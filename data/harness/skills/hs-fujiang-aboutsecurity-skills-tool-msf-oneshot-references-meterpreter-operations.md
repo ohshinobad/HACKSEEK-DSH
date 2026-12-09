@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-msf-oneshot-references-meterpreter-operations
 description: "Meterpreter 会话、转发与自动化｜# Meterpreter 会话、转发与自动化"
 metadata:

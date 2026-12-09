@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-fernflower-fernflower-bozo-packer-skill
 description: "[FERNFLOWER] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [FERNFLOWER] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

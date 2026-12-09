@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-vehicle-proto-reverse-skill
 description: "[MODBUS] 车联网 TBox 设备 × Modbus TCP × 协议逆向｜# [MODBUS] 车联网 TBox 设备 × Modbus TCP × 协议逆向"
 metadata:

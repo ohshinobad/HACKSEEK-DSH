@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-admin-panel-shodan-base-skill
 description: "[SHODAN] 管理后台入口 —— Shodan × 基础查询｜# [SHODAN] 管理后台入口 —— Shodan × 基础查询"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-hawk-hawk-speed-mod-dev-skill
 description: "[HAWK] 速度控制 × Hawk × Fabric/Forge Mod 开发｜# [HAWK] 速度控制 × Hawk × Fabric/Forge Mod 开发"
 metadata:

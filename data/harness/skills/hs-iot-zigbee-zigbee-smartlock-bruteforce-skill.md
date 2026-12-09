@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-smartlock-bruteforce-skill
 description: "[ZIGBEE] 智能门锁 设备 × Zigbee × 服务爆破｜# [ZIGBEE] 智能门锁 设备 × Zigbee × 服务爆破"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-vehicle-bruteforce-skill
 description: "[PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 服务爆破｜# [PROPRIETARY] 车联网 TBox 设备 × 私有协议 × 服务爆破"
 metadata:

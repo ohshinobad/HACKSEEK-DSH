@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-ble-attack-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 蓝牙攻击｜# [MODBUS] 无人机 设备 × Modbus TCP × 蓝牙攻击"
 metadata:

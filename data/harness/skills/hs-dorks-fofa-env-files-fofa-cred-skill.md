@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-cred-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 凭据联动｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 凭据联动"
 metadata:

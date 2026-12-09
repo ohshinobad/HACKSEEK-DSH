@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-proto-reverse-skill
 description: "[HART] 打印机/NAS 设备 × HART × 协议逆向｜# [HART] 打印机/NAS 设备 × HART × 协议逆向"
 metadata:

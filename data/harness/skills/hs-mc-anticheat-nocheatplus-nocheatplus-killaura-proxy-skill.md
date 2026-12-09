@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-killaura-proxy-skill
 description: "[NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × Velocity/BungeeCord｜# [NOCHEATPLUS] KillAura 角度模拟 × NoCheatPlus (NCP) × Velocity/BungeeCord"
 metadata:

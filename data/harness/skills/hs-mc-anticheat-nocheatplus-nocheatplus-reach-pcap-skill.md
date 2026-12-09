@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-reach-pcap-skill
 description: "[NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × 抓包分析｜# [NOCHEATPLUS] 攻击距离建模 × NoCheatPlus (NCP) × 抓包分析"
 metadata:

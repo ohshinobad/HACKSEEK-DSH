@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-medical-supply-chain-skill
 description: "[LORAWAN] 医疗设备 设备 × LoRaWAN × 供应链固件后门｜# [LORAWAN] 医疗设备 设备 × LoRaWAN × 供应链固件后门"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-proguard-rename-recover-skill
 description: "[DEX2JAR] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试｜# [DEX2JAR] 类名/方法名混淆还原 处理 PROGUARD 混淆 —— 动态调试"
 metadata:

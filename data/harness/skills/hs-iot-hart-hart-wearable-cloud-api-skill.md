@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-wearable-cloud-api-skill
 description: "[HART] 可穿戴设备 设备 × HART × 云端 API 滥用｜# [HART] 可穿戴设备 设备 × HART × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-icon-skill
 description: "[BING] 报错页信息泄露 —— Bing × 图标指纹｜# [BING] 报错页信息泄露 —— Bing × 图标指纹"
 metadata:

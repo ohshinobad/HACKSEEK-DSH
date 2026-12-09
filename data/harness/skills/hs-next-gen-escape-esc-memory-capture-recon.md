@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-memory-capture-recon
 description: "沙箱与取证：内存镜像采集（侦察）｜沙箱与取证：内存镜像采集（侦察）｜沙箱与取证·侦察阶段｜内存镜像采集 — 侦察"
 metadata:

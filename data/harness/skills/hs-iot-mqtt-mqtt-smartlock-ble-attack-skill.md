@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-ble-attack-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 蓝牙攻击｜# [MQTT] 智能门锁 设备 × MQTT × 蓝牙攻击"
 metadata:

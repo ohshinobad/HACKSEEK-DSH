@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-netdev-zoomeye-screenshot-skill
 description: "[ZOOMEYE] 网络设备管理面 —— ZoomEye × 截图筛选｜# [ZOOMEYE] 网络设备管理面 —— ZoomEye × 截图筛选"
 metadata:

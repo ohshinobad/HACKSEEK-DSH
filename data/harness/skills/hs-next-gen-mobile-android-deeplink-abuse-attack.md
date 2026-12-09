@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-deeplink-abuse-attack
 description: "Android：Deep Link 劫持（利用）｜Android：Deep Link 劫持（利用）｜移动安全·攻击阶段｜Deep Link 劫持 — 利用阶段实操手册"
 metadata:

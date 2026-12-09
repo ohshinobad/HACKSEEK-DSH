@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-proguard-packer-skill
 description: "[JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原｜# [JAVA-DEOBFUSCATOR] 加壳/自解密 JAR 处理 处理 PROGUARD 混淆 —— 网络协议还原"
 metadata:

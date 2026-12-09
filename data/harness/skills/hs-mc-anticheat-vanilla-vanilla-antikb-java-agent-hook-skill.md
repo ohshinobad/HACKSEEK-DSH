@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-antikb-java-agent-hook-skill
 description: "[VANILLA] 击退规避 × Vanilla 服务端 × Java Agent Hook｜# [VANILLA] 击退规避 × Vanilla 服务端 × Java Agent Hook"
 metadata:

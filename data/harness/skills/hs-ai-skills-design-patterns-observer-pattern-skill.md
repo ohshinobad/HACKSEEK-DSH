@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-observer-pattern-skill
 description: "观察者模式 (Observer Pattern)｜定义对象间一对多的依赖关系，当对象状态改变时通知所有依赖者。在设计事件系统、MVC框架、响应式编程等场景中使用。"
 metadata:

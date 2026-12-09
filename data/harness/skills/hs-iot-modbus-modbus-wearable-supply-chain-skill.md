@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-wearable-supply-chain-skill
 description: "[MODBUS] 可穿戴设备 设备 × Modbus TCP × 供应链固件后门｜# [MODBUS] 可穿戴设备 设备 × Modbus TCP × 供应链固件后门"
 metadata:

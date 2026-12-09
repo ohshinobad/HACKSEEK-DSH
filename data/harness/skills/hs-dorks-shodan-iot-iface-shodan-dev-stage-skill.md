@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-iot-iface-shodan-dev-stage-skill
 description: "[SHODAN] IoT 设备接口 —— Shodan × 开发环境｜# [SHODAN] IoT 设备接口 —— Shodan × 开发环境"
 metadata:

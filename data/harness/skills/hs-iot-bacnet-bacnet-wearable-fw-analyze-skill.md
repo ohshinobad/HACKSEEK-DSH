@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-wearable-fw-analyze-skill
 description: "[BACNET] 可穿戴设备 设备 × BACnet × 固件分析｜# [BACNET] 可穿戴设备 设备 × BACnet × 固件分析"
 metadata:

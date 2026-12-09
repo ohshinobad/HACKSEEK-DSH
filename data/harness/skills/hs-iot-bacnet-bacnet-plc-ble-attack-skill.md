@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-plc-ble-attack-skill
 description: "[BACNET] 工控 PLC/SCADA 设备 × BACnet × 蓝牙攻击｜# [BACNET] 工控 PLC/SCADA 设备 × BACnet × 蓝牙攻击"
 metadata:

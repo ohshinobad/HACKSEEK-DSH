@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-router-web-panel-skill
 description: "[ZWAVE] 路由器 设备 × Z-Wave × Web 面板渗透｜# [ZWAVE] 路由器 设备 × Z-Wave × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-ipcam-default-cred-skill
 description: "[WIFI-IOT] 网络摄像头 设备 × Wi-Fi (IoT 专属) × 默认凭据｜# [WIFI-IOT] 网络摄像头 设备 × Wi-Fi (IoT 专属) × 默认凭据"
 metadata:

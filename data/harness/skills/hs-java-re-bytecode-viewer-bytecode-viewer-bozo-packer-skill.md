@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-packer-skill
 description: "[BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [BYTECODE-VIEWER] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

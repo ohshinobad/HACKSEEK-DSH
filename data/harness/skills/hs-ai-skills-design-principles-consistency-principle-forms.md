@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-consistency-principle-forms
 description: "一致性原则 - 诊断与规划表｜# 一致性原则 - 诊断与规划表"
 metadata:

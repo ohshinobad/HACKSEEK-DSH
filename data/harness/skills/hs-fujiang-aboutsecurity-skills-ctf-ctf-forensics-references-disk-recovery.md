@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-disk-recovery
 description: "CTF Forensics - Disk Recovery and Extraction Patterns｜# CTF Forensics - Disk Recovery and Extraction Patterns"
 metadata:

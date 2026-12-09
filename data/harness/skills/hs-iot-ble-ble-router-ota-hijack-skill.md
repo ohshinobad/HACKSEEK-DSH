@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-router-ota-hijack-skill
 description: "[BLE] 路由器 设备 × BLE 蓝牙 × OTA 升级劫持｜# [BLE] 路由器 设备 × BLE 蓝牙 × OTA 升级劫持"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-config-files-fofa-date-skill
 description: "[FOFA] 配置文件暴露 —— FOFA × 时间窗口｜# [FOFA] 配置文件暴露 —— FOFA × 时间窗口"
 metadata:

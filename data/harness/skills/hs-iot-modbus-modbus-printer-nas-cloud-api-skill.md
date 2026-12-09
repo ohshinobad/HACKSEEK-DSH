@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-cloud-api-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × 云端 API 滥用｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × 云端 API 滥用"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-drone-wireless-sniff-skill
 description: "[MODBUS] 无人机 设备 × Modbus TCP × 无线嗅探｜# [MODBUS] 无人机 设备 × Modbus TCP × 无线嗅探"
 metadata:

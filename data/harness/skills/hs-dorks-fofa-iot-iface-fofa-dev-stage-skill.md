@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-iot-iface-fofa-dev-stage-skill
 description: "[FOFA] IoT 设备接口 —— FOFA × 开发环境｜# [FOFA] IoT 设备接口 —— FOFA × 开发环境"
 metadata:

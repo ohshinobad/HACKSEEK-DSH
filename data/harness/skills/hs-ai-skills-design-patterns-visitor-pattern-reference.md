@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-visitor-pattern-reference
 description: "Visitor 模式 - 参考实现｜# Visitor 模式 - 参考实现"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-or-chain-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 同义扩展｜# [GOOGLE] SQL 转储直读 —— Google × 同义扩展"
 metadata:

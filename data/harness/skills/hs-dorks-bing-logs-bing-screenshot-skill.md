@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-screenshot-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 截图筛选｜# [BING] 日志泄露（含敏感行） —— Bing × 截图筛选"
 metadata:

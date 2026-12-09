@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-custom-custom-timer-client-inject-skill
 description: "[CUSTOM] 定时器/Tick 加速 × 自研反作弊 × 客户端注入｜# [CUSTOM] 定时器/Tick 加速 × 自研反作弊 × 客户端注入"
 metadata:

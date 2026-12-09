@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-config-files-shodan-lang-skill
 description: "[SHODAN] 配置文件暴露 —— Shodan × 语言本地化｜# [SHODAN] 配置文件暴露 —— Shodan × 语言本地化"
 metadata:

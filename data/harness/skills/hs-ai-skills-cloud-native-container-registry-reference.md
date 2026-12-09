@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-cloud-native-container-registry-reference
 description: "容器镜像仓库参考文档｜# 容器镜像仓库参考文档"
 metadata:

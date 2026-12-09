@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-string-decrypt-skill
 description: "[BYTECODE-VIEWER] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改｜# [BYTECODE-VIEWER] 字符串加密还原 处理 BOZO 混淆 —— Patch 修改"
 metadata:

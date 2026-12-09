@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-fastblock-mod-dev-skill
 description: "[NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发｜# [NOCHEATPLUS] 快速挖/放 × NoCheatPlus (NCP) × Fabric/Forge Mod 开发"
 metadata:

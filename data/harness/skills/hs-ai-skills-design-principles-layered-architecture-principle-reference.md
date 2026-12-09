@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-layered-architecture-principle-reference
 description: "分层架构原则 - 参考实现｜# 分层架构原则 - 参考实现"
 metadata:

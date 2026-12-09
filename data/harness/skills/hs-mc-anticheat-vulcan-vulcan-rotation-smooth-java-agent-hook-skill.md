@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-java-agent-hook-skill
 description: "[VULCAN] 平滑转向 × Vulcan × Java Agent Hook｜# [VULCAN] 平滑转向 × Vulcan × Java Agent Hook"
 metadata:

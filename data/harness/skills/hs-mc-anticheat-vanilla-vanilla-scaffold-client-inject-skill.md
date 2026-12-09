@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vanilla-vanilla-scaffold-client-inject-skill
 description: "[VANILLA] 自动搭路 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 自动搭路 × Vanilla 服务端 × 客户端注入"
 metadata:

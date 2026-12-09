@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-builder-pattern-skill
 description: "建造者模式 (Builder Pattern)｜分步骤构建复杂对象。在对象有很多可选参数或构建步骤复杂时使用。"
 metadata:

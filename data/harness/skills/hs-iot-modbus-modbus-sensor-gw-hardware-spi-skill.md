@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-sensor-gw-hardware-spi-skill
 description: "[MODBUS] 传感器网关 设备 × Modbus TCP × SPI/I2C 总线嗅探｜# [MODBUS] 传感器网关 设备 × Modbus TCP × SPI/I2C 总线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-image-geo-automate
 description: "OSINT：图像地理定位（自动化）｜OSINT：图像地理定位（自动化）｜开源情报·自动化阶段｜图像地理定位 — 自动化"
 metadata:

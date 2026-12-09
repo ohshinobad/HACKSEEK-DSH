@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-git-repos-bing-https-http-skill
 description: "[BING] Git 仓库暴露（可还原源码） —— Bing × 协议变体｜# [BING] Git 仓库暴露（可还原源码） —— Bing × 协议变体"
 metadata:

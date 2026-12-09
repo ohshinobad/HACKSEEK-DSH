@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-exclude-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 排除噪声｜# [FOFA] 报错页信息泄露 —— FOFA × 排除噪声"
 metadata:

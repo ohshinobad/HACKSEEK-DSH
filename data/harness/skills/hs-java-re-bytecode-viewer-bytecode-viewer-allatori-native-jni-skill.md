@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-allatori-native-jni-skill
 description: "[BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原｜# [BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 ALLATORI 混淆 —— 网络协议还原"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-stringer-rename-recover-skill
 description: "[DEX2JAR] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [DEX2JAR] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

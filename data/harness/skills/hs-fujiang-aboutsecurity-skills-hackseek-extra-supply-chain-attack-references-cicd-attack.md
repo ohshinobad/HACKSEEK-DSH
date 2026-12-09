@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-supply-chain-attack-references-cicd-attack
 description: "CI/CD Pipeline 攻击向量详解｜# CI/CD Pipeline 攻击向量详解"
 metadata:

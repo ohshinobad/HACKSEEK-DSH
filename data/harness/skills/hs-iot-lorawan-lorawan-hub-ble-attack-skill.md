@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-hub-ble-attack-skill
 description: "[LORAWAN] 智能家居中枢 设备 × LoRaWAN × 蓝牙攻击｜# [LORAWAN] 智能家居中枢 设备 × LoRaWAN × 蓝牙攻击"
 metadata:

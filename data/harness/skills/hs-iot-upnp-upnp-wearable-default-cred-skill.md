@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-wearable-default-cred-skill
 description: "[UPNP] 可穿戴设备 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 可穿戴设备 设备 × UPnP/SSDP × 默认凭据"
 metadata:

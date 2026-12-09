@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-packet-level-client-inject-skill
 description: "[AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × 客户端注入｜# [AAC] 数据包级操作 × AAC (Advanced Anti-Cheat) × 客户端注入"
 metadata:

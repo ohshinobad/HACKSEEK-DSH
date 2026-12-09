@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-dasho-anti-debug-skill
 description: "[JADX] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建｜# [JADX] 反调试/反Hook 绕过 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

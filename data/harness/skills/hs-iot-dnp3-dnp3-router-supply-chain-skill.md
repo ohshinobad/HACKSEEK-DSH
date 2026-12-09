@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-dnp3-dnp3-router-supply-chain-skill
 description: "[DNP3] 路由器 设备 × DNP3 × 供应链固件后门｜# [DNP3] 路由器 设备 × DNP3 × 供应链固件后门"
 metadata:

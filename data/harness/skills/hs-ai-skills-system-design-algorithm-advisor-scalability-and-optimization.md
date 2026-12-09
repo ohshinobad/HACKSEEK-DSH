@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-algorithm-advisor-scalability-and-optimization
 description: "混合推荐系统 - 扩展性和性能优化｜# 混合推荐系统 - 扩展性和性能优化"
 metadata:

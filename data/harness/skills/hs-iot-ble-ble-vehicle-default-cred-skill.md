@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-vehicle-default-cred-skill
 description: "[BLE] 车联网 TBox 设备 × BLE 蓝牙 × 默认凭据｜# [BLE] 车联网 TBox 设备 × BLE 蓝牙 × 默认凭据"
 metadata:

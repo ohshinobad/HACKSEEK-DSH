@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fly-packet-lib-skill
 description: "[MATRIX] 飞行/悬浮模拟 × Matrix × ProtocolLib/PacketEvents｜# [MATRIX] 飞行/悬浮模拟 × Matrix × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-auto-ops-references-execution-continui
 description: "Execution Continuity Reference｜# Execution Continuity Reference"
 metadata:

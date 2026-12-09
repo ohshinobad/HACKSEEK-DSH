@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-dfir-disk-forensics-evasion-references-ntfs-artifacts
 description: "Windows NTFS 取证 Artifact 详解｜# Windows NTFS 取证 Artifact 详解"
 metadata:

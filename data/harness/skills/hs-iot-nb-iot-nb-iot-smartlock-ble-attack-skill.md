@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-smartlock-ble-attack-skill
 description: "[NB-IOT] 智能门锁 设备 × NB-IoT × 蓝牙攻击｜# [NB-IOT] 智能门锁 设备 × NB-IoT × 蓝牙攻击"
 metadata:

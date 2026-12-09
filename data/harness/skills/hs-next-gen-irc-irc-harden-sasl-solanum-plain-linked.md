@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-irc-irc-harden-sasl-solanum-plain-linked
 description: "IRC 服务加固：SASL 与认证加固 · Solanum / 明文 / 多服务器链路｜IRC 服务加固：SASL 与认证加固 · Solanum / 明文 / 多服务器链路｜IRC攻防·加固阶段｜SASL 与认证加固 —— Solanum / 明文 / 多服务器链路实测"
 metadata:

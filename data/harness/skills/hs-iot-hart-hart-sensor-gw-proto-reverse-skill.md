@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-sensor-gw-proto-reverse-skill
 description: "[HART] 传感器网关 设备 × HART × 协议逆向｜# [HART] 传感器网关 设备 × HART × 协议逆向"
 metadata:

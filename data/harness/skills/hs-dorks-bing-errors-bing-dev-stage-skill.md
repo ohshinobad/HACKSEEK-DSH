@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-errors-bing-dev-stage-skill
 description: "[BING] 报错页信息泄露 —— Bing × 开发环境｜# [BING] 报错页信息泄露 —— Bing × 开发环境"
 metadata:

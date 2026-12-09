@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-smoke-packer-skill
 description: "[DEX2JAR] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook｜# [DEX2JAR] 加壳/自解密 JAR 处理 处理 SMOKE 混淆 —— Java Agent Hook"
 metadata:

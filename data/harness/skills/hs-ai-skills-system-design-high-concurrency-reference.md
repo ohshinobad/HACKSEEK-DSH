@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-system-design-high-concurrency-reference
 description: "高并发系统设计技术参考｜# 高并发系统设计技术参考"
 metadata:

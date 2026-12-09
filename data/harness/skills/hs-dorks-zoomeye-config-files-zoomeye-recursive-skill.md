@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-recursive-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 递归展开｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 递归展开"
 metadata:

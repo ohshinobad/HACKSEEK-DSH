@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-printer-nas-web-panel-skill
 description: "[MODBUS] 打印机/NAS 设备 × Modbus TCP × Web 面板渗透｜# [MODBUS] 打印机/NAS 设备 × Modbus TCP × Web 面板渗透"
 metadata:

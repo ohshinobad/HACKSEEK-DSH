@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-db-exposure-fofa-icon-skill
 description: "[FOFA] 数据库管理面/转储 —— FOFA × 图标指纹｜# [FOFA] 数据库管理面/转储 —— FOFA × 图标指纹"
 metadata:

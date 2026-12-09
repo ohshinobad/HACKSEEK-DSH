@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-bruteforce-skill
 description: "[HART] 打印机/NAS 设备 × HART × 服务爆破｜# [HART] 打印机/NAS 设备 × HART × 服务爆破"
 metadata:

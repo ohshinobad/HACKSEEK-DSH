@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-timer-proxy-skill
 description: "[VULCAN] 定时器/Tick 加速 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 定时器/Tick 加速 × Vulcan × Velocity/BungeeCord"
 metadata:

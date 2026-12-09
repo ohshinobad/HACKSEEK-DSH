@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-router-chip-debug-skill
 description: "[PROPRIETARY] 路由器 设备 × 私有协议 × 芯片级调试接口｜# [PROPRIETARY] 路由器 设备 × 私有协议 × 芯片级调试接口"
 metadata:

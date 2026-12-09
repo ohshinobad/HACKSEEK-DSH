@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-logs-bing-filetype-skill
 description: "[BING] 日志泄露（含敏感行） —— Bing × 文件类型组合｜# [BING] 日志泄露（含敏感行） —— Bing × 文件类型组合"
 metadata:

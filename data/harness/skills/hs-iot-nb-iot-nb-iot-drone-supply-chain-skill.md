@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-drone-supply-chain-skill
 description: "[NB-IOT] 无人机 设备 × NB-IoT × 供应链固件后门｜# [NB-IOT] 无人机 设备 × NB-IoT × 供应链固件后门"
 metadata:

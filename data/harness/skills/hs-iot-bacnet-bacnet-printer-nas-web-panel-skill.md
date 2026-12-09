@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-printer-nas-web-panel-skill
 description: "[BACNET] 打印机/NAS 设备 × BACnet × Web 面板渗透｜# [BACNET] 打印机/NAS 设备 × BACnet × Web 面板渗透"
 metadata:

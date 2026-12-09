@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-wearable-web-panel-skill
 description: "[NB-IOT] 可穿戴设备 设备 × NB-IoT × Web 面板渗透｜# [NB-IOT] 可穿戴设备 设备 × NB-IoT × Web 面板渗透"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-cameras-bing-netblock-skill
 description: "[BING] 摄像头实时画面 —— Bing × 网段聚焦｜# [BING] 摄像头实时画面 —— Bing × 网段聚焦"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-bozo-resource-encrypt-skill
 description: "[JEB] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原｜# [JEB] 资源/配置加密还原 处理 BOZO 混淆 —— 网络协议还原"
 metadata:

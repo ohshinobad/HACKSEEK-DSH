@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-smartlock-supply-chain-skill
 description: "[ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 供应链固件后门｜# [ONVIF] 智能门锁 设备 × ONVIF (摄像头) × 供应链固件后门"
 metadata:

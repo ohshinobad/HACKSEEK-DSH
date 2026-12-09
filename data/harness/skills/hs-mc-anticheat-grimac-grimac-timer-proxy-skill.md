@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-timer-proxy-skill
 description: "[GRIMAC] 定时器/Tick 加速 × GrimAC × Velocity/BungeeCord｜# [GRIMAC] 定时器/Tick 加速 × GrimAC × Velocity/BungeeCord"
 metadata:

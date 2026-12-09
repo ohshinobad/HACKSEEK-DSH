@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-ipa-decrypt-attack
 description: "iOS：IPA 解密与分析（利用）｜iOS：IPA 解密与分析（利用）｜移动安全·攻击阶段｜IPA 解密与分析 — 利用阶段实操手册"
 metadata:

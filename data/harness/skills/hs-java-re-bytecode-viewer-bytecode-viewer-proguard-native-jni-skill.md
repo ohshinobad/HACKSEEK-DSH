@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-proguard-native-jni-skill
 description: "[BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook｜# [BYTECODE-VIEWER] Native(JNI) 层配合分析 处理 PROGUARD 混淆 —— Java Agent Hook"
 metadata:

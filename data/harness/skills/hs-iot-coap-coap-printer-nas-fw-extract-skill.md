@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-printer-nas-fw-extract-skill
 description: "[COAP] 打印机/NAS 设备 × CoAP × 固件提取｜# [COAP] 打印机/NAS 设备 × CoAP × 固件提取"
 metadata:

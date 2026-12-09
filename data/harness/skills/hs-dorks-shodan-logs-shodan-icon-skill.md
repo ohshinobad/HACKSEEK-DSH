@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-icon-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 图标指纹｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 图标指纹"
 metadata:

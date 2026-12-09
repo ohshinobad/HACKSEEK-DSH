@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-speed-source-audit-skill
 description: "[MATRIX] 速度控制 × Matrix × 反作弊源码审计｜# [MATRIX] 速度控制 × Matrix × 反作弊源码审计"
 metadata:

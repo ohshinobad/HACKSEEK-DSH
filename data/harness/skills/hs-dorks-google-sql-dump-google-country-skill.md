@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-country-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 限定国家/地区｜# [GOOGLE] SQL 转储直读 —— Google × 限定国家/地区"
 metadata:

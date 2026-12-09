@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-android-obfuscation-deobf-recon
 description: "Android：混淆对抗（侦察）｜Android：混淆对抗（侦察）｜移动安全·侦察阶段｜混淆对抗 — 侦察阶段实操手册"
 metadata:

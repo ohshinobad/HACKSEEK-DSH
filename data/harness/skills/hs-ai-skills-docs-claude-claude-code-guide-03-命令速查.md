@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-docs-claude-claude-code-guide-03-命令速查
 description: "Claude Code 命令速查｜# Claude Code 命令速查"
 metadata:

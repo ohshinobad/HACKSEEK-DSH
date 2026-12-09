@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-code-quality-documentation-generator-forms
 description: "文档生成参数配置表单｜# 文档生成参数配置表单"
 metadata:

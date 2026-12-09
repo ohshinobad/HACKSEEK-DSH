@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-bluetooth-attack
 description: "无线：蓝牙攻击面（攻击）｜无线：蓝牙攻击面（攻击）｜无线与网络·攻击阶段｜蓝牙攻击面 — 攻击手册"
 metadata:

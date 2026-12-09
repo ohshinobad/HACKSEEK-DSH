@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-sql-dump-shodan-port-skill
 description: "[SHODAN] SQL 转储直读 —— Shodan × 端口组合｜# [SHODAN] SQL 转储直读 —— Shodan × 端口组合"
 metadata:

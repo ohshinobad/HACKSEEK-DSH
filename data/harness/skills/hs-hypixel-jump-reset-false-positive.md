@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-hypixel-jump-reset-false-positive
 description: "JumpReset：避免把网络抖动当成异常，含判定模型、对照实验与误报控制。"
 metadata:

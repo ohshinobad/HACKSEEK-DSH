@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-config-files-zoomeye-title-skill
 description: "[ZOOMEYE] 配置文件暴露 —— ZoomEye × 标题聚焦｜# [ZOOMEYE] 配置文件暴露 —— ZoomEye × 标题聚焦"
 metadata:

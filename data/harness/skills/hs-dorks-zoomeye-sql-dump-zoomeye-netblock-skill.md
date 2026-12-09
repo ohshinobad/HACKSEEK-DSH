@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-sql-dump-zoomeye-netblock-skill
 description: "[ZOOMEYE] SQL 转储直读 —— ZoomEye × 网段聚焦｜# [ZOOMEYE] SQL 转储直读 —— ZoomEye × 网段聚焦"
 metadata:

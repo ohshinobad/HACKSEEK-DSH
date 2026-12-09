@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-soc-soc-asrep-detect-rule
 description: "蓝队检测：AS-REP 检测（规则）｜蓝队检测：AS-REP 检测（规则）｜蓝队检测·检测规则阶段｜AS-REP 检测 — 检测规则"
 metadata:

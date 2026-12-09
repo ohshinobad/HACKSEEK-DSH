@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-license-security-references-operations
 description: "Operations and Abuse Defense｜# Operations and Abuse Defense"
 metadata:

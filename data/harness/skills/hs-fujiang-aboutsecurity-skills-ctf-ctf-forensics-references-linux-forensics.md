@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ctf-ctf-forensics-references-linux-forensics
 description: "CTF Forensics - Linux and Application Forensics｜# CTF Forensics - Linux and Application Forensics"
 metadata:

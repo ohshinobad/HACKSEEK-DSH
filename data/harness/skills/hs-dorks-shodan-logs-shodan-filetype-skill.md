@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-filetype-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 文件类型组合｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 文件类型组合"
 metadata:

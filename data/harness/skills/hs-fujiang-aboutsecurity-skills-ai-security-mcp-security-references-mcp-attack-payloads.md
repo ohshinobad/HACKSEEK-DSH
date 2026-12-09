@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-ai-security-mcp-security-references-mcp-attack-payloads
 description: "MCP 攻击 — 详细 Payload 与测试场景｜# MCP 攻击 — 详细 Payload 与测试场景"
 metadata:

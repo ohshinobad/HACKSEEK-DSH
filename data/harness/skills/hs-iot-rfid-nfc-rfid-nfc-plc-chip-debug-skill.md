@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-plc-chip-debug-skill
 description: "[RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 芯片级调试接口｜# [RFID-NFC] 工控 PLC/SCADA 设备 × RFID/NFC × 芯片级调试接口"
 metadata:

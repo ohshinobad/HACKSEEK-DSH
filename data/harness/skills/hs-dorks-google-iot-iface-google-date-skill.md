@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-date-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 时间窗口｜# [GOOGLE] IoT 设备接口 —— Google × 时间窗口"
 metadata:

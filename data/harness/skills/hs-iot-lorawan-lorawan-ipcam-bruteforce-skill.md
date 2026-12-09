@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-bruteforce-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 服务爆破｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 服务爆破"
 metadata:

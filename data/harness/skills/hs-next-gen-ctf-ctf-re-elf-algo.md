@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-elf-algo
 description: "CTF·逆向：ELF 算法逆向（解法）｜CTF·逆向：ELF 算法逆向（解法）｜CTF实战·解题阶段｜ELF 算法逆向 — 标准解法链"
 metadata:

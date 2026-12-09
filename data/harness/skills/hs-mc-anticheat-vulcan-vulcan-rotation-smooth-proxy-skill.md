@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-vulcan-vulcan-rotation-smooth-proxy-skill
 description: "[VULCAN] 平滑转向 × Vulcan × Velocity/BungeeCord｜# [VULCAN] 平滑转向 × Vulcan × Velocity/BungeeCord"
 metadata:

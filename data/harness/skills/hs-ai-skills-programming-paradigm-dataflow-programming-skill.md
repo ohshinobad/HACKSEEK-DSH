@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-dataflow-programming-skill
 description: "数据流编程 (Dataflow Programming)｜以数据流动为核心的编程范式，程序表示为节点间的数据转换图，天然支持并行执行。"
 metadata:

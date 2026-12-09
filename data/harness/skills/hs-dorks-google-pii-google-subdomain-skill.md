@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-pii-google-subdomain-skill
 description: "[GOOGLE] 个人信息表格（合规红线） —— Google × 子域变体｜# [GOOGLE] 个人信息表格（合规红线） —— Google × 子域变体"
 metadata:

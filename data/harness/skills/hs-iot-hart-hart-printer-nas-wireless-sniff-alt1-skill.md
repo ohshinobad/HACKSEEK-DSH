@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-printer-nas-wireless-sniff-alt1-skill
 description: "[HART] 打印机/NAS 设备 × HART × 无线嗅探｜# [HART] 打印机/NAS 设备 × HART × 无线嗅探"
 metadata:

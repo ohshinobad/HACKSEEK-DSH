@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-recursive-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 递归展开｜# [GOOGLE] 云存储桶枚举 —— Google × 递归展开"
 metadata:

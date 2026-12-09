@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jadx-jadx-yguard-license-skill
 description: "[JADX] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位｜# [JADX] License/授权校验定位 处理 YGUARD 混淆 —— 密钥/算法定位"
 metadata:

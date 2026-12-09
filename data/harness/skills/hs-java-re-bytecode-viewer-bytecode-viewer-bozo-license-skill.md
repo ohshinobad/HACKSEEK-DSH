@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-bytecode-viewer-bytecode-viewer-bozo-license-skill
 description: "[BYTECODE-VIEWER] License/授权校验定位 处理 BOZO 混淆 —— 静态分析｜# [BYTECODE-VIEWER] License/授权校验定位 处理 BOZO 混淆 —— 静态分析"
 metadata:

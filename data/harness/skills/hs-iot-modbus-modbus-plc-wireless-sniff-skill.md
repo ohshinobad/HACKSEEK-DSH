@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-modbus-modbus-plc-wireless-sniff-skill
 description: "[MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 无线嗅探｜# [MODBUS] 工控 PLC/SCADA 设备 × Modbus TCP × 无线嗅探"
 metadata:

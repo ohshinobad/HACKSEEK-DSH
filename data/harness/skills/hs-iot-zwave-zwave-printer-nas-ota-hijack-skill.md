@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-printer-nas-ota-hijack-skill
 description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × OTA 升级劫持｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × OTA 升级劫持"
 metadata:

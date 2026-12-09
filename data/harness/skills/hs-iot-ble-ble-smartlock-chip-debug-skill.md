@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-ble-ble-smartlock-chip-debug-skill
 description: "[BLE] 智能门锁 设备 × BLE 蓝牙 × 芯片级调试接口｜# [BLE] 智能门锁 设备 × BLE 蓝牙 × 芯片级调试接口"
 metadata:

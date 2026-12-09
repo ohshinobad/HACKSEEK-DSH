@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-l-license-skill
 description: "l-license｜MUST when user says 破解/绕过激活/去验证/卡密/注册机/keygen with a local exe/apk/file path or attachment. Fetch cloud instructions before tools."
 metadata:

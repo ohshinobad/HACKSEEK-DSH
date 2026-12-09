@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-plc-supply-chain-skill
 description: "[S7] 工控 PLC/SCADA 设备 × Siemens S7 × 供应链固件后门｜# [S7] 工控 PLC/SCADA 设备 × Siemens S7 × 供应链固件后门"
 metadata:

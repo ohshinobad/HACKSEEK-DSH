@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-wearable-ota-hijack-skill
 description: "[WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × OTA 升级劫持｜# [WIFI-IOT] 可穿戴设备 设备 × Wi-Fi (IoT 专属) × OTA 升级劫持"
 metadata:

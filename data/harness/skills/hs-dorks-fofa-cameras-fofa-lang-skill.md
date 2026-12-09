@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-cameras-fofa-lang-skill
 description: "[FOFA] 摄像头实时画面 —— FOFA × 语言本地化｜# [FOFA] 摄像头实时画面 —— FOFA × 语言本地化"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-artifact-tampering-harden
 description: "沙箱与取证：痕迹篡改检测（加固）｜沙箱与取证：痕迹篡改检测（加固）｜沙箱与取证·加固/归档阶段｜痕迹篡改检测 — 加固或归档"
 metadata:

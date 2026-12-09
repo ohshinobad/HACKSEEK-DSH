@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-router-web-panel-skill
 description: "[BACNET] 路由器 设备 × BACnet × Web 面板渗透｜# [BACNET] 路由器 设备 × BACnet × Web 面板渗透"
 metadata:

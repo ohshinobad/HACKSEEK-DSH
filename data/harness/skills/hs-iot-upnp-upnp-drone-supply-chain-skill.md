@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-supply-chain-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 无人机 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

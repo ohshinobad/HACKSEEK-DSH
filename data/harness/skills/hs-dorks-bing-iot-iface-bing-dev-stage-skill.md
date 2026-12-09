@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-dev-stage-skill
 description: "[BING] IoT 设备接口 —— Bing × 开发环境｜# [BING] IoT 设备接口 —— Bing × 开发环境"
 metadata:

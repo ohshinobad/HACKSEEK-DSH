@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-vmware-esxi-attack-skill
 description: "VMware vSphere 攻击｜VMware vSphere 虚拟化平台攻击方法论。当目标环境发现 443（vCenter/ESXi）、902（ESXi host agent）、5988/5989（CIM/SLP）、vSphere Web Client、ESXi 主机或 vCenter SSO 登录页时使用。覆盖版本指纹、已知 CVE（vCenter"
 metadata:

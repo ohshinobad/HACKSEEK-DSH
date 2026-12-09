@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-vehicle-fw-extract-skill
 description: "[BACNET] 车联网 TBox 设备 × BACnet × 固件提取｜# [BACNET] 车联网 TBox 设备 × BACnet × 固件提取"
 metadata:

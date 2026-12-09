@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-medical-supply-chain-skill
 description: "[UPNP] 医疗设备 设备 × UPnP/SSDP × 供应链固件后门｜# [UPNP] 医疗设备 设备 × UPnP/SSDP × 供应链固件后门"
 metadata:

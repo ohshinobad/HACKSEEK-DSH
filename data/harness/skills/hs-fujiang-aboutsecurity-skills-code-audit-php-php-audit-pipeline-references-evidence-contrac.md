@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-code-audit-php-php-audit-pipeline-references-evidence-contrac
 description: "证据合约系统｜# 证据合约系统"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-default-cred-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 默认凭据｜# [UPNP] 无人机 设备 × UPnP/SSDP × 默认凭据"
 metadata:

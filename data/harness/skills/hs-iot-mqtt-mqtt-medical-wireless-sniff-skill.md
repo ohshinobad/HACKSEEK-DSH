@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-medical-wireless-sniff-skill
 description: "[MQTT] 医疗设备 设备 × MQTT × 无线嗅探｜# [MQTT] 医疗设备 设备 × MQTT × 无线嗅探"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-allatori-license-skill
 description: "[PROCYON] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook｜# [PROCYON] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

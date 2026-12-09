@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-tool-sliver-c2-references-implant-generation
 description: "Implant 生成详解｜# Implant 生成详解"
 metadata:

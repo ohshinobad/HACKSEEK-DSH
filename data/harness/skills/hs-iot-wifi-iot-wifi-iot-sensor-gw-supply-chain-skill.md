@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-wifi-iot-wifi-iot-sensor-gw-supply-chain-skill
 description: "[WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 供应链固件后门｜# [WIFI-IOT] 传感器网关 设备 × Wi-Fi (IoT 专属) × 供应链固件后门"
 metadata:

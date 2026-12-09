@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-matrix-matrix-fastblock-client-inject-skill
 description: "[MATRIX] 快速挖/放 × Matrix × 客户端注入｜# [MATRIX] 快速挖/放 × Matrix × 客户端注入"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-admin-panel-bing-recursive-skill
 description: "[BING] 管理后台入口 —— Bing × 递归展开｜# [BING] 管理后台入口 —— Bing × 递归展开"
 metadata:

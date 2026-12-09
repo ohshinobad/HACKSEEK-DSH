@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-escape-esc-shared-memory-recon
 description: "沙箱与取证：共享内存滥用（侦察）｜沙箱与取证：共享内存滥用（侦察）｜沙箱与取证·侦察阶段｜共享内存滥用 — 侦察"
 metadata:

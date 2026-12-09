@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-coap-coap-ipcam-ota-hijack-skill
 description: "[COAP] 网络摄像头 设备 × CoAP × OTA 升级劫持｜# [COAP] 网络摄像头 设备 × CoAP × OTA 升级劫持"
 metadata:

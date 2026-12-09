@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-legacy-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 老旧系统｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 老旧系统"
 metadata:

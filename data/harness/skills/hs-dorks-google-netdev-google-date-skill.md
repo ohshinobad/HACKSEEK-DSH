@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-date-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 时间窗口｜# [GOOGLE] 网络设备管理面 —— Google × 时间窗口"
 metadata:

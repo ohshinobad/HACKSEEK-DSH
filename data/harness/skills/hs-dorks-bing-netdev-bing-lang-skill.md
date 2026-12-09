@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-netdev-bing-lang-skill
 description: "[BING] 网络设备管理面 —— Bing × 语言本地化｜# [BING] 网络设备管理面 —— Bing × 语言本地化"
 metadata:

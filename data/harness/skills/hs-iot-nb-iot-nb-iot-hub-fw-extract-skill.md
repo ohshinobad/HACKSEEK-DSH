@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-hub-fw-extract-skill
 description: "[NB-IOT] 智能家居中枢 设备 × NB-IoT × 固件提取｜# [NB-IOT] 智能家居中枢 设备 × NB-IoT × 固件提取"
 metadata:

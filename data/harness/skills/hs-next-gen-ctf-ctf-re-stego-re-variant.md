@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-ctf-ctf-re-stego-re-variant
 description: "CTF·逆向：逆向×隐写混合（变体）｜CTF·逆向：逆向×隐写混合（变体）｜CTF实战·变体阶段｜逆向×隐写混合 — 变体与进阶"
 metadata:

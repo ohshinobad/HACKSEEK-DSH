@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-logs-shodan-port-skill
 description: "[SHODAN] 日志泄露（含敏感行） —— Shodan × 端口组合｜# [SHODAN] 日志泄露（含敏感行） —— Shodan × 端口组合"
 metadata:

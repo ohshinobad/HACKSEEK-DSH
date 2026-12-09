@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-drone-default-cred-skill
 description: "[PROPRIETARY] 无人机 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 无人机 设备 × 私有协议 × 默认凭据"
 metadata:

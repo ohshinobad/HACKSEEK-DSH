@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-procyon-procyon-dasho-license-skill
 description: "[PROCYON] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建｜# [PROCYON] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

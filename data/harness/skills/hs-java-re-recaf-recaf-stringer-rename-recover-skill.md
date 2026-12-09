@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-recaf-recaf-stringer-rename-recover-skill
 description: "[RECAF] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook｜# [RECAF] 类名/方法名混淆还原 处理 STRINGER 混淆 —— Java Agent Hook"
 metadata:

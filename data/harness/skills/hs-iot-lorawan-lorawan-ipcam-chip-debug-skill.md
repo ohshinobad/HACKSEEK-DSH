@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-ipcam-chip-debug-skill
 description: "[LORAWAN] 网络摄像头 设备 × LoRaWAN × 芯片级调试接口｜# [LORAWAN] 网络摄像头 设备 × LoRaWAN × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-mobile-competitive-game-security-references-pl
 description: "Mobile Competitive Game Security Playbook｜# Mobile Competitive Game Security Playbook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-vehicle-default-cred-skill
 description: "[RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 默认凭据｜# [RFID-NFC] 车联网 TBox 设备 × RFID/NFC × 默认凭据"
 metadata:

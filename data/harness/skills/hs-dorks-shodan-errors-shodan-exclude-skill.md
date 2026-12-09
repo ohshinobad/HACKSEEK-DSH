@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-errors-shodan-exclude-skill
 description: "[SHODAN] 报错页信息泄露 —— Shodan × 排除噪声｜# [SHODAN] 报错页信息泄露 —— Shodan × 排除噪声"
 metadata:

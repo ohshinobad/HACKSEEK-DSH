@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-shodan-finance-shodan-cache-skill
 description: "[SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 缓存视角｜# [SHODAN] 财务文档（合规红线：仅授权目标） —— Shodan × 缓存视角"
 metadata:

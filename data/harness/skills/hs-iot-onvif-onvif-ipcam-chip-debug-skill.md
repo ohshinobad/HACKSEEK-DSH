@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-ipcam-chip-debug-skill
 description: "[ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 芯片级调试接口｜# [ONVIF] 网络摄像头 设备 × ONVIF (摄像头) × 芯片级调试接口"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-lorawan-lorawan-vehicle-proto-reverse-skill
 description: "[LORAWAN] 车联网 TBox 设备 × LoRaWAN × 协议逆向｜# [LORAWAN] 车联网 TBox 设备 × LoRaWAN × 协议逆向"
 metadata:

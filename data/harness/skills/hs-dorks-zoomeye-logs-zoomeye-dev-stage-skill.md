@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-logs-zoomeye-dev-stage-skill
 description: "[ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 开发环境｜# [ZOOMEYE] 日志泄露（含敏感行） —— ZoomEye × 开发环境"
 metadata:

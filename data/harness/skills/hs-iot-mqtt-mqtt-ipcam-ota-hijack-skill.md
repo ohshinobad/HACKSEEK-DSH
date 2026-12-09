@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-ipcam-ota-hijack-skill
 description: "[MQTT] 网络摄像头 设备 × MQTT × OTA 升级劫持｜# [MQTT] 网络摄像头 设备 × MQTT × OTA 升级劫持"
 metadata:

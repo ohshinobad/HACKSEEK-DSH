@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-rfid-nfc-rfid-nfc-smartlock-web-panel-skill
 description: "[RFID-NFC] 智能门锁 设备 × RFID/NFC × Web 面板渗透｜# [RFID-NFC] 智能门锁 设备 × RFID/NFC × Web 面板渗透"
 metadata:

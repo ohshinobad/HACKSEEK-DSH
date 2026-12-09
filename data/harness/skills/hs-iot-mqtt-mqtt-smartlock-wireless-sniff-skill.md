@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-smartlock-wireless-sniff-skill
 description: "[MQTT] 智能门锁 设备 × MQTT × 无线嗅探｜# [MQTT] 智能门锁 设备 × MQTT × 无线嗅探"
 metadata:

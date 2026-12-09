@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-phpinfo-zoomeye-icon-skill
 description: "[ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 图标指纹｜# [ZOOMEYE] phpinfo（环境/路径/密钥泄露） —— ZoomEye × 图标指纹"
 metadata:

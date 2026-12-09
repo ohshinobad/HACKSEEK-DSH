@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-phpinfo-fofa-country-skill
 description: "[FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 限定国家/地区｜# [FOFA] phpinfo（环境/路径/密钥泄露） —— FOFA × 限定国家/地区"
 metadata:

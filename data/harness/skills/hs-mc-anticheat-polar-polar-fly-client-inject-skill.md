@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-polar-polar-fly-client-inject-skill
 description: "[POLAR] 飞行/悬浮模拟 × Polar × 客户端注入｜# [POLAR] 飞行/悬浮模拟 × Polar × 客户端注入"
 metadata:

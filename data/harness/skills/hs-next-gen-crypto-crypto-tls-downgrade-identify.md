@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-crypto-crypto-tls-downgrade-identify
 description: "密码学：TLS 降级面（识别）｜密码学：TLS 降级面（识别）｜密码学攻击·识别阶段｜TLS 降级面 — 识别"
 metadata:

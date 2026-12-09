@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-languages-swift-reference
 description: "Swift 现代语法与架构模式参考文档｜# Swift 现代语法与架构模式参考文档"
 metadata:

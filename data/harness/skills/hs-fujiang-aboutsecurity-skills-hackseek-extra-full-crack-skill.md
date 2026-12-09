@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-full-crack-skill
 description: "Full Cracking Workflow｜Complete cracking workflow chain. Trigger: full crack, complete crack, crack workflow, 完整破解, 破解工作流."
 metadata:

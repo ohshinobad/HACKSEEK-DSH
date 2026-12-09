@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-tv-chip-debug-skill
 description: "[NB-IOT] 智能电视/盒子 设备 × NB-IoT × 芯片级调试接口｜# [NB-IOT] 智能电视/盒子 设备 × NB-IoT × 芯片级调试接口"
 metadata:

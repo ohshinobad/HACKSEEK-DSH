@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-dex2jar-dex2jar-zkm-number-encrypt-skill
 description: "[DEX2JAR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook｜# [DEX2JAR] 数字常量混淆 处理 ZKM 混淆 —— Java Agent Hook"
 metadata:

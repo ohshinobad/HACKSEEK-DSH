@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-iot-iface-zoomeye-https-http-skill
 description: "[ZOOMEYE] IoT 设备接口 —— ZoomEye × 协议变体｜# [ZOOMEYE] IoT 设备接口 —— ZoomEye × 协议变体"
 metadata:

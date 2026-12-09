@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-iot-iface-bing-screenshot-skill
 description: "[BING] IoT 设备接口 —— Bing × 截图筛选｜# [BING] IoT 设备接口 —— Bing × 截图筛选"
 metadata:

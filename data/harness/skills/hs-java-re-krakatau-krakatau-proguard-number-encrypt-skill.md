@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-proguard-number-encrypt-skill
 description: "[KRAKATAU] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改｜# [KRAKATAU] 数字常量混淆 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

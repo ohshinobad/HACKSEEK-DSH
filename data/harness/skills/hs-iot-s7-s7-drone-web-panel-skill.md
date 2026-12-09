@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-drone-web-panel-skill
 description: "[S7] 无人机 设备 × Siemens S7 × Web 面板渗透｜# [S7] 无人机 设备 × Siemens S7 × Web 面板渗透"
 metadata:

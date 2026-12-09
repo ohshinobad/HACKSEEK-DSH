@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-bozo-packer-skill
 description: "[JEB] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试｜# [JEB] 加壳/自解密 JAR 处理 处理 BOZO 混淆 —— 动态调试"
 metadata:

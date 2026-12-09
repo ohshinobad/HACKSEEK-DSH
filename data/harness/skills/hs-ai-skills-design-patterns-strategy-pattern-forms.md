@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-strategy-pattern-forms
 description: "策略模式应用诊断表单｜# 策略模式应用诊断表单"
 metadata:

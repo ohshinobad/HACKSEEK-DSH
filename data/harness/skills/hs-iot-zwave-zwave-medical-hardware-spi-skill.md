@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zwave-zwave-medical-hardware-spi-skill
 description: "[ZWAVE] 医疗设备 设备 × Z-Wave × SPI/I2C 总线嗅探｜# [ZWAVE] 医疗设备 设备 × Z-Wave × SPI/I2C 总线嗅探"
 metadata:

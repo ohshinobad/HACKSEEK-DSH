@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-logs-fofa-or-chain-skill
 description: "[FOFA] 日志泄露（含敏感行） —— FOFA × 同义扩展｜# [FOFA] 日志泄露（含敏感行） —— FOFA × 同义扩展"
 metadata:

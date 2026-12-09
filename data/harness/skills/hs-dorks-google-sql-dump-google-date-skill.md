@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-sql-dump-google-date-skill
 description: "[GOOGLE] SQL 转储直读 —— Google × 时间窗口｜# [GOOGLE] SQL 转储直读 —— Google × 时间窗口"
 metadata:

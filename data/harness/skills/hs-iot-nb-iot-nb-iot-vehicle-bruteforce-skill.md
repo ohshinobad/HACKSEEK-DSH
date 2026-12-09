@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-nb-iot-nb-iot-vehicle-bruteforce-skill
 description: "[NB-IOT] 车联网 TBox 设备 × NB-IoT × 服务爆破｜# [NB-IOT] 车联网 TBox 设备 × NB-IoT × 服务爆破"
 metadata:

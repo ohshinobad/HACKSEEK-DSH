@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-jeb-jeb-allatori-license-skill
 description: "[JEB] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook｜# [JEB] License/授权校验定位 处理 ALLATORI 混淆 —— Java Agent Hook"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-rotation-smooth-mod-dev-skill
 description: "[WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Fabric/Forge Mod 开发｜# [WATCHDOG] 平滑转向 × Watchdog (Hypixel) × Fabric/Forge Mod 开发"
 metadata:

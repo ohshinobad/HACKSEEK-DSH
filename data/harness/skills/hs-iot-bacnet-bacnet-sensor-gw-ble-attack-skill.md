@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-sensor-gw-ble-attack-skill
 description: "[BACNET] 传感器网关 设备 × BACnet × 蓝牙攻击｜# [BACNET] 传感器网关 设备 × BACnet × 蓝牙攻击"
 metadata:

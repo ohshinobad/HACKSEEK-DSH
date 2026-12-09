@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-seagull-evasion-references-shellcode
 description: "Shellcode Engineering｜# Shellcode Engineering"
 metadata:

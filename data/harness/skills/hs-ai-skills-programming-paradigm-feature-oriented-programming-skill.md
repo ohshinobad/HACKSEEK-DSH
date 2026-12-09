@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-programming-paradigm-feature-oriented-programming-skill
 description: "面向特征编程 (Feature-Oriented Programming)｜以特征（Feature）为基本单元组织软件，每个特征封装完整的端到端功能切片。"
 metadata:

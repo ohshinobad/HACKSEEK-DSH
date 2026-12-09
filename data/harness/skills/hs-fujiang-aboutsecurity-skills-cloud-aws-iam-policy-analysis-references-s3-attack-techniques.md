@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-cloud-aws-iam-policy-analysis-references-s3-attack-techniques
 description: "S3 攻击技术详解｜# S3 攻击技术详解"
 metadata:

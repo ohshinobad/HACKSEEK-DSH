@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cameras-zoomeye-cred-skill
 description: "[ZOOMEYE] 摄像头实时画面 —— ZoomEye × 凭据联动｜# [ZOOMEYE] 摄像头实时画面 —— ZoomEye × 凭据联动"
 metadata:

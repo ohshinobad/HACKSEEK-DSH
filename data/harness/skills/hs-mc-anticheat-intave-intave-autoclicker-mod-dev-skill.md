@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-autoclicker-mod-dev-skill
 description: "[INTAVE] AutoClicker 随机化 × Intave × Fabric/Forge Mod 开发｜# [INTAVE] AutoClicker 随机化 × Intave × Fabric/Forge Mod 开发"
 metadata:

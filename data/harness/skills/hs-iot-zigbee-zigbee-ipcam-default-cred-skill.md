@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-zigbee-zigbee-ipcam-default-cred-skill
 description: "[ZIGBEE] 网络摄像头 设备 × Zigbee × 默认凭据｜# [ZIGBEE] 网络摄像头 设备 × Zigbee × 默认凭据"
 metadata:

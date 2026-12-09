@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-cloud-buckets-google-netblock-skill
 description: "[GOOGLE] 云存储桶枚举 —— Google × 网段聚焦｜# [GOOGLE] 云存储桶枚举 —— Google × 网段聚焦"
 metadata:

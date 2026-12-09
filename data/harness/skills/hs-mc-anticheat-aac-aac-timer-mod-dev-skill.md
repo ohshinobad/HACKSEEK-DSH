@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-aac-aac-timer-mod-dev-skill
 description: "[AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发｜# [AAC] 定时器/Tick 加速 × AAC (Advanced Anti-Cheat) × Fabric/Forge Mod 开发"
 metadata:

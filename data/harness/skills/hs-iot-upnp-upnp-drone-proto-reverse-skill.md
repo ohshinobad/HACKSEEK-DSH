@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-drone-proto-reverse-skill
 description: "[UPNP] 无人机 设备 × UPnP/SSDP × 协议逆向｜# [UPNP] 无人机 设备 × UPnP/SSDP × 协议逆向"
 metadata:

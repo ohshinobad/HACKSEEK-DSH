@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-proprietary-proprietary-printer-nas-default-cred-skill
 description: "[PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 默认凭据｜# [PROPRIETARY] 打印机/NAS 设备 × 私有协议 × 默认凭据"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-cheat-esp-architecture
 description: "ESP（透视渲染）：分层、事件流与模块边界，含实现步骤、代码骨架与验证方法。"
 metadata:

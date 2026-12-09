@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-principles-abstraction-principle-reference
 description: "抽象原则 - 完整参考实现｜# 抽象原则 - 完整参考实现"
 metadata:

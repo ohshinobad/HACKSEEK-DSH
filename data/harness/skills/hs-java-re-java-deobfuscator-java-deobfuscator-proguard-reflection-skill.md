@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-java-deobfuscator-java-deobfuscator-proguard-reflection-skill
 description: "[JAVA-DEOBFUSCATOR] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改｜# [JAVA-DEOBFUSCATOR] 反射调用还原 处理 PROGUARD 混淆 —— Patch 修改"
 metadata:

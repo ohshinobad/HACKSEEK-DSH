@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-iot-iface-google-or-chain-skill
 description: "[GOOGLE] IoT 设备接口 —— Google × 同义扩展｜# [GOOGLE] IoT 设备接口 —— Google × 同义扩展"
 metadata:

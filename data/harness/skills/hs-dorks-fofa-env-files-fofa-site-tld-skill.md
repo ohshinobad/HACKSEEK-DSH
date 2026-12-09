@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-env-files-fofa-site-tld-skill
 description: "[FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 限定站点/域｜# [FOFA] .env 配置泄露（数据库/密钥） —— FOFA × 限定站点/域"
 metadata:

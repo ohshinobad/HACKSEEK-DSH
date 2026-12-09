@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-hub-default-cred-skill
 description: "[S7] 智能家居中枢 设备 × Siemens S7 × 默认凭据｜# [S7] 智能家居中枢 设备 × Siemens S7 × 默认凭据"
 metadata:

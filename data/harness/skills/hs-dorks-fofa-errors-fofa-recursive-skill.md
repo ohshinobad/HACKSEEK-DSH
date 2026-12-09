@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-fofa-errors-fofa-recursive-skill
 description: "[FOFA] 报错页信息泄露 —— FOFA × 递归展开｜# [FOFA] 报错页信息泄露 —— FOFA × 递归展开"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-tv-default-cred-skill
 description: "[BACNET] 智能电视/盒子 设备 × BACnet × 默认凭据｜# [BACNET] 智能电视/盒子 设备 × BACnet × 默认凭据"
 metadata:

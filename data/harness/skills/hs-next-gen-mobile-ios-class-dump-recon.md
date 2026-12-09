@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-mobile-ios-class-dump-recon
 description: "iOS：OC 类与接口导出（侦察）｜iOS：OC 类与接口导出（侦察）｜移动安全·侦察阶段｜OC 类与接口导出 — 侦察阶段实操手册"
 metadata:

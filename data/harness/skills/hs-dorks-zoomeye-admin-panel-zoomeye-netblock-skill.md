@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-admin-panel-zoomeye-netblock-skill
 description: "[ZOOMEYE] 管理后台入口 —— ZoomEye × 网段聚焦｜# [ZOOMEYE] 管理后台入口 —— ZoomEye × 网段聚焦"
 metadata:

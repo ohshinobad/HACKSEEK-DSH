@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-scaffold-packet-lib-skill
 description: "[GRIMAC] 自动搭路 × GrimAC × ProtocolLib/PacketEvents｜# [GRIMAC] 自动搭路 × GrimAC × ProtocolLib/PacketEvents"
 metadata:

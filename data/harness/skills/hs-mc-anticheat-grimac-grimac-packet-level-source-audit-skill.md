@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-packet-level-source-audit-skill
 description: "[GRIMAC] 数据包级操作 × GrimAC × 反作弊源码审计｜# [GRIMAC] 数据包级操作 × GrimAC × 反作弊源码审计"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-thread-matter-thread-matter-printer-nas-hardware-spi-skill
 description: "[THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × SPI/I2C 总线嗅探｜# [THREAD-MATTER] 打印机/NAS 设备 × Thread/Matter × SPI/I2C 总线嗅探"
 metadata:

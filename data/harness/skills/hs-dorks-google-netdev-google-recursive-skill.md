@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-recursive-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 递归展开｜# [GOOGLE] 网络设备管理面 —— Google × 递归展开"
 metadata:

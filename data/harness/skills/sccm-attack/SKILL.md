@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sccm-attack
 description: "Microsoft SCCM/MECM (Configuration Manager) 攻击方法论。当域环境中发现 SCCM 站点服务器、SMS_SITE 共享、SMS Provider、ccmexec、PXE 分发点，或 LDAP 中存在 System Management 容器时使用。覆盖站点与边界枚举、NAA 凭据提取、PXE 启动镜像劫持、SMB 强制认证 + NTLM 中继、客户端推送提权、SMS Provider 权限滥用、任务序列与应用程序部署滥用，是内网获取 SYSTEM 与域管的高价值路径"
 metadata:

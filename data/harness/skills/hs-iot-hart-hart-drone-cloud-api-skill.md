@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-drone-cloud-api-skill
 description: "[HART] 无人机 设备 × HART × 云端 API 滥用｜# [HART] 无人机 设备 × HART × 云端 API 滥用"
 metadata:

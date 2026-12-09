@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-readme
 description: "安全 SKills｜# 安全 SKills"
 metadata:

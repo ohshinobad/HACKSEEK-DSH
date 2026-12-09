@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-bing-phpinfo-bing-netblock-skill
 description: "[BING] phpinfo（环境/路径/密钥泄露） —— Bing × 网段聚焦｜# [BING] phpinfo（环境/路径/密钥泄露） —— Bing × 网段聚焦"
 metadata:

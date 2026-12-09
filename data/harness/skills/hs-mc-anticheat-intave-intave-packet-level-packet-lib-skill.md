@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-intave-intave-packet-level-packet-lib-skill
 description: "[INTAVE] 数据包级操作 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 数据包级操作 × Intave × ProtocolLib/PacketEvents"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-wifi-wifi-vpn-ipsec-harden
 description: "无线：IPSec VPN 评估（加固）｜无线：IPSec VPN 评估（加固）｜无线与网络·加固阶段｜IPSec VPN 评估 — 加固手册"
 metadata:

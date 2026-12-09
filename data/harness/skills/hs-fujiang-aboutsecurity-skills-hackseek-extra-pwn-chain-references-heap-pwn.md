@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-pwn-chain-references-heap-pwn
 description: "堆类利用 (Heap Pwn)｜# 堆类利用 (Heap Pwn)"
 metadata:

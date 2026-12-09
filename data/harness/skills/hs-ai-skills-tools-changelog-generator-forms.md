@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-tools-changelog-generator-forms
 description: "变更日志生成器参数配置表单｜# 变更日志生成器参数配置表单"
 metadata:

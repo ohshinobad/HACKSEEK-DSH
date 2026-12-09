@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-onvif-onvif-sensor-gw-fw-analyze-skill
 description: "[ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 固件分析｜# [ONVIF] 传感器网关 设备 × ONVIF (摄像头) × 固件分析"
 metadata:

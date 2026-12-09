@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-webshell-deploy-references-webshell-payloads
 description: "Webshell Payload 参考手册｜# Webshell Payload 参考手册"
 metadata:

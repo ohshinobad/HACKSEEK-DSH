@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-chain-of-responsibility-pattern-skill
 description: "Chain of Responsibility Pattern (责任链模式)｜将请求沿着处理者链进行传递，直到有处理者处理该请求"
 metadata:

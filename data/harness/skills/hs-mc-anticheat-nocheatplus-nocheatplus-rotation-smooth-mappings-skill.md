@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-nocheatplus-nocheatplus-rotation-smooth-mappings-skill
 description: "[NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × MCP/Yarn 映射｜# [NOCHEATPLUS] 平滑转向 × NoCheatPlus (NCP) × MCP/Yarn 映射"
 metadata:

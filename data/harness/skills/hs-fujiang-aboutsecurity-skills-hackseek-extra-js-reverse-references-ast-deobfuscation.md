@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-fujiang-aboutsecurity-skills-hackseek-extra-js-reverse-references-ast-deobfuscation
 description: "AST 去混淆｜# AST 去混淆"
 metadata:

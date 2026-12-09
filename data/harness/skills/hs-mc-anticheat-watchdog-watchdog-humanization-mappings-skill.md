@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-watchdog-watchdog-humanization-mappings-skill
 description: "[WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × MCP/Yarn 映射｜# [WATCHDOG] 全面拟人化 × Watchdog (Hypixel) × MCP/Yarn 映射"
 metadata:

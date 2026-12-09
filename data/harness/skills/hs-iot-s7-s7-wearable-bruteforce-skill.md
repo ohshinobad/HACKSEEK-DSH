@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-s7-s7-wearable-bruteforce-skill
 description: "[S7] 可穿戴设备 设备 × Siemens S7 × 服务爆破｜# [S7] 可穿戴设备 设备 × Siemens S7 × 服务爆破"
 metadata:

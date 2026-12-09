@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-zoomeye-cloud-buckets-zoomeye-https-http-skill
 description: "[ZOOMEYE] 云存储桶枚举 —— ZoomEye × 协议变体｜# [ZOOMEYE] 云存储桶枚举 —— ZoomEye × 协议变体"
 metadata:

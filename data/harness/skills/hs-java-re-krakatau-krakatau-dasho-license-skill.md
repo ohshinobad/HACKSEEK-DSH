@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-java-re-krakatau-krakatau-dasho-license-skill
 description: "[KRAKATAU] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建｜# [KRAKATAU] License/授权校验定位 处理 DASHO 混淆 —— 源码工程重建"
 metadata:

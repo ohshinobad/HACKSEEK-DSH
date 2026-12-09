@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-bacnet-bacnet-ipcam-fw-analyze-skill
 description: "[BACNET] 网络摄像头 设备 × BACnet × 固件分析｜# [BACNET] 网络摄像头 设备 × BACnet × 固件分析"
 metadata:

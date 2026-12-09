@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-verus-verus-packet-level-pcap-skill
 description: "[VERUS] 数据包级操作 × Verus × 抓包分析｜# [VERUS] 数据包级操作 × Verus × 抓包分析"
 metadata:

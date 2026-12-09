@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-mqtt-mqtt-vehicle-fw-extract-skill
 description: "[MQTT] 车联网 TBox 设备 × MQTT × 固件提取｜# [MQTT] 车联网 TBox 设备 × MQTT × 固件提取"
 metadata:

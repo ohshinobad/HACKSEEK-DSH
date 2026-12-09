@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-design-patterns-singleton-pattern-forms
 description: "单例模式应用规划表单｜# 单例模式应用规划表单"
 metadata:

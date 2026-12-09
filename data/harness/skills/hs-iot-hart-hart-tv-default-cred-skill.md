@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-hart-hart-tv-default-cred-skill
 description: "[HART] 智能电视/盒子 设备 × HART × 默认凭据｜# [HART] 智能电视/盒子 设备 × HART × 默认凭据"
 metadata:

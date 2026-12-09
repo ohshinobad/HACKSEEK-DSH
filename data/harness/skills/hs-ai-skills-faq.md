@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-ai-skills-faq
 description: "常见问题 (FAQ)｜# 常见问题 (FAQ)"
 metadata:

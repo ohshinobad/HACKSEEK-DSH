@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-iot-upnp-upnp-hub-fw-extract-alt1-skill
 description: "[UPNP] 智能家居中枢 设备 × UPnP/SSDP × 固件提取｜# [UPNP] 智能家居中枢 设备 × UPnP/SSDP × 固件提取"
 metadata:

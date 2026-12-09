@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-mc-anticheat-grimac-grimac-speed-source-audit-skill
 description: "[GRIMAC] 速度控制 × GrimAC × 反作弊源码审计｜# [GRIMAC] 速度控制 × GrimAC × 反作弊源码审计"
 metadata:

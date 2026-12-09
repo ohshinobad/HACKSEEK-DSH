@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-next-gen-osint-osint-ship-tracking-verify
 description: "OSINT：船舶追踪（验证）｜OSINT：船舶追踪（验证）｜开源情报·验证阶段｜船舶追踪 — 验证"
 metadata:

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hs-dorks-google-netdev-google-or-chain-skill
 description: "[GOOGLE] 网络设备管理面 —— Google × 同义扩展｜# [GOOGLE] 网络设备管理面 —— Google × 同义扩展"
 metadata:
