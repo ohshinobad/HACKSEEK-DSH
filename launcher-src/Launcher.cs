@@ -136,7 +136,7 @@ namespace HackseekLauncher
 
     internal sealed class LauncherCore
     {
-        public const string Version = "1.3.8";
+        public const string Version = "1.3.9";
         private readonly Action<string> _log;
         private readonly Action<int, string> _step;
         public bool Failed { get; private set; }
