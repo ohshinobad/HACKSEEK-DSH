@@ -1,0 +1,20 @@
+{
+  "name": "dsh-profile-desktop",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-prompt-custom": "link:../../local-plugins/dsh-prompt-custom",
+    "@hackseek/skin": "link:../../local-plugins/hackseek-skin",
+    "@howmp/dsh-pentest": "0.1.0-rc.37"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-prompt-custom",
+        "@howmp/dsh-pentest",
+        "@hackseek/skin"
+      ]
+    }
+  }
+}

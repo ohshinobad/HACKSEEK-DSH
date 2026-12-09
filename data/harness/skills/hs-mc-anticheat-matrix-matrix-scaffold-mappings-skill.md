@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-matrix-matrix-scaffold-mappings-skill
+description: "[MATRIX] 自动搭路 × Matrix × MCP/Yarn 映射｜# [MATRIX] 自动搭路 × Matrix × MCP/Yarn 映射"
+metadata:
+  tags: "matrix,自动搭路,mcp,yarn,映射,mc-anticheat,matrix-scaffold-mappings,skill,md"
+  category: "mc-anticheat"
+---
+
+# [MATRIX] 自动搭路 × Matrix × MCP/Yarn 映射
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Matrix
+- 检测原理：启发式+概率：对鼠标轨迹/移动序列做模式评分
+- 审计入口：闭源
+- 关键难点：评分制：单次轻微偏差不 flag，连续模式才触发 → 随机化幅度是关键参数
+
+## 二、技术方案：自动搭路
+1. 检测原理：放置角度/俯视角度（往下看角度>阈值）、放置与移动时序、视线遮挡校验
+2. 拟人：放置瞬间低头（平滑过渡）、错开 tick、桥边沿走位
+3. 验证：对比真人搭路的角度/时序数据集
+
+## 三、工具链：MCP/Yarn 映射
+客户端反混淆（mapping 还原类名）→ 审计客户端物理/包发送逻辑 → 对齐服务器预测模型
+适配度：本组合（matrix × scaffold）下，优先用 MCP/Yarn 映射 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- 旋转与放置的时序相关性是主要检测点 → 两者必须联动随机化
+- Matrix 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

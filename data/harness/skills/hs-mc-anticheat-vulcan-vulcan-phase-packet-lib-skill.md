@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-vulcan-vulcan-phase-packet-lib-skill
+description: "[VULCAN] 穿墙/幽灵 × Vulcan × ProtocolLib/PacketEvents｜# [VULCAN] 穿墙/幽灵 × Vulcan × ProtocolLib/PacketEvents"
+metadata:
+  tags: "vulcan,穿墙,幽灵,protocollib,packetevents,mc-anticheat,vulcan-phase-packet-lib,skill,md"
+  category: "mc-anticheat"
+---
+
+# [VULCAN] 穿墙/幽灵 × Vulcan × ProtocolLib/PacketEvents
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Vulcan
+- 检测原理：统计+预测混合：移动预测 + 战斗统计（clicks/angle/delta）
+- 审计入口：闭源 → 社区大量 flag 类型记录可参考
+- 关键难点：checkType 编号即检测点索引，观察 flag 反推
+
+## 二、技术方案：穿墙/幽灵
+1. 检测原理：moved-wrongly / 与世界碰撞体求交（服务器重算碰撞）
+2. 合法缝隙：碰撞箱边角浮点误差（1.8 常见 0.0625 半格缝）
+3. 验证：只做存在性验证（进入缝隙 1 tick 即退出），不长驻
+4. 工具：本机客户端 + 碰撞可视化 mod 定位真实可穿点
+
+## 三、工具链：ProtocolLib/PacketEvents
+服务端插件监听/改写包（PacketListener）→ 构造合法/非法包序列测试反作弊反应
+适配度：本组合（vulcan × phase）下，优先用 ProtocolLib/PacketEvents 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- Grim 重算碰撞 → 每个方块都会校验；沙雕缝在 1.14+ 大多已修
+- Vulcan 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

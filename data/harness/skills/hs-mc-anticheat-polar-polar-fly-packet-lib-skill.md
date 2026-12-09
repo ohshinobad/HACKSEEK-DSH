@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-polar-polar-fly-packet-lib-skill
+description: "[POLAR] 飞行/悬浮模拟 × Polar × ProtocolLib/PacketEvents｜# [POLAR] 飞行/悬浮模拟 × Polar × ProtocolLib/PacketEvents"
+metadata:
+  tags: "polar,飞行,悬浮模拟,protocollib,packetevents,mc-anticheat,polar-fly-packet-lib,skill,md"
+  category: "mc-anticheat"
+---
+
+# [POLAR] 飞行/悬浮模拟 × Polar × ProtocolLib/PacketEvents
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Polar
+- 检测原理：预测引擎型（可配置物理模型），定位高端
+- 审计入口：闭源（部分公开文档）
+- 关键难点：同 Grim 思路：物理精度决定成败
+
+## 二、技术方案：飞行/悬浮模拟
+1. 检测原理：survivalfly——空中位置连续性（重力 0.08/0.05 建模）
+2. 合法例外：跳-重置（每次落地重置跳）、气泡、梯子、elytra、缓降
+3. 模拟：贴边跳/水路移动让重力检测通过
+4. 验证：垂直位移序列与物理模型逐 tick 对比
+
+## 三、工具链：ProtocolLib/PacketEvents
+服务端插件监听/改写包（PacketListener）→ 构造合法/非法包序列测试反作弊反应
+适配度：本组合（polar × fly）下，优先用 ProtocolLib/PacketEvents 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- Grim 对『未加事件的悬停』极敏感 → 只在合法例外场景内评估
+- Polar 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

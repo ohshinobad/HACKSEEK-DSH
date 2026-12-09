@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-vanilla-vanilla-antikb-client-inject-skill
+description: "[VANILLA] 击退规避 × Vanilla 服务端 × 客户端注入｜# [VANILLA] 击退规避 × Vanilla 服务端 × 客户端注入"
+metadata:
+  tags: "vanilla,击退规避,服务端,客户端注入,mc-anticheat,vanilla-antikb-client-inject,skill,md"
+  category: "mc-anticheat"
+---
+
+# [VANILLA] 击退规避 × Vanilla 服务端 × 客户端注入
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Vanilla 服务端
+- 检测原理：内置基础检查（moved-too-quickly/moved-wrongly/速度上限包级拒绝）
+- 审计入口：Minecraft 源码/Yarn 映射直接审计
+- 关键难点：阈值宽松（moved-too-quickly=每 tick 位移上限），注意 client 与 server tick 顺序
+
+## 二、技术方案：击退规避
+1. 检测原理：服务端发的 velocity 与客户端实际位移差值统计
+2. 合法规避：微调（不消除，缩 5-10%）+ 利用 ping 补偿窗口
+3. 验证：记录每次 KB 的 velocity/实际位移比值分布
+
+## 三、工具链：客户端注入
+自研客户端/注入器（字节码注入）实现测试动作；模拟真人输入流
+适配度：本组合（vanilla × antikb）下，优先用 客户端注入 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- 完全消除 KB 是最强特征 → 评估时只测边界
+- Vanilla 服务端 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

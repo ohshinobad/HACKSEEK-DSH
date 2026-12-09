@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-aac-aac-phase-mappings-skill
+description: "[AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射｜# [AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射"
+metadata:
+  tags: "aac,穿墙,幽灵,advanced,anti-cheat,mcp,yarn,映射,mc-anticheat,aac-phase-mappings,skill,md"
+  category: "mc-anticheat"
+---
+
+# [AAC] 穿墙/幽灵 × AAC (Advanced Anti-Cheat) × MCP/Yarn 映射
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：AAC (Advanced Anti-Cheat)
+- 检测原理：启发式+统计：对移动做模式拟合，对战斗做角度/距离统计分布
+- 审计入口：闭源 → 黑盒评估：只给合法输入观察 flag 类型编号反推检测点
+- 关键难点：统计窗口短，突变敏感；平滑渐变行为穿透率高
+
+## 二、技术方案：穿墙/幽灵
+1. 检测原理：moved-wrongly / 与世界碰撞体求交（服务器重算碰撞）
+2. 合法缝隙：碰撞箱边角浮点误差（1.8 常见 0.0625 半格缝）
+3. 验证：只做存在性验证（进入缝隙 1 tick 即退出），不长驻
+4. 工具：本机客户端 + 碰撞可视化 mod 定位真实可穿点
+
+## 三、工具链：MCP/Yarn 映射
+客户端反混淆（mapping 还原类名）→ 审计客户端物理/包发送逻辑 → 对齐服务器预测模型
+适配度：本组合（aac × phase）下，优先用 MCP/Yarn 映射 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- Grim 重算碰撞 → 每个方块都会校验；沙雕缝在 1.14+ 大多已修
+- AAC (Advanced Anti-Cheat) 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

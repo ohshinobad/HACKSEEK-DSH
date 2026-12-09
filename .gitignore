@@ -1,0 +1,19 @@
+# Local runtime (never commit)
+app/
+*.7z
+*.zip
+*.log
+logs/
+inbox/
+sessions/
+.env
+.env.*
+.credentials.yaml
+desktop-storage.json
+*.bak
+*.bak-*
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

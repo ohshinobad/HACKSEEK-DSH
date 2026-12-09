@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-intave-intave-timer-packet-lib-skill
+description: "[INTAVE] 定时器/Tick 加速 × Intave × ProtocolLib/PacketEvents｜# [INTAVE] 定时器/Tick 加速 × Intave × ProtocolLib/PacketEvents"
+metadata:
+  tags: "intave,定时器,tick,加速,protocollib,packetevents,mc-anticheat,intave-timer-packet-lib,skill,md"
+  category: "mc-anticheat"
+---
+
+# [INTAVE] 定时器/Tick 加速 × Intave × ProtocolLib/PacketEvents
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Intave
+- 检测原理：移动专项（含模拟推演），对 timer/phase 敏感
+- 审计入口：闭源
+- 关键难点：对事务/上下车船状态建模细 → 需处理状态边界
+
+## 二、技术方案：定时器/Tick 加速
+1. 检测原理：统计每秒飞行包数（正常 ~20/s，加速会超）
+2. 对齐：包速率贴合 tick 节奏（50ms），抖动 ±2-4ms 模拟网络
+3. 事务对齐：Verus/Intave 对 transaction 包序敏感 → 保持 ping 补偿序列
+4. 加速幅度：用二分法找阈值（如 1.02x 不 flag，1.05x flag）
+
+## 三、工具链：ProtocolLib/PacketEvents
+服务端插件监听/改写包（PacketListener）→ 构造合法/非法包序列测试反作弊反应
+适配度：本组合（intave × timer）下，优先用 ProtocolLib/PacketEvents 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- 长期统计会累积暴露 → 评估时短会话+归一化间隔
+- Intave 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-vanilla-vanilla-phase-packet-lib-skill
+description: "[VANILLA] 穿墙/幽灵 × Vanilla 服务端 × ProtocolLib/PacketEvents｜# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × ProtocolLib/PacketEvents"
+metadata:
+  tags: "vanilla,穿墙,幽灵,服务端,protocollib,packetevents,mc-anticheat,vanilla-phase-packet-lib,skill,md"
+  category: "mc-anticheat"
+---
+
+# [VANILLA] 穿墙/幽灵 × Vanilla 服务端 × ProtocolLib/PacketEvents
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Vanilla 服务端
+- 检测原理：内置基础检查（moved-too-quickly/moved-wrongly/速度上限包级拒绝）
+- 审计入口：Minecraft 源码/Yarn 映射直接审计
+- 关键难点：阈值宽松（moved-too-quickly=每 tick 位移上限），注意 client 与 server tick 顺序
+
+## 二、技术方案：穿墙/幽灵
+1. 检测原理：moved-wrongly / 与世界碰撞体求交（服务器重算碰撞）
+2. 合法缝隙：碰撞箱边角浮点误差（1.8 常见 0.0625 半格缝）
+3. 验证：只做存在性验证（进入缝隙 1 tick 即退出），不长驻
+4. 工具：本机客户端 + 碰撞可视化 mod 定位真实可穿点
+
+## 三、工具链：ProtocolLib/PacketEvents
+服务端插件监听/改写包（PacketListener）→ 构造合法/非法包序列测试反作弊反应
+适配度：本组合（vanilla × phase）下，优先用 ProtocolLib/PacketEvents 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- Grim 重算碰撞 → 每个方块都会校验；沙雕缝在 1.14+ 大多已修
+- Vanilla 服务端 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

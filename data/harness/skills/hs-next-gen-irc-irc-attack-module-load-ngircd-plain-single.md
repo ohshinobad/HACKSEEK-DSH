@@ -1,0 +1,52 @@
+---
+name: hs-next-gen-irc-irc-attack-module-load-ngircd-plain-single
+description: "IRC 服务端利用：恶意模块加载 · ngircd / 明文 / 单机｜IRC 服务端利用：恶意模块加载 · ngircd / 明文 / 单机｜IRC攻防·利用阶段｜恶意模块加载 —— ngircd / 明文 / 单机实测"
+metadata:
+  tags: "irc,服务端利用,恶意模块加载,ngircd,明文,单机,next-gen,irc-attack-module-load-ngircd-plain-single,md,单机｜irc攻防·利用阶段｜恶意模块加载,——,单机实测"
+  category: "next-gen"
+---
+
+# IRC 服务端利用：恶意模块加载 · ngircd / 明文 / 单机
+
+> 域：IRC攻防 · 阶段：利用 · 难度：进阶
+> 定位：恶意模块加载 —— ngircd / 明文 / 单机实测
+
+## 目标与场景
+在 ngircd / 明文 / 单机 环境下验证「恶意模块加载」的可利用性（授权范围）。
+变体条件：传输=明文（端口 6667）· 部署=单机
+
+## 前置条件
+- 已获书面授权（目标/范围/时间窗）
+- 工作目录可写，工具链可用（见核心命令）
+- 记录每步输出到现场记录文件
+
+## 操作步骤
+1. 核对授权范围与本条技能的适用性
+2. 准备环境与目标信息（前置条件逐项确认）
+3. 按核心命令从轻到重逐条执行，观察输出
+4. 按验证方法确认效果，失败查『常见失败与修正』
+
+## 核心命令
+```bash
+ls -l /usr/lib/ngircd
+echo '加载自编译模块（需 oper 与模块目录写权限）'
+cp evil.so /usr/lib/ngircd/m_evil.so 2>/dev/null
+```
+
+## 验证方法
+- 模块被加载后触发其命令即执行
+
+## 常见失败与修正
+- {name} 模块 ABI 强绑定版本，需对应编译
+- 模块目录通常 root 所有，需先提权
+
+## 防守视角（检测与加固）
+- 对 ngircd / 明文 / 单机 场景建立连接/命令/频率基线告警
+- 加固后回归本技能 cmds 应全部失败或触发告警
+
+## 关联检索
+- 用 skill_search 检索：irc
+- 用 skill_search 检索：attack
+- 用 skill_search 检索：ngircd
+- 用 skill_search 检索：plain
+- 用 skill_search 检索：single

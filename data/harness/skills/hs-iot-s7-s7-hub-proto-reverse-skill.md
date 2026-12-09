@@ -1,0 +1,35 @@
+---
+name: hs-iot-s7-s7-hub-proto-reverse-skill
+description: "[S7] 智能家居中枢 设备 × Siemens S7 × 协议逆向｜# [S7] 智能家居中枢 设备 × Siemens S7 × 协议逆向"
+metadata:
+  tags: "s7,智能家居中枢,设备,siemens,协议逆向,iot,s7-hub-proto-reverse,skill,md"
+  category: "iot"
+---
+
+# [S7] 智能家居中枢 设备 × Siemens S7 × 协议逆向
+
+**授权声明**：仅对自有或书面授权的设备执行；破坏性操作（写寄存器/降级/刷机）只做只读验证。
+
+## 一、目标画像：智能家居中枢
+- 攻击面：MQTT/Zigbee 网关 + 本地面板
+- 高危点：MQTT 匿名、本地面板未认证 RCE、Zigbee 入网密钥
+- 预期产出：全屋设备控制权
+
+## 二、协议要点：Siemens S7（102）
+- 暴露面：PLC 直连；老固件无认证
+- 常用工具：nmap -p102 --script s7-info | plcscan | snap7 python 库
+- 攻击面：读 CPU 状态→下载/上传 DB 块→启停 CPU（Stop 破坏性，只做只读验证）
+
+## 三、技术方案：协议逆向
+Wireshark 抓正常命令流 → 对比多组样本定位魔数/长度/校验（CRC16）→ scapy 构造重放 → 逐步改字段观察设备反应
+
+## 四、组合打法（Siemens S7 × 智能家居中枢）
+1. 用 scapy 为主要分析工具；nmap 先确认 102 端口/服务暴露（nmap -p102 --script s7-info）
+2. 按「协议逆向」流程操作；设备「智能家居中枢」的高危点优先验证（只读）
+3. 命中后最小化验证：输出证据（响应原文/抓包截图）标注 CONFIRMED，其余标 LIKELY
+4. 穿透云侧时（若有 APP/云端）：走「cloud-api」云端 API 滥用流程做越权验证
+
+## 五、防坑
+- 校验和错了设备静默丢弃 → 先精确还原校验算法
+- 智能家居中枢 类设备的 Siemens S7 有厂商私有实现差异，以实机抓包为准
+- 产出全部落 /root/loot/<device>/，证据链完整

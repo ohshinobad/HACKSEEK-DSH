@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-matrix-matrix-speed-mod-dev-skill
+description: "[MATRIX] 速度控制 × Matrix × Fabric/Forge Mod 开发｜# [MATRIX] 速度控制 × Matrix × Fabric/Forge Mod 开发"
+metadata:
+  tags: "matrix,速度控制,fabric,forge,mod,开发,mc-anticheat,matrix-speed-mod-dev,skill,md"
+  category: "mc-anticheat"
+---
+
+# [MATRIX] 速度控制 × Matrix × Fabric/Forge Mod 开发
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Matrix
+- 检测原理：启发式+概率：对鼠标轨迹/移动序列做模式评分
+- 审计入口：闭源
+- 关键难点：评分制：单次轻微偏差不 flag，连续模式才触发 → 随机化幅度是关键参数
+
+## 二、技术方案：速度控制
+1. 检测原理：每 tick 位移超过物理上限（含 speed 属性/药水/疾跑加成）
+2. 合法上限：疾跑跳连跳链（每跳 0.2 冲量）是合法最快 → 以此为基准
+3. 微调：利用服务器 ping 补偿窗口 + 移动包分割（split moves）
+4. 验证：对比合法玩家与测试行为的每 tick 位移直方图
+
+## 三、工具链：Fabric/Forge Mod 开发
+合法测试 mod：采集真人输入分布、批量重放动作、收集 flag 数据
+适配度：本组合（matrix × speed）下，优先用 Fabric/Forge Mod 开发 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- Attributes（generic.movement_speed）修改会走合法通道 → 检查是否校验属性来源
+- Matrix 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

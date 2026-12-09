@@ -1,0 +1,50 @@
+---
+name: hs-next-gen-irc-irc-attack-priv-esc-linux-solanum-plain-single
+description: "IRC 服务端利用：服务端 Linux 提权 · Solanum / 明文 / 单机｜IRC 服务端利用：服务端 Linux 提权 · Solanum / 明文 / 单机｜IRC攻防·利用阶段｜服务端 Linux 提权 —— Solanum / 明文 / 单机实测"
+metadata:
+  tags: "irc,服务端利用,服务端,linux,提权,solanum,明文,单机,next-gen,irc-attack-priv-esc-linux-solanum-plain-single,md,单机｜irc攻防·利用阶段｜服务端,——,单机实测"
+  category: "next-gen"
+---
+
+# IRC 服务端利用：服务端 Linux 提权 · Solanum / 明文 / 单机
+
+> 域：IRC攻防 · 阶段：利用 · 难度：进阶
+> 定位：服务端 Linux 提权 —— Solanum / 明文 / 单机实测
+
+## 目标与场景
+在 Solanum / 明文 / 单机 环境下验证「服务端 Linux 提权」的可利用性（授权范围）。
+变体条件：传输=明文（端口 6667）· 部署=单机
+
+## 前置条件
+- 已获书面授权（目标/范围/时间窗）
+- 工作目录可写，工具链可用（见核心命令）
+- 记录每步输出到现场记录文件
+
+## 操作步骤
+1. 核对授权范围与本条技能的适用性
+2. 准备环境与目标信息（前置条件逐项确认）
+3. 按核心命令从轻到重逐条执行，观察输出
+4. 按验证方法确认效果，失败查『常见失败与修正』
+
+## 核心命令
+```bash
+id; sudo -l; find / -perm -4000 -type f 2>/dev/null | head
+cat /etc/crontab; ls -la /etc/cron.* 2>/dev/null
+```
+
+## 验证方法
+- 拿到 root 即完全控制服务与配置
+
+## 常见失败与修正
+- 按 GTFOBins 匹配 SUID/Cron 可写项
+
+## 防守视角（检测与加固）
+- 对 Solanum / 明文 / 单机 场景建立连接/命令/频率基线告警
+- 加固后回归本技能 cmds 应全部失败或触发告警
+
+## 关联检索
+- 用 skill_search 检索：irc
+- 用 skill_search 检索：attack
+- 用 skill_search 检索：solanum
+- 用 skill_search 检索：plain
+- 用 skill_search 检索：single

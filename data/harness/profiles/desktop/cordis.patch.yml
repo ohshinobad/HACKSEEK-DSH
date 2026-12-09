@@ -1,0 +1,106 @@
+# Your patch layer for this dsh profile, applied after every bundle layer:
+# a top-level YAML array of loader patch entries (id-targeted config
+# overrides, disables, and insert lists; `!!js` expressions allowed).
+- id: ui-theme
+  name: "@deepseek-ai/dsh-client-ui-theme"
+  config:
+    preference: dark
+    fontSize: 13
+- id: locale
+  name: "@deepseek-ai/dsh-client-locale"
+  config:
+    preference: zh
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      glm:
+        displayName: 智谱 GLM
+        api: openai-completions
+        baseURL: https://open.bigmodel.cn/api/paas/v4
+        apiKeyEnv: GLM_API_KEY
+        streamIdleTimeoutMs: 600000
+        retryPolicy:
+          mode: normal
+          maxRetries: 8
+          retryableCodes:
+            - EMPTY_RESPONSE
+            - INVALID_TOOL_ARGUMENTS
+            - MALFORMED_RESPONSE
+            - RATE_LIMIT
+            - SERVER
+            - STREAM_CLOSED
+            - TIMEOUT
+            - TRANSPORT
+          backoff:
+            initialDelayMs: 800
+            maxDelayMs: 20000
+            jitterRatio: 0.25
+        models:
+          - id: glm-4.6
+            name: GLM-4.6
+            contextWindow: 204800
+            maxTokens: 131072
+          - id: glm-4.5-air
+            name: GLM-4.5-Air
+            contextWindow: 131072
+            maxTokens: 98304
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+    reasoningEffort: max
+- id: llm-deepseek
+  config:
+    maxTokens: 32768
+    streamIdleTimeoutMs: 600000
+    retryPolicy:
+      mode: normal
+      maxRetries: 8
+      retryableCodes:
+        - EMPTY_RESPONSE
+        - INVALID_TOOL_ARGUMENTS
+        - MALFORMED_RESPONSE
+        - RATE_LIMIT
+        - SERVER
+        - STREAM_CLOSED
+        - TIMEOUT
+        - TRANSPORT
+      backoff:
+        initialDelayMs: 800
+        maxDelayMs: 20000
+        jitterRatio: 0.25
+- id: tool-skill
+  config:
+    catalogDescriptionMaxLength: 80
+- id: compaction-basic
+  config:
+    thresholdRatio: 0.65
+    retainRatio: 0.15
+    headroomTokens: 16384
+    maxTokens: 8192
+    compactionRetries: 2
+    maxOverflowRetries: 2
+    modelPolicies:
+      - provider: glm
+        model: glm-4.6
+        thresholdRatio: 0.7
+        headroomTokens: 8192
+        maxTokens: 4096
+      - provider: glm
+        model: glm-4.5-air
+        thresholdRatio: 0.7
+        headroomTokens: 8192
+        maxTokens: 4096
+- id: tool-result-pruner
+  config:
+    thresholdChars: 4096
+    headChars: 2048
+    tailChars: 512
+- id: spill-policy
+  config:
+    maxInlineTokens: 8000
+- id: skill-filesystem
+  config:
+    watch: false

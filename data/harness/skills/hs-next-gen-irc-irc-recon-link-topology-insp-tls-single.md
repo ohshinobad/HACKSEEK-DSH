@@ -1,0 +1,53 @@
+---
+name: hs-next-gen-irc-irc-recon-link-topology-insp-tls-single
+description: "IRC 协议与资产侦察：服务器链路拓扑 · InspIRCd 3 / TLS / 单机｜IRC 协议与资产侦察：服务器链路拓扑 · InspIRCd 3 / TLS / 单机｜IRC攻防·侦察阶段｜服务器链路拓扑 —— InspIRCd 3 / TLS / 单机实测"
+metadata:
+  tags: "irc,协议与资产侦察,服务器链路拓扑,inspircd,tls,单机,next-gen,irc-recon-link-topology-insp-tls-single,md,单机｜irc攻防·侦察阶段｜服务器链路拓扑,——,单机实测"
+  category: "next-gen"
+---
+
+# IRC 协议与资产侦察：服务器链路拓扑 · InspIRCd 3 / TLS / 单机
+
+> 域：IRC攻防 · 阶段：侦察 · 难度：入门
+> 定位：服务器链路拓扑 —— InspIRCd 3 / TLS / 单机实测
+
+## 目标与场景
+在 InspIRCd 3 / TLS / 单机 环境下完成「服务器链路拓扑」侦察并输出可复现记录。
+变体条件：传输=TLS（端口 6697）· 部署=单机
+
+## 前置条件
+- 已获书面授权（目标/范围/时间窗）
+- 工作目录可写，工具链可用（见核心命令）
+- 记录每步输出到现场记录文件
+
+## 操作步骤
+1. 核对授权范围与本条技能的适用性
+2. 准备环境与目标信息（前置条件逐项确认）
+3. 按核心命令从轻到重逐条执行，观察输出
+4. 按验证方法确认效果，失败查『常见失败与修正』
+
+## 核心命令
+```bash
+printf 'LINKS\r\n' | nc 10.0.0.5 6697
+printf 'STATS l\r\n' | nc 10.0.0.5 6697
+```
+
+## 验证方法
+- 364/365 列出链路服务器与跳数
+- {links_msg}
+
+## 常见失败与修正
+- LINKS 被禁时用 MOTD 里的网络名 + DNS 反查
+- 统计类命令通常需 oper
+- TLS 变体：`nc` 需换 `openssl s_client -quiet`，否则看不到明文
+
+## 防守视角（检测与加固）
+- 对 InspIRCd 3 / TLS / 单机 场景建立连接/命令/频率基线告警
+- 加固后回归本技能 cmds 应全部失败或触发告警
+
+## 关联检索
+- 用 skill_search 检索：irc
+- 用 skill_search 检索：recon
+- 用 skill_search 检索：insp
+- 用 skill_search 检索：tls
+- 用 skill_search 检索：single

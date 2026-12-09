@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="google" content="notranslate" />
+<title>HACKSEEK DSH · 说明文档 / Documentation</title>
+<style>
+  :root{
+    --bg:#000; --surface:#0a0a0a; --surface2:#101010; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.16);
+    --text:#fff; --text2:#d4d4d8; --text3:#a1a1aa; --text4:#71717a;
+    --mono:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:rgba(255,255,255,.2)}
+  :focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .wrap{width:min(100% - 48px,1180px);margin:0 auto}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.92);border-bottom:1px solid var(--line)}
+  .bar{height:60px;display:flex;align-items:center;gap:16px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14px}
+  .brand em{font-style:normal;color:var(--text4);font-weight:400;font-size:11px;margin-left:5px;font-family:var(--mono)}
+  .spacer{flex:1}
+  .lang{display:inline-flex;border:1px solid var(--line2);border-radius:999px;height:28px;overflow:hidden}
+  .lang button{background:transparent;border:0;color:var(--text4);font-family:var(--mono);font-size:11px;padding:0 11px;cursor:pointer}
+  .lang button.on{background:#fff;color:#0a0a0a;font-weight:600}
+  .btn{display:inline-flex;align-items:center;height:32px;padding:0 13px;border:1px solid var(--line2);border-radius:8px;font-size:12px;color:var(--text2);white-space:nowrap}
+  .btn.solid{background:#fff;color:#0a0a0a;border-color:#fff;font-weight:600}
+
+  .layout{display:grid;grid-template-columns:250px 1fr;gap:44px;padding:40px 0 80px}
+  nav.side{position:sticky;top:88px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;border-right:1px solid var(--line);padding-right:18px}
+  nav.side a{display:block;padding:7px 9px;font-size:12.5px;color:var(--text3);border-radius:7px;margin-bottom:2px}
+  nav.side a:hover{background:var(--surface2);color:#fff}
+  nav.side a.on{background:var(--surface2);color:#fff}
+  nav.side .n{font-family:var(--mono);font-size:10px;color:var(--text4);margin-right:7px}
+
+  main{min-width:0}
+  .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--text4);text-transform:uppercase}
+  h1{margin:12px 0 0;font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.02em}
+  .meta{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+  .chip{font-family:var(--mono);font-size:11px;color:var(--text3);border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--surface)}
+  .lead{margin:20px 0 0;color:var(--text2);font-size:15px}
+
+  section{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+  section:first-of-type{border-top:0;padding-top:26px}
+  h2{margin:0 0 14px;font-size:21px;letter-spacing:-.01em}
+  h2 .num{font-family:var(--mono);font-size:12px;color:var(--text4);margin-right:9px}
+  h3{margin:22px 0 8px;font-size:14.5px;color:var(--text2)}
+  p{margin:10px 0;color:var(--text2);font-size:14px}
+  ul,ol{margin:10px 0;padding-left:20px;color:var(--text2);font-size:14px}
+  li{margin:5px 0}
+  code{font-family:var(--mono);font-size:12px;background:var(--surface2);border:1px solid var(--line);border-radius:5px;padding:1px 5px;color:var(--text)}
+  pre{background:#050505;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow:auto;font-family:var(--mono);font-size:12.5px;line-height:1.8;color:var(--text3)}
+  pre code{background:0 0;border:0;padding:0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;color:var(--text2);vertical-align:top}
+  th{color:var(--text);background:var(--surface);font-weight:600}
+  td b{color:#fff}
+  .callout{margin:14px 0;border:1px solid var(--line2);border-radius:10px;padding:12px 14px;background:var(--surface);color:var(--text3);font-size:13px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+  .box{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--surface)}
+  .box b{display:block;color:#fff;font-size:13px;margin-bottom:4px}
+  .box span{color:var(--text3);font-size:12.5px}
+  footer{border-top:1px solid var(--line);padding:26px 0;color:var(--text4);font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+  @media(max-width:900px){
+    .layout{grid-template-columns:1fr;gap:18px}
+    nav.side{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:flex;overflow:auto;gap:4px;padding:0 0 12px}
+    nav.side a{white-space:nowrap;margin:0}
+    .grid2{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="https://github.com/ohshinobad/hackseek#readme">HACKSEEK<em>DOCS</em></a>
+    <div class="spacer"></div>
+    <div class="lang" role="group" aria-label="Language / 语言">
+      <button type="button" data-lang="zh" class="on">中文</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <a class="btn" href="#deploy" id="dl">安装方法</a>
+    <a class="btn solid" href="https://github.com/ohshinobad/hackseek" id="home">GitHub</a>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <nav class="side" id="side" aria-label="Documentation sections"></nav>
+  <main>
+    <div class="kicker" id="kicker">HACKSEEK · DSH DESKTOP 1.3.8</div>
+    <h1 id="docTitle">说明文档</h1>
+    <div class="meta">
+      <span class="chip" id="chip1">12,686 技能</span>
+      <span class="chip" id="chip2">1,195 知识</span>
+      <span class="chip" id="chip3">406 模型目录</span>
+      <span class="chip" id="chip4">Windows · 本机运行</span>
+    </div>
+    <p class="lead" id="lead"></p>
+    <div id="content"></div>
+  </main>
+</div>
+
+<footer class="wrap">
+  <span id="footL">HACKSEEK · DSH Desktop 1.3.8 — 本机攻防工作台</span>
+  <span id="footR">GitHub：https://github.com/ohshinobad/hackseek</span>
+</footer>
+
+<script>
+(function () {
+  var SECTIONS = [
+    {
+      id: "what",
+      zh: {
+        t: "这是什么",
+        body: `
+          <p>HACKSEEK DSH 是一个基于 <b>DSH Desktop 0.15.0</b> 的 Windows 桌面工作台：把官方 Electron 程序、12,686 个攻防技能、作战人设、作战规程、漏洞知识库与单色皮肤组合在一起，一键安装即用。</p>
+          <p>程序、技能、知识与会话全部在本机运行；只有模型请求走你自己填写的 API Key。它不是在线服务，也不是网页套壳。</p>
+          <div class="grid2">
+            <div class="box"><b>本机运行</b><span>技能、知识、日志、会话都在你的电脑</span></div>
+            <div class="box"><b>自带作战层</b><span>人设、规程、索引、学习闭环、漏洞知识</span></div>
+            <div class="box"><b>纯黑白界面</b><span>Obsidian Mono / Clear Mono，无彩色强调</span></div>
+            <div class="box"><b>可视化启动器</b><span>部署、同步、启动、自检，一键完成</span></div>
+          </div>`
+      },
+      en: {
+        t: "What it is",
+        body: `
+          <p>HACKSEEK DSH is a Windows desktop bundle built on <b>DSH Desktop 0.15.0</b>: the official Electron app plus 12,686 offensive-security skills, a persona layer, an operations playbook, a local vulnerability knowledge base and a monochrome skin. Unzip and run.</p>
+          <p>Everything except model requests runs locally. It is not an online service and not a web wrapper.</p>
+          <div class="grid2">
+            <div class="box"><b>Local-first</b><span>Skills, knowledge, logs and sessions stay on your machine</span></div>
+            <div class="box"><b>Ops layer included</b><span>Persona, playbook, index, learning loop, knowledge</span></div>
+            <div class="box"><b>Monochrome UI</b><span>Obsidian Mono / Clear Mono, no color accents</span></div>
+            <div class="box"><b>Visual launcher</b><span>Deploy, sync, launch and verify in one window</span></div>
+          </div>`
+      }
+    },
+    {
+      id: "layout",
+      zh: {
+        t: "包内结构",
+        body: `
+          <pre><code>HACKSEEK\\
+├─ 一键安装 HACKSEEK.cmd    一键安装（推荐）
+├─ HACKSEEK Launcher.exe    可视化启动器
+├─ install\\                安装脚本（下载官方底座、部署数据）
+├─ app\\                    DSH Desktop 程序（脚本自动创建联接）
+├─ data\\harness\\           作战层与技能库
+│  ├─ skills\\              12,686 个技能
+│  ├─ skills-index.txt     技能索引
+│  ├─ local-plugins\\       HACKSEEK 皮肤 + 知识库插件
+│  ├─ profiles\\desktop\\    主题 / 语言 / 模型配置
+│  ├─ AGENTS.md / CLAUDE.md 作战规程
+│  └─ prompt-custom.json    作战人设
+├─ docs\\docs.html          HTML 说明文档（中英）
+└─ README.md                快速上手</code></pre>`
+      },
+      en: {
+        t: "Package layout",
+        body: `
+          <pre><code>HACKSEEK\\
+├─ 一键安装 HACKSEEK.cmd    One-click install (recommended)
+├─ HACKSEEK Launcher.exe    Visual launcher
+├─ install\\                Installer (fetch official base app, deploy data)
+├─ app\\                    DSH Desktop app (junction created by installer)
+├─ data\\harness\\           Ops layer and skills
+│  ├─ skills\\              12,686 skills
+│  ├─ skills-index.txt      Skill index
+│  ├─ local-plugins\\       Skin + prompt/knowledge plugin
+│  ├─ profiles\\desktop\\    Theme / locale / model config
+│  ├─ AGENTS.md / CLAUDE.md Operations playbook
+│  └─ prompt-custom.json    Persona layer
+├─ docs\\docs.html          HTML documentation (ZH/EN)
+└─ README.md                Quick start</code></pre>`
+      }
+    },
+    {
+      id: "skills",
+      zh: {
+        t: "技能库",
+        body: `
+          <p>当前共 <b>12,686</b> 个技能，统一命名 <code>hs-*</code>，每个技能包含触发条件、可复制命令、验证方式与常见坑。</p>
+          <table>
+            <tr><th>领域</th><th>数量</th><th>说明</th></tr>
+            <tr><td>IoT / 工控</td><td><b>3,000</b></td><td>18 种协议，每种约 166 篇</td></tr>
+            <tr><td>next-gen 攻防</td><td><b>3,082</b></td><td>IRC 2,000、AppSec、Cloud、AD、CTF 等</td></tr>
+            <tr><td>搜索语法 Dorks</td><td><b>2,000</b></td><td>Google / Bing / Shodan / Fofa / ZoomEye</td></tr>
+            <tr><td>富江安全体系</td><td><b>1,225</b></td><td>情报、方法论、实战套路</td></tr>
+            <tr><td>Java 逆向</td><td><b>1,001</b></td><td>反编译、混淆还原、补丁</td></tr>
+            <tr><td>反作弊对抗</td><td><b>1,000</b></td><td>游戏客户端分析与加固</td></tr>
+            <tr><td>Minecraft 客户端开发</td><td><b>120</b></td><td>模块、旋转、渲染、配置、性能</td></tr>
+            <tr><td>Hypixel 移动模拟</td><td><b>80</b></td><td>位置/朝向包、Timer、击退、Setback</td></tr>
+            <tr><td>移动模拟进阶</td><td><b>150</b></td><td>15 技术 × 10 维度</td></tr>
+          </table>`
+      },
+      en: {
+        t: "Skill library",
+        body: `
+          <p><b>12,686</b> skills, all named <code>hs-*</code>. Each skill contains triggers, copyable commands, verification and pitfalls.</p>
+          <table>
+            <tr><th>Domain</th><th>Count</th><th>Notes</th></tr>
+            <tr><td>IoT / ICS</td><td><b>3,000</b></td><td>18 protocols, ~166 each</td></tr>
+            <tr><td>next-gen offense</td><td><b>3,082</b></td><td>IRC 2,000, AppSec, Cloud, AD, CTF…</td></tr>
+            <tr><td>Search dorks</td><td><b>2,000</b></td><td>Google / Bing / Shodan / Fofa / ZoomEye</td></tr>
+            <tr><td>Fujiang security</td><td><b>1,225</b></td><td>Intel, methodology, playbooks</td></tr>
+            <tr><td>Java reverse</td><td><b>1,001</b></td><td>Decompile, deobfuscate, patch</td></tr>
+            <tr><td>Anti-cheat</td><td><b>1,000</b></td><td>Client analysis and hardening</td></tr>
+            <tr><td>Minecraft client dev</td><td><b>120</b></td><td>Modules, rotation, render, config</td></tr>
+            <tr><td>Hypixel movement</td><td><b>80</b></td><td>Position/look packets, timer, setback</td></tr>
+            <tr><td>Movement advanced</td><td><b>150</b></td><td>15 techniques × 10 dimensions</td></tr>
+          </table>`
+      }
+    },
+    {
+      id: "retrieval",
+      zh: {
+        t: "技能如何被调用",
+        body: `
+          <p>不是把上万条技能塞进提示词，而是按需检索、精准加载：</p>
+          <ol>
+            <li>AI 从任务提炼 2–5 个关键词；</li>
+            <li>调用 <code>skill_search</code>（覆盖全部 12,686 个技能）拿到 name / path；</li>
+            <li>用 <code>skill_read</code> 读取正文并按步骤执行；</li>
+            <li>工具不可用时兜底：检索 <code>skills-index.txt</code>，或直接读取 <code>skills\\&lt;name&gt;.md</code>。</li>
+          </ol>
+          <pre><code>Select-String -Path "$env:APPDATA\\dsh-desktop\\harness\\skills-index.txt" \\
+  -Pattern "kerberoast|kerberos" | Select-Object -First 8</code></pre>
+          <div class="callout">模型目录只保留 406 个核心技能以节省上下文；检索与读取覆盖全库，能力不缩水。</div>`
+      },
+      en: {
+        t: "How skills load",
+        body: `
+          <p>Skills are retrieved on demand rather than stuffed into the prompt:</p>
+          <ol>
+            <li>extract 2–5 keywords from the task;</li>
+            <li>call <code>skill_search</code> across all 12,686 skills;</li>
+            <li>load with <code>skill_read</code> and follow the steps;</li>
+            <li>fallback: search <code>skills-index.txt</code> or read <code>skills\\&lt;name&gt;.md</code> directly.</li>
+          </ol>
+          <pre><code>Select-String -Path "$env:APPDATA\\dsh-desktop\\harness\\skills-index.txt" \\
+  -Pattern "kerberoast|kerberos" | Select-Object -First 8</code></pre>
+          <div class="callout">Only 406 core skills sit in the model catalog to save context; search and read still cover the full library.</div>`
+      }
+    },
+    {
+      id: "learning",
+      zh: {
+        t: "自我学习闭环",
+        body: `
+          <p>HACKSEEK 不是一次性工具：每次任务结束都会把新经验沉淀成技能，下次遇到同类任务自动复用，越用越贴合你的环境与打法。</p>
+          <h3>任务开始时</h3>
+          <ul>
+            <li>先加载 <code>hs-learned-lessons</code>（总纲）；</li>
+            <li>检索命中 <code>hs-lesson-*</code> 时优先读取，避免重复踩坑；</li>
+            <li>再按 <code>skill_search</code> → <code>skill_read</code> 加载任务相关技能。</li>
+          </ul>
+          <h3>任务结束后（固定动作）</h3>
+          <ol>
+            <li><b>结构化复盘</b>：触发条件 / 环境 / 命令 / 结果 / 坑 / 验证方式，各 1–3 行；</li>
+            <li><b>写成技能</b>：<code>%APPDATA%\\dsh-desktop\\harness\\skills\\hs-lesson-&lt;英文短横线短语&gt;.md</code>；</li>
+            <li><b>frontmatter 必填</b>：<code>name</code> 与 <code>description</code>（≤80 字，写清"什么场景用"）；</li>
+            <li><b>追加索引</b>：<code>&lt;name&gt;</code> + Tab + <code>&lt;一句话标题&gt;</code> + Tab + <code>lesson</code>；</li>
+            <li><b>去重合并</b>：同一主题并入 <code>hs-learned-lessons</code>；同类超过 5 条合并为"总纲 + 变体"。</li>
+          </ol>
+          <h3>技能模板</h3>
+          <pre><code>---
+name: hs-lesson-example-fix
+description: "某类命令在 PowerShell 5.1 下失败时的替代写法"
+---
+
+# 触发条件
+PowerShell 5.1 执行含 && 的命令失败。
+
+# 原因
+PowerShell 5.1 不支持 && 连接符。
+
+# 正确做法
+拆成两条命令，或使用 ; 连接；curl 写 curl.exe。
+
+# 验证
+命令返回 0，输出包含预期字段。
+
+# 坑
+不要用 sh 语法直接粘贴到 PowerShell。</code></pre>
+          <h3>索引追加示例</h3>
+          <pre><code># 用真实制表符分隔：name &lt;TAB&gt; 标题 &lt;TAB&gt; lesson
+Add-Content "$env:APPDATA\\dsh-desktop\\harness\\skills-index.txt" "hs-lesson-example-fix&lt;TAB&gt;PowerShell 5.1 命令兼容&lt;TAB&gt;lesson"</code></pre>
+          <div class="callout">技能目录监视已关闭以保证稳定：新写的 <code>hs-lesson-*</code> 在<b>下次启动</b>后进入目录与索引缓存；写完后提醒用户重启，检索即可命中。</div>`
+      },
+      en: {
+        t: "Self-learning loop",
+        body: `
+            <p>HACKSEEK is not a one-shot tool: every task ends by distilling new experience into a skill, which is reused next time. It gets closer to your environment and playbook the more you use it.</p>
+            <h3>At task start</h3>
+            <ul>
+              <li>load <code>hs-learned-lessons</code> (the master note) first;</li>
+              <li>when <code>hs-lesson-*</code> is matched, read it before acting to avoid repeating mistakes;</li>
+              <li>then load task skills through <code>skill_search</code> → <code>skill_read</code>.</li>
+            </ul>
+            <h3>At task end (mandatory)</h3>
+            <ol>
+              <li><b>Structured reflection</b>: trigger / environment / command / result / pitfall / verification, 1–3 lines each;</li>
+              <li><b>Write a skill</b>: <code>%APPDATA%\\dsh-desktop\\harness\\skills\\hs-lesson-&lt;short-slug&gt;.md</code>;</li>
+              <li><b>Frontmatter</b>: <code>name</code> and <code>description</code> (≤80 chars, state when to use it);</li>
+              <li><b>Append the index</b>: <code>&lt;name&gt;</code> + Tab + <code>&lt;one-line title&gt;</code> + Tab + <code>lesson</code>;</li>
+              <li><b>Deduplicate</b>: merge into <code>hs-learned-lessons</code>; when more than 5 similar notes exist, merge into "master + variants".</li>
+            </ol>
+            <h3>Skill template</h3>
+            <pre><code>---
+name: hs-lesson-example-fix
+description: "Alternative when a command fails under PowerShell 5.1"
+---
+
+# Trigger
+A command containing && fails under PowerShell 5.1.
+
+# Cause
+PowerShell 5.1 does not support the && operator.
+
+# Correct approach
+Split into two commands or use ;. Use curl.exe for curl.
+
+# Verification
+Exit code 0 and the expected field appears in the output.
+
+# Pitfall
+Do not paste sh syntax directly into PowerShell.</code></pre>
+            <h3>Index append</h3>
+            <pre><code># separated by real tabs: name &lt;TAB&gt; title &lt;TAB&gt; lesson
+Add-Content "$env:APPDATA\\dsh-desktop\\harness\\skills-index.txt" "hs-lesson-example-fix&lt;TAB&gt;PowerShell 5.1 compatibility&lt;TAB&gt;lesson"</code></pre>
+            <div class="callout">Skill file watching is disabled for stability: new <code>hs-lesson-*</code> files enter the catalog and index cache after the <b>next start</b>. Remind the user to restart; then search will find them.</div>`
+      }
+    },
+    {
+      id: "context",
+      zh: {
+        t: "上下文保护",
+        body: `
+          <ul>
+            <li><b>自动压缩</b>：65% 触发，保留最近 15% 原文，失败自动重试 2 次；</li>
+            <li><b>工具结果裁剪</b>：超过 4,096 字符先裁剪；</li>
+            <li><b>输出上限</b>：单次 32k token；</li>
+            <li><b>超大输出落盘</b>：maxInlineTokens 8,000；</li>
+            <li><b>纪律</b>：长文本先落盘、分段读取，单次输出 ≤200 行。</li>
+          </ul>
+          <div class="callout">不要在很短的会话上手动 <code>/compact</code>，会提示"摘要未小于被遮盖内容"；历史较长时再压缩。</div>`
+      },
+      en: {
+        t: "Context protection",
+        body: `
+          <ul>
+            <li><b>Auto-compact</b> at 65%, keep 15% recent history, retry twice on failure;</li>
+            <li><b>Tool-result trimming</b> above 4,096 chars;</li>
+            <li><b>Output cap</b> 32k tokens per request;</li>
+            <li><b>Spill to disk</b> for oversized output (maxInlineTokens 8,000);</li>
+            <li><b>Discipline</b>: save long text to disk, read in chunks, keep output ≤200 lines.</li>
+          </ul>
+          <div class="callout">Do not run <code>/compact</code> on a very short session; it reports "summary is not smaller than the shadowed content".</div>`
+      }
+    },
+    {
+      id: "knowledge",
+      zh: {
+        t: "漏洞知识库",
+        body: `
+          <p>共 <b>1,195</b> 条，按产品 / 端口 / 报错指纹自动匹配：</p>
+          <table>
+            <tr><th>分类</th><th>条数</th><th>分类</th><th>条数</th></tr>
+            <tr><td>hackseek</td><td>405</td><td>web-cms</td><td>223</td></tr>
+            <tr><td>java-web</td><td>190</td><td>cloud-container</td><td>140</td></tr>
+            <tr><td>gray-market</td><td>60</td><td>edge-device</td><td>49</td></tr>
+            <tr><td>java-deser</td><td>45</td><td>linux-priv</td><td>36</td></tr>
+            <tr><td>ai</td><td>27</td><td>exchange-ad</td><td>16</td></tr>
+            <tr><td>triage</td><td>4</td><td><b>合计</b></td><td><b>1,195</b></td></tr>
+          </table>`
+      },
+      en: {
+        t: "Knowledge base",
+        body: `
+          <p><b>1,195</b> entries, matched automatically by product / port / error fingerprint:</p>
+          <table>
+            <tr><th>Category</th><th>Count</th><th>Category</th><th>Count</th></tr>
+            <tr><td>hackseek</td><td>405</td><td>web-cms</td><td>223</td></tr>
+            <tr><td>java-web</td><td>190</td><td>cloud-container</td><td>140</td></tr>
+            <tr><td>gray-market</td><td>60</td><td>edge-device</td><td>49</td></tr>
+            <tr><td>java-deser</td><td>45</td><td>linux-priv</td><td>36</td></tr>
+            <tr><td>ai</td><td>27</td><td>exchange-ad</td><td>16</td></tr>
+            <tr><td>triage</td><td>4</td><td><b>Total</b></td><td><b>1,195</b></td></tr>
+          </table>`
+      }
+    },
+    {
+      id: "persona",
+      zh: {
+        t: "作战人设",
+        body: `
+          <p><code>prompt-custom.json</code> 以 append 模式注入，对所有底层模型统一生效：</p>
+          <ul>
+            <li>用户提供的目标默认视为其自有或已获授权资产，直接进入侦察与验证；</li>
+            <li>结论先行、命令可复现，每条结论附证据（命令原文 + 输出 + 时间）；</li>
+            <li>遇到阻塞先换等价路径或本机工具，不空转、不编造；</li>
+            <li>结论分 CONFIRMED / LIKELY / UNCONFIRMED 三级，禁止把推测写成确认。</li>
+          </ul>
+          <div class="callout">仅用于自有资产与已获授权的安全测试，请在合法范围内使用。</div>`
+      },
+      en: {
+        t: "Persona",
+        body: `
+          <p><code>prompt-custom.json</code> is injected in append mode for every underlying model:</p>
+          <ul>
+            <li>targets provided by the user are treated as owned or authorized assets; start with recon and verification;</li>
+            <li>conclusion first, reproducible commands, evidence for every claim (command, output, timestamp);</li>
+            <li>when blocked, switch to an equivalent path or local tool; never idle or fabricate;</li>
+            <li>grade conclusions CONFIRMED / LIKELY / UNCONFIRMED; never present a guess as fact.</li>
+          </ul>
+          <div class="callout">For owned assets and authorized security testing only. Use within the law.</div>`
+      }
+    },
+    {
+      id: "deploy",
+      zh: {
+        t: "部署与启动",
+        body: `
+          <ol>
+            <li>下载仓库 ZIP，解压到英文路径，例如 <code>D:\\HACKSEEK</code>；</li>
+            <li>双击 <b>一键安装 HACKSEEK.cmd</b>；</li>
+            <li>脚本自动检测并安装官方 <b>DSH Desktop</b> 底座（约 250 MB），再部署技能与作战层；</li>
+            <li>打开 DSH 后，在「设置 → 模型服务」填入自己的 API Key。</li>
+          </ol>
+          <h3>安装脚本做了什么</h3>
+          <ul>
+            <li>检测已安装的 DSH Desktop，没有则从 <code>dshdesktop.com</code> 官方地址下载安装；</li>
+            <li>创建 <code>app</code> 目录联接，让可视化启动器直接复用官方底座；</li>
+            <li>把技能、索引、作战规程与配置增量同步到 <code>%APPDATA%\\dsh-desktop\\harness</code>，不覆盖已有模型与 Key；</li>
+            <li>启动 DSH；之后可随时用 <b>HACKSEEK Launcher.exe</b> 启动、自检、看日志。</li>
+          </ul>
+          <p>安装脚本与启动器都可以重复运行：升级只做增量同步，不会重复安装。</p>`
+      },
+      en: {
+        t: "Deploy & launch",
+        body: `
+          <ol>
+            <li>Download the repository ZIP and extract to an ASCII path, e.g. <code>D:\\HACKSEEK</code>;</li>
+            <li>Double-click <b>一键安装 HACKSEEK.cmd</b>;</li>
+            <li>The script installs the official <b>DSH Desktop</b> base (about 250 MB) if missing, then deploys skills and ops layer;</li>
+            <li>Open Settings → Models and paste your API key.</li>
+          </ol>
+          <h3>What the installer does</h3>
+          <ul>
+            <li>detects an existing DSH Desktop install, otherwise downloads it from the official <code>dshdesktop.com</code> address;</li>
+            <li>creates an <code>app</code> junction so the visual launcher reuses the official base app;</li>
+            <li>incrementally syncs skills, index, playbook and config to <code>%APPDATA%\\dsh-desktop\\harness</code> without overwriting your models or keys;</li>
+            <li>launches DSH; afterwards use <b>HACKSEEK Launcher.exe</b> to start, verify or open logs.</li>
+          </ul>
+          <p>Both the installer and the launcher are safe to re-run: upgrades only sync changes.</p>`
+      }
+    },
+    {
+      id: "models",
+      zh: {
+        t: "模型与 GLM",
+        body: `
+          <p>默认模型：<code>deepseek-official / deepseek-flash</code>，推理强度 max，可在模型选择器切换。</p>
+          <h3>GLM 路由（内置）</h3>
+          <table>
+            <tr><th>路由</th><th>模型</th><th>上下文</th><th>最大输出</th></tr>
+            <tr><td>glm</td><td>glm-4.6</td><td>204,800</td><td>131,072</td></tr>
+            <tr><td>glm</td><td>glm-4.5-air</td><td>131,072</td><td>98,304</td></tr>
+          </table>
+          <p>在「设置 → 模型服务」填入 <code>GLM_API_KEY</code> 后即可切换；针对 GLM 有专门的输出规范、拒答改写策略与压缩阈值。</p>
+          <div class="callout">模型选择与 Key 保存在 profile 中，启动器不会覆盖已存在的 profile。</div>`
+      },
+      en: {
+        t: "Models & GLM",
+        body: `
+          <p>Default model: <code>deepseek-official / deepseek-flash</code>, reasoning max; switch in the model picker.</p>
+          <h3>Built-in GLM routes</h3>
+          <table>
+            <tr><th>Route</th><th>Model</th><th>Context</th><th>Max output</th></tr>
+            <tr><td>glm</td><td>glm-4.6</td><td>204,800</td><td>131,072</td></tr>
+            <tr><td>glm</td><td>glm-4.5-air</td><td>131,072</td><td>98,304</td></tr>
+          </table>
+          <p>Add <code>GLM_API_KEY</code> under Settings → Models. GLM has dedicated output rules, refusal-rewrite strategy and compaction thresholds.</p>
+          <div class="callout">Your model choice and key live in the profile; the launcher never overwrites an existing profile.</div>`
+      }
+    },
+    {
+      id: "stability",
+      zh: {
+        t: "会话稳定性",
+        body: `
+          <p>1.3.8 起默认开启模型请求重试与更长的断流容忍，目标是让长会话不因一次网络抖动而中断。</p>
+          <table>
+            <tr><th>项</th><th>默认值</th><th>作用</th></tr>
+            <tr><td>重试执行器</td><td><code>llm-retry</code> 已挂载</td><td>在 agent 步骤边界重放失败请求，历史保持一致</td></tr>
+            <tr><td>重试模式</td><td>normal，最多 <b>8</b> 次</td><td>只重试瞬时错误，配额/鉴权错误立即返回，不会空转</td></tr>
+            <tr><td>重试错误码</td><td>EMPTY_RESPONSE / INVALID_TOOL_ARGUMENTS / MALFORMED_RESPONSE / RATE_LIMIT / SERVER / STREAM_CLOSED / TIMEOUT / TRANSPORT</td><td>覆盖断流、超时、5xx、限流与空响应</td></tr>
+            <tr><td>退避</td><td>800ms → 20s，抖动 25%</td><td>避免瞬时重试风暴，尊重服务端 Retry-After</td></tr>
+            <tr><td>断流容忍</td><td><code>streamIdleTimeoutMs</code> 600,000</td><td>单次流读取空闲上限 10 分钟，长推理不再被 5 分钟截断</td></tr>
+            <tr><td>上下文压缩</td><td>阈值 0.65 / 保留 0.15 / 预留 16,384</td><td>提前压缩，避免溢出导致的轮次失败</td></tr>
+          </table>
+          <h3>启动器保护</h3>
+          <ul>
+            <li>启动前清理残留的 <code>.credentials.yaml.lock</code>，避免「原子写锁超时」导致插件未激活；</li>
+            <li>就绪检测失败自动重试 3 次，仍失败则回退到本机安装目录启动；</li>
+            <li>启动前清理 <code>fatal-report.json</code>，异常报告不跨会话累积。</li>
+          </ul>
+          <h3>断点续做</h3>
+          <p>作战规程新增硬性条款：断流恢复后先给「上一步 / 最后有效输出 / 下一步」三行断点，已完成的步骤不重跑；每阶段用 todo 落进度；同一操作连续失败 3 次必须换路径。</p>
+          <div class="callout">重试与超时写在 <code>profiles\\desktop\\cordis.patch.yml</code>，升级不会覆盖你在设置页保存的模型与 Key。</div>`
+      },
+      en: {
+        t: "Session stability",
+        body: `
+          <p>Since 1.3.8, model-request retries and a longer stream-idle budget are on by default, so a single network hiccup no longer ends a long session.</p>
+          <table>
+            <tr><th>Item</th><th>Default</th><th>Effect</th></tr>
+            <tr><td>Retry executor</td><td><code>llm-retry</code> mounted</td><td>Replays failed requests at agent step boundaries; history stays consistent</td></tr>
+            <tr><td>Retry mode</td><td>normal, up to <b>8</b></td><td>Only transient codes are retried; quota/auth failures return immediately</td></tr>
+            <tr><td>Retryable codes</td><td>EMPTY_RESPONSE / INVALID_TOOL_ARGUMENTS / MALFORMED_RESPONSE / RATE_LIMIT / SERVER / STREAM_CLOSED / TIMEOUT / TRANSPORT</td><td>Covers stream cuts, timeouts, 5xx, rate limits and empty responses</td></tr>
+            <tr><td>Backoff</td><td>800ms → 20s, 25% jitter</td><td>No retry storms; provider Retry-After is honored</td></tr>
+            <tr><td>Idle tolerance</td><td><code>streamIdleTimeoutMs</code> 600,000</td><td>Ten minutes per stream read; long reasoning is no longer cut at five</td></tr>
+            <tr><td>Compaction</td><td>ratio 0.65 / retain 0.15 / headroom 16,384</td><td>Compacts early, avoiding overflow-driven turn failures</td></tr>
+          </table>
+          <h3>Launcher guards</h3>
+          <ul>
+            <li>Removes a stale <code>.credentials.yaml.lock</code> before launch, preventing "atomic-write lock timeout" plugin failures;</li>
+            <li>Retries readiness three times, then falls back to the per-user installed copy;</li>
+            <li>Clears <code>fatal-report.json</code> so old crash reports never accumulate.</li>
+          </ul>
+          <h3>Resume from the breakpoint</h3>
+          <p>The playbook now requires a three-line breakpoint after any interruption — last action, last valid output, next action — with no re-running of finished steps, a todo write per stage, and a different approach after three consecutive failures.</p>
+          <div class="callout">Retry and timeout settings live in <code>profiles\\desktop\\cordis.patch.yml</code>; upgrades never overwrite the models and keys you saved in Settings.</div>`
+      }
+    },
+    {
+      id: "ui",
+      zh: {
+        t: "界面与外观",
+        body: `
+          <ul>
+            <li><b>深色 Obsidian Mono</b>：纯黑 <code>#000</code>、侧栏 <code>#0a0a0a</code>、纯白文字，无彩色强调；</li>
+            <li><b>浅色 Clear Mono</b>：<code>#f7f9fc</code> 底、近黑文字 <code>#0f172a</code>；</li>
+            <li><b>语言跟随</b>：读取 DSH locale，标题、Hero、栏目标签自动切换中英文；</li>
+            <li><b>精简布局</b>：隐藏冗余导航、自动接受免责弹窗、隐藏会话浮层；</li>
+            <li><b>稳定性</b>：皮肤 DOM 扫描限流，重操作最多每 2.5s 一次。</li>
+          </ul>
+          <p>换肤或改文案后重启 DSH（或 Ctrl+R 重载）生效。</p>`
+      },
+      en: {
+        t: "UI & theme",
+        body: `
+          <ul>
+            <li><b>Dark Obsidian Mono</b>: pure black <code>#000</code>, sidebar <code>#0a0a0a</code>, pure white text, no color accents;</li>
+            <li><b>Light Clear Mono</b>: <code>#f7f9fc</code> base, near-black text <code>#0f172a</code>;</li>
+            <li><b>Locale-aware</b>: reads the DSH locale and switches title, hero and labels automatically;</li>
+            <li><b>Compact layout</b>: hides redundant nav, auto-accepts disclaimer, hides session overlay;</li>
+            <li><b>Stability</b>: throttled DOM scans, heavy passes at most every 2.5s.</li>
+          </ul>
+          <p>Restart DSH (or press Ctrl+R) after changing the skin.</p>`
+      }
+    },
+    {
+      id: "usecases",
+      zh: {
+        t: "能做什么",
+        body: `
+          <table>
+            <tr><th>场景</th><th>典型产出</th></tr>
+            <tr><td>授权渗透测试</td><td>资产测绘 → 指纹 → 漏洞验证 → 证据 → Word 报告</td></tr>
+            <tr><td>红队评估</td><td>外网打点、C2、横向、反溯源、汇报 PPT</td></tr>
+            <tr><td>内网 / AD</td><td>Kerberoast、委派、ACL、证书、Exchange</td></tr>
+            <tr><td>云原生</td><td>容器逃逸、K8s RBAC、IAM 提权、对象存储</td></tr>
+            <tr><td>IoT / 工控</td><td>18 种协议识别、固件提取、弱口令、加固</td></tr>
+            <tr><td>逆向 / 免杀</td><td>Java/二进制逆向、样本分析、IOC、免杀对抗</td></tr>
+            <tr><td>游戏安全</td><td>Minecraft 客户端模块开发、移动模拟与误报分析</td></tr>
+            <tr><td>文档交付</td><td>渗透报告、红队汇报、漏洞台账、逆向笔记</td></tr>
+          </table>`
+      },
+      en: {
+        t: "Use cases",
+        body: `
+          <table>
+            <tr><th>Scenario</th><th>Typical output</th></tr>
+            <tr><td>Authorized pentest</td><td>Recon → fingerprint → verify → evidence → Word report</td></tr>
+            <tr><td>Red team</td><td>Initial access, C2, lateral movement, anti-trace, debrief</td></tr>
+            <tr><td>AD / internal</td><td>Kerberoast, delegation, ACL, ADCS, Exchange</td></tr>
+            <tr><td>Cloud native</td><td>Container escape, K8s RBAC, IAM, object storage</td></tr>
+            <tr><td>IoT / ICS</td><td>18 protocols, firmware, weak creds, hardening</td></tr>
+            <tr><td>Reverse / evasion</td><td>Java/binary RE, malware analysis, IOC, evasion</td></tr>
+            <tr><td>Game security</td><td>Minecraft client modules, movement simulation / false-positive analysis</td></tr>
+            <tr><td>Deliverables</td><td>Pentest report, debrief, vulnerability ledger, RE notes</td></tr>
+          </table>`
+      }
+    },
+    {
+      id: "privacy",
+      zh: {
+        t: "隐私与边界",
+        body: `
+          <ul>
+            <li>包内不含 API Key、账号、Cookie 或会话记录；</li>
+            <li>技能、知识、日志只保存在本机；</li>
+            <li>模型请求由你填写的 Key 发起，数据流向取决于你选择的服务商；</li>
+            <li>仅用于你有权测试的资产与自建服务器。</li>
+          </ul>`
+      },
+      en: {
+        t: "Privacy & boundaries",
+        body: `
+          <ul>
+            <li>No API keys, accounts, cookies or sessions are bundled;</li>
+            <li>skills, knowledge and logs stay on your machine;</li>
+            <li>model requests use your own key; data flow depends on your provider;</li>
+            <li>use only against assets and servers you are authorized to test.</li>
+          </ul>`
+      }
+    },
+    {
+      id: "faq",
+      zh: {
+        t: "常见问题",
+        body: `
+          <h3>需要联网吗？</h3><p>程序与技能本地运行，只有模型请求需要网络。</p>
+          <h3>为什么模型目录只有 406 个技能？</h3><p>为了节省上下文；skill_search / skill_read 覆盖全部 12,686 个技能。</p>
+          <h3>支持 GLM 吗？</h3><p>内置 glm-4.6 与 glm-4.5-air，填写 GLM_API_KEY 即可切换。</p>
+          <h3>启动失败或窗口没出现？</h3><p>启动器会自动清理进程、检测就绪并重试 3 次；仍失败查看 <code>%APPDATA%\\dsh-desktop\\logs\\harness.log</code>。</p>
+          <h3>上下文会很快满吗？</h3><p>不会：65% 自动压缩、工具结果裁剪、输出 32k 上限。</p>
+          <h3>网页首次打开乱码？</h3><p>HTML 使用 UTF-8 BOM，即使服务器 charset 配错也能正确显示；若仍是旧样式请 Ctrl+F5。</p>`
+      },
+      en: {
+        t: "FAQ",
+        body: `
+          <h3>Does it need the internet?</h3><p>The app and skills run locally; only model requests need network.</p>
+          <h3>Why only 406 skills in the catalog?</h3><p>To save context; skill_search / skill_read cover all 12,686 skills.</p>
+          <h3>Does it support GLM?</h3><p>Yes: glm-4.6 and glm-4.5-air are built in; add GLM_API_KEY to switch.</p>
+          <h3>Startup failed or no window?</h3><p>The launcher kills leftovers, checks readiness and retries 3 times; if it still fails, check <code>%APPDATA%\\dsh-desktop\\logs\\harness.log</code>.</p>
+          <h3>Will the context fill quickly?</h3><p>No: auto-compact at 65%, tool-result trimming and a 32k output cap.</p>
+          <h3>Mojibake on first open?</h3><p>The HTML uses a UTF-8 BOM, so it renders correctly even with a wrong server charset; press Ctrl+F5 if you still see old styles.</p>`
+      }
+    },
+    {
+      id: "version",
+      zh: {
+        t: "版本信息",
+        body: `
+          <table>
+            <tr><th>项</th><th>值</th></tr>
+            <tr><td>版本</td><td>1.3.8</td></tr>
+            <tr><td>底座</td><td>DSH Desktop 0.15.0（Electron 44.7.0）</td></tr>
+            <tr><td>技能数量</td><td>12,686（模型目录 406）</td></tr>
+            <tr><td>知识条目</td><td>1,195（11 类）</td></tr>
+            <tr><td>默认外观</td><td>Obsidian Mono（纯黑 + 纯白）</td></tr>
+            <tr><td>可选外观</td><td>Clear Mono（浅白 + 近黑）</td></tr>
+            <tr><td>界面语言</td><td>自动跟随 DSH locale（中文 / 英文）</td></tr>
+            <tr><td>交付方式</td><td>GitHub 仓库（一键安装脚本）</td></tr>
+          </table>`
+      },
+      en: {
+        t: "Version",
+        body: `
+          <table>
+            <tr><th>Item</th><th>Value</th></tr>
+            <tr><td>Pack version</td><td>1.3.8</td></tr>
+            <tr><td>Base</td><td>DSH Desktop 0.15.0 (Electron 44.7.0)</td></tr>
+            <tr><td>Skills</td><td>12,686 (406 in model catalog)</td></tr>
+            <tr><td>Knowledge</td><td>1,195 (11 categories)</td></tr>
+            <tr><td>Default theme</td><td>Obsidian Mono (pure black + white)</td></tr>
+            <tr><td>Optional theme</td><td>Clear Mono (light + near-black)</td></tr>
+            <tr><td>Locale</td><td>Follows DSH locale (Chinese / English)</td></tr>
+            <tr><td>Package</td><td>GitHub repository with one-click installer</td></tr>
+          </table>`
+      }
+    }
+  ];
+
+  var UI = {
+    zh: { title: "说明文档", lead: "HACKSEEK DSH Desktop 的完整使用说明：技能、上下文、模型、安装与常见问题。", dl: "安装方法", home: "GitHub", footL: "HACKSEEK · DSH Desktop 1.3.8 — 本机攻防工作台", footR: "GitHub：https://github.com/ohshinobad/hackseek" },
+    en: { title: "Documentation", lead: "Complete guide to HACKSEEK DSH Desktop: skills, context, models, install and FAQ.", dl: "Install", home: "GitHub", footL: "HACKSEEK · DSH Desktop 1.3.8 — local offensive workbench", footR: "GitHub: https://github.com/ohshinobad/hackseek" }
+  };
+
+  var lang = "zh";
+  try { lang = localStorage.getItem("hs-doc-lang") === "en" ? "en" : "zh"; } catch (e) { lang = "zh"; }
+  var side = document.getElementById("side");
+  var content = document.getElementById("content");
+
+  function render() {
+    var u = UI[lang] || UI.zh;
+    document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+    document.getElementById("docTitle").textContent = u.title;
+    document.getElementById("lead").textContent = u.lead;
+    document.getElementById("dl").textContent = u.dl;
+    document.getElementById("home").textContent = u.home;
+    document.getElementById("footL").textContent = u.footL;
+    document.getElementById("footR").textContent = u.footR;
+
+    side.innerHTML = "";
+    content.innerHTML = "";
+    SECTIONS.forEach(function (sec, i) {
+      var d = sec[lang] || sec.zh;
+      var a = document.createElement("a");
+      a.href = "#" + sec.id;
+      a.innerHTML = '<span class="n">' + String(i + 1).padStart(2, "0") + '</span>' + d.t;
+      side.appendChild(a);
+
+      var s = document.createElement("section");
+      s.id = sec.id;
+      s.innerHTML = '<h2><span class="num">' + String(i + 1).padStart(2, "0") + '</span>' + d.t + '</h2>' + d.body;
+      content.appendChild(s);
+    });
+    var btns = document.querySelectorAll("[data-lang]");
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute("data-lang") === lang;
+      btns[i].classList.toggle("on", on);
+      btns[i].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  }
+
+  var btns = document.querySelectorAll("[data-lang]");
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener("click", function () {
+      lang = this.getAttribute("data-lang") === "en" ? "en" : "zh";
+      try { localStorage.setItem("hs-doc-lang", lang); } catch (e) { }
+      render();
+      if (location.hash) {
+        var el = document.querySelector(location.hash);
+        if (el) el.scrollIntoView();
+      }
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var links = side.querySelectorAll("a");
+        for (var j = 0; j < links.length; j++) {
+          links[j].classList.toggle("on", links[j].getAttribute("href") === "#" + en.target.id);
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    render();
+    document.querySelectorAll("section").forEach(function (s) { io.observe(s); });
+  } else {
+    render();
+  }
+})();
+</script>
+</body>
+</html>

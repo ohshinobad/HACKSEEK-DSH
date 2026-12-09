@@ -1,0 +1,37 @@
+---
+name: hs-mc-anticheat-matrix-matrix-packet-level-source-audit-skill
+description: "[MATRIX] 数据包级操作 × Matrix × 反作弊源码审计｜# [MATRIX] 数据包级操作 × Matrix × 反作弊源码审计"
+metadata:
+  tags: "matrix,数据包级操作,反作弊源码审计,mc-anticheat,matrix-packet-level-source-audit,skill,md"
+  category: "mc-anticheat"
+---
+
+# [MATRIX] 数据包级操作 × Matrix × 反作弊源码审计
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Matrix
+- 检测原理：启发式+概率：对鼠标轨迹/移动序列做模式评分
+- 审计入口：闭源
+- 关键难点：评分制：单次轻微偏差不 flag，连续模式才触发 → 随机化幅度是关键参数
+
+## 二、技术方案：数据包级操作
+1. 协议层：理解 MC 包顺序/事务（transaction/ping 语义）与压缩边界
+2. 工具：ProtocolLib/PacketEvents（插件侧）或自研代理（Velocity 层）注入/改写
+3. 时序：包间隔对齐 tick；split move（先转后移）规避组合检测
+4. 验证：Wireshark/MC 协议解码器对比修改前后序列
+
+## 三、工具链：反作弊源码审计
+NCP/Grim 开源代码 → 提取每个 check 的判定公式与阈值 → 定向构造边界测试用例
+适配度：本组合（matrix × packet-level）下，优先用 反作弊源码审计 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- 乱序/缺事务包是最快暴露方式 → 保持完整事务链
+- Matrix 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

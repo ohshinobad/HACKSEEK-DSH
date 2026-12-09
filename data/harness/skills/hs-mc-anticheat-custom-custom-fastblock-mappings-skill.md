@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-custom-custom-fastblock-mappings-skill
+description: "[CUSTOM] 快速挖/放 × 自研反作弊 × MCP/Yarn 映射｜# [CUSTOM] 快速挖/放 × 自研反作弊 × MCP/Yarn 映射"
+metadata:
+  tags: "custom,快速挖,自研反作弊,mcp,yarn,映射,mc-anticheat,custom-fastblock-mappings,skill,md"
+  category: "mc-anticheat"
+---
+
+# [CUSTOM] 快速挖/放 × 自研反作弊 × MCP/Yarn 映射
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：自研反作弊
+- 检测原理：未知实现（插件市场/私有）
+- 审计入口：先看配置文件/日志格式 → 黑盒探测
+- 关键难点：通用方法：binary search 行为边界（逐步放大动作幅度找 flag 阈值）
+
+## 二、技术方案：快速挖/放
+1. 检测原理：挖掘进度合法化（per-block 硬度×工具效率）、放置与瞄准方块一致性
+2. ping 补偿：START_BREAKING→FINISH 包间隔按硬度计算，考虑 RTT
+3. 验证：不同硬度方块逐一测试（石头/泥土/木头）
+
+## 三、工具链：MCP/Yarn 映射
+客户端反混淆（mapping 还原类名）→ 审计客户端物理/包发送逻辑 → 对齐服务器预测模型
+适配度：本组合（custom × fastblock）下，优先用 MCP/Yarn 映射 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- nuker 类（一次挖多个）是独立 check → 分开评估
+- 自研反作弊 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

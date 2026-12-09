@@ -1,0 +1,35 @@
+---
+name: hs-iot-nb-iot-nb-iot-smartlock-default-cred-skill
+description: "[NB-IOT] 智能门锁 设备 × NB-IoT × 默认凭据｜# [NB-IOT] 智能门锁 设备 × NB-IoT × 默认凭据"
+metadata:
+  tags: "nb-iot,智能门锁,设备,默认凭据,iot,nb-iot-smartlock-default-cred,skill,md"
+  category: "iot"
+---
+
+# [NB-IOT] 智能门锁 设备 × NB-IoT × 默认凭据
+
+**授权声明**：仅对自有或书面授权的设备执行；破坏性操作（写寄存器/降级/刷机）只做只读验证。
+
+## 一、目标画像：智能门锁
+- 攻击面：BLE/Zigbee + 云 APP
+- 高危点：BLE 明文开锁命令、云 API 越权开锁、离线码算法逆向
+- 预期产出：开锁记录、密钥
+
+## 二、协议要点：NB-IoT（蜂窝）
+- 暴露面：运营商蜂窝 IoT
+- 常用工具：运营商侧平台 API 侦察
+- 攻击面：云平台弱口令→批量设备管理 API（账号枚举→越权查看他人设备）
+
+## 三、技术方案：默认凭据
+查默认口令库（cirt.net/default-passwords、厂商手册）→ 逐个尝试（每账号 ≤2 次）→ 登录后立即改为记录证据（只读操作）
+
+## 四、组合打法（NB-IoT × 智能门锁）
+1. 用 esptool 为主要分析工具；nmap 先确认 蜂窝 端口/服务暴露（运营商侧平台 API 侦察）
+2. 按「默认凭据」流程操作；设备「智能门锁」的高危点优先验证（只读）
+3. 命中后最小化验证：输出证据（响应原文/抓包截图）标注 CONFIRMED，其余标 LIKELY
+4. 穿透云侧时（若有 APP/云端）：走「cloud-api」云端 API 滥用流程做越权验证
+
+## 五、防坑
+- 连续失败会锁定/告警；改密码破坏客户环境 → 证据截图后还原
+- 智能门锁 类设备的 NB-IoT 有厂商私有实现差异，以实机抓包为准
+- 产出全部落 /root/loot/<device>/，证据链完整

@@ -1,0 +1,33 @@
+- id: authentication-token
+  disabled: true
+- id: desktop-product-telemetry
+  disabled: true
+- id: product-analytics
+  disabled: true
+- id: ui-settings-account
+  disabled: true
+- id: ui-account-notifications
+  disabled: true
+- id: ui-brand-official
+  disabled: true
+- id: deepseek-account
+  config:
+    desktopPlatform: null
+- insert:
+    - id: dsh-desktop-client-ui
+      name: dsh-desktop-client-ui
+    - id: dsh-desktop-workbenches
+      name: dsh-desktop-workbenches
+      config:
+        root: !!js dshHomePath('desktop-workbenches')
+    - id: dsh-desktop-market-installer
+      name: dsh-desktop-market-installer
+    - id: dsh-desktop-office
+      name: dsh-desktop-office
+      config:
+        resources: !!js process.env.DSH_DESKTOP_OFFICE_RESOURCES
+        cli: !!js process.env.DSH_DESKTOP_OFFICE_CLI
+    - id: dsh-ppt-composer
+      name: dsh-ppt-composer
+      config:
+        root: !!js dshHomePath('kimi-ppt')

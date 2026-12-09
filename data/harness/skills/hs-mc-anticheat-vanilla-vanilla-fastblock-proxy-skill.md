@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-vanilla-vanilla-fastblock-proxy-skill
+description: "[VANILLA] 快速挖/放 × Vanilla 服务端 × Velocity/BungeeCord｜# [VANILLA] 快速挖/放 × Vanilla 服务端 × Velocity/BungeeCord"
+metadata:
+  tags: "vanilla,快速挖,服务端,velocity,bungeecord,mc-anticheat,vanilla-fastblock-proxy,skill,md"
+  category: "mc-anticheat"
+---
+
+# [VANILLA] 快速挖/放 × Vanilla 服务端 × Velocity/BungeeCord
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Vanilla 服务端
+- 检测原理：内置基础检查（moved-too-quickly/moved-wrongly/速度上限包级拒绝）
+- 审计入口：Minecraft 源码/Yarn 映射直接审计
+- 关键难点：阈值宽松（moved-too-quickly=每 tick 位移上限），注意 client 与 server tick 顺序
+
+## 二、技术方案：快速挖/放
+1. 检测原理：挖掘进度合法化（per-block 硬度×工具效率）、放置与瞄准方块一致性
+2. ping 补偿：START_BREAKING→FINISH 包间隔按硬度计算，考虑 RTT
+3. 验证：不同硬度方块逐一测试（石头/泥土/木头）
+
+## 三、工具链：Velocity/BungeeCord
+代理层改写/注入包、统一事务处理、测反作弊对代理环境的兼容性
+适配度：本组合（vanilla × fastblock）下，优先用 Velocity/BungeeCord 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- nuker 类（一次挖多个）是独立 check → 分开评估
+- Vanilla 服务端 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

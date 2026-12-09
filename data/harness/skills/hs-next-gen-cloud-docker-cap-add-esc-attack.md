@@ -1,0 +1,50 @@
+---
+name: hs-next-gen-cloud-docker-cap-add-esc-attack
+description: "Docker：Capability 滥用（利用）｜Docker：Capability 滥用（利用）｜云安全·攻击利用阶段｜CAP_SYS_ADMIN/NET_ADMIN/DAC_READ_SEARCH 是逃逸钥匙 —— 利用手法"
+metadata:
+  tags: "docker,capability,滥用,利用,next-gen,cloud,docker-cap-add-esc-attack,md,｜云安全·攻击利用阶段｜cap_sys_admin,net_admin,dac_read_search,是逃逸钥匙,——,利用手法"
+  category: "next-gen"
+---
+
+# Docker：Capability 滥用（利用）
+
+> 域：云安全 · 阶段：攻击利用 · 难度：进阶
+> 定位：CAP_SYS_ADMIN/NET_ADMIN/DAC_READ_SEARCH 是逃逸钥匙 —— 利用手法
+
+## 目标与场景
+基于侦察结果实施最小化利用验证，每步留证据（命令+输出），不破坏业务。
+
+## 前置条件
+- 已获书面授权（目标/范围/时间窗）
+- 工作目录可写，工具链可用（见核心命令）
+- 记录每步输出到现场记录文件
+
+## 操作步骤
+1. 核对授权范围与本条技能的适用性
+2. 准备环境与目标信息（前置条件逐项确认）
+3. 按核心命令从轻到重逐条执行，观察输出
+4. 按验证方法确认效果，失败查『常见失败与修正』
+
+## 核心命令
+```bash
+# CAP_SYS_ADMIN → cgroup 逃逸
+capsh --decode=$(grep CapEff /proc/self/status | awk '{print $2}') 2>/dev/null
+docker inspect C --format '{{.HostConfig.Privileged}}'
+# CAP_DAC_OVERRIDE 读宿主任意文件（挂载点存在时）
+```
+
+## 验证方法
+- 命令输出与预期一致（exit=0 / 返回数据结构完整）
+- 把关键输出原文贴进测试记录，标注时间与来源
+
+## 常见失败与修正
+- 命令权限不足时先确认身份与角色边界，再申请授权扩面
+
+## 防守视角（检测与加固）
+- 对应攻击面收敛：最小权限 + 日志留存该类操作痕迹
+- 对核心命令中的探测行为建立告警基线
+
+## 关联检索
+- 用 skill_search 检索：docker
+- 用 skill_search 检索：cap-add-esc
+- 用 skill_search 检索：利用

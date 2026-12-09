@@ -1,0 +1,49 @@
+---
+name: hs-next-gen-irc-irc-bypass-ws-tunnel-ngircd-plain-single
+description: "IRC 传输绕过：WebSocket 隧道 · ngircd / 明文 / 单机｜IRC 传输绕过：WebSocket 隧道 · ngircd / 明文 / 单机｜IRC攻防·绕过阶段｜WebSocket 隧道 —— ngircd / 明文 / 单机实测"
+metadata:
+  tags: "irc,传输绕过,websocket,隧道,ngircd,明文,单机,next-gen,irc-bypass-ws-tunnel-ngircd-plain-single,md,单机｜irc攻防·绕过阶段｜websocket,——,单机实测"
+  category: "next-gen"
+---
+
+# IRC 传输绕过：WebSocket 隧道 · ngircd / 明文 / 单机
+
+> 域：IRC攻防 · 阶段：绕过 · 难度：高阶
+> 定位：WebSocket 隧道 —— ngircd / 明文 / 单机实测
+
+## 目标与场景
+在 ngircd / 明文 / 单机 环境下完成「WebSocket 隧道」并证明可达性。
+变体条件：传输=明文（端口 6667）· 部署=单机
+
+## 前置条件
+- 已获书面授权（目标/范围/时间窗）
+- 工作目录可写，工具链可用（见核心命令）
+- 记录每步输出到现场记录文件
+
+## 操作步骤
+1. 核对授权范围与本条技能的适用性
+2. 准备环境与目标信息（前置条件逐项确认）
+3. 按核心命令从轻到重逐条执行，观察输出
+4. 按验证方法确认效果，失败查『常见失败与修正』
+
+## 核心命令
+```bash
+curl -s -i -N -H 'Upgrade: websocket' -H 'Connection: Upgrade' http://10.0.0.5/irc | head -5
+```
+
+## 验证方法
+- 101 切换协议成功即隧道可用
+
+## 常见失败与修正
+- 需服务端部署 IRC-over-WS 网关
+
+## 防守视角（检测与加固）
+- 对 ngircd / 明文 / 单机 场景建立连接/命令/频率基线告警
+- 加固后回归本技能 cmds 应全部失败或触发告警
+
+## 关联检索
+- 用 skill_search 检索：irc
+- 用 skill_search 检索：bypass
+- 用 skill_search 检索：ngircd
+- 用 skill_search 检索：plain
+- 用 skill_search 检索：single

@@ -1,0 +1,28 @@
+---
+name: hs-dorks-zoomeye-pii-zoomeye-date-skill
+description: "[ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 时间窗口｜# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 时间窗口"
+metadata:
+  tags: "zoomeye,个人信息表格,合规红线,——,时间窗口,dorks,pii-zoomeye-date,skill,md"
+  category: "dorks"
+---
+
+# [ZOOMEYE] 个人信息表格（合规红线） —— ZoomEye × 时间窗口
+
+**授权声明**：仅对授权目标使用；查询行为本身遵守引擎服务条款；命中敏感数据（PII/财务）只记录不下载。
+
+## 一、目标：个人信息表格（合规红线）
+
+## 二、ZoomEye 语法要点
+site:/hostname:/device:/app:/port:/country:
+
+## 三、核心查询（ZoomEye 语法）
+- （ZoomEye 用 hostname/device 维度搜索同类资产）
+
+## 四、变体应用：时间窗口
+追加 before:/after: 只看新暴露资产（新暴露=更可能未加固）
+
+## 五、误报处理与后续动作
+- 命中后先看是否为蜜罐/聚合站（特征：同一模板大量重复）
+- 敏感文件只验证存在性（HTTP 200 + 长度），不批量下载 PII
+- 确认后转入后续：默认凭据验证 / 未授权接口测试 / 报告记录 CONFIRMED
+- 记录查询语句与命中数，便于报告与复盘

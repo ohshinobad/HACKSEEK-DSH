@@ -1,0 +1,35 @@
+---
+name: hs-iot-zwave-zwave-printer-nas-wireless-sniff-alt1-skill
+description: "[ZWAVE] 打印机/NAS 设备 × Z-Wave × 无线嗅探｜# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 无线嗅探"
+metadata:
+  tags: "zwave,打印机,nas,设备,z-wave,无线嗅探,iot,zwave-printer-nas-wireless-sniff-alt1,skill,md"
+  category: "iot"
+---
+
+# [ZWAVE] 打印机/NAS 设备 × Z-Wave × 无线嗅探
+
+**授权声明**：仅对自有或书面授权的设备执行；破坏性操作（写寄存器/降级/刷机）只做只读验证。
+
+## 一、目标画像：打印机/NAS
+- 攻击面：IPP/LPD + SMB/管理面
+- 高危点：IPP 无认证打印、PRET 工具（打印机作业控制）、NAS 固件已知 CVE
+- 预期产出：打印文档、NAS 文件
+
+## 二、协议要点：Z-Wave（908/909MHz）
+- 暴露面：Sub-GHz 智能家居
+- 常用工具：zwave-js | OpenZWave | SDR (rtl_433)
+- 攻击面：网络密钥提取→命令重放（开门）；S2 未普及设备明文
+
+## 三、技术方案：无线嗅探
+对应协议抓包工具（KillerBee/Wireshark/rtl_433）→ 被动收集（入网瞬间最有价值）→ 分析明文字段与重放窗口
+
+## 四、组合打法（Z-Wave × 打印机/NAS）
+1. 用 frida 为主要分析工具；nmap 先确认 908/909MHz 端口/服务暴露（zwave-js）
+2. 按「无线嗅探」流程操作；设备「打印机/NAS」的高危点优先验证（只读）
+3. 命中后最小化验证：输出证据（响应原文/抓包截图）标注 CONFIRMED，其余标 LIKELY
+4. 穿透云侧时（若有 APP/云端）：走「cloud-api」云端 API 滥用流程做越权验证
+
+## 五、防坑
+- 加密包无法直接看 → 等配对/OTA 瞬间抓密钥
+- 打印机/NAS 类设备的 Z-Wave 有厂商私有实现差异，以实机抓包为准
+- 产出全部落 /root/loot/<device>/，证据链完整

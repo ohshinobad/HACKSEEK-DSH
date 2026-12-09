@@ -1,0 +1,22 @@
+{
+  "name": "@hackseek/skin",
+  "version": "1.0.0",
+  "description": "HACKSEEK security-oriented skin, compact navigation and appearance themes for DSH Desktop",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "entry": "client",
+      "platform": "web"
+    }
+  }
+}

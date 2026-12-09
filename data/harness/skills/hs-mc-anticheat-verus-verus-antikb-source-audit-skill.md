@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-verus-verus-antikb-source-audit-skill
+description: "[VERUS] 击退规避 × Verus × 反作弊源码审计｜# [VERUS] 击退规避 × Verus × 反作弊源码审计"
+metadata:
+  tags: "verus,击退规避,反作弊源码审计,mc-anticheat,verus-antikb-source-audit,skill,md"
+  category: "mc-anticheat"
+---
+
+# [VERUS] 击退规避 × Verus × 反作弊源码审计
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Verus
+- 检测原理：预测+分批处理（batches），移动检查粒度细
+- 审计入口：闭源
+- 关键难点：对 tick 时序敏感 → timer 类需精确对齐事务
+
+## 二、技术方案：击退规避
+1. 检测原理：服务端发的 velocity 与客户端实际位移差值统计
+2. 合法规避：微调（不消除，缩 5-10%）+ 利用 ping 补偿窗口
+3. 验证：记录每次 KB 的 velocity/实际位移比值分布
+
+## 三、工具链：反作弊源码审计
+NCP/Grim 开源代码 → 提取每个 check 的判定公式与阈值 → 定向构造边界测试用例
+适配度：本组合（verus × antikb）下，优先用 反作弊源码审计 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- 完全消除 KB 是最强特征 → 评估时只测边界
+- Verus 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置

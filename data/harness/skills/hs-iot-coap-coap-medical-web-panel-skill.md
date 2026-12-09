@@ -1,0 +1,35 @@
+---
+name: hs-iot-coap-coap-medical-web-panel-skill
+description: "[COAP] 医疗设备 设备 × CoAP × Web 面板渗透｜# [COAP] 医疗设备 设备 × CoAP × Web 面板渗透"
+metadata:
+  tags: "coap,医疗设备,设备,web,面板渗透,iot,coap-medical-web-panel,skill,md"
+  category: "iot"
+---
+
+# [COAP] 医疗设备 设备 × CoAP × Web 面板渗透
+
+**授权声明**：仅对自有或书面授权的设备执行；破坏性操作（写寄存器/降级/刷机）只做只读验证。
+
+## 一、目标画像：医疗设备
+- 攻击面：老旧系统 + DICOM/HL7
+- 高危点：DICOM 无认证（C-ECHO/存储）、HL7 消息伪造、老旧 Windows
+- 预期产出：患者数据枚举（合规红线：只验证不导出）
+
+## 二、协议要点：CoAP（5683/udp）
+- 暴露面：UDP 明文；/.well-known/core 可枚举资源树
+- 常用工具：coap-client (libcoap) | nmap -sU -p5683 --script coap-resources
+- 攻击面：GET /.well-known/core 枚举资源→操作 LED/继电器端点；DTLS PSK 弱密钥
+
+## 三、技术方案：Web 面板渗透
+gobuster 扫路径 → 检查认证绕过（直接访问内部页面 / cookie 伪造）→ CGI 命令注入（ping/traceroute 功能点）→ 已知 CVE 对固件版本
+
+## 四、组合打法（CoAP × 医疗设备）
+1. 用 firmwalker 为主要分析工具；nmap 先确认 5683/udp 端口/服务暴露（coap-client (libcoap)）
+2. 按「Web 面板渗透」流程操作；设备「医疗设备」的高危点优先验证（只读）
+3. 命中后最小化验证：输出证据（响应原文/抓包截图）标注 CONFIRMED，其余标 LIKELY
+4. 穿透云侧时（若有 APP/云端）：走「cloud-api」云端 API 滥用流程做越权验证
+
+## 五、防坑
+- 命令注入用盲注验证（ping 回连自己）；固件版本号在页面 footer/headers
+- 医疗设备 类设备的 CoAP 有厂商私有实现差异，以实机抓包为准
+- 产出全部落 /root/loot/<device>/，证据链完整

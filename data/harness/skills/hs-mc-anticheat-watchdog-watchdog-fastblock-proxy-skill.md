@@ -1,0 +1,36 @@
+---
+name: hs-mc-anticheat-watchdog-watchdog-fastblock-proxy-skill
+description: "[WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Velocity/BungeeCord｜# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Velocity/BungeeCord"
+metadata:
+  tags: "watchdog,快速挖,hypixel,velocity,bungeecord,mc-anticheat,watchdog-fastblock-proxy,skill,md"
+  category: "mc-anticheat"
+---
+
+# [WATCHDOG] 快速挖/放 × Watchdog (Hypixel) × Velocity/BungeeCord
+
+**授权声明**：仅对自有服务器或获得明确书面授权的反作弊系统做强度评估；本技能用于红队评估/反作弊研发验证，禁止用于破坏他人游戏环境。
+
+## 一、反作弊机制：Watchdog (Hypixel)
+- 检测原理：专有 ML/统计（不可见），延迟长、批量处罚
+- 审计入口：闭源且私有 → 只能黑盒统计
+- 关键难点：检测延迟数十秒→数百秒：无法即时验证，需长会话统计评估
+
+## 二、技术方案：快速挖/放
+1. 检测原理：挖掘进度合法化（per-block 硬度×工具效率）、放置与瞄准方块一致性
+2. ping 补偿：START_BREAKING→FINISH 包间隔按硬度计算，考虑 RTT
+3. 验证：不同硬度方块逐一测试（石头/泥土/木头）
+
+## 三、工具链：Velocity/BungeeCord
+代理层改写/注入包、统一事务处理、测反作弊对代理环境的兼容性
+适配度：本组合（watchdog × fastblock）下，优先用 Velocity/BungeeCord 落地
+
+## 四、验证标准
+- 每个结论附证据：flag 日志原文 / 统计分布对比 / 包序列
+- 边界量化：给出不触发区间与触发区间（二分法测量）
+- 长会话复验：短会话不 flag ≠ 安全，统计型反作弊需 ≥30 分钟复验
+- 产出归档 /root/loot/<server>/ac-eval/
+
+## 五、防坑
+- nuker 类（一次挖多个）是独立 check → 分开评估
+- Watchdog (Hypixel) 的版本差异大（MC 1.8/1.12/1.21 物理不同）→ 物理常量必须匹配实服务器版本
+- 修改前备份；评估结束还原所有测试配置
